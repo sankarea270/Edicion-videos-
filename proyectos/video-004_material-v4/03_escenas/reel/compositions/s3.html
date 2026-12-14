@@ -22,18 +22,19 @@
     .spark { position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: #141414; opacity: 0; }
     .rule { position: absolute; height: 2px; background: #141414; transform-origin: 0 50%; opacity: .55; }
 
-    #s3-por { top: 200px; font-size: 70px; }
-    #s3-card { position: absolute; left: 330px; top: 200px; width: 420px; height: 170px; background: #fff; border-radius: 26px;
+    #s3-por { top: 300px; font-size: 70px; }
+    #s3-card { position: absolute; left: 330px; top: 260px; width: 420px; height: 170px; background: #fff; border-radius: 26px;
       box-shadow: 0 20px 60px rgba(0,0,0,.3); opacity: 0; display: flex; align-items: center; justify-content: center; }
     #s3-card img { width: 330px; height: auto; }
-    #s3-una { top: 190px; font-size: 62px; }
-    #s3-sen { top: 260px; font-size: 175px; }
-    #s3-en { top: 190px; font-size: 62px; }
-    #s3-cus { top: 250px; font-size: 230px; }
+    #s3-una { top: 250px; font-size: 62px; }
+    #s3-sen { top: 320px; font-size: 175px; }
+    #s3-en { top: 250px; font-size: 62px; }
+    #s3-cus { top: 300px; font-size: 230px; }
   </style>
   <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
 
     <div class="cam" id="s3-cam"><video id="s3-v" class="clip" data-start="0" data-duration="6.7334" src="assets/video/seg03_T3.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video></div>
+    <div class="layer shade" style="background: linear-gradient(180deg, rgba(8,14,10,.55) 0px, rgba(8,14,10,.4) 330px, rgba(8,14,10,0) 480px);"></div>
     <div class="layer" id="s3-behind" data-layout-allow-occlusion data-layout-allow-overlap>
       <div class="big" id="s3-sen">sencilla</div>
       <div class="big" id="s3-cus">cusco</div>
@@ -42,7 +43,7 @@
     <div class="it " id="s3-por" data-layout-allow-overlap><span>P</span><span>o</span><span>r</span><span>&nbsp;</span><span>e</span><span>s</span><span>o</span><span>&nbsp;</span><span>c</span><span>r</span><span>e</span><span>a</span><span>m</span><span>o</span><span>s</span></div>
     <div id="s3-card"><img src="assets/img/Logo-Habita-Pe-Peru.png" alt="Habita.pe"></div>
     <div class="it " id="s3-una" data-layout-allow-overlap><span>u</span><span>n</span><span>a</span><span>&nbsp;</span><span>p</span><span>l</span><span>a</span><span>t</span><span>a</span><span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>&nbsp;</span><span>q</span><span>u</span><span>e</span><span>&nbsp;</span><span>h</span><span>a</span><span>c</span><span>e</span><span>&nbsp;</span><span>m</span><span>á</span><span>s</span></div>
-    <div class="it " id="s3-en" data-layout-allow-overlap><span>d</span><span>e</span><span>&nbsp;</span><span>p</span><span>r</span><span>o</span><span>p</span><span>i</span><span>e</span><span>d</span><span>a</span><span>d</span><span>e</span><span>s</span><span>&nbsp;</span><span>e</span><span>n</span></div>
+    <div class="it " id="s3-en" data-layout-allow-overlap><span>e</span><span>n</span></div>
   </div>
   <script>
     (function () {
@@ -64,8 +65,8 @@
       tl.to("#s3-card", { opacity: 0, y: -20, duration: 0.25, ease: "power2.in" }, 2.2);
       TYPE(tl, "#s3-una", 2.32, 1.2);
       IN(tl, "#s3-sen", 3.7);
-      TOUT(tl, "#s3-una", 4.95); OUT(tl, "#s3-sen", 4.95);
-      TYPE(tl, "#s3-en", 5.12, 0.7);
+      TOUT(tl, "#s3-una", 5.6); OUT(tl, "#s3-sen", 5.6);
+      TYPE(tl, "#s3-en", 5.8, 0.12);
       IN(tl, "#s3-cus", 6.0);
       window.__timelines["s3"] = tl;
     })();

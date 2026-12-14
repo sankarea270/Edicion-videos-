@@ -85,10 +85,11 @@ SIL = "data-track-index=\"1\" data-layout-allow-occlusion"
 # ---------------------------------------------------------------- S1 · gancho (Plaza de Armas, plano abierto)
 comp("s1", D[1], """
     #s1-q { top: 300px; font-size: 80px; }
-    #s1-prop { top: 385px; font-size: 150px; }
+    #s1-prop { top: 385px; font-size: 134px; }
     #s1-y { top: 330px; font-size: 76px; }
     #s1-aj { top: 420px; font-size: 200px; }""", f"""
     <div class="cam" id="s1-cam">{vid("s1-v", "assets/video/seg01_T1.mp4", 0, D[1], 'data-track-index="0"')}</div>
+    <div class="layer shade" style="background: linear-gradient(180deg, rgba(8,14,10,.62) 0px, rgba(8,14,10,.5) 400px, rgba(8,14,10,0) 560px);"></div>
     <div class="layer" id="s1-behind" data-layout-allow-occlusion data-layout-allow-overlap>
       <div class="big" id="s1-prop">propiedades</div>
       <div class="big" id="s1-aj">se ajusta</div>
@@ -121,9 +122,9 @@ comp("s2", D[2], f"""
     #s2-b3 {{ top: 860px; font-size: 190px; z-index: 6; }}
     #s2-b4 {{ top: 1040px; font-size: 104px; z-index: 6; }}""", f"""
     <div class="bg" id="s2-paper"></div>
-    <div class="ghost" id="s2-g1" data-layout-allow-overlap data-layout-allow-occlusion>precios</div>
-    <div class="ghost" id="s2-g2" data-layout-allow-overlap data-layout-allow-occlusion>ubicaciones</div>
-    <div class="spark" id="s2-sp">✦ ✦ ✦</div>
+    <div class="ghost" id="s2-g1" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone>precios</div>
+    <div class="ghost" id="s2-g2" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone>ubicaciones</div>
+    <div class="spark" id="s2-sp" data-layout-allow-safe-zone>✦ ✦ ✦</div>
     <div class="rule" id="s2-rule"></div>
     {typed("s2-t1", "Precios fuera de tu", "ink")}
     {typed("s2-t2", "ubicaciones que no te", "ink")}
@@ -155,15 +156,16 @@ comp("s2", D[2], f"""
 
 # ---------------------------------------------------------------- S3 · la solución (fuente de la Plaza)
 comp("s3", D[3], """
-    #s3-por { top: 200px; font-size: 70px; }
-    #s3-card { position: absolute; left: 330px; top: 200px; width: 420px; height: 170px; background: #fff; border-radius: 26px;
+    #s3-por { top: 300px; font-size: 70px; }
+    #s3-card { position: absolute; left: 330px; top: 260px; width: 420px; height: 170px; background: #fff; border-radius: 26px;
       box-shadow: 0 20px 60px rgba(0,0,0,.3); opacity: 0; display: flex; align-items: center; justify-content: center; }
     #s3-card img { width: 330px; height: auto; }
-    #s3-una { top: 190px; font-size: 62px; }
-    #s3-sen { top: 260px; font-size: 175px; }
-    #s3-en { top: 190px; font-size: 62px; }
-    #s3-cus { top: 250px; font-size: 230px; }""", f"""
+    #s3-una { top: 250px; font-size: 62px; }
+    #s3-sen { top: 320px; font-size: 175px; }
+    #s3-en { top: 250px; font-size: 62px; }
+    #s3-cus { top: 300px; font-size: 230px; }""", f"""
     <div class="cam" id="s3-cam">{vid("s3-v", "assets/video/seg03_T3.mp4", 0, D[3], 'data-track-index="0"')}</div>
+    <div class="layer shade" style="background: linear-gradient(180deg, rgba(8,14,10,.55) 0px, rgba(8,14,10,.4) 330px, rgba(8,14,10,0) 480px);"></div>
     <div class="layer" id="s3-behind" data-layout-allow-occlusion data-layout-allow-overlap>
       <div class="big" id="s3-sen">sencilla</div>
       <div class="big" id="s3-cus">cusco</div>
@@ -172,7 +174,7 @@ comp("s3", D[3], """
     {typed("s3-por", "Por eso creamos", extra="data-layout-allow-overlap")}
     <div id="s3-card"><img src="assets/img/Logo-Habita-Pe-Peru.png" alt="Habita.pe"></div>
     {typed("s3-una", "una plataforma que hace más", extra="data-layout-allow-overlap")}
-    {typed("s3-en", "de propiedades en", extra="data-layout-allow-overlap")}""", """
+    {typed("s3-en", "en", extra="data-layout-allow-overlap")}""", """
       tl.fromTo(["#s3-cam", "#s3-cam2"], { scale: 1.04, transformOrigin: "430px 520px" }, { scale: 1.12, duration: 6.8, ease: "none" }, 0);
       TYPE(tl, "#s3-por", 0.1, 0.7);
       TOUT(tl, "#s3-por", 1.62);
@@ -180,34 +182,34 @@ comp("s3", D[3], """
       tl.to("#s3-card", { opacity: 0, y: -20, duration: 0.25, ease: "power2.in" }, 2.2);
       TYPE(tl, "#s3-una", 2.32, 1.2);
       IN(tl, "#s3-sen", 3.7);
-      TOUT(tl, "#s3-una", 4.95); OUT(tl, "#s3-sen", 4.95);
-      TYPE(tl, "#s3-en", 5.12, 0.7);
+      TOUT(tl, "#s3-una", 5.6); OUT(tl, "#s3-sen", 5.6);
+      TYPE(tl, "#s3-en", 5.8, 0.12);
       IN(tl, "#s3-cus", 6.0);""")
 
 # ---------------------------------------------------------------- S4 · qué ofrece (locución sobre las tomas de la web, papel editorial)
-CARD = dict(l=250, t=600, w=580, h=1031)
+CARD = dict(l=270, t=650, w=540, h=960)
 comp("s4", D[4], f"""
     #s4-paper {{ background-image: url("assets/img/papel.png"); }}
     #s4-card {{ position: absolute; left: {CARD['l']}px; top: {CARD['t']}px; width: {CARD['w']}px; height: {CARD['h']}px; border-radius: 30px; overflow: hidden;
       box-shadow: 0 40px 90px rgba(40,30,10,.35), 0 6px 18px rgba(0,0,0,.18); opacity: 0; }}
     #s4-card video {{ position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }}
     #s4-flash {{ position: absolute; inset: 0; background: #fff; opacity: 0; }}
-    .s4-t {{ top: 180px; font-size: 62px; }}
-    #s4-w1 {{ top: 255px; font-size: 100px; }}
-    #s4-w2 {{ top: 350px; font-size: 100px; }}
-    #s4-w3 {{ top: 445px; font-size: 100px; }}
+    .s4-t {{ top: 285px; font-size: 62px; }}
+    #s4-w1 {{ top: 360px; font-size: 100px; }}
+    #s4-w2 {{ top: 455px; font-size: 100px; }}
+    #s4-w3 {{ top: 550px; font-size: 100px; }}
     .chip {{ position: absolute; font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 54px; line-height: 1; color: #fff;
       background: {GREEN}; border-radius: 999px; padding: 18px 34px 16px; opacity: 0; white-space: nowrap; box-shadow: 0 10px 26px rgba(31,138,69,.3); }}
-    #s4-c1 {{ left: 190px; top: 270px; }}
-    #s4-c2 {{ left: 470px; top: 270px; }}
-    #s4-c3 {{ left: 270px; top: 380px; background: {INK}; box-shadow: 0 10px 26px rgba(0,0,0,.25); }}
-    #s4-t3 {{ top: 165px; font-size: 58px; }}
-    #s4-t3b {{ top: 230px; font-size: 58px; }}
-    #s4-mapa {{ top: 300px; font-size: 240px; }}
-    #s4-t5 {{ top: 190px; font-size: 62px; }}
-    #s4-enc {{ top: 270px; font-size: 175px; }}
-    #s4-sp {{ left: 150px; top: 1700px; }}
-    #s4-rule {{ left: 660px; top: 1718px; width: 270px; }}""", f"""
+    #s4-c1 {{ left: 190px; top: 375px; }}
+    #s4-c2 {{ left: 470px; top: 375px; }}
+    #s4-c3 {{ left: 270px; top: 485px; background: {INK}; box-shadow: 0 10px 26px rgba(0,0,0,.25); }}
+    #s4-t3 {{ top: 250px; font-size: 58px; }}
+    #s4-t3b {{ top: 315px; font-size: 58px; }}
+    #s4-mapa {{ top: 385px; font-size: 220px; }}
+    #s4-t5 {{ top: 270px; font-size: 62px; }}
+    #s4-enc {{ top: 345px; font-size: 175px; }}
+    #s4-sp {{ left: 150px; top: 1660px; }}
+    #s4-rule {{ left: 660px; top: 1678px; width: 270px; }}""", f"""
     <div class="bg" id="s4-paper"></div>
     <div id="s4-card" data-layout-allow-occlusion>
       {vid("s4-b1", "assets/video/broll/b_listados.mp4", 0, 2.8, 'data-track-index="0"')}
@@ -246,21 +248,21 @@ comp("s4", D[4], f"""
       TYPE(tl, "#s4-t3", 6.42, 1.2);
       TYPE(tl, "#s4-t3b", 7.83, 1.4);
       IN(tl, "#s4-mapa", 9.57);
-      TOUT(tl, "#s4-t3", 9.78); TOUT(tl, "#s4-t3b", 9.78); OUT(tl, "#s4-mapa", 9.8);
-      TYPE(tl, "#s4-t5", 9.92, 1.2);
+      TOUT(tl, "#s4-t3", 10.3); TOUT(tl, "#s4-t3b", 10.3); OUT(tl, "#s4-mapa", 10.3);
+      TYPE(tl, "#s4-t5", 10.42, 0.8);
       IN(tl, "#s4-enc", 11.3);""")
 
 # ---------------------------------------------------------------- S5 · asistente con IA (banco)
 comp("s5", D[5], """
-    #s5-y { top: 200px; font-size: 70px; }
-    #s5-ay { top: 280px; font-size: 170px; }
+    #s5-y { top: 1130px; font-size: 70px; }
+    #s5-ay { top: 1210px; font-size: 170px; }
     #s5-hb { opacity: 0; z-index: 4; }
     #s5-hb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,0) 70%); }
     #s5-as { top: 230px; font-size: 66px; z-index: 5; }
     #s5-ia1 { top: 310px; font-size: 150px; z-index: 5; }
     #s5-ia2 { top: 445px; font-size: 150px; z-index: 5; }
-    #s5-seg { top: 140px; font-size: 66px; }
-    #s5-pref { top: 212px; font-size: 130px; }""", f"""
+    #s5-seg { top: 1130px; font-size: 66px; }
+    #s5-pref { top: 1205px; font-size: 120px; }""", f"""
     <div class="cam" id="s5-cam">{vid("s5-v", "assets/video/seg05_T5.mp4", 0, D[5], 'data-track-index="0"')}</div>
     {typed("s5-y", "Y si necesitas")}
     <div class="big" id="s5-ay">ayuda,</div>
@@ -323,38 +325,39 @@ comp("s6", D[6], f"""
 # ---------------------------------------------------------------- S7 · cierre (papel editorial)
 comp("s7", 3.5, f"""
     #s7-paper {{ background-image: url("assets/img/papel.png"); }}
-    #s7-ghost {{ top: 1180px; font-size: 300px; }}
-    #s7-logo {{ position: absolute; left: 310px; top: 470px; width: 460px; height: auto; opacity: 0; }}
-    #s7-it {{ top: 780px; font-size: 76px; }}
-    #s7-a {{ top: 870px; font-size: 150px; }}
-    #s7-b {{ top: 1005px; font-size: 150px; }}
-    #s7-url {{ position: absolute; left: 150px; width: 780px; top: 1190px; text-align: center; font-family: "Cormorant Garamond", serif;
+    #s7-ghost {{ top: 880px; font-size: 270px; }}
+    #s7-logo {{ position: absolute; left: 310px; top: 400px; width: 460px; height: auto; opacity: 0; }}
+    #s7-it {{ top: 680px; font-size: 76px; }}
+    #s7-a {{ top: 790px; font-size: 126px; }}
+    #s7-b {{ top: 905px; font-size: 126px; }}
+    #s7-url {{ position: absolute; left: 150px; width: 780px; top: 1075px; text-align: center; font-family: "Cormorant Garamond", serif;
       font-weight: 600; font-size: 50px; letter-spacing: .3em; color: {INK}; opacity: 0; }}
-    #s7-sp {{ left: 445px; top: 1270px; }}""", f"""
+    #s7-sp {{ left: 445px; top: 1150px; }}""", f"""
     <div class="bg" id="s7-paper"></div>
-    <div class="ghost" id="s7-ghost" data-layout-allow-overlap data-layout-allow-occlusion>habita</div>
+    <div class="ghost" id="s7-ghost" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-overflow data-layout-allow-safe-zone>habita</div>
     <img id="s7-logo" src="assets/img/Logo-Habita-Pe-Peru.png" alt="Habita.pe">
     {typed("s7-it", "Encuentra tu", "ink")}
     <div class="big ink" id="s7-a">próxima</div>
     <div class="big green" id="s7-b">propiedad</div>
     <div id="s7-url">HABITA.PE</div>
-    <div class="spark" id="s7-sp">✦ ✦ ✦</div>""", """
-      tl.fromTo("#s7-ghost", { opacity: 0, x: 60 }, { opacity: 1, x: -30, duration: 3.5, ease: "none" }, 0);
+    <div class="spark" id="s7-sp" data-layout-allow-safe-zone>✦ ✦ ✦</div>""", """
+      tl.fromTo("#s7-ghost", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0);
+      tl.fromTo("#s7-ghost", { x: 20 }, { x: -20, duration: 3.5, ease: "none" }, 0);
       tl.fromTo("#s7-logo", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.1);
       TYPE(tl, "#s7-it", 0.35, 0.45);
       IN(tl, "#s7-a", 0.7); IN(tl, "#s7-b", 0.9);
-      tl.fromTo("#s7-url", { opacity: 0, letterSpacing: "0.5em" }, { opacity: 1, letterSpacing: "0.3em", duration: 0.6, ease: "power2.out" }, 1.1);
+      tl.fromTo("#s7-url", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 1.1);
       tl.fromTo("#s7-sp", { opacity: 0 }, { opacity: 0.8, duration: 0.5 }, 1.3);""")
 
 # ---------------------------------------------------------------- subtítulos (Cormorant cursiva) — solo donde no hay titular
 CHUNKS = [("has visto en Internet", 1.52, 2.85), ("a lo que realmente buscas?", 4.06, 5.70),
-          ("la búsqueda de propiedades", 17.49, 18.75), ("te ayuda a encontrar opciones", 36.02, 37.70),
+          ("la búsqueda de propiedades", 17.40, 19.05), ("te ayuda a encontrar opciones", 36.02, 37.70),
           ("y encuentra lo que realmente necesitas.", 41.85, 43.90)]
 body = "\n".join(f'    <div class="sub" data-t="{a},{b}">{t}</div>' for t, a, b in CHUNKS)
 (C / "subtitulos.html").write_text(f"""<template>
   <style>{FONTS}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .sub {{ position: absolute; left: 150px; width: 780px; top: 1180px; text-align: center; font-family: "Cormorant Garamond", serif;
+    .sub {{ position: absolute; left: 140px; width: 680px; top: 1150px; text-align: center; font-family: "Cormorant Garamond", serif;
       font-style: italic; font-weight: 600; font-size: 66px; line-height: 1.1; color: #fff;
       text-shadow: 0 2px 14px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.45); opacity: 0; }}
   </style>

@@ -177,8 +177,8 @@ W(S3 + 0.05, 0.45, up=True, pan=-0.4)
 TY(S3 + 0.1, 0.7)
 ev.append((S3 + 1.22, shimmer(0.9), "shimmer", 0.2)); P(S3 + 1.24, 0, 1100)
 TY(S3 + 2.32, 1.2, 0.2); I(S3 + 3.72)
-W(S3 + 4.97, 0.3, up=False)
-TY(S3 + 5.12, 0.7); I(S3 + 6.02)
+W(S3 + 5.62, 0.3, up=False)
+T(S3 + 5.8); I(S3 + 6.02)
 # S4 · tarjeta con la web: casas / departamentos / terrenos · filtros · mapa · encuentra
 W(S4 + 0.1, 0.55, up=True, big=True)               # sube la tarjeta
 TY(S4 + 0.02, 0.5); P(S4 + 0.66, -0.3); P(S4 + 1.19, 0.0, 1050); P(S4 + 2.10, 0.3, 1100)
@@ -189,8 +189,8 @@ for t0, pan in ((3.52, -0.3), (3.92, 0.3), (4.86, 0.0)):
 W(S4 + 6.42, 0.35, up=False, pan=-0.3); ev.append((S4 + 6.42, flick(), "flick", 0))
 TY(S4 + 6.42, 1.2, -0.2); TY(S4 + 7.83, 1.4, 0.2)
 I(S4 + 9.59)
-W(S4 + 9.80, 0.3, up=False)
-TY(S4 + 9.92, 1.2); ev.append((S4 + 10.45, flick(), "flick", 0)); I(S4 + 11.32)
+W(S4 + 10.30, 0.3, up=False)
+TY(S4 + 10.42, 0.8); ev.append((S4 + 10.45, flick(), "flick", 0)); I(S4 + 11.32)
 # S5 · Y si necesitas AYUDA · asistente con INTELIGENCIA ARTIFICIAL · PREFERENCIAS
 W(S5 + 0.05, 0.4, up=False, pan=0.4)
 TY(S5 + 0.1, 0.5); I(S5 + 1.20)
