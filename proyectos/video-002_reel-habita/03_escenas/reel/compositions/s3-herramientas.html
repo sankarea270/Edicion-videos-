@@ -5,20 +5,29 @@
     #s3-cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     #s3-panel { position: absolute; left: 0; top: 0; width: 1080px; height: 920px; z-index: 3; background: #0f110f; }
     #s3-panel-edge { position: absolute; left: 0; bottom: 0; width: 1080px; height: 10px; background: #23a74f; }
-    .s3-item { position: absolute; left: 120px; top: 336px; width: 768px; height: 570px; }
-    .s3-small { font-family: "Inter", sans-serif; font-weight: 600; font-size: 40px; color: #9aa09a; letter-spacing: -0.01em; }
-    .s3-big { font-family: "League Gothic", sans-serif; font-size: 172px; line-height: .86; color: #fff; letter-spacing: -0.005em; }
-    .s3-accent { font-family: "Inter", sans-serif; font-weight: 800; font-size: 58px; color: #23a74f; letter-spacing: -0.02em; margin-top: 6px; }
+    .s3-item { position: absolute; left: 120px; top: 470px; width: 768px; height: 440px; }
+    .s3-small { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 40px; color: #fff; letter-spacing: -0.01em; }
+    .s3-big { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 126px; line-height: 1.08; letter-spacing: -0.03em; }
+    .s3-accent { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 56px; color: #fff; letter-spacing: -0.01em; margin-top: 0; text-shadow: 0 4px 20px rgba(0,0,0,.4); }
     .s3-item > div:not(.s3-card) { position: relative; z-index: 1; }
-    .s3-card { position: absolute; left: -120px; top: -336px; width: 1080px; height: 910px; overflow: hidden; z-index: 0; }
+    .s3-card { position: absolute; left: -120px; top: -470px; width: 1080px; height: 910px; overflow: hidden; z-index: 0; }
     .s3-card video { position: absolute; left: 0; top: 0; width: 1080px; height: 910px; object-fit: cover; display: block; }
     .s3-card::after { content: ""; position: absolute; inset: 0;
       background: linear-gradient(180deg, rgba(15,17,15,.95) 0%, rgba(15,17,15,.85) 35%, rgba(15,17,15,.72) 64%, rgba(15,17,15,.25) 82%, rgba(15,17,15,.5) 100%); }
-    #s3-eyebrow { position: absolute; left: 120px; top: 288px; z-index: 2; font-family: "Inter", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: .22em; color: #23a74f; }
+    #s3-eyebrow { position: absolute; left: 120px; top: 312px; z-index: 2; text-align: left; }
     #s3-scan { position: absolute; left: 0; top: 0; width: 768px; height: 4px; background: #23a74f; }
     #s3-scan-tint { position: absolute; left: 0; top: 0; width: 768px; height: 240px; background: rgba(35,167,79,.18); }
     #s3-chart { position: absolute; left: 0; top: 300px; width: 768px; height: 240px; }
     #s3-cover { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 6; background: #0f110f; }
+
+    /* Tipografía de la referencia (v006): Poppins; palabra clave en degradado verde con halo suave */
+    .hv, .hvl > span { background-image: linear-gradient(180deg, #8af5a6 0%, #3bd06a 46%, #15993f 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    em.glow { display: inline-block; font-style: normal; filter: drop-shadow(0 0 20px rgba(59,208,106,.45)) drop-shadow(0 6px 14px rgba(0,0,0,.28)); }
+    em.glow-w { display: inline-block; font-style: normal; text-shadow: 0 4px 22px rgba(0,0,0,.35); }
+    .ben { font-family: "Poppins", sans-serif; line-height: 1; }
+    .ben .lbl { display: block; font-weight: 500; font-size: 28px; letter-spacing: .5em; margin-right: -.5em; color: #fff; }
+    .ben .num { display: inline-block; font-weight: 800; font-size: 112px; letter-spacing: -0.03em; margin-top: 4px; }
   </style>
   <div data-hf-id="hf-vizh" id="root" data-composition-id="s3" data-width="1080" data-height="1920">
     <div data-hf-id="hf-756d" id="s3-cam">
@@ -26,23 +35,23 @@
     </div>
     <div data-hf-id="hf-anwy" id="s3-panel">
       <div data-hf-id="hf-s8b4" id="s3-panel-edge"></div>
-      <div data-hf-id="hf-8zdm" id="s3-eyebrow">BENEFICIO 01 · TECNOLOGÍA</div>
+      <div data-hf-id="hf-8zdm" id="s3-eyebrow" class="ben"><span class="lbl">BENEFICIO</span><em class="glow"><span class="num hv">01</span></em></div>
       <!-- 1 · Tasaciones automáticas -->
       <div data-hf-id="hf-3fcd" id="s3-i1" class="s3-item">
-        <div data-hf-id="hf-gwj1" class="s3-big">TASACIONES</div>
+        <div data-hf-id="hf-gwj1" class="s3-big"><em class="glow"><span class="hv">tasaciones</span></em></div>
         <div data-hf-id="hf-n9g0" class="s3-accent">automáticas</div>
         <div data-hf-id="hf-9z9y" class="s3-card" id="s3-c1"><video data-hf-id="hf-gc9h" id="s3-v1" class="clip" data-start="0.5" data-duration="1.95" src="assets/video/broll/b_listados.mp4" data-hf-media-start-basis="local" style="object-position:50% 64%" muted playsinline data-layout-allow-occlusion=""></video></div>
       </div>
       <!-- 2 · Análisis de mercado -->
       <div data-hf-id="hf-7dge" id="s3-i2" class="s3-item">
-        <div data-hf-id="hf-cnsx" class="s3-big">ANÁLISIS</div>
+        <div data-hf-id="hf-cnsx" class="s3-big"><em class="glow"><span class="hv">análisis</span></em></div>
         <div data-hf-id="hf-iy5b" class="s3-accent">de mercado</div>
         <div data-hf-id="hf-615x" class="s3-card" id="s3-c2"><video data-hf-id="hf-2sek" id="s3-v2" class="clip" data-start="2.45" data-duration="1.45" src="assets/video/broll/b_mapa.mp4" data-hf-media-start-basis="local" style="object-position:50% 43%" muted playsinline data-layout-allow-occlusion=""></video></div>
       </div>
       <!-- 3 · Herramientas de inteligencia artificial -->
       <div data-hf-id="hf-bbkf" id="s3-i3" class="s3-item">
         <div data-hf-id="hf-7t2w" class="s3-small">herramientas de</div>
-        <div data-hf-id="hf-w6dq" class="s3-big" style="font-size:150px">INTELIGENCIA</div>
+        <div data-hf-id="hf-w6dq" class="s3-big"><em class="glow"><span class="hv">inteligencia</span></em></div>
         <div data-hf-id="hf-addh" class="s3-accent">artificial</div>
         <div data-hf-id="hf-59i4" class="s3-card" id="s3-c3"><video data-hf-id="hf-fqd1" id="s3-v3" class="clip" data-start="3.9" data-duration="2.3" src="assets/video/broll/b_insights.mp4" data-hf-media-start-basis="local" style="object-position:50% 70%" muted playsinline data-layout-allow-occlusion=""></video></div>
       </div>

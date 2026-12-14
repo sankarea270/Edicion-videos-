@@ -1,33 +1,44 @@
 <template>
   <style>
     #root { position: absolute; inset: 0; overflow: hidden; background: #fff; }
-    #s6-con { position: absolute; left: 120px; top: 300px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 42px; color: #6f756f; }
-    .s6-line { position: absolute; left: 120px; width: 768px; font-family: "League Gothic", sans-serif; font-size: 136px; line-height: 1;
+    #s6-con { position: absolute; left: 120px; top: 300px; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 42px; color: #6f756f; }
+    .s6-line { position: absolute; left: 120px; width: 768px; font-family: "Poppins", sans-serif; font-weight: 800; font-size: 86px; line-height: 1.25; letter-spacing: -0.03em;
       color: #0f110f; white-space: nowrap; overflow: visible; clip-path: inset(0% -4% 0% -4%); }
     .s6-line .in { display: inline-block; }
     .s6-bar { position: absolute; left: 92px; width: 10px; height: 112px; background: #23a74f; }
-    #s6-l1 { top: 360px; } #s6-l2 { top: 510px; } #s6-l3 { top: 660px; } #s6-l4 { top: 790px; }
-    #s6-para { position: absolute; left: 120px; top: 330px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 800;
+    #s6-l1 { top: 372px; } #s6-l2 { top: 522px; } #s6-l3 { top: 672px; } #s6-l4 { top: 800px; }
+    #s6-para { position: absolute; left: 120px; top: 330px; width: 768px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 700;
       font-size: 60px; color: #0f110f; letter-spacing: -0.02em; }
     #s6-red { position: absolute; left: 0; top: 960px; width: 1080px; height: 676px; overflow: hidden; border-top: 10px solid #23a74f;
       box-shadow: 0 24px 60px rgba(15,17,15,.22); }
     #s6-red video { width: 1080px; height: 666px; object-fit: cover; object-position: 50% 50%; display: block; }
-    #s6-eyebrow { position: absolute; right: 192px; top: 306px; text-align: right; font-family: "Inter", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: .22em; color: #23a74f; }
+    #s6-eyebrow { position: absolute; right: 214px; top: 300px; text-align: right; }
+    #s6-eyebrow .lbl { color: #0f110f; } #s6-eyebrow .num { font-size: 84px; }
     #s6-house { position: absolute; left: 204px; top: 720px; width: 600px; height: 435px; }
     #s6-house svg { width: 600px; height: 435px; overflow: visible; display: block; }
-    #s6-crec { position: absolute; left: 120px; top: 410px; width: 768px; text-align: center; font-family: "League Gothic", sans-serif;
-      font-size: 170px; line-height: .9; color: #0f110f; }
+    #s6-crec { position: absolute; left: 120px; top: 410px; width: 768px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      font-size: 140px; line-height: 1.1; letter-spacing: -0.03em; white-space: nowrap; }
+
+    /* Tipografía de la referencia (v006): Poppins; palabra clave en degradado verde con halo suave */
+    .hv, .hvl > span { background-image: linear-gradient(180deg, #8af5a6 0%, #3bd06a 46%, #15993f 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    em.glow { display: inline-block; font-style: normal; filter: drop-shadow(0 0 20px rgba(59,208,106,.45)) drop-shadow(0 6px 14px rgba(0,0,0,.28)); }
+    em.glow-w { display: inline-block; font-style: normal; text-shadow: 0 4px 22px rgba(0,0,0,.35); }
+    .ben { font-family: "Poppins", sans-serif; line-height: 1; }
+    .ben .lbl { display: block; font-weight: 500; font-size: 28px; letter-spacing: .5em; margin-right: -.5em; color: #fff; }
+    .ben .num { display: inline-block; font-weight: 800; font-size: 112px; letter-spacing: -0.03em; margin-top: 4px; }
+    .hv.dark { background-image: linear-gradient(180deg, #45d873 0%, #22ad52 45%, #107a34 100%); }
   </style>
   <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
     <div id="s6-con">con</div>
-    <div id="s6-eyebrow">BENEFICIO 04 · RESPALDO</div>
+    <div id="s6-eyebrow" class="ben"><span class="lbl">BENEFICIO</span><em class="glow"><span class="num hv dark">04</span></em></div>
     <div class="s6-bar" id="s6-b1" style="top:372px"></div>
     <div class="s6-bar" id="s6-b2" style="top:522px"></div>
     <div class="s6-bar" id="s6-b3" style="top:672px; height:242px"></div>
-    <div id="s6-l1" class="s6-line"><span class="in">CAPACITACIÓN</span></div>
-    <div id="s6-l2" class="s6-line"><span class="in">RESPALDO LEGAL</span></div>
-    <div id="s6-l3" class="s6-line"><span class="in">Y UN EQUIPO QUE</span></div>
-    <div id="s6-l4" class="s6-line"><span class="in">TE ACOMPAÑA</span></div>
+    <div id="s6-l1" class="s6-line"><span class="in">Capacitación</span></div>
+    <div id="s6-l2" class="s6-line"><span class="in">Respaldo legal</span></div>
+    <div id="s6-l3" class="s6-line"><span class="in">y un equipo que</span></div>
+    <div id="s6-l4" class="s6-line"><span class="in">te acompaña</span></div>
     <div id="s6-red"><video id="s6-v-resp" class="clip" data-start="0.5" data-duration="3.32" src="assets/video/broll/w_respaldo_media.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     <div id="s6-para">para seguir</div>
     <div id="s6-house">
@@ -35,7 +46,7 @@
         <path fill="#23A74F" d="M92,339 L256,208 L420,339 L420,446 L321,446 L321,384 A65,65 0 0 0 191,384 L191,446 L92,446 Z" />
       </svg>
     </div>
-    <div id="s6-crec">CRECIENDO.</div>
+    <div id="s6-crec"><em class="glow"><span class="hv dark">creciendo.</span></em></div>
   </div>
   <script>
     (function () {

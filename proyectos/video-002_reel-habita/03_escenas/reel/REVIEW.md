@@ -55,3 +55,15 @@ Conservado de la nuestra: tipografía cinética, construcción del isotipo, text
 - Capacitación, respaldo legal y equipo: franja de personas a todo el ancho (1080x676) con borde verde.
 - Segundo 8: fondo «ecosistema tecnológico» dinámico, con la plataforma real (IMG_3714) clara y desenfocada, una retícula de puntos en movimiento y líneas verdes que conectan los 8 servicios con él. Etiquetas en pastilla blanca para que se lean.
 - Color pastel como la referencia: exposición +0,14, contraste −0,14, altas luces −0,18, sombras +0,22, saturación −0,12 y temperatura −0,05 (media-treatment), aplicado a todas las tomas del protagonista y a sus siluetas.
+
+## v006 — tipografía de la referencia (pedido del usuario)
+Se toma de REFERENCIAS/version-whatsapp/otra-edicion.mp4 el estilo de letra de títulos y subtítulos. Se sustituyen League Gothic, Inter y los subtítulos en cinta de la v005.
+- **Familia:** Poppins en todo el vídeo, incluida en HyperFrames. Es la sans geométrica que se ve en la referencia; la familia exacta no está confirmada.
+- **Subtítulos:** la frase va en blanco, Poppins 700 a 52 px, sin caja y con sombra suave. La palabra clave va debajo, grande (102–140 px según su ancho), en minúsculas, Poppins 800, con degradado verde (#8af5a6 → #3bd06a → #15993f) y un halo suave. Entra cuando se pronuncia, según palabras_final_corregidas.json.
+- **Títulos de beneficio:** «BENEFICIO» en Poppins 500 de 28 px con tracking .5em, y el número 01–04 grande en degradado verde, como en la referencia. Se quitan las coletillas «· TECNOLOGÍA», «· GESTIÓN» y «· RESPALDO».
+- **Palabras grandes:** agente, inmobiliario, tasaciones, análisis, inteligencia, CRM, procesos, marketing, únete y creciendo pasan a Poppins 800 en minúsculas. La palabra clave lleva el degradado verde; las palabras de apoyo van en blanco o tinta.
+- **Fondo blanco:** el degradado se oscurece (#45d873 → #107a34) para mantener el contraste.
+- **Escenas 2, 7 (tarjeta) y 8:** solo cambia la familia, de Inter a Poppins.
+- **Sin cambios:** montaje, voz, tomas, tiempos de escena y texto de los subtítulos.
+- **GSAP:** ahora se carga desde una copia local (assets/vendor/gsap.min.js). El entorno de la nube no tiene acceso a cdn.jsdelivr.net.
+- **Control:** `hyperframes check` sin errores ni avisos. Snapshots en 05_revision/snapshots/v006 y v006b.
