@@ -61,8 +61,9 @@
       <!-- Subtítulos: un único host con todos los grupos -->
       <div id="subs" data-composition-id="subs" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="45.6" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
 
-      <!-- Voz montada y procesada (FFmpeg): T1–T7, con T4 y T6 rescatados solo como audio -->
-      <audio id="voz" class="clip" src="assets/audio/voz.wav" data-start="0" data-duration="41.9667" data-track-index="3" data-volume="1"></audio>
+      <!-- v007: voz (T1–T7, procesada con FFmpeg) + efectos sintetizados (02_recursos/audio/sfx/generar_sfx.py),
+           mezclados con limitador a -1 dBFS en assets/audio/mezcla_voz_sfx.wav. La voz sola sigue en assets/audio/voz.wav -->
+      <audio id="voz" class="clip" src="assets/audio/mezcla_voz_sfx.wav" data-start="0" data-duration="45.6" data-track-index="3" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};

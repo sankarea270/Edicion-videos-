@@ -67,3 +67,15 @@ Se toma de REFERENCIAS/version-whatsapp/otra-edicion.mp4 el estilo de letra de t
 - **Sin cambios:** montaje, voz, tomas, tiempos de escena y texto de los subtítulos.
 - **GSAP:** ahora se carga desde una copia local (assets/vendor/gsap.min.js). El entorno de la nube no tiene acceso a cdn.jsdelivr.net.
 - **Control:** `hyperframes check` sin errores ni avisos. Snapshots en 05_revision/snapshots/v006 y v006b.
+
+## v007 — efectos de sonido (pedido del usuario: «marcados, tipo reel»)
+- 106 efectos sintetizados (sin muestras de terceros, ver 02_recursos/audio/sfx/FUENTE.txt), sincronizados con las animaciones de cada escena y con las palabras clave de la transcripción:
+  - whoosh en transiciones, barridos e iris;
+  - impacto grave en «agente», los BENEFICIO 01–04, «CRM», «24 HORAS» y «únete»;
+  - pop en cada palabra clave verde;
+  - tics en los servicios del ecosistema, los nodos de procesos y el contador 00→24;
+  - golpe de cámara en los punch-in;
+  - abanico de fotos, clic del botón del formulario y brillo del logo en el cierre.
+- Mezcla: los efectos van unos 11 LU por debajo de la voz. La voz sigue siendo el elemento principal (−12,0 LUFS integrados, pico −1,0 dBFS con limitador).
+- Música: no se ha añadido. Queda pendiente de que el usuario aporte una pista con licencia.
+- Los efectos no se han escuchado: solo se midieron. Hay que revisarlos a oído.

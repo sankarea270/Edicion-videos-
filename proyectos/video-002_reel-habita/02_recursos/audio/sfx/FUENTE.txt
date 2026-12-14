@@ -1,0 +1,6 @@
+Efectos de sonido del reel Habita.pe (v007)
+Origen: sintetizados desde cero con numpy por generar_sfx.py (ruido filtrado y osciladores). No contienen muestras
+de terceros ni de bancos de sonido (Pixabay, Freesound...), así que no hay licencias ajenas.
+Regenerar: python3 generar_sfx.py sfx.wav  (semilla fija: el resultado es idéntico)
+Mezcla final: voz.wav + sfx.wav con limitador a -1 dBFS -> 03_escenas/reel/assets/audio/mezcla_voz_sfx.wav
+Medido: sfx -22,9 LUFS; mezcla -12,0 LUFS integrados, pico -1,0 dBFS.
