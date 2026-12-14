@@ -1,0 +1,76 @@
+{
+  "fps": 30,
+  "duracion_total": 41.9667,
+  "segmentos": [
+    {
+      "seg": 1,
+      "clip": "T1",
+      "archivo": "T1V1.MP4",
+      "fuente_in": 0.3,
+      "fuente_out": 4.7667,
+      "inicio": 0.0,
+      "duracion": 4.4667,
+      "imagen": true
+    },
+    {
+      "seg": 2,
+      "clip": "T2",
+      "archivo": "T2V1.MP4",
+      "fuente_in": 0.24,
+      "fuente_out": 6.6067,
+      "inicio": 4.4667,
+      "duracion": 6.3667,
+      "imagen": true
+    },
+    {
+      "seg": 3,
+      "clip": "T3",
+      "archivo": "T3V1.MP4",
+      "fuente_in": 0.16,
+      "fuente_out": 6.36,
+      "inicio": 10.8333,
+      "duracion": 6.2,
+      "imagen": true
+    },
+    {
+      "seg": 4,
+      "clip": "T4",
+      "archivo": "T4V1 off.MP4",
+      "fuente_in": 0.06,
+      "fuente_out": 7.5933,
+      "inicio": 17.0333,
+      "duracion": 7.5333,
+      "imagen": false
+    },
+    {
+      "seg": 5,
+      "clip": "T5",
+      "archivo": "T5V1.MP4",
+      "fuente_in": 0.22,
+      "fuente_out": 6.1533,
+      "inicio": 24.5667,
+      "duracion": 5.9333,
+      "imagen": true
+    },
+    {
+      "seg": 6,
+      "clip": "T6",
+      "archivo": "T6V1 off.MP4",
+      "fuente_in": 0.06,
+      "fuente_out": 4.9933,
+      "inicio": 30.5,
+      "duracion": 4.9333,
+      "imagen": false
+    },
+    {
+      "seg": 7,
+      "clip": "T7",
+      "archivo": "T7V1.MP4",
+      "fuente_in": 0.14,
+      "fuente_out": 6.6733,
+      "inicio": 35.4333,
+      "duracion": 6.5333,
+      "imagen": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0f110f; }
+    #s3-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+    #s3-cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s3-panel { position: absolute; left: 0; top: 0; width: 1080px; height: 920px; z-index: 3; background: #0f110f; }
+    #s3-panel-edge { position: absolute; left: 0; bottom: 0; width: 1080px; height: 10px; background: #23a74f; }
+    .s3-item { position: absolute; left: 120px; top: 336px; width: 768px; height: 570px; }
+    .s3-small { font-family: "Inter", sans-serif; font-weight: 600; font-size: 40px; color: #9aa09a; letter-spacing: -0.01em; }
+    .s3-big { font-family: "League Gothic", sans-serif; font-size: 172px; line-height: .86; color: #fff; letter-spacing: -0.005em; }
+    .s3-accent { font-family: "Inter", sans-serif; font-weight: 800; font-size: 58px; color: #23a74f; letter-spacing: -0.02em; margin-top: 6px; }
+    .s3-item > div:not(.s3-card) { position: relative; z-index: 1; }
+    .s3-card { position: absolute; left: -120px; top: -336px; width: 1080px; height: 910px; overflow: hidden; z-index: 0; }
+    .s3-card video { position: absolute; left: 0; top: 0; width: 1080px; height: 910px; object-fit: cover; display: block; }
+    .s3-card::after { content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(15,17,15,.95) 0%, rgba(15,17,15,.85) 35%, rgba(15,17,15,.72) 64%, rgba(15,17,15,.25) 82%, rgba(15,17,15,.5) 100%); }
+    #s3-eyebrow { position: absolute; left: 120px; top: 288px; z-index: 2; font-family: "Inter", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: .22em; color: #23a74f; }
+    #s3-scan { position: absolute; left: 0; top: 0; width: 768px; height: 4px; background: #23a74f; }
+    #s3-scan-tint { position: absolute; left: 0; top: 0; width: 768px; height: 240px; background: rgba(35,167,79,.18); }
+    #s3-chart { position: absolute; left: 0; top: 300px; width: 768px; height: 240px; }
+    #s3-cover { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 6; background: #0f110f; }
+  </style>
+  <div data-hf-id="hf-vizh" id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-756d" id="s3-cam">
+      <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.14,&quot;contrast&quot;:-0.14,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.22,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.05,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.12},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-gdc3" id="s3-vid" class="clip" data-start="0" data-duration="6.2" src="assets/video/seg03_T3.mp4" muted playsinline data-track-index="0"></video>
+    </div>
+    <div data-hf-id="hf-anwy" id="s3-panel">
+      <div data-hf-id="hf-s8b4" id="s3-panel-edge"></div>
+      <div data-hf-id="hf-8zdm" id="s3-eyebrow">BENEFICIO 01 · TECNOLOGÍA</div>
+      <!-- 1 · Tasaciones automáticas -->
+      <div data-hf-id="hf-3fcd" id="s3-i1" class="s3-item">
+        <div data-hf-id="hf-gwj1" class="s3-big">TASACIONES</div>
+        <div data-hf-id="hf-n9g0" class="s3-accent">automáticas</div>
+        <div data-hf-id="hf-9z9y" class="s3-card" id="s3-c1"><video data-hf-id="hf-gc9h" id="s3-v1" class="clip" data-start="0.5" data-duration="1.95" src="assets/video/broll/b_listados.mp4" data-hf-media-start-basis="local" style="object-position:50% 64%" muted playsinline data-layout-allow-occlusion=""></video></div>
+      </div>
+      <!-- 2 · Análisis de mercado -->
+      <div data-hf-id="hf-7dge" id="s3-i2" class="s3-item">
+        <div data-hf-id="hf-cnsx" class="s3-big">ANÁLISIS</div>
+        <div data-hf-id="hf-iy5b" class="s3-accent">de mercado</div>
+        <div data-hf-id="hf-615x" class="s3-card" id="s3-c2"><video data-hf-id="hf-2sek" id="s3-v2" class="clip" data-start="2.45" data-duration="1.45" src="assets/video/broll/b_mapa.mp4" data-hf-media-start-basis="local" style="object-position:50% 43%" muted playsinline data-layout-allow-occlusion=""></video></div>
+      </div>
+      <!-- 3 · Herramientas de inteligencia artificial -->
+      <div data-hf-id="hf-bbkf" id="s3-i3" class="s3-item">
+        <div data-hf-id="hf-7t2w" class="s3-small">herramientas de</div>
+        <div data-hf-id="hf-w6dq" class="s3-big" style="font-size:150px">INTELIGENCIA</div>
+        <div data-hf-id="hf-addh" class="s3-accent">artificial</div>
+        <div data-hf-id="hf-59i4" class="s3-card" id="s3-c3"><video data-hf-id="hf-fqd1" id="s3-v3" class="clip" data-start="3.9" data-duration="2.3" src="assets/video/broll/b_insights.mp4" data-hf-media-start-basis="local" style="object-position:50% 70%" muted playsinline data-layout-allow-occlusion=""></video></div>
+      </div>
+    </div>
+    <div data-hf-id="hf-gl7l" id="s3-cover"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Corte de toma: él sentado a pantalla completa, luego el panel baja y lo empuja abajo
+      tl.fromTo("#s3-cover", { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+      tl.fromTo("#s3-panel", { y: -940 }, { y: 0, duration: 0.6, ease: "expo.out" }, 0.08);
+      tl.fromTo("#s3-cam", { y: 0 }, { y: 400, duration: 0.65, ease: "power2.inOut" }, 0.05);
+      // Las tres ideas, una cada vez, sincronizadas con la voz
+      tl.fromTo(["#s3-i1", "#s3-i2", "#s3-i3"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+      // 1 · «tasaciones automáticas» (0.53–2.53)
+      tl.fromTo("#s3-i1 .s3-big", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.5);
+      tl.set("#s3-i1", { opacity: 1 }, 0.5);
+      tl.fromTo("#s3-i1 .s3-accent", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }, 1.32);
+      tl.fromTo("#s3-c1", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.62);
+      tl.fromTo("#s3-eyebrow", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 0.45);
+      tl.fromTo(".s3-card video", { scale: 1.08 }, { scale: 1, duration: 2.0, ease: "power1.out" }, 0.45);
+      tl.to("#s3-eyebrow", { opacity: 0, duration: 0.15 }, 5.82);
+      tl.to("#s3-i1", { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power3.in" }, 2.38);
+      // 2 · «análisis de mercado» (2.53–3.73)
+      tl.set("#s3-i2", { opacity: 1 }, 2.5);
+      tl.fromTo("#s3-i2 .s3-big", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }, 2.5);
+      tl.fromTo("#s3-i2 .s3-accent", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power4.out" }, 3.17);
+      tl.fromTo("#s3-c2", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 2.55);
+      tl.to("#s3-i2", { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power3.in" }, 3.72);
+      // 3 · «herramientas de inteligencia artificial» (3.89–6.2)
+      tl.set("#s3-i3", { opacity: 1 }, 3.86);
+      tl.fromTo("#s3-i3 .s3-small", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, 3.86);
+      tl.fromTo("#s3-i3 .s3-big", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, 4.66);
+      tl.fromTo("#s3-i3 .s3-accent", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out" }, 5.38);
+      tl.fromTo("#s3-c3", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 4.0);
+      // Salida: el panel crece hasta ocupar todo el cuadro (el objeto se convierte en el mundo)
+      tl.to("#s3-i3", { opacity: 0, duration: 0.18, ease: "power3.in" }, 5.82);
+      tl.fromTo("#s3-cover", { opacity: 0, clipPath: "inset(0% 0% 52% 0%)" }, { opacity: 1, clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.in", immediateRender: false }, 5.82);
+      window.__timelines["s3"] = tl;
+    })();
+  </script>
+</template>

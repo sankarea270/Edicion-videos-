@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "webAnimations": 0,
+    "cssDeclarations": 119,
+    "scrollTargets": 17,
+    "cdpAnimations": 168,
+    "canvases": 0
+  },
+  "namedAnimations": [
+    "rh-otp-spin",
+    "rh-otp-draw-circle",
+    "rh-otp-draw-check"
+  ],
+  "scrollTriggeredElements": 17,
+  "representativeAnimations": []
+}

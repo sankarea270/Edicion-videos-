@@ -1,0 +1,336 @@
+{
+  "typography": [
+    {
+      "role": "heading",
+      "fontFamily": "Alata",
+      "fontSize": "42px",
+      "fontWeight": "700",
+      "lineHeight": "54.6px",
+      "letterSpacing": "normal",
+      "color": "#FFFFFF",
+      "sampleText": "Encontrar una propiedad perfecta nunca ha sido tan fácil ant"
+    },
+    {
+      "role": "heading-2",
+      "fontFamily": "DM Sans",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "lineHeight": "40px",
+      "letterSpacing": "normal",
+      "color": "#1DB2FF",
+      "sampleText": "Compra fácil o vende rápido"
+    },
+    {
+      "role": "heading-2",
+      "fontFamily": "Alata",
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "lineHeight": "36px",
+      "letterSpacing": "normal",
+      "color": "#1A1A1A",
+      "sampleText": "Somos la primera plataforma Inmobiliaria con IA del Peru"
+    },
+    {
+      "role": "heading-2",
+      "fontFamily": "DM Sans",
+      "fontSize": "30px",
+      "fontWeight": "700",
+      "lineHeight": "30px",
+      "letterSpacing": "normal",
+      "color": "#1A1A1A",
+      "sampleText": "Descubre las últimas novedades"
+    },
+    {
+      "role": "heading-2",
+      "fontFamily": "DM Sans",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "#1A1A1A",
+      "sampleText": "Habla con nuestro asistente IA 24/7"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "DM Sans",
+      "fontSize": "24px",
+      "fontWeight": "600",
+      "lineHeight": "28.8px",
+      "letterSpacing": "normal",
+      "color": "#1A1A1A",
+      "sampleText": "Casa de campo en Lamay Año de construcción: 2014"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Alata",
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "lineHeight": "28.8px",
+      "letterSpacing": "normal",
+      "color": "#1A1A1A",
+      "sampleText": "Casa moderna en venta en San Sebastián – Cusco"
+    },
+    {
+      "role": "label",
+      "fontFamily": "Font Awesome 5 Brands",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "letterSpacing": "normal",
+      "color": "#23A74F",
+      "sampleText": ""
+    },
+    {
+      "role": "body",
+      "fontFamily": "Abel",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "#808080",
+      "sampleText": "$140,000"
+    }
+  ],
+  "spacing": {
+    "observed": [
+      5,
+      6,
+      10,
+      15,
+      20,
+      24,
+      30
+    ],
+    "baseUnit": 4
+  },
+  "radius": [
+    "24px",
+    "32px"
+  ],
+  "shadows": [
+    {
+      "value": "rgba(0, 0, 0, 0.19) 0px 0px 7px -2px",
+      "count": 3
+    }
+  ],
+  "buttons": [
+    {
+      "label": "¡ Click aqui !",
+      "background": "#1DB2FF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "11px 23px",
+      "borderRadius": "30px",
+      "border": "2px solid rgb(29, 178, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "height": "41px"
+    },
+    {
+      "label": "¡ Click aqui !",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "height": "15px"
+    },
+    {
+      "label": "Todas las ubicaciones",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#333333",
+      "padding": "6px 15px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "height": "44px"
+    },
+    {
+      "label": "Buscar",
+      "background": "#23A74F",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "11px 30px",
+      "borderRadius": "40px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "height": "40px"
+    },
+    {
+      "label": "button",
+      "background": "#1A1A1A",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "0px",
+      "borderRadius": "40px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "40px"
+    },
+    {
+      "label": "button",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#808080",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(128, 128, 128)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "32px"
+    }
+  ],
+  "cards": [
+    {
+      "label": "card",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#808080",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(128, 128, 128)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "7655.08px"
+    },
+    {
+      "label": "card",
+      "background": "transparent",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#808080",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(128, 128, 128)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "154.75px"
+    }
+  ],
+  "nav": null,
+  "chips": [
+    {
+      "label": "Destacado",
+      "background": "#23A74F",
+      "color": "#FFFFFF",
+      "padding": "4px 13px",
+      "borderRadius": "20px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "height": "26.1875px"
+    },
+    {
+      "label": "Inicio",
+      "background": "#F8FFF6",
+      "color": "#23A74F",
+      "padding": "5px 24px",
+      "borderRadius": "24px",
+      "border": "2px solid rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "height": "40px"
+    },
+    {
+      "label": "Nosotros",
+      "background": "transparent",
+      "color": "#1A1A1A",
+      "padding": "5px 24px",
+      "borderRadius": "24px",
+      "border": "2px solid rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "height": "40px"
+    },
+    {
+      "label": "¡ Click aqui !",
+      "background": "#1DB2FF",
+      "color": "#FFFFFF",
+      "padding": "11px 23px",
+      "borderRadius": "30px",
+      "border": "2px solid rgb(29, 178, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "height": "41px"
+    }
+  ],
+  "statCells": [],
+  "tabs": [
+    {
+      "label": "Todos",
+      "background": "transparent",
+      "color": "#808080",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(128, 128, 128)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "40.375px"
+    },
+    {
+      "label": "Todos",
+      "background": "#23A74F",
+      "color": "#FFFFFF",
+      "padding": "8px 30px",
+      "borderRadius": "40px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "height": "40.375px"
+    },
+    {
+      "label": "En Alquiler",
+      "background": "#F0F0F0",
+      "color": "#333333",
+      "padding": "8px 30px",
+      "borderRadius": "40px",
+      "border": "0px none rgb(51, 51, 51)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "height": "40.375px"
+    },
+    {
+      "label": "1",
+      "background": "transparent",
+      "color": "transparent",
+      "padding": "5px",
+      "borderRadius": "20px",
+      "border": "2px solid rgb(35, 167, 79)",
+      "boxShadow": "none",
+      "fontSize": "0px",
+      "fontWeight": "700",
+      "height": "14px"
+    }
+  ],
+  "backgrounds": [],
+  "glass": []
+}

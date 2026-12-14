@@ -1,0 +1,566 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Eres",
+    "start": 0.16,
+    "end": 0.64
+  },
+  {
+    "id": "w1",
+    "text": "agente",
+    "start": 0.8,
+    "end": 1.2
+  },
+  {
+    "id": "w2",
+    "text": "inmobiliario",
+    "start": 1.2,
+    "end": 1.76
+  },
+  {
+    "id": "w3",
+    "text": "y",
+    "start": 1.76,
+    "end": 1.92
+  },
+  {
+    "id": "w4",
+    "text": "quieres",
+    "start": 1.92,
+    "end": 2.24
+  },
+  {
+    "id": "w5",
+    "text": "llevar",
+    "start": 2.24,
+    "end": 2.56
+  },
+  {
+    "id": "w6",
+    "text": "tu",
+    "start": 2.56,
+    "end": 2.72
+  },
+  {
+    "id": "w7",
+    "text": "carrera",
+    "start": 2.72,
+    "end": 3.2
+  },
+  {
+    "id": "w8",
+    "text": "al",
+    "start": 3.2,
+    "end": 3.36
+  },
+  {
+    "id": "w9",
+    "text": "siguiente",
+    "start": 3.36,
+    "end": 3.76
+  },
+  {
+    "id": "w10",
+    "text": "nivel?",
+    "start": 3.76,
+    "end": 4.64
+  },
+  {
+    "id": "w11",
+    "text": "En",
+    "start": 4.64,
+    "end": 4.88
+  },
+  {
+    "id": "w12",
+    "text": "avita.p",
+    "start": 4.88,
+    "end": 6
+  },
+  {
+    "id": "w13",
+    "text": "ponemos",
+    "start": 6,
+    "end": 6.4
+  },
+  {
+    "id": "w14",
+    "text": "a",
+    "start": 6.4,
+    "end": 6.56
+  },
+  {
+    "id": "w15",
+    "text": "tu",
+    "start": 6.56,
+    "end": 6.72
+  },
+  {
+    "id": "w16",
+    "text": "disposición",
+    "start": 6.72,
+    "end": 7.28
+  },
+  {
+    "id": "w17",
+    "text": "todo",
+    "start": 7.28,
+    "end": 7.52
+  },
+  {
+    "id": "w18",
+    "text": "un",
+    "start": 7.52,
+    "end": 7.76
+  },
+  {
+    "id": "w19",
+    "text": "ecosistema",
+    "start": 7.76,
+    "end": 8.4
+  },
+  {
+    "id": "w20",
+    "text": "tecnológica",
+    "start": 8.4,
+    "end": 9.2
+  },
+  {
+    "id": "w21",
+    "text": "para",
+    "start": 9.2,
+    "end": 9.44
+  },
+  {
+    "id": "w22",
+    "text": "potenciar",
+    "start": 9.44,
+    "end": 10.24
+  },
+  {
+    "id": "w23",
+    "text": "tu",
+    "start": 10.24,
+    "end": 10.4
+  },
+  {
+    "id": "w24",
+    "text": "trabajo.",
+    "start": 10.4,
+    "end": 11.28
+  },
+  {
+    "id": "w25",
+    "text": "Con",
+    "start": 11.28,
+    "end": 11.44
+  },
+  {
+    "id": "w26",
+    "text": "tasaciones",
+    "start": 11.6,
+    "end": 12.4
+  },
+  {
+    "id": "w27",
+    "text": "automáticas,",
+    "start": 12.4,
+    "end": 13.6
+  },
+  {
+    "id": "w28",
+    "text": "análisis",
+    "start": 13.6,
+    "end": 14.16
+  },
+  {
+    "id": "w29",
+    "text": "de",
+    "start": 14.16,
+    "end": 14.32
+  },
+  {
+    "id": "w30",
+    "text": "mercado",
+    "start": 14.32,
+    "end": 14.8
+  },
+  {
+    "id": "w31",
+    "text": "y",
+    "start": 14.8,
+    "end": 14.96
+  },
+  {
+    "id": "w32",
+    "text": "herramientas",
+    "start": 14.96,
+    "end": 15.6
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 15.6,
+    "end": 15.76
+  },
+  {
+    "id": "w34",
+    "text": "inteligencia",
+    "start": 15.76,
+    "end": 16.4
+  },
+  {
+    "id": "w35",
+    "text": "artificial.",
+    "start": 16.4,
+    "end": 17.6
+  },
+  {
+    "id": "w36",
+    "text": "U",
+    "start": 17.6,
+    "end": 17.84
+  },
+  {
+    "id": "w37",
+    "text": "CRM",
+    "start": 17.84,
+    "end": 18.56
+  },
+  {
+    "id": "w38",
+    "text": "para",
+    "start": 18.56,
+    "end": 18.72
+  },
+  {
+    "id": "w39",
+    "text": "gestionar",
+    "start": 18.72,
+    "end": 19.28
+  },
+  {
+    "id": "w40",
+    "text": "clientes,",
+    "start": 19.28,
+    "end": 19.92
+  },
+  {
+    "id": "w41",
+    "text": "automatizar",
+    "start": 19.92,
+    "end": 20.64
+  },
+  {
+    "id": "w42",
+    "text": "procesos,",
+    "start": 20.64,
+    "end": 21.12
+  },
+  {
+    "id": "w43",
+    "text": "chatbots",
+    "start": 21.36,
+    "end": 22
+  },
+  {
+    "id": "w44",
+    "text": "que",
+    "start": 22,
+    "end": 22.16
+  },
+  {
+    "id": "w45",
+    "text": "atienden",
+    "start": 22.16,
+    "end": 22.72
+  },
+  {
+    "id": "w46",
+    "text": "las",
+    "start": 22.72,
+    "end": 22.96
+  },
+  {
+    "id": "w47",
+    "text": "24",
+    "start": 22.96,
+    "end": 23.52
+  },
+  {
+    "id": "w48",
+    "text": "horas",
+    "start": 23.52,
+    "end": 23.92
+  },
+  {
+    "id": "w49",
+    "text": "por",
+    "start": 23.92,
+    "end": 24.24
+  },
+  {
+    "id": "w50",
+    "text": "ti.",
+    "start": 24.24,
+    "end": 24.72
+  },
+  {
+    "id": "w51",
+    "text": "Además,",
+    "start": 24.96,
+    "end": 25.6
+  },
+  {
+    "id": "w52",
+    "text": "tendrás",
+    "start": 25.6,
+    "end": 26.16
+  },
+  {
+    "id": "w53",
+    "text": "a",
+    "start": 26.16,
+    "end": 26.24
+  },
+  {
+    "id": "w54",
+    "text": "tu",
+    "start": 26.24,
+    "end": 26.4
+  },
+  {
+    "id": "w55",
+    "text": "disposición",
+    "start": 26.4,
+    "end": 26.88
+  },
+  {
+    "id": "w56",
+    "text": "total",
+    "start": 27.04,
+    "end": 27.44
+  },
+  {
+    "id": "w57",
+    "text": "una",
+    "start": 27.52,
+    "end": 27.76
+  },
+  {
+    "id": "w58",
+    "text": "agencia",
+    "start": 27.76,
+    "end": 28.16
+  },
+  {
+    "id": "w59",
+    "text": "de",
+    "start": 28.16,
+    "end": 28.32
+  },
+  {
+    "id": "w60",
+    "text": "marketing",
+    "start": 28.32,
+    "end": 28.88
+  },
+  {
+    "id": "w61",
+    "text": "para",
+    "start": 28.88,
+    "end": 29.12
+  },
+  {
+    "id": "w62",
+    "text": "promocionar",
+    "start": 29.12,
+    "end": 29.76
+  },
+  {
+    "id": "w63",
+    "text": "tus",
+    "start": 29.76,
+    "end": 30
+  },
+  {
+    "id": "w64",
+    "text": "propiedades.",
+    "start": 30,
+    "end": 30.8
+  },
+  {
+    "id": "w65",
+    "text": "Con",
+    "start": 31.04,
+    "end": 31.36
+  },
+  {
+    "id": "w66",
+    "text": "capacitación,",
+    "start": 31.36,
+    "end": 32.24
+  },
+  {
+    "id": "w67",
+    "text": "respaldo",
+    "start": 32.24,
+    "end": 32.88
+  },
+  {
+    "id": "w68",
+    "text": "legal",
+    "start": 32.88,
+    "end": 33.28
+  },
+  {
+    "id": "w69",
+    "text": "y",
+    "start": 33.28,
+    "end": 33.44
+  },
+  {
+    "id": "w70",
+    "text": "un",
+    "start": 33.44,
+    "end": 33.52
+  },
+  {
+    "id": "w71",
+    "text": "equipo",
+    "start": 33.52,
+    "end": 33.84
+  },
+  {
+    "id": "w72",
+    "text": "que",
+    "start": 33.84,
+    "end": 34
+  },
+  {
+    "id": "w73",
+    "text": "te",
+    "start": 34,
+    "end": 34.16
+  },
+  {
+    "id": "w74",
+    "text": "acompañe",
+    "start": 34.16,
+    "end": 34.8
+  },
+  {
+    "id": "w75",
+    "text": "para",
+    "start": 34.8,
+    "end": 34.96
+  },
+  {
+    "id": "w76",
+    "text": "seguir",
+    "start": 34.96,
+    "end": 35.36
+  },
+  {
+    "id": "w77",
+    "text": "creciendo.",
+    "start": 35.36,
+    "end": 36.24
+  },
+  {
+    "id": "w78",
+    "text": "Ya",
+    "start": 36.24,
+    "end": 36.56
+  },
+  {
+    "id": "w79",
+    "text": "sabes,",
+    "start": 36.56,
+    "end": 37.04
+  },
+  {
+    "id": "w80",
+    "text": "únete",
+    "start": 37.04,
+    "end": 37.52
+  },
+  {
+    "id": "w81",
+    "text": "al",
+    "start": 37.52,
+    "end": 37.76
+  },
+  {
+    "id": "w82",
+    "text": "equipo",
+    "start": 37.76,
+    "end": 38
+  },
+  {
+    "id": "w83",
+    "text": "de",
+    "start": 38,
+    "end": 38.16
+  },
+  {
+    "id": "w84",
+    "text": "avita.p.",
+    "start": 38.16,
+    "end": 39.28
+  },
+  {
+    "id": "w85",
+    "text": "Completa",
+    "start": 39.28,
+    "end": 39.76
+  },
+  {
+    "id": "w86",
+    "text": "nuestro",
+    "start": 39.76,
+    "end": 40
+  },
+  {
+    "id": "w87",
+    "text": "formulario",
+    "start": 40,
+    "end": 40.64
+  },
+  {
+    "id": "w88",
+    "text": "y",
+    "start": 40.64,
+    "end": 40.8
+  },
+  {
+    "id": "w89",
+    "text": "empieza",
+    "start": 40.8,
+    "end": 41.2
+  },
+  {
+    "id": "w90",
+    "text": "a",
+    "start": 41.2,
+    "end": 41.36
+  },
+  {
+    "id": "w91",
+    "text": "crecer",
+    "start": 41.36,
+    "end": 41.92
+  },
+  {
+    "id": "w92",
+    "text": "con",
+    "start": 41.92,
+    "end": 42.08
+  },
+  {
+    "id": "w93",
+    "text": "nosotros.",
+    "start": 42.08,
+    "end": 43.6
+  }
+]

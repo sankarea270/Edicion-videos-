@@ -1,0 +1,116 @@
+# Asset Descriptions
+
+⚠️  No vision credentials — descriptions below are catalog-derived (alt text, headings, section context, filename) instead of Vision-generated. To get richer Vision descriptions on the next capture, set GEMINI_API_KEY (or GOOGLE_API_KEY), or HYPERFRAMES_VERTEX_PROJECT_ID plus HYPERFRAMES_VERTEX_SERVICE_ACCOUNT (or a short-lived HYPERFRAMES_VERTEX_ACCESS_TOKEN) for Vertex auth, and re-run.
+
+The `logo-<hash>.svg` filename prefix is a structural hint (DOM said this SVG was inside a `<header>`, home-link `<a>`, or had an aria-label matching the page brand). To pick the actual brand logo without Vision, open the `logo-*` candidates in a previewer or rasterize them with `sharp` before referencing — composing a fake logo ships off-brand in the final video.
+
+- automatizacin-y-marketing-inmobiliario.jpg — 23KB, automatizacin y marketing inmobiliario
+- blog-image-3-1-600x720.jpg — 110KB, in: rhea_ultra_City rhea_ultra_City-3cac59d, blog image 3 1 600x720
+- casa-de-lujo-en-el-valle-sagrado-cerca-d.png — 50KB, casa de lujo en el valle sagrado cerca d
+- casa-en-singuilucan-operadora-18-1024x68.jpg — 120KB, in: rhea-ultra-featured-thumbs rhea-featured-87eef33, casa en singuilucan operadora 18 1024x68
+- casa-moderna-en-venta-en-san-sebastin-cu.jpg — 30KB, casa moderna en venta en san sebastin cu
+- casa-ollantaytambo-1-488x326.jpg — 51KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- chicago-final-600x720.jpg — 75KB, in: rhea_ultra_City rhea_ultra_City-c0f37fd, chicago final 600x720
+- collov-home-design-i78vpqdgdsc-unsplashj.jpg — 14KB, "collov-home-design-i78VpqDGDSc-unsplash.jpg", section: "Compra fácil o vende rápido"
+- compra-fcil-o-vende-rpido.png — 61KB, compra fcil o vende rpido
+- coordinador-audiovisual-nuna-210x210.jpg — 11KB, coordinador audiovisual nuna 210x210
+- cta-background.png — 15KB, cta background
+- daniela-huamn.jpg — 478KB, daniela huamn
+- eb-lm3028-768x1024.webp — 50KB, eb lm3028 768x1024
+- favicon.png — 3KB, favicon
+- fotografa-profesional-para-inmuebles.jpg — 27KB, fotografa profesional para inmuebles
+- habitape.png — 23KB, habitape
+- hctor-mamani.jpg — 86KB, hctor mamani
+- icon-apple-touch-icon-unsized.png — 3KB, icon apple touch icon unsized
+- icon-icon-192x192.png — 3KB, icon icon 192x192
+- icon-icon-32x32.png — 2KB, icon icon 32x32
+- inteligencia-artificial-en-habita-peru.jpg — 23KB, inteligencia artificial en habita peru
+- living-room-gbb61c69831920jpg.jpg — 11KB, "living-room-gbb61c6983_1920.jpg", section: "Compra fácil o vende rápido"
+- login-modal.jpg — 81KB, section: "Compra fácil o vende rápido", above fold
+- nuna-creativa-dcreativo-150x150.png — 35KB, nuna creativa dcreativo 150x150
+- oip-15-300x200.webp — 20KB, oip 15 300x200
+- oip-15.webp — 35KB, oip 15
+- pexels-ahmetcotur-24805051-1-1024x683.jpg — 119KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-ahmetcotur-24805051-1-1536x1024.jpg — 240KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-ahmetcotur-24805051-1-2048x1365.jpg — 397KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-ahmetcotur-24805051-1-300x200.jpg — 14KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-ahmetcotur-24805051-1-488x326.jpg — 33KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-ahmetcotur-24805051-1-768x512.jpg — 71KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-alex-blokstra-300443-1327335-1-10.jpg — 129KB, in: rhea-ultra-featured-thumbs rhea-featured-87eef33, pexels alex blokstra 300443 1327335 1 10
+- pexels-arlindphotography-33086576-1-1024.jpg — 162KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-arlindphotography-33086576-1-1536.jpg — 335KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-arlindphotography-33086576-1-2048.jpg — 554KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-arlindphotography-33086576-1-300x.jpg — 17KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-arlindphotography-33086576-1-488x.jpg — 41KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-arlindphotography-33086576-1-768x.jpg — 95KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-artbovich-8134847-1-1024x683.jpg — 107KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-artbovich-8134847-1-1536x1025.jpg — 215KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-artbovich-8134847-1-2048x1367.jpg — 346KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-artbovich-8134847-1-300x200.jpg — 13KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-artbovich-8134847-1-768x513.jpg — 65KB, section: "Casa moderna en venta en San Sebastián – Cusco"
+- pexels-jose-galarza-677920650-19478127-2.webp — 169KB, in: rhea_ultra_City rhea_ultra_City-f7fde3e, pexels jose galarza 677920650 19478127 2
+- rhea-ultra-tooltip-rhea-toolip-light.jpg — 47KB, rhea ultra tooltip rhea toolip light
+- ronald-j-r.jpg — 43KB, ronald j r
+- sofa-crdenas.jpg — 103KB, sofa crdenas
+- spacejoy-4xrp0ajk9ys-unsplashjpg.jpg — 12KB, spacejoy 4xrp0ajk9ys unsplashjpg
+- spacejoy-rqo6kwm4tzy-unsplash-1-600x1080.jpg — 74KB, spacejoy rqo6kwm4tzy unsplash 1 600x1080
+- spacejoy-rqo6kwm4tzy-unsplash-1jpg.jpg — 11KB, spacejoy rqo6kwm4tzy unsplash 1jpg
+- taray-cusco-information-1536x750-1-1024x.jpg — 128KB, in: rhea-ultra-featured-thumbs rhea-featured-87eef33, taray cusco information 1536x750 1 1024x
+- ultra-footer.png — 34KB, in: site-footer, ultra footer
+- videos-con-dron-para-propiedades.jpg — 46KB, videos con dron para propiedades
+- svgs/logo-1e99dc6a-2.svg — logo 1e99dc6a 2
+- svgs/logo-1e99dc6a.svg — logo 1e99dc6a
+- svgs/logo-39290e15.svg — logo 39290e15
+- svgs/logo-6341c302.svg — logo 6341c302
+- svgs/logo-72afe3a1-2.svg — logo 72afe3a1 2
+- svgs/logo-72afe3a1-3.svg — logo 72afe3a1 3
+- svgs/logo-72afe3a1-4.svg — logo 72afe3a1 4
+- svgs/logo-72afe3a1.svg — logo 72afe3a1
+- svgs/logo-8fd900ad.svg — logo 8fd900ad
+- svgs/logo-a31e5e0b-2.svg — logo a31e5e0b 2
+- svgs/logo-a31e5e0b-3.svg — logo a31e5e0b 3
+- svgs/logo-a31e5e0b.svg — logo a31e5e0b
+- svgs/logo-b625760d-2.svg — logo b625760d 2
+- svgs/logo-b625760d.svg — logo b625760d
+- svgs/logo-bc6f475b-2.svg — logo bc6f475b 2
+- svgs/logo-bc6f475b-3.svg — logo bc6f475b 3
+- svgs/logo-bc6f475b-4.svg — logo bc6f475b 4
+- svgs/logo-bc6f475b.svg — logo bc6f475b
+- svgs/logo-c570d07f-2.svg — logo c570d07f 2
+- svgs/logo-c570d07f.svg — logo c570d07f
+- svgs/logo-d1c1e52a-2.svg — logo d1c1e52a 2
+- svgs/logo-d1c1e52a-3.svg — logo d1c1e52a 3
+- svgs/logo-d1c1e52a.svg — logo d1c1e52a
+- svgs/logo-e39a82c6.svg — logo e39a82c6
+- svgs/logo-e8077623-2.svg — logo e8077623 2
+- svgs/logo-e8077623.svg — logo e8077623
+- svgs/logo-f1a6388c-2.svg — logo f1a6388c 2
+- svgs/logo-f1a6388c-3.svg — logo f1a6388c 3
+- svgs/logo-f1a6388c.svg — logo f1a6388c
+- fonts/fa-brands-400.ttf — font file
+- fonts/fa-brands-400.woff — font file
+- fonts/fa-brands-400.woff2 — font file
+- fonts/fa-regular-400.ttf — font file
+- fonts/fa-regular-400.woff — font file
+- fonts/fa-regular-400.woff2 — font file
+- fonts/fa-solid-900.ttf — font file
+- fonts/fa-solid-900.woff — font file
+- fonts/fa-solid-900.woff2 — font file
+- fonts/flexslider-icon.ttf — font file
+- fonts/flexslider-icon.woff — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkaHkaSTbQWt4N.woff2 — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaSTbQWt4N.woff2 — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBXkaSTbQWt4N.woff2 — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkC3kaSTbQWt4N.woff2 — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCnkaSTbQWt4N.woff2 — font file
+- fonts/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkenkaSTbQWt4N.woff2 — font file
+- fonts/MwQ5bhbm2POE2V9BPbh5uGM.woff2 — font file
+- fonts/PbytFmztEwbIoce9zqYzQ1OW.woff2 — font file
+- fonts/PbytFmztEwbIoceyzqYzQ1OW7l8.woff2 — font file
+- fonts/PbytFmztEwbIocezzqYzQ1OW7l8.woff2 — font file
+- fonts/rP2Wp2ywxg089UriCZaSExd86J3t9jz86MvyyKK58UfivUw4aw.woff2 — font file
+- fonts/rP2Wp2ywxg089UriCZaSExd86J3t9jz86MvyyKy58UfivUw.woff2 — font file
+- fonts/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2 — font file
+- fonts/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2 — font file
+- fonts/slick.ttf — font file
+- fonts/slick.woff — font file

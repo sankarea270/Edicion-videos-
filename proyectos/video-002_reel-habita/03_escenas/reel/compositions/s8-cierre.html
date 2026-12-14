@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #fff; }
+    #s8-q { position: absolute; left: 120px; top: 400px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 700;
+      font-size: 46px; color: #6f756f; letter-spacing: -0.01em; }
+    #s8-logo { position: absolute; left: 207px; top: 480px; width: 594px; height: 290px; }
+    #s8-logo img { width: 594px; height: 290px; display: block; }
+    #s8-cta { position: absolute; left: 120px; top: 830px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 900;
+      font-size: 66px; color: #0f110f; letter-spacing: -0.02em; }
+    #s8-cta .w { display: inline-block; margin: 0 8px; }
+    #s8-sub { position: absolute; left: 120px; top: 916px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 800;
+      font-size: 46px; color: #23a74f; letter-spacing: -0.01em; }
+    #s8-btn { position: absolute; left: 270px; top: 1030px; width: 510px; height: 110px; border-radius: 60px; background: #23a74f;
+      box-shadow: 0 20px 44px rgba(35,167,79,.35); text-align: center; font-family: "Inter", sans-serif; font-weight: 900; font-size: 36px;
+      line-height: 110px; color: #fff; letter-spacing: -0.01em; }
+    #s8-url { position: absolute; left: 120px; top: 1170px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 700;
+      font-size: 36px; color: #0f110f; letter-spacing: .04em; }
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1080" data-height="1920">
+    <div id="s8-q">¿Eres agente inmobiliario?</div>
+    <div id="s8-logo"><img src="assets/img/logo-habita-2x.png" alt="Habita.pe — Plataforma Tech" /></div>
+    <div id="s8-cta"><span class="w">Únete</span><span class="w">al</span><span class="w">equipo</span></div>
+    <div id="s8-sub">y crece con nosotros</div>
+    <div id="s8-btn">Completa el formulario →</div>
+    <div id="s8-url">habita.pe</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s8-logo", { clipPath: "inset(0% 100% 0% 0%)", y: 20 }, { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.6, ease: "expo.out" }, 0.08);
+      tl.fromTo("#s8-q", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 0.2);
+      tl.fromTo("#s8-cta .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.08 }, 0.45);
+      tl.fromTo("#s8-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, 0.7);
+      tl.fromTo("#s8-btn", { opacity: 0, y: 60, scale: 0.92, transformOrigin: "50% 50%" }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 0.9);
+      tl.to("#s8-btn", { scale: 0.96, duration: 0.1, ease: "power2.in", yoyo: true, repeat: 1 }, 1.7);
+      tl.fromTo("#s8-url", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 1.15);
+      window.__timelines["s8"] = tl;
+    })();
+  </script>
+</template>

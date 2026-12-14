@@ -1,0 +1,411 @@
+[a] Inicio
+[a] Propiedades
+[a] Preguntas Frecuentes
+[a] Política de Privacidad
+[a] Términos y Condiciones
+[a] +51 917 442 678
+[a] Inicio
+[a] Nosotros
+[a] Propiedades
+[a] Agentes Inmobiliarios
+[a] Blog
+[a] Contacto
+[a] Más
+[a] +51 917 442 678
+[h2] Compra fácil o vende rápido
+[h2] Habla con nuestro asistente IA 24/7
+[span] ¡ Click aqui !
+[span] Todos
+[span] En Alquiler
+[span] En Venta
+[option] Todas las ubicaciones
+[option] Cusco (6)
+[option] Urubamba (5)
+[option] Písac (3)
+[option] San Sebastian (3)
+[option] Saylla (2)
+[option] Chinchero (2)
+[option] Quillabamba (2)
+[option] Oropesa (2)
+[option] Poroy (2)
+[option] Lamay (1)
+[option] San Jeronimo (1)
+[option] Wanchaq (1)
+[option] Corao (1)
+[option] Ollantaytambo (1)
+[option] tipón (0)
+[div] Todas las ubicaciones
+[span] Todas las ubicaciones
+[span] Cusco (6)
+[span] Urubamba (5)
+[span] Písac (3)
+[span] San Sebastian (3)
+[span] Saylla (2)
+[span] Chinchero (2)
+[span] Quillabamba (2)
+[span] Oropesa (2)
+[span] Poroy (2)
+[span] Lamay (1)
+[span] San Jeronimo (1)
+[span] Wanchaq (1)
+[span] Corao (1)
+[span] Ollantaytambo (1)
+[span] tipón (0)
+[option] Todos los tipos
+[option] Casa
+[option] Departamento
+[option] Familiar
+[option] Local Comercial
+[option] Lote
+[option] Oficina
+[option] Terreno
+[div] Todos los tipos
+[span] Todos los tipos
+[span] Casa
+[span] Departamento
+[span] Familiar
+[span] Local Comercial
+[span] Lote
+[span] Oficina
+[span] Terreno
+[option] Todos los dormitorios
+[div] Todos los dormitorios
+[span] Todos los dormitorios
+[span] Desde
+[span] $2,500
+[span] Hasta
+[span] $560,000
+[option] Todos los Baños
+[div] Todos los Baños
+[span] Todos los Baños
+[option] Todos los Garajes
+[div] Todos los Garajes
+[span] Todos los Garajes
+[option] Todos los Agentes
+[option] Benjamin Romero
+[option] Karlos Nuñez
+[option] Gonzalo Duman
+[div] Todos los Agentes
+[span] Todos los Agentes
+[span] Benjamin Romero
+[span] Karlos Nuñez
+[span] Gonzalo Duman
+[span] Búsqueda avanzada
+[span] Buscar
+[label] Alarma De Incendios
+[small] (12)
+[label] Calefacción
+[small] (8)
+[label] Cesped
+[small] (11)
+[label] Chimenea
+[small] (7)
+[label] Cocina Eléctrica
+[small] (13)
+[label] Lavanderia
+[small] (9)
+[label] Piscina
+[small] (3)
+[label] Salida De Emergencias
+[small] (8)
+[label] Suelos De Marmol
+[small] (8)
+[span] Buscar ciertas características
+[span] Destacado
+[a] Casa de campo en Lamay
+[span] Año de construcción: 2014
+[span] Añadido:
+[p] noviembre 26, 2025
+[span] 260
+[span] En Venta
+[span] $140,000
+[span] Destacado
+[a] Departamento en estreno
+[span] Año de construcción: 2021
+[span] Añadido:
+[p] noviembre 26, 2025
+[span] En Alquiler
+[span] $1,800
+[h2] Descubre las últimas novedades
+[p] Propiedades más recientes cerca de usted
+[a] En Venta
+[span] Exclusivo
+[a] Casa moderna en venta en San Sebastián – Cusco
+[a] Surihuaylla Grande C-15, Cusco, PERU
+[a] Casa
+[a] Familiar
+[ins] $185,000
+[del] $200,000
+[span] 240
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Alquiler
+[span] Casa rustica
+[a] Hermosa casa rústica de dos pisos en Urubamba – Vive en la naturaleza
+[a] Urubamba, Cusco, Perú
+[a] Familiar
+[a] Lote
+[a] Terreno
+[span] 220
+[span] Agregado:
+[p] marzo 16, 2026
+[span] Casa urbana
+[a] Casa Urbana en Cusco Cerca del Centro – Ideal para Vivienda o Negocio
+[a] Surihuaylla Grande C-15, Cusco, PERU
+[a] Casa
+[a] Familiar
+[span] $185,000
+[span] 200
+[span] Agregado:
+[p] marzo 16, 2026
+[a] En Venta
+[a] Lote para invertir en Ollantaytambo
+[a] Paqaritampu 321, Cusco, PERU
+[a] Lote
+[span] $30,000
+[span] 600
+[span] Agregado:
+[p] agosto 25, 2026
+[a] En Venta
+[span] Rustico
+[a] Casa con vista panorámica en San Blas
+[a] san blas
+[a] Casa
+[a] Familiar
+[ins] $320,000
+[del] $350,000
+[span] 220
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Venta
+[span] Destacado
+[span] Exclusivo
+[a] Casa de lujo en el Valle Sagrado – cerca de Cusco
+[a] Valle Sagrado de los Incas, Cusco, Perú
+[a] Casa
+[a] Familiar
+[ins] $450,000
+[del] $480,000
+[span] 350
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Venta
+[span] Exclusivo
+[a] Casa moderna en venta en San Sebastián – Cusco
+[a] Surihuaylla Grande C-15, Cusco, PERU
+[a] Casa
+[a] Familiar
+[ins] $185,000
+[del] $200,000
+[span] 240
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Alquiler
+[span] Casa rustica
+[a] Hermosa casa rústica de dos pisos en Urubamba – Vive en la naturaleza
+[a] Urubamba, Cusco, Perú
+[a] Familiar
+[a] Lote
+[a] Terreno
+[span] 220
+[span] Agregado:
+[p] marzo 16, 2026
+[span] Casa urbana
+[a] Casa Urbana en Cusco Cerca del Centro – Ideal para Vivienda o Negocio
+[a] Surihuaylla Grande C-15, Cusco, PERU
+[a] Casa
+[a] Familiar
+[span] $185,000
+[span] 200
+[span] Agregado:
+[p] marzo 16, 2026
+[a] En Venta
+[a] Lote para invertir en Ollantaytambo
+[a] Paqaritampu 321, Cusco, PERU
+[a] Lote
+[span] $30,000
+[span] 600
+[span] Agregado:
+[p] agosto 25, 2026
+[a] En Venta
+[span] Rustico
+[a] Casa con vista panorámica en San Blas
+[a] san blas
+[a] Casa
+[a] Familiar
+[ins] $320,000
+[del] $350,000
+[span] 220
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Venta
+[span] Destacado
+[span] Exclusivo
+[a] Casa de lujo en el Valle Sagrado – cerca de Cusco
+[a] Valle Sagrado de los Incas, Cusco, Perú
+[a] Casa
+[a] Familiar
+[ins] $450,000
+[del] $480,000
+[span] 350
+[span] Agregado:
+[p] marzo 17, 2026
+[a] En Venta
+[span] Destacado
+[span] Exclusivo
+[span] Construido en  2021
+[a] Casa de lujo en el Valle Sagrado – cerca de Cusco
+[a] Valle Sagrado de los Incas, Cusco, Perú
+[span] 350
+[span] $450,000
+[p] Exclusiva propiedad rodeada de naturaleza, perfecta para quienes buscan tranquilidad y confort. Diseño moderno con…
+[a] En Venta
+[span] Destacado
+[span] Eco lodge
+[a] Terreno en Pisac Ideal para Eco Lodge o Retiro Espiritual
+[a] Pisac, Calca, Cusco, Perú
+[span] $210,000
+[p] Terreno en Pisac Ideal para Eco Lodge o Retiro Espiritual Amplio terreno ubicado en Pisac,…
+[a] En Venta
+[span] Destacado
+[span] nuevo
+[a] ¡Oportunidad única en Corao! Lote ideal para inversión o vivienda
+[a] Corao, Chitapampa, Taray, Calca, Cusco, Perú
+[span] 900
+[span] $70,000
+[p] Amplio lote ubicado en Corao, en una zona tranquila y rodeada de naturaleza. Perfecto para…
+[a] En Venta
+[span] Destacado
+[a] Terreno en venta en Poroy – Excelente ubicación y gran potencial
+[a] Poroy, Cusco, Perú
+[span] 1000
+[span] $65,000
+[p] Amplio terreno ubicado en Poroy, en una zona estratégica y de fácil acceso. Este lote…
+[a] En Venta
+[span] Destacado
+[a] Departamento amplio en Quillabamba
+[a] Quillabamba, Santa Ana, La Convención, Cusco, 08741, Perú
+[span] 120
+[span] $75,000
+[p] Amplio y cómodo departamento ubicado en Quillabamba, en una zona tranquila y de fácil acceso.…
+[span] Propiedades
+[h2] Somos la primera plataforma Inmobiliaria con IA del Peru
+[p] Vendí mi casa con Habita.pe y el anuncio quedó muy bien. Las fotos profesionales y el video con dron hicieron que varias personas se interesen desde el primer día.
+[p] La IA respondía automáticamente a los interesados y conocía toda la info. Me ayudó bastante.
+[span] Héctor Mamani
+[span] Vendedor
+[p] Encontré mi departamento gracias a los recorridos en realidad virtual. Pude ver cada ambiente con calma desde mi celular y eso me ayudó a escoger solo las opciones que realmente valían la pena visitar.
+[p] Las tomas con dron me dieron una vista real del barrio.
+[span] Daniela Huamán
+[span] Compradora
+[p] Pude vender mi departamento sin estar en Cusco porque el recorrido virtual 360° mostraba todo de forma clara y profesional. Eso hizo que muchos interesados lo vean como si estuvieran ahí.
+[p] El sistema me notificaba cada vez que alguien revisaba mi anuncio.
+[span] Sofía Cárdenas
+[span] Compradora
+[p] Habita.pe le dio muy buena presencia digital a mi casa. Con drone, fotos pro y buena publicidad se movió rápido. Noté más interés que en otras plataformas.
+[p] Todo ordenado y profesional.
+[span] Ronald J R
+[span] Vendedor
+[h2] Encontrar una propiedad perfecta
+nunca ha sido tan fácil antes
+[p] Puedes encontrar propiedades perfectamente adaptadas a todas sus necesidades con facilidad.
+[span] Ver propiedades
+[span] Email
+[p] contacto@habita.pe​
+[span] Celular
+[p] +51 917 442 678
+[h2] Conversa con nuestros agentes
+[span] Ver todos
+[a] Gonzalo Duman
+[a] Habita.pe
+[a] Karlos Nuñez
+[a] Habita.pe
+[a] Benjamin Romero
+[a] Habita.pe
+[a] Gonzalo Duman
+[a] Habita.pe
+[a] Ver Perfil
+[a] 2 Propiedades Asignadas
+[a] Karlos Nuñez
+[a] Habita.pe
+[a] Benjamin Romero
+[a] Habita.pe
+[a] Gonzalo Duman
+[a] Habita.pe
+[a] Karlos Nuñez
+[a] Habita.pe
+[a] Benjamin Romero
+[a] Habita.pe
+[h2] Descubre las mejores propiedades para ti !
+[p] Encuentra las mejores opciones en los distintos distritos
+[span] Cusco
+[span] Propiedades
+[span] San Sebastian
+[span] Propiedades
+[span] Wanchaq
+[span] Propiedades
+[span] San Jeronimo
+[span] Propiedades
+[h2] Últimas noticias y actualización
+[p] Últimas noticias sobre bienes raíces
+[span] Por
+[span] habita.pe
+[time] diciembre 2, 2025
+[a] Cómo los drones y los videos publicitarios están transformando la venta de terrenos y lotes en Cusco
+[a] Tecnología Inmobiliaria
+[span] Por
+[span] habita.pe
+[time] diciembre 2, 2025
+[a] La IA de Habita.pe: Cómo Está Cambiando la Forma de Comprar y Vender Propiedades en Perú
+[a] Marketing Inmobiliario
+[a] Tecnología Inmobiliaria
+[span] Por
+[span] habita.pe
+[time] diciembre 2, 2025
+[a] Automatización 24/7 y Marketing Digital: Cómo Aumentar las Oportunidades de Venta Inmobiliaria
+[a] Marketing Inmobiliario
+[a] Tecnología Inmobiliaria
+[span] Por
+[span] habita.pe
+[time] diciembre 2, 2025
+[a] Cómo la Fotografía Profesional y Drones Aceleran la Venta de Propiedades en Perú
+[a] Marketing Inmobiliario
+[a] Tecnología Inmobiliaria
+[h2] Aliados de Habita.pe
+[p] Estamos encantados de trabajar con nuestros socios.
+[p] Transformamos la experiencia inmobiliaria con marketing, tecnología y una gestión comercial más eficiente.
+[p] Con Habita.pe, comprar, vender o alquilar se vuelve más fácil y seguro, gracias a herramientas inteligentes, contenido profesional y acompañamiento durante todo el proceso.
+[a] Propiedades
+[a] Preguntas Frecuentes
+[a] Política de Privacidad
+[a] Términos y Condiciones
+[span] ¿Tienes dudas? Estamos aquí para ti.
+[span] +51 928 240 004
+[span] +51 917 442 678
+[span] contacto@habita.pe
+[p] © 2026. Todos los derechos reservados.
+[p] Con el respaldo publicitario de
+[a] Nuna Creativa
+[h4] Comparar propiedades
+[a] Comparar
+[p] Ser propietario de una vivienda es una piedra angular de la riqueza… tanto de la prosperidad financiera como de la seguridad emocional.
+[span] Suze Orman
+[span] December 14, 2026
+[span] Monday!
+[div] Habita.pe
+[li] Login
+[label] Nombre de Usuario
+[label] Contraseña
+[span] Olvidaste la Contraseña?
+[button] Login
+[button] Restablecer contraseña
+[h3] Estado de verificación de agentes
+[p] Por favor, introduzca el código OTP de 6 dígitos enviado a su correo electrónico.
+[p] Duración en Tiempo:
+[span] 05:00
+[button] Verificar OTP
+[button] Cancelar
+[div] Conectar con:
+[span] Facebook
+[span] Google
+[span] Twitter

@@ -1,0 +1,74 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #fff; }
+    #s6-con { position: absolute; left: 120px; top: 300px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 42px; color: #6f756f; }
+    .s6-line { position: absolute; left: 120px; width: 768px; font-family: "League Gothic", sans-serif; font-size: 136px; line-height: 1;
+      color: #0f110f; white-space: nowrap; overflow: visible; clip-path: inset(0% -4% 0% -4%); }
+    .s6-line .in { display: inline-block; }
+    .s6-bar { position: absolute; left: 92px; width: 10px; height: 112px; background: #23a74f; }
+    #s6-l1 { top: 360px; } #s6-l2 { top: 510px; } #s6-l3 { top: 660px; } #s6-l4 { top: 790px; }
+    #s6-para { position: absolute; left: 120px; top: 330px; width: 768px; text-align: center; font-family: "Inter", sans-serif; font-weight: 800;
+      font-size: 60px; color: #0f110f; letter-spacing: -0.02em; }
+    #s6-red { position: absolute; left: 0; top: 960px; width: 1080px; height: 676px; overflow: hidden; border-top: 10px solid #23a74f;
+      box-shadow: 0 24px 60px rgba(15,17,15,.22); }
+    #s6-red video { width: 1080px; height: 666px; object-fit: cover; object-position: 50% 50%; display: block; }
+    #s6-eyebrow { position: absolute; right: 192px; top: 306px; text-align: right; font-family: "Inter", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: .22em; color: #23a74f; }
+    #s6-house { position: absolute; left: 204px; top: 720px; width: 600px; height: 435px; }
+    #s6-house svg { width: 600px; height: 435px; overflow: visible; display: block; }
+    #s6-crec { position: absolute; left: 120px; top: 410px; width: 768px; text-align: center; font-family: "League Gothic", sans-serif;
+      font-size: 170px; line-height: .9; color: #0f110f; }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+    <div id="s6-con">con</div>
+    <div id="s6-eyebrow">BENEFICIO 04 · RESPALDO</div>
+    <div class="s6-bar" id="s6-b1" style="top:372px"></div>
+    <div class="s6-bar" id="s6-b2" style="top:522px"></div>
+    <div class="s6-bar" id="s6-b3" style="top:672px; height:242px"></div>
+    <div id="s6-l1" class="s6-line"><span class="in">CAPACITACIÓN</span></div>
+    <div id="s6-l2" class="s6-line"><span class="in">RESPALDO LEGAL</span></div>
+    <div id="s6-l3" class="s6-line"><span class="in">Y UN EQUIPO QUE</span></div>
+    <div id="s6-l4" class="s6-line"><span class="in">TE ACOMPAÑA</span></div>
+    <div id="s6-red"><video id="s6-v-resp" class="clip" data-start="0.5" data-duration="3.32" src="assets/video/broll/w_respaldo_media.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+    <div id="s6-para">para seguir</div>
+    <div id="s6-house">
+      <svg viewBox="92 208 329 238" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#23A74F" d="M92,339 L256,208 L420,339 L420,446 L321,446 L321,384 A65,65 0 0 0 191,384 L191,446 L92,446 Z" />
+      </svg>
+    </div>
+    <div id="s6-crec">CRECIENDO.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const GREY = "#8f938f";
+      tl.fromTo(["#s6-para", "#s6-crec"], { opacity: 0 }, { opacity: 0, duration: 0.01 }, 0);
+      tl.fromTo("#s6-house", { y: 1300 }, { y: 1300, duration: 0.01 }, 0);
+      tl.fromTo(".s6-bar", { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 0, duration: 0.01 }, 0);
+      tl.fromTo("#s6-con", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, 0.2);
+      // Cada línea sube dentro de su máscara; la anterior pasa a gris; la barra verde marca la activa
+      const lines = [["#s6-l1", "#s6-b1", 0.44], ["#s6-l2", "#s6-b2", 1.32], ["#s6-l3", "#s6-b3", 2.36], ["#s6-l4", null, 2.9]];
+      lines.forEach(([id, bar, t], i) => {
+        tl.fromTo(id + " .in", { y: 140 }, { y: 0, duration: 0.5, ease: "expo.out" }, t);
+        if (bar) tl.fromTo(bar, { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, t + 0.05);
+      });
+      // La línea anterior baja a gris cuando entra la siguiente
+      tl.to(["#s6-l1", "#s6-con"], { color: GREY, duration: 0.25 }, 1.32);
+      tl.to("#s6-b1", { scaleY: 0, duration: 0.2, ease: "power3.in", transformOrigin: "50% 100%" }, 1.32);
+      tl.to("#s6-l2", { color: GREY, duration: 0.25 }, 2.36);
+      tl.to("#s6-b2", { scaleY: 0, duration: 0.2, ease: "power3.in", transformOrigin: "50% 100%" }, 2.36);
+      // «para seguir creciendo»: todo sube y sale; la casa verde del logo entra desde abajo
+      tl.fromTo("#s6-red", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "expo.out" }, 0.5);
+      tl.fromTo("#s6-red video", { scale: 1.1 }, { scale: 1, duration: 3.3, ease: "power1.out" }, 0.5);
+      tl.fromTo("#s6-eyebrow", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 0.25);
+      tl.to("#s6-red", { y: 700, duration: 0.3, ease: "power3.in" }, 3.76);
+      tl.to(["#s6-con", "#s6-eyebrow", ".s6-line", ".s6-bar"], { y: -90, opacity: 0, duration: 0.28, ease: "power3.in", stagger: 0.03 }, 3.82);
+      tl.fromTo("#s6-para", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", immediateRender: false }, 3.92);
+      tl.to("#s6-house", { y: 0, duration: 0.45, ease: "expo.out" }, 3.9);
+      tl.fromTo("#s6-crec", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", immediateRender: false }, 4.2);
+      // La casa crece hasta llenar el cuadro de verde (el objeto se convierte en el mundo)
+      tl.to(["#s6-crec", "#s6-para"], { opacity: 0, duration: 0.1, ease: "power2.in" }, 4.72);
+      tl.to("#s6-house", { scale: 9, transformOrigin: "50% 75%", duration: 0.24, ease: "power3.in" }, 4.69);
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

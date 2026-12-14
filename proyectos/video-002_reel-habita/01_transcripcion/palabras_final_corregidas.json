@@ -1,0 +1,572 @@
+[
+{
+"id": "w0",
+"text": "¿Eres",
+"start": 0.24,
+"end": 0.72
+},
+{
+"id": "w1",
+"text": "agente",
+"start": 0.88,
+"end": 1.28
+},
+{
+"id": "w2",
+"text": "inmobiliario",
+"start": 1.28,
+"end": 1.84
+},
+{
+"id": "w3",
+"text": "y",
+"start": 1.84,
+"end": 2
+},
+{
+"id": "w4",
+"text": "quieres",
+"start": 2,
+"end": 2.4
+},
+{
+"id": "w5",
+"text": "llevar",
+"start": 2.4,
+"end": 2.72
+},
+{
+"id": "w6",
+"text": "tu",
+"start": 2.72,
+"end": 2.88
+},
+{
+"id": "w7",
+"text": "carrera",
+"start": 2.88,
+"end": 3.28
+},
+{
+"id": "w8",
+"text": "al",
+"start": 3.28,
+"end": 3.44
+},
+{
+"id": "w9",
+"text": "siguiente",
+"start": 3.44,
+"end": 3.84
+},
+{
+"id": "w10",
+"text": "nivel?",
+"start": 3.84,
+"end": 4.72
+},
+{
+"id": "w11",
+"text": "En",
+"start": 4.72,
+"end": 4.96
+},
+{
+"id": "w12",
+"text": "Habita.pe",
+"start": 4.96,
+"end": 6.08
+},
+{
+"id": "w13",
+"text": "ponemos",
+"start": 6.08,
+"end": 6.48
+},
+{
+"id": "w14",
+"text": "a",
+"start": 6.48,
+"end": 6.56
+},
+{
+"id": "w15",
+"text": "tu",
+"start": 6.56,
+"end": 6.72
+},
+{
+"id": "w16",
+"text": "disposición",
+"start": 6.72,
+"end": 7.36
+},
+{
+"id": "w17",
+"text": "todo",
+"start": 7.36,
+"end": 7.6
+},
+{
+"id": "w18",
+"text": "un",
+"start": 7.6,
+"end": 7.84
+},
+{
+"id": "w19",
+"text": "ecosistema",
+"start": 7.84,
+"end": 8.48
+},
+{
+"id": "w20",
+"text": "tecnológico",
+"start": 8.48,
+"end": 9.28
+},
+{
+"id": "w21",
+"text": "para",
+"start": 9.28,
+"end": 9.52
+},
+{
+"id": "w22",
+"text": "potenciar",
+"start": 9.52,
+"end": 10.24
+},
+{
+"id": "w23",
+"text": "tu",
+"start": 10.24,
+"end": 10.4
+},
+{
+"id": "w24",
+"text": "trabajo.",
+"start": 10.4,
+"end": 11.04
+},
+{
+"id": "w25",
+"text": "Con",
+"start": 11.04,
+"end": 11.2
+},
+{
+"id": "w26",
+"text": "tasaciones",
+"start": 11.36,
+"end": 12.16
+},
+{
+"id": "w27",
+"text": "automáticas,",
+"start": 12.16,
+"end": 13.36
+},
+{
+"id": "w28",
+"text": "análisis",
+"start": 13.36,
+"end": 14
+},
+{
+"id": "w29",
+"text": "de",
+"start": 14,
+"end": 14.16
+},
+{
+"id": "w30",
+"text": "mercado",
+"start": 14.16,
+"end": 14.56
+},
+{
+"id": "w31",
+"text": "y",
+"start": 14.56,
+"end": 14.72
+},
+{
+"id": "w32",
+"text": "herramientas",
+"start": 14.72,
+"end": 15.36
+},
+{
+"id": "w33",
+"text": "de",
+"start": 15.36,
+"end": 15.52
+},
+{
+"id": "w34",
+"text": "inteligencia",
+"start": 15.52,
+"end": 16.24
+},
+{
+"id": "w35",
+"text": "artificial.",
+"start": 16.24,
+"end": 17.2
+},
+{
+"id": "w36",
+"text": "Un",
+"start": 17.2,
+"end": 17.44
+},
+{
+"id": "w37",
+"text": "CRM",
+"start": 17.44,
+"end": 18.16
+},
+{
+"id": "w38",
+"text": "para",
+"start": 18.16,
+"end": 18.32
+},
+{
+"id": "w39",
+"text": "gestionar",
+"start": 18.32,
+"end": 18.88
+},
+{
+"id": "w40",
+"text": "clientes,",
+"start": 18.88,
+"end": 19.52
+},
+{
+"id": "w41",
+"text": "automatizar",
+"start": 19.52,
+"end": 20.24
+},
+{
+"id": "w42",
+"text": "procesos",
+"start": 20.24,
+"end": 20.72
+},
+{
+"id": "w43",
+"text": "y",
+"start": 20.72,
+"end": 20.88
+},
+{
+"id": "w44",
+"text": "chatbots",
+"start": 20.88,
+"end": 21.68
+},
+{
+"id": "w45",
+"text": "que",
+"start": 21.68,
+"end": 21.84
+},
+{
+"id": "w46",
+"text": "atienden",
+"start": 21.84,
+"end": 22.4
+},
+{
+"id": "w47",
+"text": "las",
+"start": 22.4,
+"end": 22.56
+},
+{
+"id": "w48",
+"text": "24",
+"start": 22.56,
+"end": 23.2
+},
+{
+"id": "w49",
+"text": "horas",
+"start": 23.2,
+"end": 23.6
+},
+{
+"id": "w50",
+"text": "por",
+"start": 23.6,
+"end": 23.92
+},
+{
+"id": "w51",
+"text": "ti.",
+"start": 23.92,
+"end": 24.48
+},
+{
+"id": "w52",
+"text": "Además,",
+"start": 24.72,
+"end": 25.44
+},
+{
+"id": "w53",
+"text": "tendrás",
+"start": 25.44,
+"end": 26
+},
+{
+"id": "w54",
+"text": "a",
+"start": 26,
+"end": 26.08
+},
+{
+"id": "w55",
+"text": "tu",
+"start": 26.08,
+"end": 26.24
+},
+{
+"id": "w56",
+"text": "disposición",
+"start": 26.24,
+"end": 26.88
+},
+{
+"id": "w57",
+"text": "total",
+"start": 26.88,
+"end": 27.2
+},
+{
+"id": "w58",
+"text": "una",
+"start": 27.36,
+"end": 27.6
+},
+{
+"id": "w59",
+"text": "agencia",
+"start": 27.6,
+"end": 28
+},
+{
+"id": "w60",
+"text": "de",
+"start": 28,
+"end": 28.16
+},
+{
+"id": "w61",
+"text": "marketing",
+"start": 28.16,
+"end": 28.72
+},
+{
+"id": "w62",
+"text": "para",
+"start": 28.72,
+"end": 28.96
+},
+{
+"id": "w63",
+"text": "promocionar",
+"start": 28.96,
+"end": 29.6
+},
+{
+"id": "w64",
+"text": "tus",
+"start": 29.6,
+"end": 29.84
+},
+{
+"id": "w65",
+"text": "propiedades,",
+"start": 29.84,
+"end": 30.72
+},
+{
+"id": "w66",
+"text": "con",
+"start": 30.72,
+"end": 30.96
+},
+{
+"id": "w67",
+"text": "capacitación,",
+"start": 30.96,
+"end": 31.84
+},
+{
+"id": "w68",
+"text": "respaldo",
+"start": 31.84,
+"end": 32.48
+},
+{
+"id": "w69",
+"text": "legal",
+"start": 32.48,
+"end": 32.88
+},
+{
+"id": "w70",
+"text": "y",
+"start": 32.88,
+"end": 33.04
+},
+{
+"id": "w71",
+"text": "un",
+"start": 33.04,
+"end": 33.12
+},
+{
+"id": "w72",
+"text": "equipo",
+"start": 33.12,
+"end": 33.44
+},
+{
+"id": "w73",
+"text": "que",
+"start": 33.44,
+"end": 33.6
+},
+{
+"id": "w74",
+"text": "te",
+"start": 33.6,
+"end": 33.76
+},
+{
+"id": "w75",
+"text": "acompaña",
+"start": 33.76,
+"end": 34.4
+},
+{
+"id": "w76",
+"text": "para",
+"start": 34.4,
+"end": 34.64
+},
+{
+"id": "w77",
+"text": "seguir",
+"start": 34.64,
+"end": 34.96
+},
+{
+"id": "w78",
+"text": "creciendo.",
+"start": 34.96,
+"end": 35.68
+},
+{
+"id": "w79",
+"text": "Ya",
+"start": 35.68,
+"end": 35.92
+},
+{
+"id": "w80",
+"text": "sabes,",
+"start": 35.92,
+"end": 36.4
+},
+{
+"id": "w81",
+"text": "únete",
+"start": 36.4,
+"end": 36.88
+},
+{
+"id": "w82",
+"text": "al",
+"start": 36.88,
+"end": 37.12
+},
+{
+"id": "w83",
+"text": "equipo",
+"start": 37.12,
+"end": 37.36
+},
+{
+"id": "w84",
+"text": "de",
+"start": 37.36,
+"end": 37.52
+},
+{
+"id": "w85",
+"text": "Habita.pe.",
+"start": 37.52,
+"end": 38.64
+},
+{
+"id": "w86",
+"text": "Completa",
+"start": 38.64,
+"end": 39.12
+},
+{
+"id": "w87",
+"text": "nuestro",
+"start": 39.12,
+"end": 39.44
+},
+{
+"id": "w88",
+"text": "formulario",
+"start": 39.44,
+"end": 40
+},
+{
+"id": "w89",
+"text": "y",
+"start": 40,
+"end": 40.16
+},
+{
+"id": "w90",
+"text": "empieza",
+"start": 40.16,
+"end": 40.56
+},
+{
+"id": "w91",
+"text": "a",
+"start": 40.56,
+"end": 40.72
+},
+{
+"id": "w92",
+"text": "crecer",
+"start": 40.72,
+"end": 41.2
+},
+{
+"id": "w93",
+"text": "con",
+"start": 41.2,
+"end": 41.36
+},
+{
+"id": "w94",
+"text": "nosotros.",
+"start": 41.36,
+"end": 41.84
+}
+]

@@ -1,0 +1,139 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0f110f; }
+    .s4-layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* A · CRM */
+    #s4-a { z-index: 1; background: #0f110f; }
+    #s4-lead { position: absolute; z-index: 2; left: 120px; top: 300px; width: 768px; font-family: "Inter", sans-serif; font-weight: 800;
+      font-size: 54px; color: #fff; letter-spacing: -0.02em; }
+    #s4-lead .w { display: inline-block; margin-right: 14px; }
+    #s4-lead .tape { background: #23a74f; padding: 4px 16px; border-radius: 4px; }
+    #s4-laptop { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+    #s4-laptop video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s4-shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px;
+      background: linear-gradient(180deg, rgba(15,17,15,.9) 0%, rgba(15,17,15,.6) 22%, rgba(15,17,15,.1) 36%, rgba(15,17,15,.5) 50%, rgba(15,17,15,.55) 62%, rgba(15,17,15,.35) 80%, rgba(15,17,15,.6) 100%); }
+    #s4-rows { position: absolute; left: 520px; top: 640px; width: 470px; display: none; }
+    .s4-row { height: 92px; margin-bottom: 14px; background: #fff; border-radius: 14px; box-shadow: 0 14px 34px rgba(0,0,0,.35);
+      position: relative; }
+    .s4-row .av { position: absolute; left: 22px; top: 21px; width: 50px; height: 50px; border-radius: 50%; background: #d9ddd9; }
+    .s4-row .b1 { position: absolute; left: 92px; top: 28px; width: 210px; height: 14px; border-radius: 7px; background: #0f110f; }
+    .s4-row .b2 { position: absolute; left: 92px; top: 52px; width: 140px; height: 12px; border-radius: 6px; background: #c5cac5; }
+    .s4-row .ok { position: absolute; right: 22px; top: 28px; width: 36px; height: 36px; border-radius: 50%; background: #23a74f; }
+    .s4-row .ok svg { position: absolute; left: 8px; top: 9px; }
+    #s4-eyebrow { position: absolute; z-index: 2; left: 120px; top: 830px; background: rgba(15,17,15,.82); padding: 8px 14px; border-radius: 6px; font-family: "Inter", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: .22em; color: #23a74f; }
+    #s4-crm { position: absolute; left: 120px; top: 900px; width: 768px; text-align: left; font-family: "League Gothic", sans-serif;
+      font-size: 250px; line-height: .86; color: #fff; }
+    #s4-crm small { font-family: "Inter", sans-serif; font-weight: 900; font-size: 60px; vertical-align: 140px; margin-right: 18px; }
+    /* B · procesos */
+    #s4-b { z-index: 2; background: #fff; }
+    #s4-b-title { position: absolute; left: 120px; top: 336px; width: 768px; font-family: "League Gothic", sans-serif; font-size: 188px;
+      line-height: .86; color: #0f110f; }
+    #s4-b-sub { position: absolute; left: 120px; top: 520px; width: 768px; font-family: "Inter", sans-serif; font-weight: 800; font-size: 62px;
+      color: #23a74f; letter-spacing: -0.02em; }
+    #s4-flow { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* C · chatbots 24 h */
+    #s4-c { z-index: 3; background: #23a74f; }
+    #s4-c-title { position: absolute; z-index: 2; left: 120px; top: 300px; font-family: "Inter", sans-serif; font-weight: 900; font-size: 64px;
+      color: #fff; letter-spacing: -0.02em; background: #0f110f; padding: 6px 22px; border-radius: 4px; }
+    .s4-bub { position: absolute; height: 104px; border-radius: 28px; display: none; }
+    #s4-chat { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; background: #fff;
+      border-bottom: 10px solid #0f110f; }
+    #s4-chat video { width: 1080px; height: 950px; object-fit: cover; object-position: 50% 50%; display: block; }
+    .s4-bub i { position: absolute; top: 44px; width: 18px; height: 18px; border-radius: 50%; }
+    #s4-bub1 { left: 120px; top: 410px; width: 430px; background: #fff; border-bottom-left-radius: 6px; }
+    #s4-bub2 { left: 458px; top: 540px; width: 430px; background: #0f110f; border-bottom-right-radius: 6px; }
+    #s4-bub3 { left: 120px; top: 670px; width: 330px; background: #fff; border-bottom-left-radius: 6px; }
+    #s4-bub1 i, #s4-bub3 i { background: #9aa09a; }
+    #s4-bub2 i { background: #fff; }
+    #s4-c-line { position: absolute; left: 120px; top: 996px; width: 768px; font-family: "Inter", sans-serif; font-weight: 800; font-size: 54px;
+      color: #fff; letter-spacing: -0.02em; }
+    #s4-24 { position: absolute; left: 120px; top: 1056px; width: 768px; height: 190px; white-space: nowrap; }
+    #s4-num { font-family: "League Gothic", sans-serif; font-size: 220px; line-height: .86; color: #fff; display: inline-block; width: 200px; }
+    #s4-horas { position: absolute; left: 236px; top: 4px; font-family: "League Gothic", sans-serif; font-size: 120px; line-height: .86; color: #0f110f; }
+    #s4-porti { position: absolute; left: 356px; top: 1166px; width: 400px; }
+    #s4-porti span { display: inline-block; background: #0f110f; color: #fff; font-family: "Inter", sans-serif; font-weight: 900; font-size: 50px;
+      padding: 6px 22px; border-radius: 4px; letter-spacing: -0.02em; }
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+    <!-- A · «Un CRM para gestionar clientes» -->
+    <div id="s4-a" class="s4-layer">
+      <div id="s4-lead"><span class="w">para</span><span class="w">gestionar</span><span class="w tape">clientes</span></div>
+      <div id="s4-laptop"><video id="s4-v-crm" class="clip" data-start="0" data-duration="2.75" src="assets/video/broll/b_crm.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video><div id="s4-shade"></div></div>
+      <div id="s4-rows">
+        <div class="s4-row"><div class="av"></div><div class="b1"></div><div class="b2"></div><div class="ok"><svg width="20" height="18" viewBox="0 0 20 18"><path d="M2 9 L8 15 L18 3" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="s4-row"><div class="av"></div><div class="b1" style="width:170px"></div><div class="b2" style="width:190px"></div><div class="ok"><svg width="20" height="18" viewBox="0 0 20 18"><path d="M2 9 L8 15 L18 3" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="s4-row"><div class="av"></div><div class="b1" style="width:230px"></div><div class="b2" style="width:120px"></div><div class="ok"><svg width="20" height="18" viewBox="0 0 20 18"><path d="M2 9 L8 15 L18 3" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      </div>
+      <div id="s4-eyebrow">BENEFICIO 02 · GESTIÓN</div>
+      <div id="s4-crm"><small>Un</small>CRM</div>
+    </div>
+    <!-- B · «automatizar procesos» -->
+    <div id="s4-b" class="s4-layer">
+      <div id="s4-b-title">AUTOMATIZAR</div>
+      <div id="s4-b-sub">procesos</div>
+      <svg id="s4-flow" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+        <polyline id="s4-path" fill="none" stroke="#23a74f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+          points="240,720 760,720 760,900 240,900 240,1080 760,1080" />
+        <g id="s4-n1" transform="translate(240 720)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#fff" stroke="#0f110f" stroke-width="6"/>
+          <rect x="-30" y="-20" width="60" height="40" rx="4" fill="none" stroke="#0f110f" stroke-width="5"/><polyline points="-30,-18 0,6 30,-18" fill="none" stroke="#0f110f" stroke-width="5"/></g>
+        <g id="s4-n2" transform="translate(760 720)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#fff" stroke="#0f110f" stroke-width="6"/>
+          <rect x="-28" y="-24" width="56" height="50" rx="5" fill="none" stroke="#0f110f" stroke-width="5"/><line x1="-28" y1="-8" x2="28" y2="-8" stroke="#0f110f" stroke-width="5"/><line x1="-14" y1="-32" x2="-14" y2="-18" stroke="#0f110f" stroke-width="5"/><line x1="14" y1="-32" x2="14" y2="-18" stroke="#0f110f" stroke-width="5"/></g>
+        <g id="s4-n3" transform="translate(240 900)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#fff" stroke="#0f110f" stroke-width="6"/>
+          <path d="M-22,-30 L12,-30 L24,-18 L24,30 L-22,30 Z" fill="none" stroke="#0f110f" stroke-width="5"/><line x1="-12" y1="-6" x2="14" y2="-6" stroke="#0f110f" stroke-width="4"/><line x1="-12" y1="8" x2="14" y2="8" stroke="#0f110f" stroke-width="4"/></g>
+        <g id="s4-n4" transform="translate(760 900)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#fff" stroke="#0f110f" stroke-width="6"/>
+          <circle cx="0" cy="0" r="28" fill="none" stroke="#0f110f" stroke-width="5"/><polyline points="0,-16 0,0 12,8" fill="none" stroke="#0f110f" stroke-width="5" stroke-linecap="round"/></g>
+        <g id="s4-n5" transform="translate(240 1080)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#fff" stroke="#0f110f" stroke-width="6"/>
+          <circle cx="0" cy="-12" r="14" fill="none" stroke="#0f110f" stroke-width="5"/><path d="M-24,28 C-24,6 24,6 24,28" fill="none" stroke="#0f110f" stroke-width="5"/></g>
+        <g id="s4-n6" transform="translate(760 1080)"><rect x="-62" y="-62" width="124" height="124" rx="22" fill="#23a74f"/>
+          <polyline points="-24,2 -6,20 26,-16" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </svg>
+    </div>
+    <!-- C · «y chatbots que atienden las 24 horas por ti» -->
+    <div id="s4-c" class="s4-layer">
+      <div id="s4-c-title">y chatbots</div>
+      <div id="s4-bub1" class="s4-bub"><i style="left:38px"></i><i style="left:68px"></i><i style="left:98px"></i></div>
+      <div id="s4-bub2" class="s4-bub"><i style="left:38px"></i><i style="left:68px"></i><i style="left:98px"></i></div>
+      <div id="s4-bub3" class="s4-bub"><i style="left:38px"></i><i style="left:68px"></i><i style="left:98px"></i></div>
+      <div id="s4-chat" data-layout-allow-overflow><video id="s4-v-chat" class="clip" data-start="3.9" data-duration="3.63" src="assets/video/broll/w_chatbot_media.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+      <div id="s4-c-line">que atienden las</div>
+      <div id="s4-24"><span id="s4-num">00</span><span id="s4-horas">HORAS</span></div>
+      <div id="s4-porti"><span>por ti.</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // ---- A (0–2.49)
+      tl.fromTo("#s4-laptop", { opacity: 0, scale: 1.12, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.7, ease: "expo.out" }, 0);
+      tl.fromTo("#s4-eyebrow", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 0.25);
+      tl.fromTo("#s4-crm small", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 0.15);
+      tl.fromTo("#s4-crm", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.38);
+      tl.fromTo("#s4-lead .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger: 0.36 }, 1.12);
+      tl.fromTo("#s4-laptop video", { scale: 1 }, { scale: 1.06, duration: 2.75, ease: "none" }, 0);
+      // ---- B (2.49–3.69): inundación blanca de abajo arriba
+      tl.fromTo("#s4-b", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power2.inOut" }, 2.3);
+      tl.fromTo("#s4-b-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.5);
+      tl.fromTo("#s4-b-sub", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }, 3.2);
+      tl.fromTo("#s4-path", { strokeDasharray: 2200, strokeDashoffset: 2200 }, { strokeDashoffset: 0, duration: 1.0, ease: "power1.inOut" }, 2.65);
+      ["#s4-n1", "#s4-n2", "#s4-n3", "#s4-n4", "#s4-n5", "#s4-n6"].forEach((n, i) => {
+        tl.fromTo(n + " > *", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 2.62 + i * 0.18);
+      });
+      tl.set("#s4-a", { autoAlpha: 0 }, 2.72);
+      // ---- C (3.69–7.53): iris verde desde el último nodo (el check)
+      tl.fromTo("#s4-c", { clipPath: "circle(0px at 760px 1080px)" }, { clipPath: "circle(2300px at 760px 1080px)", duration: 0.42, ease: "power3.in" }, 3.5);
+      tl.set("#s4-b", { autoAlpha: 0 }, 3.94);
+      tl.fromTo("#s4-c-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, 3.86);
+      tl.fromTo("#s4-chat", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.45, ease: "expo.out" }, 3.92);
+      tl.fromTo("#s4-chat video", { scale: 1.12 }, { scale: 1, duration: 3.4, ease: "power1.out" }, 3.92);
+      tl.fromTo("#s4-c-line", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }, 4.64);
+      tl.fromTo("#s4-24", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 5.4);
+      const n = { v: 0 };
+      tl.fromTo(n, { v: 0 }, { v: 24, duration: 0.62, ease: "power2.out",
+        onUpdate: () => { document.querySelector("#s4-num").textContent = String(Math.round(n.v)).padStart(2, "0"); } }, 5.5);
+      tl.fromTo("#s4-porti span", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.35, ease: "expo.out" }, 6.55);
+      // Salida en látigo vertical hacia arriba (la toma siguiente entra desde abajo)
+      tl.to("#s4-c > *", { y: -260, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.01 }, 7.3);
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

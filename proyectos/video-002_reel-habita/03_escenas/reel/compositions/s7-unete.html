@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #23a74f; }
+    #s7-iris { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s7-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s7-cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s7-vid { z-index: 1; }
+    #s7-behind { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 2; }
+    #s7-cut { z-index: 3; }
+    #s7-unete { position: absolute; left: 120px; top: 200px; width: 768px; text-align: center; font-family: "League Gothic", sans-serif;
+      font-size: 240px; line-height: .86; color: #fff; }
+    #s7-unete span { display: inline-block; }
+    #s7-unete .g { color: #23a74f; }
+    #s7-card { position: absolute; left: 140px; top: 760px; width: 640px; height: 470px; z-index: 6; background: #fff; border-radius: 22px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.35); padding: 36px 40px; }
+    #s7-card h3 { font-family: "Inter", sans-serif; font-weight: 900; font-size: 44px; line-height: 1.08; color: #0f110f; letter-spacing: -0.02em; }
+    #s7-card h3 b { color: #23a74f; font-weight: 900; }
+    .s7-field { margin-top: 22px; height: 76px; border: 3px solid #d4d8d4; border-radius: 12px; font-family: "Inter", sans-serif;
+      font-weight: 500; font-size: 30px; color: #9aa09a; padding: 18px 22px; }
+    #s7-btn { margin-top: 24px; height: 82px; background: #0f110f; border-radius: 12px; color: #fff; font-family: "Inter", sans-serif;
+      font-weight: 800; font-size: 34px; text-align: center; line-height: 82px; }
+    #s7-btn span { color: #23a74f; }
+    #s7-wipe { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 9; background: #fff; }
+    #s7-wipe-edge { position: absolute; left: 0; bottom: 0; width: 1080px; height: 16px; background: #23a74f; }
+  </style>
+  <div data-hf-id="hf-4arl" id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-2n3l" id="s7-iris">
+      <div data-hf-id="hf-c1wx" id="s7-cam">
+        <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.14,&quot;contrast&quot;:-0.14,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.22,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.05,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.12},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-06ff" id="s7-vid" class="clip" data-start="0" data-duration="6.5333" src="assets/video/seg07_T7.mp4" muted playsinline data-track-index="0"></video>
+        <div data-hf-id="hf-ph3q" id="s7-behind" data-layout-allow-overlap="" data-layout-allow-occlusion="">
+          <div data-hf-id="hf-57rn" id="s7-unete"><span data-hf-id="hf-t4pt">Ú</span><span data-hf-id="hf-gtkt">N</span><span data-hf-id="hf-qx6f" class="g">E</span><span data-hf-id="hf-efqn">T</span><span data-hf-id="hf-l6y4">E</span></div>
+        </div>
+        <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.14,&quot;contrast&quot;:-0.14,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.22,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.05,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.12},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-qg4s" id="s7-cut" class="clip" data-start="0" data-duration="6.5" src="assets/video/seg07_T7_silueta.webm" muted playsinline data-track-index="1" data-layout-allow-occlusion=""></video>
+      </div>
+    </div>
+    <!-- Formulario ilustrativo (sin datos): refuerza «completa nuestro formulario» -->
+    <div data-hf-id="hf-3xlq" id="s7-card">
+      <h3 data-hf-id="hf-0f4n">Completa nuestro <b data-hf-id="hf-k8eh">formulario</b></h3>
+      <div data-hf-id="hf-w8a0" class="s7-field">Nombre</div>
+      <div data-hf-id="hf-ft9p" class="s7-field">Teléfono</div>
+      <div data-hf-id="hf-qt2w" id="s7-btn">Únete <span data-hf-id="hf-p70p">→</span></div>
+    </div>
+    <div data-hf-id="hf-i2yl" id="s7-wipe"><div data-hf-id="hf-aldp" id="s7-wipe-edge"></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const FACE = "510px 500px";
+      // Entrada: iris desde la cara sobre el verde que dejó la casa del logo
+      tl.fromTo("#s7-iris", { clipPath: "circle(0px at 510px 790px)" }, { clipPath: "circle(1600px at 510px 790px)", duration: 0.45, ease: "power3.out" }, 0);
+      tl.fromTo("#s7-cam", { y: 280, scale: 1.62, transformOrigin: FACE }, { y: 280, scale: 1.56, duration: 1.4, ease: "power2.out" }, 0);
+      tl.to("#s7-cam", { y: 0, duration: 0.5, ease: "power2.inOut" }, 3.05);
+      tl.fromTo("#s7-card", { y: 1250, opacity: 1 }, { y: 1250, opacity: 1, duration: 0.01 }, 0);
+      tl.fromTo("#s7-wipe", { y: -1940 }, { y: -1940, duration: 0.01 }, 0);
+      // «únete»: el titular aparece detrás de él, letra a letra
+      tl.fromTo("#s7-unete span", { opacity: 0, scale: 1.25, transformOrigin: "50% 100%" },
+        { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out", stagger: 0.035 }, 0.95);
+      tl.to("#s7-unete", { opacity: 0, y: -60, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 3.05);
+      // «completa nuestro formulario»: la tarjeta sube sin tapar la cara
+      tl.to("#s7-card", { y: 0, duration: 0.55, ease: "expo.out" }, 3.15);
+      tl.fromTo("#s7-btn", { scale: 1 }, { scale: 0.96, duration: 0.1, ease: "power2.in", yoyo: true, repeat: 1 }, 4.2);
+      tl.to("#s7-card", { y: 1250, duration: 0.3, ease: "power3.in" }, 4.42);
+      // «y empieza a crecer con nosotros»: punch-in sobre la cara
+      tl.set("#s7-cam", { scale: 2.05, transformOrigin: "505px 470px" }, 4.57);
+      tl.to("#s7-cam", { scale: 2.15, duration: 1.6, ease: "power1.out" }, 4.57);
+      // Salida: el blanco del cierre baja desde arriba
+      tl.to("#s7-wipe", { y: 0, duration: 0.3, ease: "power3.in" }, 6.23);
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

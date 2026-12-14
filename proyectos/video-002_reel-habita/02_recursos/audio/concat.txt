@@ -1,0 +1,7 @@
+file 'seg01_T1.wav'
+file 'seg02_T2.wav'
+file 'seg03_T3.wav'
+file 'seg04_T4.wav'
+file 'seg05_T5.wav'
+file 'seg06_T6.wav'
+file 'seg07_T7.wav'

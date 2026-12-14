@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0f110f; }
+    #s1-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #s1-cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s1-vid { z-index: 1; }
+    #s1-behind { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 2; }
+    #s1-cut { z-index: 3; }
+    .s1-safe { position: absolute; left: 120px; width: 768px; text-align: center; }
+    #s1-eres { top: 300px; z-index: 6; font-family: "Inter", sans-serif; font-weight: 900; font-size: 74px;
+      letter-spacing: -0.02em; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
+    #s1-agente { top: 392px; font-family: "League Gothic", sans-serif; font-size: 330px; line-height: .86;
+      color: #fff; letter-spacing: -0.01em; }
+    #s1-agente span { display: inline-block; }
+    #s1-inmo { top: 690px; z-index: 6; }
+    #s1-inmo .tape { display: inline-block; background: #23a74f; color: #fff; font-family: "Inter", sans-serif;
+      font-weight: 900; font-size: 66px; letter-spacing: .02em; padding: 10px 24px; border-radius: 4px; }
+    #s1-flood { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 8; background: #fff; }
+    #s1-flood-edge { position: absolute; left: 0; top: 0; width: 1080px; height: 16px; background: #23a74f; }
+  </style>
+  <div data-hf-id="hf-qmpn" id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-d2kf" id="s1-cam">
+      <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.14,&quot;contrast&quot;:-0.14,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.22,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.05,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.12},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-821q" id="s1-vid" class="clip" data-start="0" data-duration="4.4667" src="assets/video/seg01_T1.mp4" muted playsinline data-track-index="0"></video>
+      <div data-hf-id="hf-h3pe" id="s1-behind" data-layout-allow-overlap="">
+        <div data-hf-id="hf-a2w9" id="s1-agente" class="s1-safe" data-layout-allow-occlusion=""><span data-hf-id="hf-ms68">A</span><span data-hf-id="hf-kec2">G</span><span data-hf-id="hf-l6y4">E</span><span data-hf-id="hf-gtkt">N</span><span data-hf-id="hf-efqn">T</span><span data-hf-id="hf-16v8">E</span></div>
+      </div>
+      <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.14,&quot;contrast&quot;:-0.14,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.22,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.05,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.12},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-r6ii" id="s1-cut" class="clip" data-start="0" data-duration="4.4667" src="assets/video/seg01_T1_silueta.webm" muted playsinline data-track-index="1" data-layout-allow-occlusion=""></video>
+    </div>
+    <div data-hf-id="hf-4qt6" id="s1-eres" class="s1-safe">¿ERES</div>
+    <div data-hf-id="hf-bjzk" id="s1-inmo" class="s1-safe"><span data-hf-id="hf-mykf" class="tape">INMOBILIARIO</span></div>
+    <div data-hf-id="hf-ylti" id="s1-flood"><div data-hf-id="hf-jias" id="s1-flood-edge"></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const FACE = "470px 380px";
+      // Cámara: el gancho empieza ya acercado sobre la cara (fotograma 0 = miniatura)
+      tl.fromTo("#s1-cam", { scale: 1.32, transformOrigin: FACE }, { scale: 1.38, duration: 1.8, ease: "none" }, 0);
+      // «¿ERES» visible desde el primer fotograma; aterriza y queda quieto
+      tl.fromTo("#s1-eres", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.01 }, 0);
+      // «AGENTE» detrás de él, letra a letra
+      tl.fromTo("#s1-agente span", { opacity: 0, y: 60, filter: "blur(6px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.035 }, 0.82);
+      // «INMOBILIARIO»: cinta verde que se revela de izquierda a derecha
+      tl.fromTo("#s1-inmo .tape", { clipPath: "inset(0% 100% 0% 0%)" },
+        { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "expo.out" }, 1.26);
+      // Salida de todo el titular en 0.2 s (desenfoque + fundido)
+      tl.to(["#s1-eres", "#s1-agente", "#s1-inmo"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 1.78);
+      // Punch-in en «carrera» y reencuadre más abierto en «nivel»
+      tl.set("#s1-cam", { scale: 1.75, transformOrigin: "490px 360px" }, 2.88);
+      tl.set("#s1-cam", { scale: 1.22, transformOrigin: "500px 340px" }, 3.84);
+      tl.to("#s1-cam", { scale: 1.3, duration: 0.6, ease: "power2.out" }, 3.84);
+      // Salida: barrido blanco desde abajo con filo verde (pasa a la escena del logo)
+      tl.fromTo("#s1-flood", { y: 1940 }, { y: 0, duration: 0.42, ease: "power3.in" }, 4.03);
+      window.__timelines["s1"] = tl;
+    })();
+  </script>
+</template>

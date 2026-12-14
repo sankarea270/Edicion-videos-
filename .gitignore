@@ -1,0 +1,25 @@
+# Material original pesado (4K): se queda solo en el PC de edición
+brutos/
+MATERIAL-GRABADO/
+TOMAS-DE-APOYO/
+RESULTADOS/
+
+# Renders intermedios, copias de trabajo y capturas de revisión (se regeneran)
+proyectos/*/00_fuente/*.mp4
+proyectos/*/04_versiones/
+proyectos/*/05_revision/snapshots/
+
+# Cachés y dependencias de HyperFrames / Node
+node_modules/
+.hyperframes/
+.transcode-cache/
+.waveform-cache/
+*.hf-transaction-*
+*.log
+
+# Sistema y configuración local
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+.env
