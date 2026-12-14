@@ -17,7 +17,14 @@ Las reglas permanentes del sistema están en [CLAUDE.md](CLAUDE.md). Léelas ant
 
 Para renderizar no hacen falta los brutos: todo lo que usa el vídeo está ya recortado dentro de `assets/`.
 
-## Proyecto actual: Reel Habita.pe
+## Proyectos
+
+| Proyecto | Estado | Material para la nube |
+| --- | --- | --- |
+| `video-002_reel-habita` | Terminado (v005 en `entregas/`) | Todo en `03_escenas/reel/assets/` |
+| `video-003_material-v3` | Pendiente de editar | 6 clips 1080x1920 con audio en `00_fuente_1080/` (ver su `NOTAS.md`) |
+
+## Proyecto: Reel Habita.pe
 
 - Carpeta: `proyectos/video-002_reel-habita/03_escenas/reel/`
 - Escenas: `s1-gancho`, `s2-habita`, `s3-herramientas`, `s4-crm-chatbots`, `s5-marketing`, `s6-respaldo`, `s7-unete`, `s8-cierre`, más `subtitulos.html`
