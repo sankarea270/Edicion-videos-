@@ -1,80 +1,80 @@
 [
-  {
-    "text": "Ysi",
-    "start": 0,
-    "end": 0.24,
-    "id": "w0"
-  },
-  {
-    "text": "gracias",
-    "start": 0.24,
-    "end": 0.79,
-    "id": "w1"
-  },
-  {
-    "text": "a",
-    "start": 0.81,
-    "end": 0.88,
-    "id": "w2"
-  },
-  {
-    "text": "tu",
-    "start": 0.88,
-    "end": 1.04,
-    "id": "w3"
-  },
-  {
-    "text": "referido",
-    "start": 1.04,
-    "end": 1.66,
-    "id": "w4"
-  },
-  {
-    "text": "concretamos",
-    "start": 1.74,
-    "end": 2.6,
-    "id": "w5"
-  },
-  {
-    "text": "la",
-    "start": 2.6,
-    "end": 2.7,
-    "id": "w6"
-  },
-  {
-    "text": "venta,",
-    "start": 2.7,
-    "end": 3.28,
-    "id": "w7"
-  },
-  {
-    "text": "tú",
-    "start": 3.28,
-    "end": 3.36,
-    "id": "w8"
-  },
-  {
-    "text": "recibes",
-    "start": 3.38,
-    "end": 3.74,
-    "id": "w9"
-  },
-  {
-    "text": "una",
-    "start": 3.74,
-    "end": 3.91,
-    "id": "w10"
-  },
-  {
-    "text": "comisión",
-    "start": 3.91,
-    "end": 4.36,
-    "id": "w11"
-  },
-  {
-    "text": "económica.",
-    "start": 4.36,
-    "end": 5.1,
-    "id": "w12"
-  }
+ {
+  "text": "Ysi",
+  "start": 0.73,
+  "end": 0.85,
+  "id": "w0"
+ },
+ {
+  "text": "gracias",
+  "start": 0.85,
+  "end": 1.27,
+  "id": "w1"
+ },
+ {
+  "text": "a",
+  "start": 1.27,
+  "end": 1.33,
+  "id": "w2"
+ },
+ {
+  "text": "tu",
+  "start": 1.33,
+  "end": 1.42,
+  "id": "w3"
+ },
+ {
+  "text": "referido",
+  "start": 1.5,
+  "end": 1.93,
+  "id": "w4"
+ },
+ {
+  "text": "concretamos",
+  "start": 1.93,
+  "end": 2.63,
+  "id": "w5"
+ },
+ {
+  "text": "la",
+  "start": 2.63,
+  "end": 2.77,
+  "id": "w6"
+ },
+ {
+  "text": "venta,",
+  "start": 2.77,
+  "end": 3.15,
+  "id": "w7"
+ },
+ {
+  "text": "tú",
+  "start": 3.15,
+  "end": 3.3,
+  "id": "w8"
+ },
+ {
+  "text": "recibes",
+  "start": 3.3,
+  "end": 3.8,
+  "id": "w9"
+ },
+ {
+  "text": "una",
+  "start": 3.8,
+  "end": 4.02,
+  "id": "w10"
+ },
+ {
+  "text": "comisión",
+  "start": 4.02,
+  "end": 4.61,
+  "id": "w11"
+ },
+ {
+  "text": "económica.",
+  "start": 4.61,
+  "end": 5.31,
+  "id": "w12"
+ }
 ]

@@ -1,0 +1,59 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video, video.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* Tipografía de la referencia 4: Anton (titular) + Cormorant Garamond Italic (conectores) */
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.25); opacity: 0; }
+    .it { position: absolute; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; color: #fff;
+      line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.5); opacity: 0; }
+    .photo-fill { background-size: cover; background-position: 50% 55%; -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 10px 30px rgba(0,0,0,.3)); }
+
+    .s6-row { position: absolute; left: 120px; width: 660px; opacity: 0; }
+    .s6-row .it { position: relative; display: block; font-size: 58px; opacity: 1; margin-bottom: 4px; }
+    .s6-row .big { position: relative; display: block; left: 0; width: auto; text-align: left; font-size: 110px; opacity: 1; }
+    #s6-r2 .big { font-size: 93px; }
+    #s6-r1 { top: 720px; } #s6-r2 { top: 900px; } #s6-r3 { top: 1075px; }
+    #s6-r3 .big { color: #3fd277; }
+    #s6-wipe { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #1f8a45; z-index: 9; }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s6-cam">
+      <video id="s6-v" class="clip" data-start="0" data-duration="4.7714" src="assets/video/seg06_T6.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+    </div>
+    <div class="s6-row" id="s6-r1" data-layout-allow-overlap><span class="it">tú nos</span><span class="big">conectas,</span></div>
+    <div class="s6-row" id="s6-r2" data-layout-allow-overlap><span class="it">nosotros nos</span><span class="big">encargamos</span></div>
+    <div class="s6-row" id="s6-r3" data-layout-allow-overlap><span class="it">y todos</span><span class="big">ganamos.</span></div>
+    <div id="s6-wipe"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.15, filter: "blur(10px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.96, duration: 0.2, ease: "power3.in" }, t);
+      const IT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+
+      tl.fromTo("#s6-cam", { scale: 1.2, transformOrigin: "540px 580px" }, { scale: 1.28, duration: 4.7714, ease: "none" }, 0);
+      tl.fromTo("#s6-wipe", { y: 1940 }, { y: 1940, duration: 0.01 }, 0);
+      [["#s6-r1", 0.76], ["#s6-r2", 2.07], ["#s6-r3", 2.62]].forEach(([id, t]) => {
+        tl.fromTo(id + " .it", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+        tl.set(id, { opacity: 1 }, t);
+        tl.fromTo(id + " .big", { opacity: 0, scale: 1.15, filter: "blur(10px)", transformOrigin: "0% 60%" },
+          { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false }, t + 0.3);
+      });
+      tl.to(["#s6-r1", "#s6-r2", "#s6-r3"], { opacity: 0, y: -40, duration: 0.22, ease: "power3.in", stagger: 0.03 }, 3.62);
+      // «¡Escríbenos aquí!» → el verde Habita sube desde abajo hacia el cierre
+      tl.to("#s6-wipe", { y: 0, duration: 0.4, ease: "power3.in" }, 4.371);
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

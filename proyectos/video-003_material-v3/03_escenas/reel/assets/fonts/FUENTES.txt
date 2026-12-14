@@ -3,4 +3,5 @@ Tipografías del vídeo 3 (elegidas para imitar la referencia 4 de Pinterest)
   https://fonts.google.com/specimen/Anton (subconjunto latin)
 - CormorantGaramond-Italic.woff2: Cormorant Garamond Italic (fuente variable, pesos 300–700), de Christian Thalmann.
   Google Fonts, licencia SIL Open Font License 1.1. https://fonts.google.com/specimen/Cormorant+Garamond (subconjunto latin)
+- CormorantGaramond-Roman.woff2: Cormorant Garamond (recta, variable 300–700), mismo autor y licencia OFL 1.1.
 Descargadas el 2026-12-14 desde fonts.gstatic.com.

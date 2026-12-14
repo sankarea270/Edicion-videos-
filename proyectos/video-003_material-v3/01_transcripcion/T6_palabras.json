@@ -1,74 +1,80 @@
 [
-  {
-    "text": "Así",
-    "start": 0,
-    "end": 0.27,
-    "id": "w0"
-  },
-  {
-    "text": "es,",
-    "start": 0.27,
-    "end": 0.63,
-    "id": "w1"
-  },
-  {
-    "text": "tú",
-    "start": 0.63,
-    "end": 0.86,
-    "id": "w2"
-  },
-  {
-    "text": "nos",
-    "start": 0.86,
-    "end": 1.08,
-    "id": "w3"
-  },
-  {
-    "text": "conectas,",
-    "start": 1.08,
-    "end": 2,
-    "id": "w4"
-  },
-  {
-    "text": "nosotros",
-    "start": 2,
-    "end": 2.48,
-    "id": "w5"
-  },
-  {
-    "text": "nos",
-    "start": 2.48,
-    "end": 2.66,
-    "id": "w6"
-  },
-  {
-    "text": "encargamos",
-    "start": 2.66,
-    "end": 3.28,
-    "id": "w7"
-  },
-  {
-    "text": "y",
-    "start": 3.28,
-    "end": 3.31,
-    "id": "w8"
-  },
-  {
-    "text": "todos",
-    "start": 3.39,
-    "end": 3.6,
-    "id": "w9"
-  },
-  {
-    "text": "ganamos.¡Escríbenos",
-    "start": 3.6,
-    "end": 5.21,
-    "id": "w10"
-  },
-  {
-    "text": "aquí!",
-    "start": 5.21,
-    "end": 6,
-    "id": "w11"
-  }
+ {
+  "text": "Así",
+  "start": 0.86,
+  "end": 0.97,
+  "id": "w0"
+ },
+ {
+  "text": "es,",
+  "start": 1.06,
+  "end": 1.3,
+  "id": "w1"
+ },
+ {
+  "text": "tú",
+  "start": 1.52,
+  "end": 1.61,
+  "id": "w2"
+ },
+ {
+  "text": "nos",
+  "start": 1.61,
+  "end": 1.91,
+  "id": "w3"
+ },
+ {
+  "text": "conectas,",
+  "start": 1.91,
+  "end": 2.76,
+  "id": "w4"
+ },
+ {
+  "text": "nosotros",
+  "start": 2.83,
+  "end": 2.97,
+  "id": "w5"
+ },
+ {
+  "text": "nos",
+  "start": 2.97,
+  "end": 3.01,
+  "id": "w6"
+ },
+ {
+  "text": "encargamos",
+  "start": 3.04,
+  "end": 3.31,
+  "id": "w7"
+ },
+ {
+  "text": "y",
+  "start": 3.31,
+  "end": 3.39,
+  "id": "w8"
+ },
+ {
+  "text": "todos",
+  "start": 3.39,
+  "end": 3.77,
+  "id": "w9"
+ },
+ {
+  "text": "ganamos.",
+  "start": 3.77,
+  "end": 4.32,
+  "id": "w10"
+ },
+ {
+  "text": "Escríbenos",
+  "start": 4.45,
+  "end": 4.89,
+  "id": "w11"
+ },
+ {
+  "text": "aquí.",
+  "start": 4.89,
+  "end": 5.32,
+  "id": "w12"
+ }
 ]

@@ -1,0 +1,75 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video, video.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* Tipografía de la referencia 4: Anton (titular) + Cormorant Garamond Italic (conectores) */
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.25); opacity: 0; }
+    .it { position: absolute; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; color: #fff;
+      line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.5); opacity: 0; }
+    .photo-fill { background-size: cover; background-position: 50% 55%; -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 10px 30px rgba(0,0,0,.3)); }
+
+    .s2-w { left: 150px; width: 640px; text-align: left; top: 930px; font-size: 165px; }
+    #s2-familiar { font-size: 135px; top: 960px; }
+    .s2-c { left: 156px; top: 880px; font-size: 76px; z-index: 3; }
+    #s2-casa { top: 318px; font-size: 230px; background-image: url("assets/img/casa-moderna-en-venta-en-san-sebastin-cu.jpg"); }
+    #s2-o2 { left: 200px; top: 318px; font-size: 80px; }
+    #s2-terreno { top: 360px; font-size: 160px; }
+    #s2-una { left: 170px; top: 360px; font-size: 76px; }
+    #s2-oport { top: 410px; font-size: 106px; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s2-cam">
+      <video id="s2-v" class="clip" data-start="0" data-duration="6.2729" src="assets/video/seg02_T2.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      </div>
+    <div class="layer" id="s2-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+        <div class="it" id="s2-una">una</div>
+        <div class="big" id="s2-oport">oportunidad</div>
+    </div>
+    <div class="cam" id="s2-cam2"><video id="s2-cut" class="clip" data-start="4.75" data-duration="1.5229" src="assets/video/seg02_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="it s2-c" id="s2-ese" data-layout-allow-overlap>ese</div>
+    <div class="big s2-w" id="s2-amigo">amigo,</div>
+    <div class="big s2-w" id="s2-vecino">vecino</div>
+    <div class="it s2-c" id="s2-o" data-layout-allow-overlap>o</div>
+    <div class="big s2-w" id="s2-familiar">familiar</div>
+    <div class="big photo-fill" id="s2-casa">casa</div>
+    <div class="it" id="s2-o2" data-layout-allow-overlap>o</div>
+    <div class="big" id="s2-terreno">terreno</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.15, filter: "blur(10px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.96, duration: 0.2, ease: "power3.in" }, t);
+      const IT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+
+      tl.fromTo(["#s2-cam", "#s2-cam2"], { scale: 1.0, transformOrigin: "540px 620px" }, { scale: 1.05, duration: 4.7, ease: "none" }, 0);
+      // amigo → vecino → familiar: una palabra cada vez, en la palabra exacta
+      IT(tl, "#s2-ese", 0.45); IN(tl, "#s2-amigo", 0.66);
+      tl.set(["#s2-ese", "#s2-amigo"], { opacity: 0 }, 1.20);
+      IN(tl, "#s2-vecino", 1.20);
+      tl.set("#s2-vecino", { opacity: 0 }, 1.64);
+      IT(tl, "#s2-o", 1.64); IN(tl, "#s2-familiar", 1.70);
+      OUT(tl, ["#s2-o", "#s2-familiar"], 2.40);
+      // casa (rellena con una casa publicada en habita.pe) → o terreno
+      IN(tl, "#s2-casa", 3.17);
+      tl.set("#s2-casa", { opacity: 0 }, 3.50);
+      IT(tl, "#s2-o2", 3.48); IN(tl, "#s2-terreno", 3.56);
+      OUT(tl, ["#s2-o2", "#s2-terreno"], 4.22);
+      // «una oportunidad»: punch-in y titular detrás de ella
+      tl.set(["#s2-cam", "#s2-cam2"], { scale: 1.14, transformOrigin: "540px 600px" }, 4.74);
+      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.18, duration: 1.5, ease: "none" }, 4.74);
+      IT(tl, "#s2-una", 4.74); IN(tl, "#s2-oport", 4.88);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

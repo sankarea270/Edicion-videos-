@@ -1,0 +1,62 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video, video.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* Tipografía de la referencia 4: Anton (titular) + Cormorant Garamond Italic (conectores) */
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.25); opacity: 0; }
+    .it { position: absolute; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; color: #fff;
+      line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.5); opacity: 0; }
+    .photo-fill { background-size: cover; background-position: 50% 55%; -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 10px 30px rgba(0,0,0,.3)); }
+
+    #s5-broll { opacity: 0; }
+    #s5-broll::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.1), rgba(0,0,0,.4) 45%, rgba(0,0,0,.4) 60%, rgba(0,0,0,.1)); }
+    #s5-conc { left: 200px; top: 560px; font-size: 80px; z-index: 8; }
+    #s5-venta { top: 620px; font-size: 200px; z-index: 7; }
+    #s5-una { left: 190px; top: 318px; font-size: 80px; }
+    #s5-com { top: 370px; font-size: 150px; }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s5-cam">
+      <video id="s5-v" class="clip" data-start="0" data-duration="4.8382" src="assets/video/seg05_T5.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      </div>
+    <div class="layer" id="s5-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+        <div class="it" id="s5-una">una</div>
+        <div class="big" id="s5-com">comisión</div>
+    </div>
+    <div class="cam" id="s5-cam2"><video id="s5-cut" class="clip" data-start="3.15" data-duration="1.6882" src="assets/video/seg05_T5_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="layer full" id="s5-broll"><video id="s5-vb" class="clip" data-start="1.22" data-duration="1.26" src="assets/video/broll/b_dashboard.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="2"></video></div>
+    <div class="it" id="s5-conc" data-layout-allow-overlap>concretamos la</div>
+    <div class="big" id="s5-venta">venta</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.15, filter: "blur(10px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.96, duration: 0.2, ease: "power3.in" }, t);
+      const IT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+
+      tl.fromTo(["#s5-cam", "#s5-cam2"], { scale: 1.04, transformOrigin: "540px 680px" }, { scale: 1.08, duration: 2.4, ease: "none" }, 0);
+      // «concretamos la venta» sobre el panel real de la plataforma
+      tl.fromTo("#s5-broll", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power2.out" }, 1.22);
+      IT(tl, "#s5-conc", 1.26);
+      IN(tl, "#s5-venta", 2.07);
+      tl.set(["#s5-broll", "#s5-conc", "#s5-venta"], { opacity: 0 }, 2.48);
+      // «tú recibes una comisión»: punch-in y titular detrás de ella
+      tl.set(["#s5-cam", "#s5-cam2"], { scale: 1.16, transformOrigin: "540px 660px" }, 2.48);
+      tl.to(["#s5-cam", "#s5-cam2"], { scale: 1.2, duration: 2.3, ease: "none" }, 2.48);
+      IT(tl, "#s5-una", 3.12);
+      IN(tl, "#s5-com", 3.32);
+      window.__timelines["s5"] = tl;
+    })();
+  </script>
+</template>

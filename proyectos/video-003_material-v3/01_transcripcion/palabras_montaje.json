@@ -1,0 +1,536 @@
+[
+ {
+  "text": "¿Sabías",
+  "start": 0.035,
+  "end": 0.375,
+  "clip": "T1"
+ },
+ {
+  "text": "que",
+  "start": 0.375,
+  "end": 0.545,
+  "clip": "T1"
+ },
+ {
+  "text": "puedes",
+  "start": 0.545,
+  "end": 0.885,
+  "clip": "T1"
+ },
+ {
+  "text": "ganar",
+  "start": 0.885,
+  "end": 1.145,
+  "clip": "T1"
+ },
+ {
+  "text": "dinero",
+  "start": 1.185,
+  "end": 1.545,
+  "clip": "T1"
+ },
+ {
+  "text": "simplemente",
+  "start": 1.545,
+  "end": 1.985,
+  "clip": "T1"
+ },
+ {
+  "text": "por",
+  "start": 1.985,
+  "end": 2.135,
+  "clip": "T1"
+ },
+ {
+  "text": "conocer",
+  "start": 2.215,
+  "end": 2.725,
+  "clip": "T1"
+ },
+ {
+  "text": "a",
+  "start": 2.725,
+  "end": 2.765,
+  "clip": "T1"
+ },
+ {
+  "text": "alguien",
+  "start": 2.765,
+  "end": 3.045,
+  "clip": "T1"
+ },
+ {
+  "text": "que",
+  "start": 3.055,
+  "end": 3.065,
+  "clip": "T1"
+ },
+ {
+  "text": "quiere",
+  "start": 3.205,
+  "end": 3.445,
+  "clip": "T1"
+ },
+ {
+  "text": "vender",
+  "start": 3.455,
+  "end": 3.715,
+  "clip": "T1"
+ },
+ {
+  "text": "su",
+  "start": 3.715,
+  "end": 3.765,
+  "clip": "T1"
+ },
+ {
+  "text": "propiedad?",
+  "start": 3.835,
+  "end": 4.375,
+  "clip": "T1"
+ },
+ {
+  "text": "Así",
+  "start": 4.7,
+  "end": 4.74,
+  "clip": "T2"
+ },
+ {
+  "text": "es,",
+  "start": 4.74,
+  "end": 5.04,
+  "clip": "T2"
+ },
+ {
+  "text": "ese",
+  "start": 5.04,
+  "end": 5.26,
+  "clip": "T2"
+ },
+ {
+  "text": "amigo,",
+  "start": 5.26,
+  "end": 5.79,
+  "clip": "T2"
+ },
+ {
+  "text": "vecino",
+  "start": 5.79,
+  "end": 6.23,
+  "clip": "T2"
+ },
+ {
+  "text": "o",
+  "start": 6.23,
+  "end": 6.3,
+  "clip": "T2"
+ },
+ {
+  "text": "familiar",
+  "start": 6.3,
+  "end": 6.85,
+  "clip": "T2"
+ },
+ {
+  "text": "que",
+  "start": 7.06,
+  "end": 7.13,
+  "clip": "T2"
+ },
+ {
+  "text": "quiere",
+  "start": 7.13,
+  "end": 7.48,
+  "clip": "T2"
+ },
+ {
+  "text": "vender",
+  "start": 7.48,
+  "end": 7.62,
+  "clip": "T2"
+ },
+ {
+  "text": "su",
+  "start": 7.62,
+  "end": 7.77,
+  "clip": "T2"
+ },
+ {
+  "text": "casa",
+  "start": 7.77,
+  "end": 8.07,
+  "clip": "T2"
+ },
+ {
+  "text": "o",
+  "start": 8.08,
+  "end": 8.17,
+  "clip": "T2"
+ },
+ {
+  "text": "terreno",
+  "start": 8.17,
+  "end": 8.83,
+  "clip": "T2"
+ },
+ {
+  "text": "puede",
+  "start": 8.84,
+  "end": 9.14,
+  "clip": "T2"
+ },
+ {
+  "text": "ser",
+  "start": 9.14,
+  "end": 9.32,
+  "clip": "T2"
+ },
+ {
+  "text": "una",
+  "start": 9.32,
+  "end": 9.48,
+  "clip": "T2"
+ },
+ {
+  "text": "oportunidad",
+  "start": 9.48,
+  "end": 9.96,
+  "clip": "T2"
+ },
+ {
+  "text": "para",
+  "start": 9.96,
+  "end": 10.46,
+  "clip": "T2"
+ },
+ {
+  "text": "ti.",
+  "start": 10.46,
+  "end": 10.75,
+  "clip": "T2"
+ },
+ {
+  "text": "Por",
+  "start": 10.983,
+  "end": 11.013,
+  "clip": "T3"
+ },
+ {
+  "text": "eso,",
+  "start": 11.013,
+  "end": 11.233,
+  "clip": "T3"
+ },
+ {
+  "text": "en",
+  "start": 11.323,
+  "end": 11.433,
+  "clip": "T3"
+ },
+ {
+  "text": "Habita.pe",
+  "start": 11.433,
+  "end": 12.073,
+  "clip": "T3"
+ },
+ {
+  "text": "creamos",
+  "start": 12.103,
+  "end": 12.513,
+  "clip": "T3"
+ },
+ {
+  "text": "nuestro",
+  "start": 12.513,
+  "end": 12.913,
+  "clip": "T3"
+ },
+ {
+  "text": "plan",
+  "start": 12.983,
+  "end": 13.183,
+  "clip": "T3"
+ },
+ {
+  "text": "de",
+  "start": 13.183,
+  "end": 13.303,
+  "clip": "T3"
+ },
+ {
+  "text": "referidos.",
+  "start": 13.303,
+  "end": 13.963,
+  "clip": "T3"
+ },
+ {
+  "text": "Solo",
+  "start": 14.283,
+  "end": 14.333,
+  "clip": "T4"
+ },
+ {
+  "text": "tienes",
+  "start": 14.333,
+  "end": 14.623,
+  "clip": "T4"
+ },
+ {
+  "text": "que",
+  "start": 14.623,
+  "end": 14.773,
+  "clip": "T4"
+ },
+ {
+  "text": "conectarnos",
+  "start": 14.773,
+  "end": 15.303,
+  "clip": "T4"
+ },
+ {
+  "text": "con",
+  "start": 15.303,
+  "end": 15.453,
+  "clip": "T4"
+ },
+ {
+  "text": "el",
+  "start": 15.453,
+  "end": 15.553,
+  "clip": "T4"
+ },
+ {
+  "text": "propietario",
+  "start": 15.553,
+  "end": 16.133,
+  "clip": "T4"
+ },
+ {
+  "text": "interesado",
+  "start": 16.133,
+  "end": 16.573,
+  "clip": "T4"
+ },
+ {
+  "text": "en",
+  "start": 16.573,
+  "end": 16.713,
+  "clip": "T4"
+ },
+ {
+  "text": "vender",
+  "start": 16.713,
+  "end": 17.083,
+  "clip": "T4"
+ },
+ {
+  "text": "y",
+  "start": 17.163,
+  "end": 17.183,
+  "clip": "T4"
+ },
+ {
+  "text": "nosotros",
+  "start": 17.183,
+  "end": 17.613,
+  "clip": "T4"
+ },
+ {
+  "text": "nos",
+  "start": 17.613,
+  "end": 17.773,
+  "clip": "T4"
+ },
+ {
+  "text": "encargamos",
+  "start": 17.773,
+  "end": 18.273,
+  "clip": "T4"
+ },
+ {
+  "text": "de",
+  "start": 18.353,
+  "end": 18.433,
+  "clip": "T4"
+ },
+ {
+  "text": "todo",
+  "start": 18.433,
+  "end": 18.643,
+  "clip": "T4"
+ },
+ {
+  "text": "el",
+  "start": 18.643,
+  "end": 18.743,
+  "clip": "T4"
+ },
+ {
+  "text": "proceso.",
+  "start": 18.743,
+  "end": 19.293,
+  "clip": "T4"
+ },
+ {
+  "text": "Y",
+  "start": 19.549,
+  "end": 19.609,
+  "clip": "T5"
+ },
+ {
+  "text": "si",
+  "start": 19.609,
+  "end": 19.669,
+  "clip": "T5"
+ },
+ {
+  "text": "gracias",
+  "start": 19.669,
+  "end": 20.089,
+  "clip": "T5"
+ },
+ {
+  "text": "a",
+  "start": 20.089,
+  "end": 20.149,
+  "clip": "T5"
+ },
+ {
+  "text": "tu",
+  "start": 20.149,
+  "end": 20.239,
+  "clip": "T5"
+ },
+ {
+  "text": "referido",
+  "start": 20.319,
+  "end": 20.749,
+  "clip": "T5"
+ },
+ {
+  "text": "concretamos",
+  "start": 20.749,
+  "end": 21.449,
+  "clip": "T5"
+ },
+ {
+  "text": "la",
+  "start": 21.449,
+  "end": 21.589,
+  "clip": "T5"
+ },
+ {
+  "text": "venta,",
+  "start": 21.589,
+  "end": 21.969,
+  "clip": "T5"
+ },
+ {
+  "text": "tú",
+  "start": 21.969,
+  "end": 22.119,
+  "clip": "T5"
+ },
+ {
+  "text": "recibes",
+  "start": 22.119,
+  "end": 22.619,
+  "clip": "T5"
+ },
+ {
+  "text": "una",
+  "start": 22.619,
+  "end": 22.839,
+  "clip": "T5"
+ },
+ {
+  "text": "comisión",
+  "start": 22.839,
+  "end": 23.429,
+  "clip": "T5"
+ },
+ {
+  "text": "económica.",
+  "start": 23.429,
+  "end": 24.129,
+  "clip": "T5"
+ },
+ {
+  "text": "Así",
+  "start": 24.45,
+  "end": 24.56,
+  "clip": "T6"
+ },
+ {
+  "text": "es,",
+  "start": 24.65,
+  "end": 24.89,
+  "clip": "T6"
+ },
+ {
+  "text": "tú",
+  "start": 25.11,
+  "end": 25.2,
+  "clip": "T6"
+ },
+ {
+  "text": "nos",
+  "start": 25.2,
+  "end": 25.5,
+  "clip": "T6"
+ },
+ {
+  "text": "conectas,",
+  "start": 25.5,
+  "end": 26.35,
+  "clip": "T6"
+ },
+ {
+  "text": "nosotros",
+  "start": 26.42,
+  "end": 26.56,
+  "clip": "T6"
+ },
+ {
+  "text": "nos",
+  "start": 26.56,
+  "end": 26.6,
+  "clip": "T6"
+ },
+ {
+  "text": "encargamos",
+  "start": 26.63,
+  "end": 26.9,
+  "clip": "T6"
+ },
+ {
+  "text": "y",
+  "start": 26.9,
+  "end": 26.98,
+  "clip": "T6"
+ },
+ {
+  "text": "todos",
+  "start": 26.98,
+  "end": 27.36,
+  "clip": "T6"
+ },
+ {
+  "text": "ganamos.",
+  "start": 27.36,
+  "end": 27.91,
+  "clip": "T6"
+ },
+ {
+  "text": "¡Escríbenos",
+  "start": 28.04,
+  "end": 28.48,
+  "clip": "T6"
+ },
+ {
+  "text": "aquí!",
+  "start": 28.48,
+  "end": 28.91,
+  "clip": "T6"
+ }
+]

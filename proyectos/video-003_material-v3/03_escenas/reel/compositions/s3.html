@@ -1,0 +1,57 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video, video.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* Tipografía de la referencia 4: Anton (titular) + Cormorant Garamond Italic (conectores) */
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.25); opacity: 0; }
+    .it { position: absolute; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; color: #fff;
+      line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.5); opacity: 0; }
+    .photo-fill { background-size: cover; background-position: 50% 55%; -webkit-background-clip: text; background-clip: text;
+      color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 10px 30px rgba(0,0,0,.3)); }
+
+    #s3-logo { position: absolute; left: 330px; top: 318px; width: 420px; height: 150px; background: #fff; border-radius: 26px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.22); opacity: 0; }
+    #s3-logo img { position: absolute; left: 40px; top: 22px; width: 340px; height: auto; }
+    #s3-nuestro { left: 180px; top: 318px; font-size: 80px; }
+    #s3-plan { top: 370px; font-size: 140px; }
+    #s3-ref { top: 494px; font-size: 140px; }
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s3-cam">
+      <video id="s3-v" class="clip" data-start="0" data-duration="3.3033" src="assets/video/seg03_T3.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      </div>
+    <div class="layer" id="s3-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+        <div class="it" id="s3-nuestro">nuestro</div>
+        <div class="big" id="s3-plan">plan de</div>
+        <div class="big" id="s3-ref">referidos</div>
+    </div>
+    <div class="cam" id="s3-cam2"><video id="s3-cut" class="clip" data-start="1.95" data-duration="1.3533" src="assets/video/seg03_T3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div id="s3-logo"><img src="assets/img/logo-habita-2x.png" alt="Habita.pe"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.15, filter: "blur(10px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.96, duration: 0.2, ease: "power3.in" }, t);
+      const IT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+
+      tl.fromTo(["#s3-cam", "#s3-cam2"], { scale: 1.04, transformOrigin: "540px 700px" }, { scale: 1.1, duration: 3.3033, ease: "none" }, 0);
+      // «en Habita.pe»: tarjeta blanca con el logo oficial
+      tl.fromTo("#s3-logo", { opacity: 0, y: -30, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "expo.out" }, 0.56);
+      tl.to("#s3-logo", { opacity: 0, y: -20, duration: 0.2, ease: "power3.in" }, 1.62);
+      IT(tl, "#s3-nuestro", 1.66);
+      IN(tl, "#s3-plan", 2.10);
+      IN(tl, "#s3-ref", 2.43);
+      window.__timelines["s3"] = tl;
+    })();
+  </script>
+</template>
