@@ -1,0 +1,122 @@
+[
+  {
+    "text": "Así",
+    "start": 0,
+    "end": 0.32,
+    "id": "w0"
+  },
+  {
+    "text": "es,",
+    "start": 0.32,
+    "end": 0.74,
+    "id": "w1"
+  },
+  {
+    "text": "ese",
+    "start": 0.74,
+    "end": 1.06,
+    "id": "w2"
+  },
+  {
+    "text": "amigo,",
+    "start": 1.33,
+    "end": 1.74,
+    "id": "w3"
+  },
+  {
+    "text": "vecino",
+    "start": 1.8,
+    "end": 2.44,
+    "id": "w4"
+  },
+  {
+    "text": "o",
+    "start": 2.44,
+    "end": 2.54,
+    "id": "w5"
+  },
+  {
+    "text": "familiar",
+    "start": 2.54,
+    "end": 3.44,
+    "id": "w6"
+  },
+  {
+    "text": "que",
+    "start": 3.44,
+    "end": 3.48,
+    "id": "w7"
+  },
+  {
+    "text": "quiere",
+    "start": 3.74,
+    "end": 4.04,
+    "id": "w8"
+  },
+  {
+    "text": "vender",
+    "start": 4.04,
+    "end": 4.26,
+    "id": "w9"
+  },
+  {
+    "text": "su",
+    "start": 4.26,
+    "end": 4.4,
+    "id": "w10"
+  },
+  {
+    "text": "casa",
+    "start": 4.4,
+    "end": 4.72,
+    "id": "w11"
+  },
+  {
+    "text": "o",
+    "start": 4.72,
+    "end": 4.92,
+    "id": "w12"
+  },
+  {
+    "text": "terreno",
+    "start": 4.96,
+    "end": 5.32,
+    "id": "w13"
+  },
+  {
+    "text": "puede",
+    "start": 5.32,
+    "end": 5.76,
+    "id": "w14"
+  },
+  {
+    "text": "ser",
+    "start": 5.76,
+    "end": 5.92,
+    "id": "w15"
+  },
+  {
+    "text": "una",
+    "start": 5.92,
+    "end": 6.08,
+    "id": "w16"
+  },
+  {
+    "text": "oportunidad",
+    "start": 6.08,
+    "end": 6.6,
+    "id": "w17"
+  },
+  {
+    "text": "para",
+    "start": 6.6,
+    "end": 6.86,
+    "id": "w18"
+  },
+  {
+    "text": "ti.",
+    "start": 6.86,
+    "end": 7,
+    "id": "w19"
+  }
+]

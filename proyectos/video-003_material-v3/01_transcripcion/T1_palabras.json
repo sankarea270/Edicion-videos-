@@ -1,0 +1,86 @@
+[
+  {
+    "text": "¿Sabías",
+    "start": 0,
+    "end": 0.51,
+    "id": "w0"
+  },
+  {
+    "text": "que",
+    "start": 0.51,
+    "end": 0.73,
+    "id": "w1"
+  },
+  {
+    "text": "puedes",
+    "start": 0.73,
+    "end": 1.17,
+    "id": "w2"
+  },
+  {
+    "text": "ganar",
+    "start": 1.17,
+    "end": 1.53,
+    "id": "w3"
+  },
+  {
+    "text": "dinero",
+    "start": 1.86,
+    "end": 2,
+    "id": "w4"
+  },
+  {
+    "text": "simplemente",
+    "start": 2,
+    "end": 3.87,
+    "id": "w5"
+  },
+  {
+    "text": "por",
+    "start": 3.95,
+    "end": 4.03,
+    "id": "w6"
+  },
+  {
+    "text": "conocer",
+    "start": 4.1,
+    "end": 4.44,
+    "id": "w7"
+  },
+  {
+    "text": "alguien",
+    "start": 4.44,
+    "end": 4.78,
+    "id": "w8"
+  },
+  {
+    "text": "que",
+    "start": 4.93,
+    "end": 4.97,
+    "id": "w9"
+  },
+  {
+    "text": "quiere",
+    "start": 4.97,
+    "end": 5.23,
+    "id": "w10"
+  },
+  {
+    "text": "vender",
+    "start": 5.23,
+    "end": 5.49,
+    "id": "w11"
+  },
+  {
+    "text": "su",
+    "start": 5.49,
+    "end": 5.6,
+    "id": "w12"
+  },
+  {
+    "text": "propiedad?",
+    "start": 5.6,
+    "end": 6.11,
+    "id": "w13"
+  }
+]

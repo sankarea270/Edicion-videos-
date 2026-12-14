@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Así",
+    "start": 0,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "es,",
+    "start": 0.27,
+    "end": 0.63,
+    "id": "w1"
+  },
+  {
+    "text": "tú",
+    "start": 0.63,
+    "end": 0.86,
+    "id": "w2"
+  },
+  {
+    "text": "nos",
+    "start": 0.86,
+    "end": 1.08,
+    "id": "w3"
+  },
+  {
+    "text": "conectas,",
+    "start": 1.08,
+    "end": 2,
+    "id": "w4"
+  },
+  {
+    "text": "nosotros",
+    "start": 2,
+    "end": 2.48,
+    "id": "w5"
+  },
+  {
+    "text": "nos",
+    "start": 2.48,
+    "end": 2.66,
+    "id": "w6"
+  },
+  {
+    "text": "encargamos",
+    "start": 2.66,
+    "end": 3.28,
+    "id": "w7"
+  },
+  {
+    "text": "y",
+    "start": 3.28,
+    "end": 3.31,
+    "id": "w8"
+  },
+  {
+    "text": "todos",
+    "start": 3.39,
+    "end": 3.6,
+    "id": "w9"
+  },
+  {
+    "text": "ganamos.¡Escríbenos",
+    "start": 3.6,
+    "end": 5.21,
+    "id": "w10"
+  },
+  {
+    "text": "aquí!",
+    "start": 5.21,
+    "end": 6,
+    "id": "w11"
+  }
+]

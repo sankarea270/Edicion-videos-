@@ -1,0 +1,56 @@
+[
+  {
+    "text": "Por",
+    "start": 0.01,
+    "end": 0.22,
+    "id": "w0"
+  },
+  {
+    "text": "eso,",
+    "start": 0.22,
+    "end": 0.59,
+    "id": "w1"
+  },
+  {
+    "text": "en",
+    "start": 0.59,
+    "end": 0.74,
+    "id": "w2"
+  },
+  {
+    "text": "Habitat.p",
+    "start": 0.94,
+    "end": 1.55,
+    "id": "w3"
+  },
+  {
+    "text": "creamos",
+    "start": 1.55,
+    "end": 2.07,
+    "id": "w4"
+  },
+  {
+    "text": "nuestro",
+    "start": 2.07,
+    "end": 2.59,
+    "id": "w5"
+  },
+  {
+    "text": "plan",
+    "start": 2.59,
+    "end": 2.87,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 2.94,
+    "end": 3.04,
+    "id": "w7"
+  },
+  {
+    "text": "referidos.",
+    "start": 3.04,
+    "end": 3.91,
+    "id": "w8"
+  }
+]
