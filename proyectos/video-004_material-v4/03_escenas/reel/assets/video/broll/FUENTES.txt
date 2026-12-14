@@ -1,0 +1,6 @@
+Tomas de apoyo grabadas por el usuario (portátil con la web y el panel de Habita.pe), reutilizadas del vídeo 2:
+proyectos/video-002_reel-habita/03_escenas/reel/assets/video/broll/
+- b_listados.mp4, b_portada.mp4, b_mapa.mp4, b_habby.mp4, b_insights.mp4 (copias sin cambios)
+- b_mapa_lento.mp4 (b_mapa ralentizado ×1,6 con mezcla de fotogramas)
+- b_portada_lento.mp4 (b_portada ralentizado ×1,25)
+No se usa material de stock.

@@ -1,0 +1,78 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .bg { position: absolute; inset: 0; background-size: cover; }
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.3); opacity: 0; }
+    .it { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic;
+      font-weight: 600; color: #fff; line-height: 1.05; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }
+    .it span { opacity: 0; }
+    .ink { color: #141414; text-shadow: none; }
+    .green { color: #1f8a45; text-shadow: none; }
+    .mint { color: #3fd277; }
+    .ghost { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Anton", sans-serif; text-transform: uppercase;
+      color: rgba(20,20,20,.07); line-height: .85; white-space: nowrap; opacity: 0; }
+    .spark { position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: #141414; opacity: 0; }
+    .rule { position: absolute; height: 2px; background: #141414; transform-origin: 0 50%; opacity: .55; }
+
+    #s6-deja { top: 1150px; font-size: 66px; }
+    #s6-cien { top: 1230px; font-size: 170px; }
+    #s6-anun { top: 1385px; font-size: 92px; }
+    #s6-ent { top: 150px; font-size: 66px; }
+    #s6-hab { top: 220px; font-size: 200px; }
+    #s6-tu { top: 150px; font-size: 66px; }
+    #s6-prop { top: 220px; font-size: 170px; }
+    #s6-wipe { position: absolute; inset: 0; background-image: url("assets/img/papel.png"); background-size: cover; z-index: 9; }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s6-cam"><video id="s6-v" class="clip" data-start="0" data-duration="8.5" src="assets/video/seg06_T6.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video></div>
+    <div class="layer" id="s6-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+      <div class="big" id="s6-hab">habita.pe</div>
+      <div class="big mint" id="s6-prop">propiedad.</div>
+    </div>
+    <div class="cam" id="s6-cam2"><video id="s6-cut" class="clip" data-start="4.9" data-duration="3.6" src="assets/video/seg06_T6_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="it " id="s6-deja" ><span>D</span><span>e</span><span>j</span><span>a</span><span>&nbsp;</span><span>d</span><span>e</span><span>&nbsp;</span><span>b</span><span>u</span><span>s</span><span>c</span><span>a</span><span>r</span><span>&nbsp;</span><span>e</span><span>n</span><span>t</span><span>r</span><span>e</span></div>
+    <div class="big mint" id="s6-cien">cientos</div>
+    <div class="big" id="s6-anun">de anuncios</div>
+    <div class="it " id="s6-ent" data-layout-allow-overlap><span>E</span><span>n</span><span>t</span><span>r</span><span>a</span><span>&nbsp;</span><span>a</span></div>
+    <div class="it " id="s6-tu" data-layout-allow-overlap><span>e</span><span>n</span><span>c</span><span>u</span><span>e</span><span>n</span><span>t</span><span>r</span><span>a</span><span>&nbsp;</span><span>t</span><span>u</span><span>&nbsp;</span><span>p</span><span>r</span><span>ó</span><span>x</span><span>i</span><span>m</span><span>a</span></div>
+    <div id="s6-wipe"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(12px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+      // escritura letra a letra (referencias 2 y 3)
+      const TYPE = (tl, sel, t, dur) => {
+        const s = document.querySelectorAll(sel + " span");
+        tl.fromTo(s, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.08, ease: "none", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
+      };
+      const TOUT = (tl, sel, t) => tl.to(sel + " span", { opacity: 0, duration: 0.15, ease: "power2.in" }, t);
+
+      tl.fromTo(["#s6-cam", "#s6-cam2"], { scale: 1.0, transformOrigin: "480px 520px" }, { scale: 1.07, duration: 8.5, ease: "none" }, 0);
+      tl.fromTo("#s6-wipe", { y: 1940 }, { y: 1940, duration: 0.01 }, 0);
+      TYPE(tl, "#s6-deja", 0.02, 0.85);
+      IN(tl, "#s6-cien", 1.26);
+      IN(tl, "#s6-anun", 1.95);
+      TOUT(tl, "#s6-deja", 2.55); OUT(tl, ["#s6-cien", "#s6-anun"], 2.55);
+      TYPE(tl, "#s6-ent", 4.78, 0.3);
+      IN(tl, "#s6-hab", 5.3);
+      TOUT(tl, "#s6-ent", 5.92); OUT(tl, "#s6-hab", 5.92);
+      TYPE(tl, "#s6-tu", 6.02, 0.9);
+      IN(tl, "#s6-prop", 7.4);
+      // el papel editorial sube y da paso al cierre
+      tl.to("#s6-wipe", { y: 0, duration: 0.35, ease: "power3.in" }, 8.15);
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

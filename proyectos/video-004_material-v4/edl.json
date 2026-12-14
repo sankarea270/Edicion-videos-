@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "segmentos": [
+  {
+   "seg": 1,
+   "toma": "T1",
+   "entrada": 0.0,
+   "salida": 5.7667,
+   "duracion": 5.7667,
+   "inicio": 0
+  },
+  {
+   "seg": 2,
+   "toma": "T2",
+   "entrada": 0.1333,
+   "salida": 7.3667,
+   "duracion": 7.2334,
+   "inicio": 5.7667
+  },
+  {
+   "seg": 3,
+   "toma": "T3",
+   "entrada": 0.4333,
+   "salida": 7.1667,
+   "duracion": 6.7334,
+   "inicio": 13.0001
+  },
+  {
+   "seg": 4,
+   "toma": "T4",
+   "entrada": 0.0,
+   "salida": 12.5,
+   "duracion": 12.5,
+   "inicio": 19.7335
+  },
+  {
+   "seg": 5,
+   "toma": "T5",
+   "entrada": 0.0333,
+   "salida": 7.0,
+   "duracion": 6.9667,
+   "inicio": 32.2335
+  },
+  {
+   "seg": 6,
+   "toma": "T6",
+   "entrada": 0.0,
+   "salida": 8.5,
+   "duracion": 8.5,
+   "inicio": 39.2002
+  }
+ ],
+ "voz_total": 47.7002
+}

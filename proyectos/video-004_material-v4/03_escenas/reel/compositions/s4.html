@@ -1,0 +1,107 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .bg { position: absolute; inset: 0; background-size: cover; }
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.3); opacity: 0; }
+    .it { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic;
+      font-weight: 600; color: #fff; line-height: 1.05; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }
+    .it span { opacity: 0; }
+    .ink { color: #141414; text-shadow: none; }
+    .green { color: #1f8a45; text-shadow: none; }
+    .mint { color: #3fd277; }
+    .ghost { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Anton", sans-serif; text-transform: uppercase;
+      color: rgba(20,20,20,.07); line-height: .85; white-space: nowrap; opacity: 0; }
+    .spark { position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: #141414; opacity: 0; }
+    .rule { position: absolute; height: 2px; background: #141414; transform-origin: 0 50%; opacity: .55; }
+
+    #s4-paper { background-image: url("assets/img/papel.png"); }
+    #s4-card { position: absolute; left: 250px; top: 600px; width: 580px; height: 1031px; border-radius: 30px; overflow: hidden;
+      box-shadow: 0 40px 90px rgba(40,30,10,.35), 0 6px 18px rgba(0,0,0,.18); opacity: 0; }
+    #s4-card video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+    #s4-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+    .s4-t { top: 180px; font-size: 62px; }
+    #s4-w1 { top: 255px; font-size: 100px; }
+    #s4-w2 { top: 350px; font-size: 100px; }
+    #s4-w3 { top: 445px; font-size: 100px; }
+    .chip { position: absolute; font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 54px; line-height: 1; color: #fff;
+      background: #1f8a45; border-radius: 999px; padding: 18px 34px 16px; opacity: 0; white-space: nowrap; box-shadow: 0 10px 26px rgba(31,138,69,.3); }
+    #s4-c1 { left: 190px; top: 270px; }
+    #s4-c2 { left: 470px; top: 270px; }
+    #s4-c3 { left: 270px; top: 380px; background: #141414; box-shadow: 0 10px 26px rgba(0,0,0,.25); }
+    #s4-t3 { top: 165px; font-size: 58px; }
+    #s4-t3b { top: 230px; font-size: 58px; }
+    #s4-mapa { top: 300px; font-size: 240px; }
+    #s4-t5 { top: 190px; font-size: 62px; }
+    #s4-enc { top: 270px; font-size: 175px; }
+    #s4-sp { left: 150px; top: 1700px; }
+    #s4-rule { left: 660px; top: 1718px; width: 270px; }
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+
+    <div class="bg" id="s4-paper"></div>
+    <div id="s4-card" data-layout-allow-occlusion>
+      <video id="s4-b1" class="clip" data-start="0" data-duration="2.8" src="assets/video/broll/b_listados.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      <video id="s4-b2" class="clip" data-start="2.8" data-duration="3.62" src="assets/video/broll/b_portada_lento.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      <video id="s4-b3" class="clip" data-start="6.42" data-duration="4.03" src="assets/video/broll/b_mapa_lento.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      <video id="s4-b4" class="clip" data-start="10.45" data-duration="2.05" src="assets/video/broll/b_insights.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
+      <div id="s4-flash"></div>
+    </div>
+    <div class="spark" id="s4-sp" data-layout-allow-safe-zone>✦ ✦ ✦</div>
+    <div class="rule" id="s4-rule" data-layout-allow-safe-zone></div>
+    <div class="it ink s4-t" id="s4-t1" ><span>E</span><span>n</span><span>c</span><span>u</span><span>e</span><span>n</span><span>t</span><span>r</span><span>a</span></div>
+    <div class="big ink" id="s4-w1">casas,</div>
+    <div class="big green" id="s4-w2">departamentos</div>
+    <div class="big ink" id="s4-w3">y terrenos</div>
+    <div class="it ink s4-t" id="s4-t2" ><span>f</span><span>i</span><span>l</span><span>t</span><span>r</span><span>a</span><span>n</span><span>d</span><span>o</span><span>&nbsp;</span><span>p</span><span>o</span><span>r</span></div>
+    <div class="chip" id="s4-c1">precio</div>
+    <div class="chip" id="s4-c2">ubicación</div>
+    <div class="chip" id="s4-c3">características</div>
+    <div class="it ink" id="s4-t3" ><span>A</span><span>d</span><span>e</span><span>m</span><span>á</span><span>s</span><span>,</span><span>&nbsp;</span><span>p</span><span>u</span><span>e</span><span>d</span><span>e</span><span>s</span><span>&nbsp;</span><span>e</span><span>x</span><span>p</span><span>l</span><span>o</span><span>r</span><span>a</span><span>r</span></div>
+    <div class="it ink" id="s4-t3b" ><span>l</span><span>a</span><span>s</span><span>&nbsp;</span><span>o</span><span>p</span><span>c</span><span>i</span><span>o</span><span>n</span><span>e</span><span>s</span><span>&nbsp;</span><span>d</span><span>i</span><span>r</span><span>e</span><span>c</span><span>t</span><span>a</span><span>m</span><span>e</span><span>n</span><span>t</span><span>e</span><span>&nbsp;</span><span>e</span><span>n</span><span>&nbsp;</span><span>e</span><span>l</span></div>
+    <div class="big green" id="s4-mapa">mapa</div>
+    <div class="it ink" id="s4-t5" ><span>y</span><span>&nbsp;</span><span>c</span><span>o</span><span>n</span><span>o</span><span>c</span><span>e</span><span>r</span><span>&nbsp;</span><span>m</span><span>e</span><span>j</span><span>o</span><span>r</span><span>&nbsp;</span><span>d</span><span>ó</span><span>n</span><span>d</span><span>e</span><span>&nbsp;</span><span>s</span><span>e</span></div>
+    <div class="big ink" id="s4-enc">encuentra</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(12px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+      // escritura letra a letra (referencias 2 y 3)
+      const TYPE = (tl, sel, t, dur) => {
+        const s = document.querySelectorAll(sel + " span");
+        tl.fromTo(s, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.08, ease: "none", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
+      };
+      const TOUT = (tl, sel, t) => tl.to(sel + " span", { opacity: 0, duration: 0.15, ease: "power2.in" }, t);
+
+      tl.fromTo("#s4-card", { opacity: 0, y: 160, rotation: 2 }, { opacity: 1, y: 0, rotation: 0, duration: 0.55, ease: "expo.out" }, 0);
+      tl.to("#s4-card", { y: -18, duration: 11.9, ease: "none" }, 0.55);
+      tl.fromTo("#s4-sp", { opacity: 0 }, { opacity: 0.8, duration: 0.5 }, 0.4);
+      tl.fromTo("#s4-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 0.4);
+      [2.8, 6.42, 10.45].forEach((t) => tl.fromTo("#s4-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t));
+      TYPE(tl, "#s4-t1", 0.02, 0.5);
+      IN(tl, "#s4-w1", 0.64); IN(tl, "#s4-w2", 1.17); IN(tl, "#s4-w3", 2.08);
+      TOUT(tl, "#s4-t1", 2.66); OUT(tl, ["#s4-w1", "#s4-w2", "#s4-w3"], 2.62);
+      TYPE(tl, "#s4-t2", 2.82, 0.5);
+      [["#s4-c1", 3.5], ["#s4-c2", 3.9], ["#s4-c3", 4.84]].forEach(([s, t]) =>
+        tl.fromTo(s, { opacity: 0, scale: 0.6, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(2)", immediateRender: false }, t));
+      TOUT(tl, "#s4-t2", 6.2); OUT(tl, ["#s4-c1", "#s4-c2", "#s4-c3"], 6.2);
+      TYPE(tl, "#s4-t3", 6.42, 1.2);
+      TYPE(tl, "#s4-t3b", 7.83, 1.4);
+      IN(tl, "#s4-mapa", 9.57);
+      TOUT(tl, "#s4-t3", 9.78); TOUT(tl, "#s4-t3b", 9.78); OUT(tl, "#s4-mapa", 9.8);
+      TYPE(tl, "#s4-t5", 9.92, 1.2);
+      IN(tl, "#s4-enc", 11.3);
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

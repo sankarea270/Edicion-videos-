@@ -1,0 +1,5 @@
+Logos e imagen de casa: descargados de https://habita.pe (sitio oficial) el 2026-12-14 (copiados del proyecto video-002).
+- casa-moderna-en-venta-en-san-sebastin-cu.jpg: anuncio publicado en habita.pe. Se usa como ejemplo de «casa»; no se presenta como una venta concreta del vídeo.
+Tomas de apoyo (assets/video/broll): grabaciones reales del usuario de la plataforma Habita.pe en portátil
+(TOMAS-DE-APOYO, recortadas en el proyecto video-002): b_listados, b_portada, b_crm, b_dashboard.
+- logo-habita-blanco.png: versión en blanco del logo oficial (misma forma; solo cambia el color) para el cierre sobre verde.

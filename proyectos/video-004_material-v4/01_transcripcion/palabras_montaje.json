@@ -1,0 +1,680 @@
+[
+ {
+  "text": "¿Cuántas",
+  "start": 0.01,
+  "end": 0.64,
+  "seg": 1
+ },
+ {
+  "text": "propiedades",
+  "start": 0.64,
+  "end": 1.52,
+  "seg": 1
+ },
+ {
+  "text": "has",
+  "start": 1.52,
+  "end": 1.76,
+  "seg": 1
+ },
+ {
+  "text": "visto",
+  "start": 1.76,
+  "end": 2.16,
+  "seg": 1
+ },
+ {
+  "text": "en",
+  "start": 2.16,
+  "end": 2.24,
+  "seg": 1
+ },
+ {
+  "text": "Internet",
+  "start": 2.33,
+  "end": 2.89,
+  "seg": 1
+ },
+ {
+  "text": "y",
+  "start": 2.89,
+  "end": 3.09,
+  "seg": 1
+ },
+ {
+  "text": "ninguna",
+  "start": 3.09,
+  "end": 3.53,
+  "seg": 1
+ },
+ {
+  "text": "se",
+  "start": 3.53,
+  "end": 3.66,
+  "seg": 1
+ },
+ {
+  "text": "ajusta",
+  "start": 3.66,
+  "end": 4.06,
+  "seg": 1
+ },
+ {
+  "text": "a",
+  "start": 4.06,
+  "end": 4.08,
+  "seg": 1
+ },
+ {
+  "text": "lo",
+  "start": 4.19,
+  "end": 4.25,
+  "seg": 1
+ },
+ {
+  "text": "que",
+  "start": 4.25,
+  "end": 4.5,
+  "seg": 1
+ },
+ {
+  "text": "realmente",
+  "start": 4.5,
+  "end": 4.94,
+  "seg": 1
+ },
+ {
+  "text": "buscas?",
+  "start": 5.02,
+  "end": 5.5,
+  "seg": 1
+ },
+ {
+  "text": "Precios",
+  "start": 5.873,
+  "end": 6.583,
+  "seg": 2
+ },
+ {
+  "text": "fuera",
+  "start": 6.583,
+  "end": 7.073,
+  "seg": 2
+ },
+ {
+  "text": "de",
+  "start": 7.073,
+  "end": 7.273,
+  "seg": 2
+ },
+ {
+  "text": "tu",
+  "start": 7.393,
+  "end": 7.493,
+  "seg": 2
+ },
+ {
+  "text": "presupuesto,",
+  "start": 7.493,
+  "end": 8.773,
+  "seg": 2
+ },
+ {
+  "text": "ubicaciones",
+  "start": 8.773,
+  "end": 9.373,
+  "seg": 2
+ },
+ {
+  "text": "que",
+  "start": 9.373,
+  "end": 9.453,
+  "seg": 2
+ },
+ {
+  "text": "no",
+  "start": 9.713,
+  "end": 9.833,
+  "seg": 2
+ },
+ {
+  "text": "te",
+  "start": 9.833,
+  "end": 10.013,
+  "seg": 2
+ },
+ {
+  "text": "convencen",
+  "start": 10.013,
+  "end": 10.873,
+  "seg": 2
+ },
+ {
+  "text": "y",
+  "start": 10.873,
+  "end": 10.913,
+  "seg": 2
+ },
+ {
+  "text": "anuncios",
+  "start": 10.913,
+  "end": 11.433,
+  "seg": 2
+ },
+ {
+  "text": "con",
+  "start": 11.433,
+  "end": 11.753,
+  "seg": 2
+ },
+ {
+  "text": "poca",
+  "start": 11.753,
+  "end": 12.113,
+  "seg": 2
+ },
+ {
+  "text": "información.",
+  "start": 12.113,
+  "end": 12.723,
+  "seg": 2
+ },
+ {
+  "text": "Por",
+  "start": 13.127,
+  "end": 13.157,
+  "seg": 3
+ },
+ {
+  "text": "eso",
+  "start": 13.157,
+  "end": 13.367,
+  "seg": 3
+ },
+ {
+  "text": "creamos",
+  "start": 13.447,
+  "end": 14.037,
+  "seg": 3
+ },
+ {
+  "text": "Habita.pe,",
+  "start": 14.247,
+  "end": 15.297,
+  "seg": 3
+ },
+ {
+  "text": "una",
+  "start": 15.297,
+  "end": 15.477,
+  "seg": 3
+ },
+ {
+  "text": "plataforma",
+  "start": 15.477,
+  "end": 16.117,
+  "seg": 3
+ },
+ {
+  "text": "que",
+  "start": 16.117,
+  "end": 16.317,
+  "seg": 3
+ },
+ {
+  "text": "hace",
+  "start": 16.317,
+  "end": 16.597,
+  "seg": 3
+ },
+ {
+  "text": "más",
+  "start": 16.597,
+  "end": 16.717,
+  "seg": 3
+ },
+ {
+  "text": "sencilla",
+  "start": 16.717,
+  "end": 17.387,
+  "seg": 3
+ },
+ {
+  "text": "la",
+  "start": 17.487,
+  "end": 17.657,
+  "seg": 3
+ },
+ {
+  "text": "búsqueda",
+  "start": 17.657,
+  "end": 18.097,
+  "seg": 3
+ },
+ {
+  "text": "de",
+  "start": 18.097,
+  "end": 18.147,
+  "seg": 3
+ },
+ {
+  "text": "propiedades",
+  "start": 18.227,
+  "end": 18.817,
+  "seg": 3
+ },
+ {
+  "text": "en",
+  "start": 18.817,
+  "end": 19.037,
+  "seg": 3
+ },
+ {
+  "text": "Cusco.",
+  "start": 19.037,
+  "end": 19.457,
+  "seg": 3
+ },
+ {
+  "text": "Encuentra",
+  "start": 19.753,
+  "end": 20.354,
+  "seg": 4
+ },
+ {
+  "text": "casas,",
+  "start": 20.393,
+  "end": 20.834,
+  "seg": 4
+ },
+ {
+  "text": "departamentos",
+  "start": 20.924,
+  "end": 21.823,
+  "seg": 4
+ },
+ {
+  "text": "y",
+  "start": 21.823,
+  "end": 21.893,
+  "seg": 4
+ },
+ {
+  "text": "terrenos",
+  "start": 21.893,
+  "end": 22.404,
+  "seg": 4
+ },
+ {
+  "text": "filtrando",
+  "start": 22.553,
+  "end": 22.953,
+  "seg": 4
+ },
+ {
+  "text": "por",
+  "start": 23.053,
+  "end": 23.163,
+  "seg": 4
+ },
+ {
+  "text": "precio,",
+  "start": 23.253,
+  "end": 23.654,
+  "seg": 4
+ },
+ {
+  "text": "ubicación",
+  "start": 23.654,
+  "end": 24.213,
+  "seg": 4
+ },
+ {
+  "text": "y",
+  "start": 24.213,
+  "end": 24.373,
+  "seg": 4
+ },
+ {
+  "text": "las",
+  "start": 24.373,
+  "end": 24.493,
+  "seg": 4
+ },
+ {
+  "text": "características",
+  "start": 24.593,
+  "end": 25.253,
+  "seg": 4
+ },
+ {
+  "text": "que",
+  "start": 25.253,
+  "end": 25.413,
+  "seg": 4
+ },
+ {
+  "text": "necesitas.",
+  "start": 25.413,
+  "end": 26.133,
+  "seg": 4
+ },
+ {
+  "text": "Además,",
+  "start": 26.154,
+  "end": 26.633,
+  "seg": 4
+ },
+ {
+  "text": "puedes",
+  "start": 26.654,
+  "end": 27.043,
+  "seg": 4
+ },
+ {
+  "text": "explorar",
+  "start": 27.043,
+  "end": 27.563,
+  "seg": 4
+ },
+ {
+  "text": "las",
+  "start": 27.563,
+  "end": 27.753,
+  "seg": 4
+ },
+ {
+  "text": "opciones",
+  "start": 27.753,
+  "end": 28.264,
+  "seg": 4
+ },
+ {
+  "text": "directamente",
+  "start": 28.273,
+  "end": 29.053,
+  "seg": 4
+ },
+ {
+  "text": "en",
+  "start": 29.103,
+  "end": 29.194,
+  "seg": 4
+ },
+ {
+  "text": "el",
+  "start": 29.194,
+  "end": 29.323,
+  "seg": 4
+ },
+ {
+  "text": "mapa",
+  "start": 29.323,
+  "end": 29.563,
+  "seg": 4
+ },
+ {
+  "text": "y",
+  "start": 29.654,
+  "end": 29.694,
+  "seg": 4
+ },
+ {
+  "text": "conocer",
+  "start": 29.694,
+  "end": 30.203,
+  "seg": 4
+ },
+ {
+  "text": "mejor",
+  "start": 30.203,
+  "end": 30.563,
+  "seg": 4
+ },
+ {
+  "text": "dónde",
+  "start": 30.563,
+  "end": 30.883,
+  "seg": 4
+ },
+ {
+  "text": "se",
+  "start": 30.993,
+  "end": 31.053,
+  "seg": 4
+ },
+ {
+  "text": "encuentra.",
+  "start": 31.053,
+  "end": 32.133,
+  "seg": 4
+ },
+ {
+  "text": "Y",
+  "start": 32.36,
+  "end": 32.495,
+  "seg": 5
+ },
+ {
+  "text": "si",
+  "start": 32.495,
+  "end": 32.63,
+  "seg": 5
+ },
+ {
+  "text": "necesitas",
+  "start": 32.63,
+  "end": 33.44,
+  "seg": 5
+ },
+ {
+  "text": "ayuda,",
+  "start": 33.44,
+  "end": 34.09,
+  "seg": 5
+ },
+ {
+  "text": "nuestro",
+  "start": 34.16,
+  "end": 34.4,
+  "seg": 5
+ },
+ {
+  "text": "asistente",
+  "start": 34.5,
+  "end": 34.82,
+  "seg": 5
+ },
+ {
+  "text": "con",
+  "start": 34.82,
+  "end": 34.95,
+  "seg": 5
+ },
+ {
+  "text": "inteligencia",
+  "start": 34.95,
+  "end": 35.48,
+  "seg": 5
+ },
+ {
+  "text": "artificial",
+  "start": 35.48,
+  "end": 35.86,
+  "seg": 5
+ },
+ {
+  "text": "te",
+  "start": 36.02,
+  "end": 36.16,
+  "seg": 5
+ },
+ {
+  "text": "ayuda",
+  "start": 36.26,
+  "end": 36.68,
+  "seg": 5
+ },
+ {
+  "text": "a",
+  "start": 36.68,
+  "end": 36.7,
+  "seg": 5
+ },
+ {
+  "text": "encontrar",
+  "start": 36.7,
+  "end": 37.04,
+  "seg": 5
+ },
+ {
+  "text": "opciones",
+  "start": 37.04,
+  "end": 37.46,
+  "seg": 5
+ },
+ {
+  "text": "según",
+  "start": 37.78,
+  "end": 37.93,
+  "seg": 5
+ },
+ {
+  "text": "tus",
+  "start": 37.93,
+  "end": 38.11,
+  "seg": 5
+ },
+ {
+  "text": "preferencias.",
+  "start": 38.11,
+  "end": 39.06,
+  "seg": 5
+ },
+ {
+  "text": "Deja",
+  "start": 39.22,
+  "end": 39.5,
+  "seg": 6
+ },
+ {
+  "text": "de",
+  "start": 39.5,
+  "end": 39.65,
+  "seg": 6
+ },
+ {
+  "text": "buscar",
+  "start": 39.83,
+  "end": 40.1,
+  "seg": 6
+ },
+ {
+  "text": "entre",
+  "start": 40.1,
+  "end": 40.48,
+  "seg": 6
+ },
+ {
+  "text": "cientos",
+  "start": 40.48,
+  "end": 41.0,
+  "seg": 6
+ },
+ {
+  "text": "de",
+  "start": 41.0,
+  "end": 41.11,
+  "seg": 6
+ },
+ {
+  "text": "anuncios",
+  "start": 41.17,
+  "end": 41.78,
+  "seg": 6
+ },
+ {
+  "text": "y",
+  "start": 41.85,
+  "end": 41.86,
+  "seg": 6
+ },
+ {
+  "text": "encuentra",
+  "start": 41.86,
+  "end": 42.4,
+  "seg": 6
+ },
+ {
+  "text": "lo",
+  "start": 42.4,
+  "end": 42.52,
+  "seg": 6
+ },
+ {
+  "text": "que",
+  "start": 42.52,
+  "end": 42.7,
+  "seg": 6
+ },
+ {
+  "text": "realmente",
+  "start": 42.7,
+  "end": 43.26,
+  "seg": 6
+ },
+ {
+  "text": "necesitas.",
+  "start": 43.26,
+  "end": 43.98,
+  "seg": 6
+ },
+ {
+  "text": "Entra",
+  "start": 44.0,
+  "end": 44.35,
+  "seg": 6
+ },
+ {
+  "text": "a",
+  "start": 44.35,
+  "end": 44.42,
+  "seg": 6
+ },
+ {
+  "text": "Habita.pe",
+  "start": 44.52,
+  "end": 45.13,
+  "seg": 6
+ },
+ {
+  "text": "y",
+  "start": 45.13,
+  "end": 45.24,
+  "seg": 6
+ },
+ {
+  "text": "encuentra",
+  "start": 45.24,
+  "end": 45.89,
+  "seg": 6
+ },
+ {
+  "text": "tu",
+  "start": 45.95,
+  "end": 46.05,
+  "seg": 6
+ },
+ {
+  "text": "próxima",
+  "start": 46.05,
+  "end": 46.55,
+  "seg": 6
+ },
+ {
+  "text": "propiedad.",
+  "start": 46.63,
+  "end": 47.5,
+  "seg": 6
+ }
+]

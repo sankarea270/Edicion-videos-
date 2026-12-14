@@ -1,0 +1,90 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video, .full video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .bg { position: absolute; inset: 0; background-size: cover; }
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
+      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
+      text-shadow: 0 10px 40px rgba(0,0,0,.3); opacity: 0; }
+    .it { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic;
+      font-weight: 600; color: #fff; line-height: 1.05; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }
+    .it span { opacity: 0; }
+    .ink { color: #141414; text-shadow: none; }
+    .green { color: #1f8a45; text-shadow: none; }
+    .mint { color: #3fd277; }
+    .ghost { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Anton", sans-serif; text-transform: uppercase;
+      color: rgba(20,20,20,.07); line-height: .85; white-space: nowrap; opacity: 0; }
+    .spark { position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: #141414; opacity: 0; }
+    .rule { position: absolute; height: 2px; background: #141414; transform-origin: 0 50%; opacity: .55; }
+
+    #s2-paper { background-image: url("assets/img/papel.png"); }
+    #s2-g1 { top: 760px; font-size: 300px; }
+    #s2-g2 { top: 800px; font-size: 190px; }
+    #s2-t1 { top: 330px; font-size: 64px; }
+    #s2-b1 { top: 410px; font-size: 110px; }
+    #s2-t2 { top: 330px; font-size: 64px; }
+    #s2-b2 { top: 410px; font-size: 130px; }
+    #s2-sp { left: 760px; top: 200px; }
+    #s2-rule { left: 150px; top: 300px; width: 180px; }
+    #s2-dark { background-image: url("assets/img/negro.png"); opacity: 0; z-index: 5; }
+    #s2-t3 { top: 780px; font-size: 66px; z-index: 6; }
+    #s2-b3 { top: 860px; font-size: 190px; z-index: 6; }
+    #s2-b4 { top: 1040px; font-size: 104px; z-index: 6; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+
+    <div class="bg" id="s2-paper"></div>
+    <div class="ghost" id="s2-g1" data-layout-allow-overlap data-layout-allow-occlusion>precios</div>
+    <div class="ghost" id="s2-g2" data-layout-allow-overlap data-layout-allow-occlusion>ubicaciones</div>
+    <div class="spark" id="s2-sp">✦ ✦ ✦</div>
+    <div class="rule" id="s2-rule"></div>
+    <div class="it ink" id="s2-t1" ><span>P</span><span>r</span><span>e</span><span>c</span><span>i</span><span>o</span><span>s</span><span>&nbsp;</span><span>f</span><span>u</span><span>e</span><span>r</span><span>a</span><span>&nbsp;</span><span>d</span><span>e</span><span>&nbsp;</span><span>t</span><span>u</span></div>
+    <div class="it ink" id="s2-t2" ><span>u</span><span>b</span><span>i</span><span>c</span><span>a</span><span>c</span><span>i</span><span>o</span><span>n</span><span>e</span><span>s</span><span>&nbsp;</span><span>q</span><span>u</span><span>e</span><span>&nbsp;</span><span>n</span><span>o</span><span>&nbsp;</span><span>t</span><span>e</span></div>
+    <div class="layer" id="s2-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+      <div class="big green" id="s2-b1">presupuesto,</div>
+      <div class="big green" id="s2-b2">convencen</div>
+    </div>
+    <div class="cam" id="s2-cam2"><video id="s2-cut" class="clip" data-start="0" data-duration="5.2" src="assets/video/seg02_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="bg" id="s2-dark"></div>
+    <div class="it " id="s2-t3" style="z-index:6"><span>y</span><span>&nbsp;</span><span>a</span><span>n</span><span>u</span><span>n</span><span>c</span><span>i</span><span>o</span><span>s</span><span>&nbsp;</span><span>c</span><span>o</span><span>n</span></div>
+    <div class="big mint" id="s2-b3">poca</div>
+    <div class="big" id="s2-b4">información.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(12px)" },
+        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+      // escritura letra a letra (referencias 2 y 3)
+      const TYPE = (tl, sel, t, dur) => {
+        const s = document.querySelectorAll(sel + " span");
+        tl.fromTo(s, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.08, ease: "none", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
+      };
+      const TOUT = (tl, sel, t) => tl.to(sel + " span", { opacity: 0, duration: 0.15, ease: "power2.in" }, t);
+
+      tl.fromTo("#s2-cam2", { scale: 1.12, transformOrigin: "500px 1900px", x: 0 }, { scale: 1.18, x: -10, duration: 5.2, ease: "none" }, 0);
+      tl.fromTo("#s2-g1", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 0.0);
+      tl.to("#s2-g1", { opacity: 0, duration: 0.3 }, 2.85);
+      tl.fromTo("#s2-g2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 2.95);
+      tl.fromTo("#s2-sp", { opacity: 0 }, { opacity: 0.8, duration: 0.5 }, 0.3);
+      tl.fromTo("#s2-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+      TYPE(tl, "#s2-t1", 0.08, 1.5);
+      IN(tl, "#s2-b1", 1.7);
+      TOUT(tl, "#s2-t1", 2.8); OUT(tl, "#s2-b1", 2.8);
+      TYPE(tl, "#s2-t2", 2.98, 1.1);
+      IN(tl, "#s2-b2", 4.22);
+      // corte a negro (referencia 2): «y anuncios con poca información»
+      tl.set("#s2-dark", { opacity: 1 }, 5.06);
+      TYPE(tl, "#s2-t3", 5.1, 0.55);
+      IN(tl, "#s2-b3", 5.96);
+      IN(tl, "#s2-b4", 6.3);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>
