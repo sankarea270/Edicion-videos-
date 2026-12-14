@@ -146,8 +146,9 @@ def riser(dur=0.6):
 # Inicio de cada escena en el montaje (index.html)
 S1, S2, S3, S4, S5, S6, S7, S8 = 0, 4.4667, 10.8333, 17.0333, 24.5667, 30.5, 35.4333, 41.9667
 # Volúmenes (dB de pico). Estilo «marcado tipo reel», siempre por debajo de la voz (-12 LUFS).
-G = {"whoosh": -13, "whoosh_big": -10, "impact": -9, "pop": -15, "tick": -24, "click": -17,
-     "punch": -13, "flick": -19, "shimmer": -17, "riser": -16}
+# v008: +5 dB sobre la v007 a petición del usuario
+G = {"whoosh": -8, "whoosh_big": -5, "impact": -4, "pop": -10, "tick": -19, "click": -12,
+     "punch": -8, "flick": -14, "shimmer": -12, "riser": -11}
 
 ev = []  # (tiempo de inicio, sonido, tipo de ganancia, paneo -1..1)
 W = lambda t, d=0.45, up=True, big=False, pan=0.0, pk=0.6: ev.append(
@@ -258,8 +259,8 @@ wet = np.stack([np.fft.irfft(np.fft.rfft(bus[:, c], nfft) * np.fft.rfft(ir[:, c]
 bus = bus + 0.18 * wet
 
 peak = np.max(np.abs(bus))
-if peak > db(-3):
-    bus *= db(-3) / peak
+if peak > db(-1):
+    bus *= db(-1) / peak
 pcm = (np.clip(bus, -1, 1) * 32767).astype("<i2")
 with wave.open(sys.argv[1], "wb") as w:
     w.setnchannels(2)
