@@ -1,12 +1,12 @@
 <template>
   <style>
-    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
     #root { position: absolute; inset: 0; pointer-events: none; }
-    .sub { position: absolute; left: 140px; width: 680px; top: 1150px; text-align: center; font-family: "Cormorant Garamond", serif;
-      font-style: italic; font-weight: 600; font-size: 66px; line-height: 1.1; color: #fff;
-      text-shadow: 0 2px 14px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.45); opacity: 0; }
+    .sub { position: absolute; left: 140px; width: 680px; top: 1150px; text-align: center; font-family: "Poppins", sans-serif;
+      font-weight: 700; font-size: 52px; line-height: 1.2; letter-spacing: -0.01em; color: #fff;
+      text-shadow: 0 3px 14px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); opacity: 0; }
+    .sub .w { display: inline-block; white-space: pre; }
   </style>
   <div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
     <div class="sub" data-t="1.52,2.85">has visto en Internet</div>
@@ -20,7 +20,10 @@
       const tl = gsap.timeline({ paused: true });
       document.querySelectorAll(".sub").forEach((g) => {
         const [a, b] = g.dataset.t.split(",").map(Number);
-        tl.fromTo(g, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out", immediateRender: false }, a);
+        g.innerHTML = g.textContent.split(" ").map((w, i, arr) => `<span class="w">${w}${i < arr.length - 1 ? " " : ""}</span>`).join("");
+        tl.set(g, { opacity: 1 }, a);
+        tl.fromTo(g.querySelectorAll(".w"), { opacity: 0, y: 14, filter: "blur(6px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.24, ease: "power3.out", stagger: 0.06, immediateRender: false }, a);
         tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, b - 0.12);
       });
       window.__timelines["subs"] = tl;

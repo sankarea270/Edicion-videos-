@@ -1,9 +1,9 @@
 """Genera las composiciones HyperFrames del vídeo 4 (reel «Encuentra tu propiedad»).
 Estilo: referencias 2 y 3 de Pinterest (fondos editoriales de papel y negro, palabra fantasma gigante,
 texto que se escribe letra a letra, palabras grandes que entran con desenfoque y quedan detrás de la persona)
-con nuestra tipografía: Anton (titulares) + Cormorant Garamond (conectores y subtítulos).
+con la tipografía del vídeo 2 (v006): Poppins; palabra clave grande en minúsculas con degradado verde y halo.
 Uso: python3 construir.py (desde cualquier carpeta)."""
-import json, pathlib, html
+import json, pathlib, html, re
 
 R = pathlib.Path(__file__).resolve().parent
 C = R / "compositions"
@@ -12,7 +12,6 @@ C.mkdir(exist_ok=True)
 INK, GREEN, MINT = "#141414", "#1f8a45", "#3fd277"
 
 FONTS = """
-    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }"""
 
@@ -22,38 +21,55 @@ BASE = f"""
     .cam video, .full video {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }}
     .layer {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }}
     .bg {{ position: absolute; inset: 0; background-size: cover; }}
-    .big {{ position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
-      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
-      text-shadow: 0 10px 40px rgba(0,0,0,.3); opacity: 0; }}
-    .it {{ position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic;
-      font-weight: 600; color: #fff; line-height: 1.05; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }}
-    .it span {{ opacity: 0; }}
-    .ink {{ color: {INK}; text-shadow: none; }}
-    .green {{ color: {GREEN}; text-shadow: none; }}
-    .mint {{ color: {MINT}; }}
-    .ghost {{ position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Anton", sans-serif; text-transform: uppercase;
+    /* Tipografía del vídeo 2 (v006): Poppins 700 para la frase, Poppins 800 en minúsculas para la palabra clave */
+    .big {{ position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: 1; letter-spacing: -0.03em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.3); opacity: 0; }}
+    .it {{ position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Poppins", sans-serif; font-style: normal;
+      font-weight: 700; color: #fff; line-height: 1.15; letter-spacing: -0.01em; white-space: nowrap;
+      text-shadow: 0 3px 14px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); }}
+    .it span {{ opacity: 0; font-size: .78em; }}
+    .ink {{ color: #0f110f; text-shadow: none; }}
+    .green, .mint {{ -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; }}
+    .mint {{ background-image: linear-gradient(180deg, #8af5a6 0%, #3bd06a 46%, #15993f 100%); }}
+    .green {{ background-image: linear-gradient(180deg, #45d873 0%, #22ad52 45%, #107a34 100%); }}
+    .ghost {{ position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800; text-transform: lowercase; letter-spacing: -0.04em;
       color: rgba(20,20,20,.07); line-height: .85; white-space: nowrap; opacity: 0; }}
     .spark {{ position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: {INK}; opacity: 0; }}
     .rule {{ position: absolute; height: 2px; background: {INK}; transform-origin: 0 50%; opacity: .55; }}"""
 
 JS_HELPERS = """
-      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(12px)" },
-        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t);
-      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+      // palabra clave del vídeo 2: entra desenfocada y queda con halo verde (degradado) o sombra (blanco)
+      const GL = (b, on) => (el) => el.classList.contains("green") || el.classList.contains("mint")
+        ? `blur(${b}px) drop-shadow(0px 0px ${on ? 20 : 0}px rgba(59,208,106,${on ? 0.45 : 0})) drop-shadow(0px 6px ${on ? 14 : 0}px rgba(0,0,0,${on ? 0.28 : 0}))`
+        : `blur(${b}px)`;
+      const IN = (tl, sel, t, extra = {}) => gsap.utils.toArray(sel).forEach((el) => tl.fromTo(el,
+        { opacity: 0, scale: 0.82, y: 22, filter: GL(10, false)(el), transformOrigin: "50% 60%" },
+        { opacity: 1, scale: 1, y: 0, filter: GL(0, true)(el), duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t));
+      const OUT = (tl, sel, t) => gsap.utils.toArray(sel).forEach((el) => tl.to(el, { opacity: 0, filter: GL(8, false)(el), duration: 0.2, ease: "power2.in" }, t));
       // escritura letra a letra (referencias 2 y 3)
       const TYPE = (tl, sel, t, dur) => {
         const s = document.querySelectorAll(sel + " span");
-        tl.fromTo(s, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.08, ease: "none", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
+        tl.fromTo(s, { opacity: 0, y: 14, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.24, ease: "power3.out", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
       };
       const TOUT = (tl, sel, t) => tl.to(sel + " span", { opacity: 0, duration: 0.15, ease: "power2.in" }, t);"""
 
 
 def typed(id_, text, cls="", extra=""):
-    spans = "".join(f"<span>{'&nbsp;' if ch == ' ' else html.escape(ch)}</span>" for ch in text)
+    """Frase que se revela palabra a palabra (como los subtítulos del vídeo 2)."""
+    words = text.split(" ")
+    spans = "".join(f'<span style="display:inline-block;white-space:pre">{html.escape(w)}{" " if i < len(words) - 1 else ""}</span>' for i, w in enumerate(words))
     return f'<div class="it {cls}" id="{id_}" {extra}>{spans}</div>'
 
 
+KBIG = 0.80
+
+
 def comp(cid, dur, css, body, js):
+    bigs = set(re.findall(r'class="big[^"]*" id="([^"]+)"', body))
+    def esc(m):
+        return m.group(0) if m.group(1) not in bigs else m.group(0).replace(m.group(2), f"font-size: {round(int(m.group(3)) * KBIG)}px")
+    css = re.sub(r"#([\w-]+) \{\{? [^}]*?(font-size: (\d+)px)", esc, css)
     (C / f"{cid}.html").write_text(f"""<template>
   <style>{FONTS}{BASE}
 {css}
@@ -108,41 +124,29 @@ comp("s1", D[1], """
 
 # ---------------------------------------------------------------- S2 · los problemas (papel editorial + negro)
 comp("s2", D[2], f"""
-    #s2-paper {{ background-image: url("assets/img/papel.png"); }}
-    #s2-g1 {{ top: 760px; font-size: 300px; }}
-    #s2-g2 {{ top: 800px; font-size: 190px; }}
-    #s2-t1 {{ top: 330px; font-size: 64px; }}
-    #s2-b1 {{ top: 410px; font-size: 110px; }}
-    #s2-t2 {{ top: 330px; font-size: 64px; }}
-    #s2-b2 {{ top: 410px; font-size: 130px; }}
-    #s2-sp {{ left: 760px; top: 200px; }}
-    #s2-rule {{ left: 150px; top: 300px; width: 180px; }}
+    #s2-t1 {{ top: 300px; font-size: 64px; }}
+    #s2-b1 {{ top: 370px; font-size: 130px; }}
+    #s2-t2 {{ top: 300px; font-size: 64px; }}
+    #s2-b2 {{ top: 370px; font-size: 150px; }}
     #s2-dark {{ background-image: url("assets/img/negro.png"); opacity: 0; z-index: 5; }}
     #s2-t3 {{ top: 780px; font-size: 66px; z-index: 6; }}
     #s2-b3 {{ top: 860px; font-size: 190px; z-index: 6; }}
     #s2-b4 {{ top: 1040px; font-size: 104px; z-index: 6; }}""", f"""
-    <div class="bg" id="s2-paper"></div>
-    <div class="ghost" id="s2-g1" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone>precios</div>
-    <div class="ghost" id="s2-g2" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone>ubicaciones</div>
-    <div class="spark" id="s2-sp" data-layout-allow-safe-zone>✦ ✦ ✦</div>
-    <div class="rule" id="s2-rule"></div>
-    {typed("s2-t1", "Precios fuera de tu", "ink")}
-    {typed("s2-t2", "ubicaciones que no te", "ink")}
+    <div class="cam" id="s2-cam">{vid("s2-v", "assets/video/seg02_T2.mp4", 0, D[2], 'data-track-index="0"')}</div>
+    <div class="layer shade" style="background: linear-gradient(180deg, rgba(8,14,10,.68) 0px, rgba(8,14,10,.58) 400px, rgba(8,14,10,0) 530px);"></div>
+    {typed("s2-t1", "Precios fuera de tu", extra="data-layout-allow-overlap")}
+    {typed("s2-t2", "ubicaciones que no te", extra="data-layout-allow-overlap")}
     <div class="layer" id="s2-behind" data-layout-allow-occlusion data-layout-allow-overlap>
-      <div class="big green" id="s2-b1">presupuesto,</div>
-      <div class="big green" id="s2-b2">convencen</div>
+      <div class="big mint" id="s2-b1">presupuesto,</div>
+      <div class="big mint" id="s2-b2">convencen</div>
     </div>
     <div class="cam" id="s2-cam2">{vid("s2-cut", "assets/video/seg02_T2_silueta.webm", 0, 5.2, SIL)}</div>
     <div class="bg" id="s2-dark"></div>
     {typed("s2-t3", "y anuncios con", extra='style="z-index:6"')}
     <div class="big mint" id="s2-b3">poca</div>
     <div class="big" id="s2-b4">información.</div>""", """
-      tl.fromTo("#s2-cam2", { scale: 1.12, transformOrigin: "500px 1900px", x: 0 }, { scale: 1.18, x: -10, duration: 5.2, ease: "none" }, 0);
-      tl.fromTo("#s2-g1", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 0.0);
-      tl.to("#s2-g1", { opacity: 0, duration: 0.3 }, 2.85);
-      tl.fromTo("#s2-g2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power2.out" }, 2.95);
-      tl.fromTo("#s2-sp", { opacity: 0 }, { opacity: 0.8, duration: 0.5 }, 0.3);
-      tl.fromTo("#s2-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+      // fondo real de la toma (sin recorte sobre papel): la silueta solo sirve para que la palabra quede detrás de la cabeza
+      tl.fromTo(["#s2-cam", "#s2-cam2"], { scale: 1.12, transformOrigin: "500px 1100px" }, { scale: 1.2, duration: 5.06, ease: "none" }, 0);
       TYPE(tl, "#s2-t1", 0.08, 1.5);
       IN(tl, "#s2-b1", 1.7);
       TOUT(tl, "#s2-t1", 2.8); OUT(tl, "#s2-b1", 2.8);
@@ -177,7 +181,7 @@ comp("s3", D[3], """
     {typed("s3-en", "en", extra="data-layout-allow-overlap")}""", """
       tl.fromTo(["#s3-cam", "#s3-cam2"], { scale: 1.04, transformOrigin: "430px 520px" }, { scale: 1.12, duration: 6.8, ease: "none" }, 0);
       TYPE(tl, "#s3-por", 0.1, 0.7);
-      TOUT(tl, "#s3-por", 1.62);
+      TOUT(tl, "#s3-por", 1.1);
       tl.fromTo("#s3-card", { opacity: 0, y: 30, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 1.22);
       tl.to("#s3-card", { opacity: 0, y: -20, duration: 0.25, ease: "power2.in" }, 2.2);
       TYPE(tl, "#s3-una", 2.32, 1.2);
@@ -198,7 +202,7 @@ comp("s4", D[4], f"""
     #s4-w1 {{ top: 360px; font-size: 100px; }}
     #s4-w2 {{ top: 455px; font-size: 100px; }}
     #s4-w3 {{ top: 550px; font-size: 100px; }}
-    .chip {{ position: absolute; font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 54px; line-height: 1; color: #fff;
+    .chip {{ position: absolute; font-family: "Poppins", sans-serif; font-weight: 700; text-transform: lowercase; letter-spacing: -0.01em; font-size: 46px; line-height: 1; color: #fff;
       background: {GREEN}; border-radius: 999px; padding: 18px 34px 16px; opacity: 0; white-space: nowrap; box-shadow: 0 10px 26px rgba(31,138,69,.3); }}
     #s4-c1 {{ left: 190px; top: 375px; }}
     #s4-c2 {{ left: 470px; top: 375px; }}
@@ -330,8 +334,8 @@ comp("s7", 3.5, f"""
     #s7-it {{ top: 680px; font-size: 76px; }}
     #s7-a {{ top: 790px; font-size: 126px; }}
     #s7-b {{ top: 905px; font-size: 126px; }}
-    #s7-url {{ position: absolute; left: 150px; width: 780px; top: 1075px; text-align: center; font-family: "Cormorant Garamond", serif;
-      font-weight: 600; font-size: 50px; letter-spacing: .3em; color: {INK}; opacity: 0; }}
+    #s7-url {{ position: absolute; left: 150px; width: 780px; top: 1075px; text-align: center; font-family: "Poppins", sans-serif;
+      font-weight: 500; font-size: 34px; letter-spacing: .5em; margin-right: -.5em; color: {INK}; opacity: 0; }}
     #s7-sp {{ left: 445px; top: 1150px; }}""", f"""
     <div class="bg" id="s7-paper"></div>
     <div class="ghost" id="s7-ghost" aria-hidden="true" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-overflow data-layout-allow-safe-zone>habita</div>
@@ -349,7 +353,7 @@ comp("s7", 3.5, f"""
       tl.fromTo("#s7-url", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 1.1);
       tl.fromTo("#s7-sp", { opacity: 0 }, { opacity: 0.8, duration: 0.5 }, 1.3);""")
 
-# ---------------------------------------------------------------- subtítulos (Cormorant cursiva) — solo donde no hay titular
+# ---------------------------------------------------------------- subtítulos (Poppins 700 como el vídeo 2, palabra a palabra) — solo donde no hay titular
 CHUNKS = [("has visto en Internet", 1.52, 2.85), ("a lo que realmente buscas?", 4.06, 5.70),
           ("la búsqueda de propiedades", 17.40, 19.05), ("te ayuda a encontrar opciones", 36.02, 37.70),
           ("y encuentra lo que realmente necesitas.", 41.85, 43.90)]
@@ -357,9 +361,10 @@ body = "\n".join(f'    <div class="sub" data-t="{a},{b}">{t}</div>' for t, a, b 
 (C / "subtitulos.html").write_text(f"""<template>
   <style>{FONTS}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .sub {{ position: absolute; left: 140px; width: 680px; top: 1150px; text-align: center; font-family: "Cormorant Garamond", serif;
-      font-style: italic; font-weight: 600; font-size: 66px; line-height: 1.1; color: #fff;
-      text-shadow: 0 2px 14px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.45); opacity: 0; }}
+    .sub {{ position: absolute; left: 140px; width: 680px; top: 1150px; text-align: center; font-family: "Poppins", sans-serif;
+      font-weight: 700; font-size: 52px; line-height: 1.2; letter-spacing: -0.01em; color: #fff;
+      text-shadow: 0 3px 14px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); opacity: 0; }}
+    .sub .w {{ display: inline-block; white-space: pre; }}
   </style>
   <div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
 {body}
@@ -369,7 +374,10 @@ body = "\n".join(f'    <div class="sub" data-t="{a},{b}">{t}</div>' for t, a, b 
       const tl = gsap.timeline({{ paused: true }});
       document.querySelectorAll(".sub").forEach((g) => {{
         const [a, b] = g.dataset.t.split(",").map(Number);
-        tl.fromTo(g, {{ opacity: 0, y: 10 }}, {{ opacity: 1, y: 0, duration: 0.18, ease: "power2.out", immediateRender: false }}, a);
+        g.innerHTML = g.textContent.split(" ").map((w, i, arr) => `<span class="w">${{w}}${{i < arr.length - 1 ? " " : ""}}</span>`).join("");
+        tl.set(g, {{ opacity: 1 }}, a);
+        tl.fromTo(g.querySelectorAll(".w"), {{ opacity: 0, y: 14, filter: "blur(6px)" }},
+          {{ opacity: 1, y: 0, filter: "blur(0px)", duration: 0.24, ease: "power3.out", stagger: 0.06, immediateRender: false }}, a);
         tl.to(g, {{ opacity: 0, duration: 0.12, ease: "power2.in" }}, b - 0.12);
       }});
       window.__timelines["subs"] = tl;

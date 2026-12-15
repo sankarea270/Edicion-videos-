@@ -1,6 +1,6 @@
 """Efectos de sonido del reel Habita.pe «Encuentra tu propiedad» (video-004), sintetizados desde cero con numpy.
 
-Mismas funciones y niveles que la v008 del vídeo 2 (efectos marcados, +5,5 dB). Sin muestras de terceros.
+Mismas funciones y niveles que la v008 del vídeo 2 (efectos marcados, +5,5 dB; v002 del vídeo 4: +3 dB y capa moderna). Sin muestras de terceros.
 Tiempos tomados de las animaciones (03_escenas/reel/compositions/*.html) y de 01_transcripcion/palabras_montaje.json.
 
 Uso:  python3 generar_sfx.py <salida.wav>
@@ -141,10 +141,56 @@ def riser(dur=0.6):
     return norm(x * t ** 2.2)
 
 
+def boom(dur=1.1):
+    """Golpe grave moderno (tipo 808): seno que cae de 70 a 38 Hz con saturación suave y clic de ataque."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    f = 38 + 32 * np.exp(-t * 9)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3.2)
+    x = np.tanh(2.2 * x)
+    x[: int(0.004 * SR)] += rng.standard_normal(int(0.004 * SR)) * 0.6
+    return norm(x * np.minimum(1, t / 0.002))
+
+
+def glitch(dur=0.28):
+    """Corte digital: ráfagas tartamudeadas de ruido y tono con reducción de bits."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    x = np.zeros(n)
+    seg = int(0.022 * SR)
+    for k in range(0, n, seg):
+        if (k // seg) % 3 == 2:
+            continue
+        m = min(seg, n - k)
+        f = 400 + 2600 * ((k * 7919) % 97) / 97
+        x[k:k + m] = 0.6 * np.sign(np.sin(2 * np.pi * f * t[:m])) + 0.5 * rng.standard_normal(m)
+    x = np.round(x * 6) / 6
+    return norm(x * np.exp(-t * 6))
+
+
+def blip(f0=1500, f1=2600, dur=0.09):
+    """Pitido de interfaz: seno corto que sube de tono."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    f = f0 + (f1 - f0) * t / dur
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.25 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    return norm(x * np.minimum(1, t / 0.003) * np.exp(-t * 28))
+
+
+def swipe(dur=0.22, up=True):
+    """Barrido rápido y brillante (deslizar de pantalla)."""
+    n = int(dur * SR)
+    u = np.linspace(0, 1, n)
+    fc = (1500 * (8000 / 1500) ** u) if up else (8000 * (1500 / 8000) ** u)
+    x = svf_bandpass(rng.standard_normal(n), fc, 2.5)
+    return norm(x * np.sin(np.pi * u) ** 1.5)
+
+
 # ---------------------------------------------------------------- línea de tiempo (segundos del montaje)
 S1, S2, S3, S4, S5, S6, S7 = 0, 5.7667, 13.0001, 19.7335, 32.2335, 39.2002, 47.7002
-G = {"whoosh": -8, "whoosh_big": -5, "impact": -4, "pop": -10, "tick": -19, "click": -12,
-     "punch": -8, "flick": -14, "shimmer": -12, "riser": -11}
+# v002: todo +3 dB respecto a la v001 y sonidos modernos nuevos (boom, glitch, blip, swipe)
+G = {"whoosh": -5, "whoosh_big": -2, "impact": -1, "pop": -7, "tick": -16, "click": -9,
+     "punch": -5, "flick": -11, "shimmer": -9, "riser": -8, "boom": -3, "glitch": -12, "blip": -12, "swipe": -10}
 ev = []
 W = lambda t, d=0.45, up=True, big=False, pan=0.0, pk=0.6: ev.append(
     (t - d * pk, whoosh(d, 300 if up else 3200, 3500 if up else 280, pk), "whoosh_big" if big else "whoosh", pan))
@@ -211,6 +257,32 @@ I(S7 + 0.02)
 ev.append((S7 + 0.10, shimmer(), "shimmer", 0))    # logo
 TY(S7 + 0.35, 0.45); I(S7 + 0.70); I(S7 + 0.90)
 T(S7 + 1.10, 0, 2400)
+
+# ---------------------------------------------------------------- capa moderna (v002)
+B = lambda t: ev.append((t, boom(), "boom", 0))
+GL = lambda t, pan=0.0: ev.append((t, glitch(), "glitch", pan))
+BL = lambda t, pan=0.0, f0=1500, f1=2600: ev.append((t, blip(f0, f1), "blip", pan))
+SW = lambda t, pan=0.0, up=True: ev.append((t - 0.08, swipe(0.22, up), "swipe", pan))
+# golpes graves en las palabras clave principales
+for t in (S1 + 0.64, S1 + 3.54, S2 + 1.72, S2 + 4.24, S2 + 5.98, S3 + 3.72, S3 + 6.02,
+          S4 + 9.59, S4 + 11.32, S5 + 2.72, S5 + 5.88, S6 + 1.28, S6 + 5.32, S6 + 7.42, S7 + 0.70):
+    B(t)
+# glitch en los cortes de plano y cambios de toma
+for t, pan in ((S2, 0.0), (S2 + 5.06, 0.2), (S3, -0.2), (S4, 0.0), (S4 + 2.80, 0.3), (S4 + 6.42, -0.3),
+               (S4 + 10.45, 0.2), (S5, 0.0), (S5 + 1.90, 0.3), (S5 + 3.86, -0.3), (S6, 0.0)):
+    GL(t, pan)
+# barridos al aparecer cada frase
+for t, pan in ((S1 + 0.0, -0.3), (S1 + 2.89, 0.3), (S2 + 0.08, -0.3), (S2 + 2.98, 0.3), (S2 + 5.10, 0),
+               (S3 + 0.10, -0.3), (S3 + 2.32, 0.3), (S4 + 0.02, -0.2), (S4 + 2.82, 0.2), (S4 + 6.42, -0.2),
+               (S4 + 10.42, 0.2), (S5 + 0.10, -0.3), (S5 + 1.95, 0.3), (S5 + 5.50, 0), (S6 + 0.02, -0.3),
+               (S6 + 4.78, 0.3), (S6 + 6.02, -0.2), (S7 + 0.35, 0)):
+    SW(t, pan)
+# pitidos de interfaz en el logo, los chips, el mapa y el asistente
+for t, pan, f0, f1 in ((S3 + 1.22, 0, 1800, 3000), (S4 + 3.52, -0.3, 1400, 2200), (S4 + 3.92, 0.3, 1600, 2500),
+                       (S4 + 4.86, 0, 1800, 2900), (S4 + 9.59, 0, 2000, 3200), (S5 + 2.27, 0.3, 1600, 2800),
+                       (S5 + 3.25, -0.3, 2000, 3300), (S6 + 5.32, 0, 1800, 3000), (S7 + 0.10, 0, 2000, 3400)):
+    BL(t, pan, f0, f1)
+ev.append((S6 + 3.90, riser(0.9), "riser", 0))     # sube la tensión antes de «Entra a Habita.pe»
 
 # ---------------------------------------------------------------- mezcla
 n_total = int(DUR * SR)

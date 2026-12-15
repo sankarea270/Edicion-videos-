@@ -1,6 +1,5 @@
 <template>
   <style>
-    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
     @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
     #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
@@ -8,16 +7,19 @@
     .cam video, .full video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
     .bg { position: absolute; inset: 0; background-size: cover; }
-    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
-      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
-      text-shadow: 0 10px 40px rgba(0,0,0,.3); opacity: 0; }
-    .it { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Cormorant Garamond", serif; font-style: italic;
-      font-weight: 600; color: #fff; line-height: 1.05; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }
-    .it span { opacity: 0; }
-    .ink { color: #141414; text-shadow: none; }
-    .green { color: #1f8a45; text-shadow: none; }
-    .mint { color: #3fd277; }
-    .ghost { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Anton", sans-serif; text-transform: uppercase;
+    /* Tipografía del vídeo 2 (v006): Poppins 700 para la frase, Poppins 800 en minúsculas para la palabra clave */
+    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: 1; letter-spacing: -0.03em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.3); opacity: 0; }
+    .it { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Poppins", sans-serif; font-style: normal;
+      font-weight: 700; color: #fff; line-height: 1.15; letter-spacing: -0.01em; white-space: nowrap;
+      text-shadow: 0 3px 14px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); }
+    .it span { opacity: 0; font-size: .78em; }
+    .ink { color: #0f110f; text-shadow: none; }
+    .green, .mint { -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; }
+    .mint { background-image: linear-gradient(180deg, #8af5a6 0%, #3bd06a 46%, #15993f 100%); }
+    .green { background-image: linear-gradient(180deg, #45d873 0%, #22ad52 45%, #107a34 100%); }
+    .ghost { position: absolute; left: 0; width: 1080px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800; text-transform: lowercase; letter-spacing: -0.04em;
       color: rgba(20,20,20,.07); line-height: .85; white-space: nowrap; opacity: 0; }
     .spark { position: absolute; font-family: "Cormorant Garamond", serif; font-size: 34px; letter-spacing: .35em; color: #141414; opacity: 0; }
     .rule { position: absolute; height: 2px; background: #141414; transform-origin: 0 50%; opacity: .55; }
@@ -28,19 +30,19 @@
     #s4-card video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
     #s4-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
     .s4-t { top: 285px; font-size: 62px; }
-    #s4-w1 { top: 360px; font-size: 100px; }
-    #s4-w2 { top: 455px; font-size: 100px; }
-    #s4-w3 { top: 550px; font-size: 100px; }
-    .chip { position: absolute; font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 54px; line-height: 1; color: #fff;
+    #s4-w1 { top: 360px; font-size: 80px; }
+    #s4-w2 { top: 455px; font-size: 80px; }
+    #s4-w3 { top: 550px; font-size: 80px; }
+    .chip { position: absolute; font-family: "Poppins", sans-serif; font-weight: 700; text-transform: lowercase; letter-spacing: -0.01em; font-size: 46px; line-height: 1; color: #fff;
       background: #1f8a45; border-radius: 999px; padding: 18px 34px 16px; opacity: 0; white-space: nowrap; box-shadow: 0 10px 26px rgba(31,138,69,.3); }
     #s4-c1 { left: 190px; top: 375px; }
     #s4-c2 { left: 470px; top: 375px; }
     #s4-c3 { left: 270px; top: 485px; background: #141414; box-shadow: 0 10px 26px rgba(0,0,0,.25); }
     #s4-t3 { top: 250px; font-size: 58px; }
     #s4-t3b { top: 315px; font-size: 58px; }
-    #s4-mapa { top: 385px; font-size: 220px; }
+    #s4-mapa { top: 385px; font-size: 176px; }
     #s4-t5 { top: 270px; font-size: 62px; }
-    #s4-enc { top: 345px; font-size: 175px; }
+    #s4-enc { top: 345px; font-size: 140px; }
     #s4-sp { left: 150px; top: 1660px; }
     #s4-rule { left: 660px; top: 1678px; width: 270px; }
   </style>
@@ -56,30 +58,35 @@
     </div>
     <div class="spark" id="s4-sp" data-layout-allow-safe-zone>✦ ✦ ✦</div>
     <div class="rule" id="s4-rule" data-layout-allow-safe-zone></div>
-    <div class="it ink s4-t" id="s4-t1" ><span>E</span><span>n</span><span>c</span><span>u</span><span>e</span><span>n</span><span>t</span><span>r</span><span>a</span></div>
+    <div class="it ink s4-t" id="s4-t1" ><span style="display:inline-block;white-space:pre">Encuentra</span></div>
     <div class="big ink" id="s4-w1">casas,</div>
     <div class="big green" id="s4-w2">departamentos</div>
     <div class="big ink" id="s4-w3">y terrenos</div>
-    <div class="it ink s4-t" id="s4-t2" ><span>f</span><span>i</span><span>l</span><span>t</span><span>r</span><span>a</span><span>n</span><span>d</span><span>o</span><span>&nbsp;</span><span>p</span><span>o</span><span>r</span></div>
+    <div class="it ink s4-t" id="s4-t2" ><span style="display:inline-block;white-space:pre">filtrando </span><span style="display:inline-block;white-space:pre">por</span></div>
     <div class="chip" id="s4-c1">precio</div>
     <div class="chip" id="s4-c2">ubicación</div>
     <div class="chip" id="s4-c3">características</div>
-    <div class="it ink" id="s4-t3" ><span>A</span><span>d</span><span>e</span><span>m</span><span>á</span><span>s</span><span>,</span><span>&nbsp;</span><span>p</span><span>u</span><span>e</span><span>d</span><span>e</span><span>s</span><span>&nbsp;</span><span>e</span><span>x</span><span>p</span><span>l</span><span>o</span><span>r</span><span>a</span><span>r</span></div>
-    <div class="it ink" id="s4-t3b" ><span>l</span><span>a</span><span>s</span><span>&nbsp;</span><span>o</span><span>p</span><span>c</span><span>i</span><span>o</span><span>n</span><span>e</span><span>s</span><span>&nbsp;</span><span>d</span><span>i</span><span>r</span><span>e</span><span>c</span><span>t</span><span>a</span><span>m</span><span>e</span><span>n</span><span>t</span><span>e</span><span>&nbsp;</span><span>e</span><span>n</span><span>&nbsp;</span><span>e</span><span>l</span></div>
+    <div class="it ink" id="s4-t3" ><span style="display:inline-block;white-space:pre">Además, </span><span style="display:inline-block;white-space:pre">puedes </span><span style="display:inline-block;white-space:pre">explorar</span></div>
+    <div class="it ink" id="s4-t3b" ><span style="display:inline-block;white-space:pre">las </span><span style="display:inline-block;white-space:pre">opciones </span><span style="display:inline-block;white-space:pre">directamente </span><span style="display:inline-block;white-space:pre">en </span><span style="display:inline-block;white-space:pre">el</span></div>
     <div class="big green" id="s4-mapa">mapa</div>
-    <div class="it ink" id="s4-t5" ><span>y</span><span>&nbsp;</span><span>c</span><span>o</span><span>n</span><span>o</span><span>c</span><span>e</span><span>r</span><span>&nbsp;</span><span>m</span><span>e</span><span>j</span><span>o</span><span>r</span><span>&nbsp;</span><span>d</span><span>ó</span><span>n</span><span>d</span><span>e</span><span>&nbsp;</span><span>s</span><span>e</span></div>
+    <div class="it ink" id="s4-t5" ><span style="display:inline-block;white-space:pre">y </span><span style="display:inline-block;white-space:pre">conocer </span><span style="display:inline-block;white-space:pre">mejor </span><span style="display:inline-block;white-space:pre">dónde </span><span style="display:inline-block;white-space:pre">se</span></div>
     <div class="big ink" id="s4-enc">encuentra</div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(12px)" },
-        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t);
-      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, t);
+      // palabra clave del vídeo 2: entra desenfocada y queda con halo verde (degradado) o sombra (blanco)
+      const GL = (b, on) => (el) => el.classList.contains("green") || el.classList.contains("mint")
+        ? `blur(${b}px) drop-shadow(0px 0px ${on ? 20 : 0}px rgba(59,208,106,${on ? 0.45 : 0})) drop-shadow(0px 6px ${on ? 14 : 0}px rgba(0,0,0,${on ? 0.28 : 0}))`
+        : `blur(${b}px)`;
+      const IN = (tl, sel, t, extra = {}) => gsap.utils.toArray(sel).forEach((el) => tl.fromTo(el,
+        { opacity: 0, scale: 0.82, y: 22, filter: GL(10, false)(el), transformOrigin: "50% 60%" },
+        { opacity: 1, scale: 1, y: 0, filter: GL(0, true)(el), duration: 0.4, ease: "expo.out", immediateRender: false, ...extra }, t));
+      const OUT = (tl, sel, t) => gsap.utils.toArray(sel).forEach((el) => tl.to(el, { opacity: 0, filter: GL(8, false)(el), duration: 0.2, ease: "power2.in" }, t));
       // escritura letra a letra (referencias 2 y 3)
       const TYPE = (tl, sel, t, dur) => {
         const s = document.querySelectorAll(sel + " span");
-        tl.fromTo(s, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.08, ease: "none", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
+        tl.fromTo(s, { opacity: 0, y: 14, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.24, ease: "power3.out", stagger: dur / Math.max(1, s.length), immediateRender: false }, t);
       };
       const TOUT = (tl, sel, t) => tl.to(sel + " span", { opacity: 0, duration: 0.15, ease: "power2.in" }, t);
 

@@ -24,3 +24,18 @@
 - `npx hyperframes check`: 0 errores.
 - Quedan tres avisos de zona segura de YouTube Shorts y TikTok, en el borde superior o derecho.
 - Mezcla: −12,1 LUFS, pico −1,6 dBFS.
+
+## v002 (pedido del usuario sobre la v001)
+- **Tipografía:** la del vídeo 2.
+  - Poppins 700 para las frases, que aparecen palabra a palabra.
+  - Poppins 800 en minúsculas para la palabra clave, con degradado verde y halo.
+  - Subtítulos en Poppins 700 blanco, sin caja.
+- **Escena 2:** se quita el recorte sobre papel, cuyos bordes no se distinguían por la luz, y se usa el fondo real de la toma T2. La silueta solo sirve para que la palabra quede detrás de la cabeza.
+- **Efectos de sonido:** 209 en total, con todos los niveles +3 dB y una capa moderna nueva:
+  - golpes graves en las palabras clave;
+  - glitch en los cortes;
+  - barridos en cada frase;
+  - pitidos de interfaz en el logo, los chips, el mapa y el asistente;
+  - un riser antes de «Entra a Habita.pe».
+- **Bus de efectos:** +9 dB con limitador. La mezcla queda en −11,7 LUFS, con pico de −1,4 dBFS.
+- **Check:** 0 errores.
