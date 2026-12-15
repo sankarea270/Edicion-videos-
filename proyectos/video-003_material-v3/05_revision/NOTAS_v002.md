@@ -42,3 +42,4 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
   Sincronía: cada efecto alineado por su pico con el fotograma en que arranca su animación (tiempos sacados de construir_v007.py):
   obturadores ahora en los acercamientos con destello (0:09.3 y 0:22.0); «terreno» (0:08.1) lleva un pop y «una» (0:22.6) un clic;
   se quita el efecto de 0:30.0 (no había movimiento).
+- v008: igual que v007 con los efectos al 75 % (−2.5 dB, «de 60 a 45»). Audio `mezcla_v009.wav`.
