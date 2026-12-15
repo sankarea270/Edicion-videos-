@@ -1,0 +1,45 @@
+# Continuidad de trabajo (para retomar en otra cuenta o sesión)
+
+Rama: `claude/serene-gates-s9izef` · Repositorio: `sankarea270/Edicion-videos-`
+Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabajar y estado de los proyectos).
+
+## Estado de los vídeos
+
+| Vídeo | Proyecto | Entregado en `entregas/` | Notas |
+| --- | --- | --- | --- |
+| 2 · Reel Habita.pe | `proyectos/video-002_reel-habita/` | `reel-habita_v008.mp4` | Aprobado. `reel-habita_v005.mp4` sigue como anterior. |
+| 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `reel-plan-referidos_v001.mp4` | Aprobado. Notas en `05_revision/NOTAS_v001.md`. |
+| 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
+
+Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
+
+## Decisiones del usuario que hay que respetar
+- Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
+- Efectos de sonido: marcados, tipo reel. Volumen alto. Sonidos modernos (golpes graves, glitch, barridos, pitidos).
+- Sin música hasta que el usuario aporte una pista con licencia.
+- Brutos (`brutos/`, `MATERIAL-GRABADO/`) nunca se modifican. Los 4K no se suben a GitHub.
+- Sin stock presentado como propio. Tomas de apoyo: las del usuario (web de Habita.pe y panel).
+- Cada edición genera una versión nueva (vNNN); nunca se sobrescribe.
+
+## Cómo retomar (comandos)
+```bash
+NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 check       # dentro de .../03_escenas/reel
+NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 snapshot --at 1,5,10 -o ../../05_revision/snapshots/vNNN
+NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 render -o ../../04_versiones/vNNN.mp4
+python3 construir.py          # regenera compositions/ e index.html desde edl.json
+python3 ../../02_recursos/audio/sfx/generar_sfx.py ../../02_recursos/audio/sfx/sfx.wav
+```
+Las compositions se generan con `construir.py` en cada proyecto; si cambias el HTML a mano se pierde al regenerar.
+Mezcla de audio (vídeo 4): voz `assets/audio/voz.wav` + `sfx.wav` con `volume=9dB` en el bus de efectos y limitador.
+
+## Limitaciones del entorno (para la nueva cuenta)
+- Node necesita `NODE_USE_ENV_PROXY=1`.
+- El entorno debe permitir: `huggingface.co` (y CDNs de HF) para transcribir; `es.pinterest.com`, `i.pinimg.com`, `v1.pinimg.com` para descargar referencias.
+- `cdn.jsdelivr.net` está bloqueado: GSAP va en `assets/vendor/gsap.min.js`.
+- `birefnet-portrait` se queda sin memoria en este entorno; para recortes se usa `u2net_human_seg` o `isnet-general-use`.
+
+## Pendiente
+- Vídeo 4: si se quiere más volumen de efectos, subir otro paso (el bus está en +9 dB, la voz en 0 dB).
+- Zonas seguras: quedan avisos menores en el borde superior/derecho (YouTube Shorts y TikTok).
+- Música: pendiente de pista con licencia del usuario.
+- Referencias de Pinterest: 1–5 y 6–8 en `REFERENCIAS/pinterest/partes/`.
