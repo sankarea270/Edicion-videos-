@@ -8,7 +8,8 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 | Vídeo | Proyecto | Entregado en `entregas/` | Notas |
 | --- | --- | --- | --- |
 | 2 · Reel Habita.pe | `proyectos/video-002_reel-habita/` | `reel-habita_v008.mp4` | Aprobado. `reel-habita_v005.mp4` sigue como anterior. |
-| 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `video-03_habita-plan-referidos_v009.mp4` | **Aprobado v009** (referencia 6, tipografía ref. 1 en verde, tomas Mixkit, tarjeta de cierre del cliente, música y efectos del usuario + carpeta Drive «SFX 1», efectos a «40 de 60»). Generador `construir_v009.py`, audio `02_recursos/audio/mezcla_v010.py`. Pendiente: T1 con color (el arranque usa T1 sin color). |
+| 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `video-03_habita-plan-referidos_v009.mp4` | **v009 entregada; v010 en revisión** (0:03.8 boom cambiado por pop). Antes: **Aprobado v009** (referencia 6, tipografía ref. 1 en verde, tomas Mixkit, tarjeta de cierre del cliente, música y efectos del usuario + carpeta Drive «SFX 1», efectos a «40 de 60»). Generador `construir_v009.py`, audio `02_recursos/audio/mezcla_v010.py`. Pendiente: T1 con color (el arranque usa T1 sin color). |
+| 2b · Vídeo 2 material V2 | `proyectos/video-002_material-v2/` | — | **En espera** (guardado aparte con su música; sin editar). Ver `LEEME.md`. |
 | 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
 
 Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
