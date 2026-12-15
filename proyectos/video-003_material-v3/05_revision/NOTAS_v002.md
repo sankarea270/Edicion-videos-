@@ -23,3 +23,9 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
   «¿sabías que puedes» sobre el cielo claro de T1 (lleva sombra) y el texto del cierre cerca del borde inferior.
 - «comisión» va detrás de la presentadora (efecto de recorte); su cabeza tapa 2–3 letras en parte del tramo.
 - Pendiente: versión con color de T1 si el usuario la tiene.
+
+## v003 / v004
+- v003: cierre con la tarjeta final del cliente (`cierre-habita-usuario.png`), efectos Mixkit más fuertes (bus comprimido +9 dB).
+- v004: misma imagen que v003; solo cambia el audio. Efectos de la carpeta Drive «SFX 1» del usuario, 40 sonidos distintos
+  (antes un mismo whoosh/impacto se repetía 7 veces). Monedas de Mixkit (no hay en «SFX 1»). −10.7 LUFS, pico −1 dBFS.
+  `04_versiones/v004.mp4` = vídeo de v003 + `mezcla_v004.wav` (remux sin recodificar la imagen).

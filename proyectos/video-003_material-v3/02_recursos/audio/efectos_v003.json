@@ -1,0 +1,217 @@
+[
+ {
+  "t": 0.04,
+  "tipo": "light",
+  "mixkit_id": "3005"
+ },
+ {
+  "t": 0.89,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 1.19,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 1.19,
+  "tipo": "coins2",
+  "mixkit_id": "2003"
+ },
+ {
+  "t": 3.4,
+  "tipo": "sweep",
+  "mixkit_id": "166"
+ },
+ {
+  "t": 3.83,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 4.5712,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 5.26,
+  "tipo": "bubble",
+  "mixkit_id": "2357"
+ },
+ {
+  "t": 5.79,
+  "tipo": "bubble",
+  "mixkit_id": "2357"
+ },
+ {
+  "t": 6.3,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 7.69,
+  "tipo": "accent",
+  "mixkit_id": "1464"
+ },
+ {
+  "t": 7.77,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 8.13,
+  "tipo": "light",
+  "mixkit_id": "3005"
+ },
+ {
+  "t": 9.29,
+  "tipo": "swoosh",
+  "mixkit_id": "3115"
+ },
+ {
+  "t": 9.48,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 10.8442,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 11.4,
+  "tipo": "bubble",
+  "mixkit_id": "2357"
+ },
+ {
+  "t": 11.43,
+  "tipo": "tech",
+  "mixkit_id": "3124"
+ },
+ {
+  "t": 12.51,
+  "tipo": "light",
+  "mixkit_id": "3005"
+ },
+ {
+  "t": 12.98,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 13.3,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 14.1475,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 14.66,
+  "tipo": "sweep",
+  "mixkit_id": "166"
+ },
+ {
+  "t": 14.77,
+  "tipo": "bubble",
+  "mixkit_id": "2357"
+ },
+ {
+  "t": 14.7,
+  "tipo": "accent",
+  "mixkit_id": "1464"
+ },
+ {
+  "t": 17.15,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 17.18,
+  "tipo": "bubble",
+  "mixkit_id": "2357"
+ },
+ {
+  "t": 19.4861,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 20.71,
+  "tipo": "sweep",
+  "mixkit_id": "166"
+ },
+ {
+  "t": 21.59,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 21.97,
+  "tipo": "swoosh",
+  "mixkit_id": "3115"
+ },
+ {
+  "t": 22.62,
+  "tipo": "light",
+  "mixkit_id": "3005"
+ },
+ {
+  "t": 22.84,
+  "tipo": "coins",
+  "mixkit_id": "1993"
+ },
+ {
+  "t": 22.86,
+  "tipo": "moneybag",
+  "mixkit_id": "1989"
+ },
+ {
+  "t": 23.43,
+  "tipo": "coins2",
+  "mixkit_id": "2003"
+ },
+ {
+  "t": 24.3243,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 25.5,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 26.63,
+  "tipo": "pop",
+  "mixkit_id": "2364"
+ },
+ {
+  "t": 27.36,
+  "tipo": "impact",
+  "mixkit_id": "772"
+ },
+ {
+  "t": 28.0,
+  "tipo": "msg",
+  "mixkit_id": "2354"
+ },
+ {
+  "t": 29.0957,
+  "tipo": "whoosh",
+  "mixkit_id": "1490"
+ },
+ {
+  "t": 29.3,
+  "tipo": "hit",
+  "mixkit_id": "2903"
+ },
+ {
+  "t": 30.0,
+  "tipo": "tech",
+  "mixkit_id": "3124"
+ }
+]

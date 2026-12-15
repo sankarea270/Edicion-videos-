@@ -36,24 +36,12 @@
       box-shadow: 0 30px 90px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.22); }
     .bk-card video { position: absolute; inset: 0; width: 960px; height: 540px; object-fit: cover; }
 
-    #s7-bg { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; background: url("assets/img/cierre-fondo.jpg") center / cover;
-      filter: blur(26px) brightness(.55) saturate(1.1); }
-    #s7-tint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12,40,24,.55) 0%, rgba(12,40,24,.25) 45%, rgba(12,40,24,.75) 100%); }
-    #s7-logo { position: absolute; left: 350px; top: 330px; width: 380px; height: 123px; object-fit: contain; opacity: 0; }
-    #s7-foto { position: absolute; left: 345px; top: 500px; width: 390px; height: 460px; border-radius: 34px; overflow: hidden; opacity: 0;
-      box-shadow: 0 30px 90px rgba(0,0,0,.5), 0 0 0 6px rgba(255,255,255,.92); }
-    #s7-foto img { width: 100%; height: 100%; object-fit: cover; }
-    #s7-plan { top: 990px; font-size: 84px; line-height: .95; }
-    #s7-url { position: absolute; left: 120px; width: 840px; top: 1170px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 600;
-      font-size: 38px; letter-spacing: .28em; color: #fff; opacity: 0; text-shadow: 0 2px 12px rgba(0,0,0,.4); }
+    #root { background: #5cc3b5; }
+    #s7-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
   </style>
   <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
 
-    <div id="s7-bg"></div><div id="s7-tint"></div>
-    <img id="s7-logo" src="assets/img/logo-habita-blanco-recorte.png" alt="Habita.pe">
-    <div id="s7-foto"><img src="assets/img/foto-presentadora.jpg" alt=""></div>
-    <div class="t" id="s7-plan">plan de<br><span class="g">referidos</span></div>
-    <div id="s7-url">HABITA.PE</div>
+    <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
     <div class="flash" id="s7-fl"></div>
   </div>
   <script>
@@ -81,14 +69,9 @@
           { y: 0, scale: 1, rotateX: 0, rotate: 0, duration: 0.55, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " .bk-card video", { scale: 1.12 }, { scale: 1.0, duration: 2.6, ease: "none", immediateRender: false }, t); };
 
+      tl.fromTo("#s7-img", { scale: 1.14, filter: "blur(16px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0);
+      tl.to("#s7-img", { scale: 1.035, duration: 3.5 - 0.45, ease: "none" }, 0.45);
       tl.fromTo("#s7-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 0);
-      tl.fromTo("#s7-bg", { scale: 1.15 }, { scale: 1.0, duration: 4.0, ease: "none" }, 0);
-      tl.fromTo("#s7-logo", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.15);
-      tl.fromTo("#s7-foto", { opacity: 0, y: 120, scale: 0.8, rotateY: -25, transformPerspective: 1400 },
-        { opacity: 1, y: 0, scale: 1, rotateY: 0, duration: 0.7, ease: "expo.out" }, 0.35);
-      tl.fromTo("#s7-foto img", { scale: 1.15 }, { scale: 1.0, duration: 3.65, ease: "none" }, 0.35);
-      IN(tl, "#s7-plan", 0.75);
-      tl.fromTo("#s7-url", { opacity: 0, scaleX: 1.25 }, { opacity: 1, scaleX: 1, duration: 0.6, ease: "power3.out" }, 1.1);
       window.__timelines["s7"] = tl;
     })();
   </script>

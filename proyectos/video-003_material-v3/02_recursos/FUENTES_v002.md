@@ -33,3 +33,11 @@ Poppins 300/400/600/800/900 (SIL Open Font License), paquete npm @fontsource/pop
   00_fuente_1080_color/. Audio idéntico a los originales (desfase 0 ms, correlación 1,000).
 - foto-presentadora.jpg: fotograma de T2 con color (1,0 s). cierre-fondo.jpg: fotograma de T6 con color (4,6 s).
 - logo-habita-recorte.png / logo-habita-blanco-recorte.png: logos oficiales recortados a su contenido (misma imagen).
+
+## v004 — efectos de sonido del usuario (Google Drive «SFX 1»)
+- Carpeta Drive «SFX 1» (compartida con el usuario). 41 archivos descargados a `02_recursos/audio/drive_sfx/`
+  (renombrados en minúsculas; nombre original: p. ej. `woosh_2.wav` = «Woosh 2 (0-02).wav»,
+  `subbass_2_hybrid.wav` = «MA_Beison_Cinematic_Sub_Bass_Boom_2_Hybrid.wav», `garna_pop_02.wav` =
+  «MA_GarnaVutka_Bright_Pops_And_Whooshes_02.wav», `flash_light_1.wav` = «MA_BANT_Camera_Flash_Light_Transition_1.wav»…).
+- Cada evento usa un archivo distinto (lista en `02_recursos/audio/efectos_v004.json`).
+- Monedas (0:01 y 0:22–0:23) siguen siendo Mixkit 1993/1989/2003: en «SFX 1» no hay ningún sonido de dinero.
