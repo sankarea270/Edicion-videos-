@@ -29,3 +29,8 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
 - v004: misma imagen que v003; solo cambia el audio. Efectos de la carpeta Drive «SFX 1» del usuario, 40 sonidos distintos
   (antes un mismo whoosh/impacto se repetía 7 veces). Monedas de Mixkit (no hay en «SFX 1»). −10.7 LUFS, pico −1 dBFS.
   `04_versiones/v004.mp4` = vídeo de v003 + `mezcla_v004.wav` (remux sin recodificar la imagen).
+- v005: misma imagen que v003/v004. Audio `mezcla_v006.wav` (script `02_recursos/audio/mezcla_v006.py`; la mezcla_v005 quedó
+  como paso intermedio sin render): música de fondo del usuario (AUD-20261215-WA0031, −5.8 dB para igualar nivel),
+  Riser_1 del usuario de entrada (pico en 0:00.9), clics de ratón y BANT 4 en tarjetas (0:05.3, 0:05.8, 0:14.7, 0:17.2, 0:27.9),
+  obturadores en los destellos (0:08.1, 0:22.6), máquina de escribir bajo «¡Escríbenos aquí!» (0:28.1).
+  Limitador final con sobremuestreo (pico real −1 dBTP). −10.9 LUFS.

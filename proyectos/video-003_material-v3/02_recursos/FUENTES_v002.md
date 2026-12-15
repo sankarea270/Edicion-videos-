@@ -41,3 +41,9 @@ Poppins 300/400/600/800/900 (SIL Open Font License), paquete npm @fontsource/pop
   «MA_GarnaVutka_Bright_Pops_And_Whooshes_02.wav», `flash_light_1.wav` = «MA_BANT_Camera_Flash_Light_Transition_1.wav»…).
 - Cada evento usa un archivo distinto (lista en `02_recursos/audio/efectos_v004.json`).
 - Monedas (0:01 y 0:22–0:23) siguen siendo Mixkit 1993/1989/2003: en «SFX 1» no hay ningún sonido de dinero.
+
+## v005 — audio enviado por el usuario (`02_recursos/audio/usuario/`)
+- `musica_fondo_AUD-20261215-WA0031.mp3` (música de fondo), `Riser_1.wav` (inicio), `shutter_6/12.wav`
+  (MA_SBProductions_CameraShutterCollection), `mouse_click_1/2/3/5.wav`, `bant_clicks_4.wav`,
+  `typewriter_3.wav` (MA_SerhiiSopko_MechanicalTypewriterSound_3; se usa el tramo 0.15–0.90 s: `typewriter_3_corte.wav`).
+  El «MA_BANT_Modern_Clicks_And_Beeps_7» enviado es idéntico a `drive_sfx/bant_clicks_7.wav` (ya en uso, 0:11.4).
