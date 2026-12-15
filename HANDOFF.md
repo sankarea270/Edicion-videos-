@@ -8,7 +8,7 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 | Vídeo | Proyecto | Entregado en `entregas/` | Notas |
 | --- | --- | --- | --- |
 | 2 · Reel Habita.pe | `proyectos/video-002_reel-habita/` | `reel-habita_v008.mp4` | Aprobado. `reel-habita_v005.mp4` sigue como anterior. |
-| 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `reel-plan-referidos_v001.mp4` | Aprobado. Notas en `05_revision/NOTAS_v001.md`. |
+| 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `reel-plan-referidos_v001.mp4` | v002 en revisión (referencia 6, tipografía ref. 1 en verde, tomas Mixkit, música). Notas en `05_revision/NOTAS_v002.md`; generador `construir_v002.py`. |
 | 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
 
 Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
@@ -16,7 +16,8 @@ Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el
 ## Decisiones del usuario que hay que respetar
 - Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
 - Efectos de sonido: marcados, tipo reel. Volumen alto. Sonidos modernos (golpes graves, glitch, barridos, pitidos).
-- Sin música hasta que el usuario aporte una pista con licencia.
+- Música: el usuario la pidió para el vídeo 3 v002 (Mixkit, licencia libre). Pixabay y Pexels bloquean la descarga automática; se usa Mixkit.
+- No tocar el color de las tomas: el usuario las sube ya etalonadas.
 - Brutos (`brutos/`, `MATERIAL-GRABADO/`) nunca se modifican. Los 4K no se suben a GitHub.
 - Sin stock presentado como propio. Tomas de apoyo: las del usuario (web de Habita.pe y panel).
 - Cada edición genera una versión nueva (vNNN); nunca se sobrescribe.

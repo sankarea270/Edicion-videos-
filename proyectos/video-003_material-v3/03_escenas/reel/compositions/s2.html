@@ -1,74 +1,115 @@
 <template>
   <style>
-    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
-    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
-    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
-    #root { position: absolute; inset: 0; overflow: hidden; background: #0e1a12; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c1510; }
     .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
-    .cam video, .full video, video.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
-    /* Tipografía de la referencia 4: Anton (titular) + Cormorant Garamond Italic (conectores) */
-    .big { position: absolute; left: 150px; width: 780px; text-align: center; font-family: "Anton", sans-serif; font-weight: 400;
-      text-transform: uppercase; color: #fff; line-height: .9; letter-spacing: .005em; white-space: nowrap;
-      text-shadow: 0 10px 40px rgba(0,0,0,.25); opacity: 0; }
-    .it { position: absolute; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; color: #fff;
-      line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-shadow: 0 2px 16px rgba(0,0,0,.5); opacity: 0; }
-    .photo-fill { background-size: cover; background-position: 50% 55%; -webkit-background-clip: text; background-clip: text;
-      color: transparent; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 10px 30px rgba(0,0,0,.3)); }
+    /* Tipografía de la referencia 1: Poppins en minúsculas, titular extra grueso y conector fino */
+    .t { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: .92; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); opacity: 0; }
+    .l { position: absolute; font-family: "Poppins", sans-serif; font-weight: 300; color: #fff; text-transform: lowercase;
+      line-height: 1; letter-spacing: -0.01em; white-space: nowrap; text-shadow: 0 0 28px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); opacity: 0; }
+    /* Palabra clave: verde Habita en degradado con halo (referencia 6) */
+    .g { color: transparent; background: linear-gradient(180deg, #8ff5b4 0%, #3fd277 42%, #1f9a49 100%); -webkit-background-clip: text;
+      background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none;
+      filter: drop-shadow(0 0 22px rgba(63,210,119,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.35)); }
+    .glow { position: absolute; width: 900px; height: 420px; left: 90px; border-radius: 50%; opacity: 0; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(255,255,255,.55), rgba(143,245,180,.28) 45%, rgba(63,210,119,0) 100%); filter: blur(10px); }
+    /* Destello de transición entre tomas */
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
+    /* Iconos de línea que se dibujan (referencia 6) */
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); }
+    .ico path, .ico circle, .ico rect, .ico line { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .ico .acc { stroke: #3fd277; }
+    /* Toma de apoyo: tarjeta flotante sobre la misma toma desenfocada */
+    .bk { position: absolute; inset: 0; opacity: 0; z-index: 6; }
+    .bk-bg { position: absolute; inset: 0; overflow: hidden; }
+    .bk-bg video { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .bk-card { position: absolute; left: 60px; width: 960px; height: 540px; border-radius: 30px; overflow: hidden;
+      box-shadow: 0 30px 90px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.22); }
+    .bk-card video { position: absolute; inset: 0; width: 960px; height: 540px; object-fit: cover; }
 
-    .s2-w { left: 150px; width: 640px; text-align: left; top: 930px; font-size: 165px; }
-    #s2-familiar { font-size: 135px; top: 960px; }
-    .s2-c { left: 156px; top: 880px; font-size: 76px; z-index: 3; }
-    #s2-casa { top: 318px; font-size: 230px; background-image: url("assets/img/casa-moderna-en-venta-en-san-sebastin-cu.jpg"); }
-    #s2-o2 { left: 200px; top: 318px; font-size: 80px; }
-    #s2-terreno { top: 360px; font-size: 160px; }
-    #s2-una { left: 170px; top: 360px; font-size: 76px; }
-    #s2-oport { top: 410px; font-size: 106px; }
+    .s2-row { position: absolute; left: 120px; width: 700px; opacity: 0; white-space: nowrap; }
+    .s2-row .l { position: relative; display: inline-block; font-size: 70px; opacity: 1; margin-right: 18px; vertical-align: 12px; }
+    .s2-row .t { position: relative; display: inline-block; left: 0; width: auto; text-align: left; font-size: 128px; opacity: 1; }
+    #s2-r1 { top: 900px; } #s2-r2 { top: 1030px; } #s2-r3 { top: 1160px; }
+    #s2-casa-i { left: 410px; top: 840px; width: 260px; height: 260px; }
+    #s2-casa { top: 1110px; font-size: 170px; }
+    #s2-o2 { left: 120px; width: 840px; text-align: center; top: 1110px; font-size: 70px; }
+    #s2-terreno { top: 1190px; font-size: 150px; }
+    #s2-glow { top: 340px; }
+    #s2-una { left: 120px; width: 840px; text-align: center; top: 340px; font-size: 66px; }
+    #s2-oport { top: 410px; font-size: 128px; }
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
 
-    <div class="cam" id="s2-cam">
-      <video id="s2-v" class="clip" data-start="0" data-duration="6.2729" src="assets/video/seg02_T2.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video>
-      </div>
+    <div class="cam" id="s2-cam"><video id="s2-v" class="clip" data-start="0" data-duration="6.2729" src="assets/video/seg02_T2_color.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video></div>
     <div class="layer" id="s2-behind" data-layout-allow-occlusion data-layout-allow-overlap>
-        <div class="it" id="s2-una">una</div>
-        <div class="big" id="s2-oport">oportunidad</div>
+      <div class="glow" id="s2-glow"></div>
+      <div class="l" id="s2-una">una</div>
+      <div class="t g" id="s2-oport">oportunidad</div>
     </div>
-    <div class="cam" id="s2-cam2"><video id="s2-cut" class="clip" data-start="4.75" data-duration="1.5229" src="assets/video/seg02_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
-    <div class="it s2-c" id="s2-ese" data-layout-allow-overlap>ese</div>
-    <div class="big s2-w" id="s2-amigo">amigo,</div>
-    <div class="big s2-w" id="s2-vecino">vecino</div>
-    <div class="it s2-c" id="s2-o" data-layout-allow-overlap>o</div>
-    <div class="big s2-w" id="s2-familiar">familiar</div>
-    <div class="big photo-fill" id="s2-casa">casa</div>
-    <div class="it" id="s2-o2" data-layout-allow-overlap>o</div>
-    <div class="big" id="s2-terreno">terreno</div>
+    <div class="cam" id="s2-cam2"><video id="s2-cut" class="clip" data-start="4.75" data-duration="1.5229" src="assets/video/seg02_T2_color_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="s2-row" id="s2-r1" data-layout-allow-overlap><span class="l">ese</span><span class="t">amigo,</span></div>
+    <div class="s2-row" id="s2-r2" data-layout-allow-overlap><span class="t">vecino</span></div>
+    <div class="s2-row" id="s2-r3" data-layout-allow-overlap><span class="l">o</span><span class="t g">familiar</span></div>
+    <svg class="ico" id="s2-casa-i" viewBox="0 0 200 200" style="">
+      <path class="dr" d="M24 96 L100 30 L176 96"/><path class="dr" d="M44 80 L44 172 L156 172 L156 80"/>
+      <path class="dr acc" d="M82 172 L82 122 L118 122 L118 172"/></svg>
+    <div class="t" id="s2-casa">casa</div>
+    <div class="l" id="s2-o2" data-layout-allow-overlap>o</div>
+    <div class="t g" id="s2-terreno">terreno</div>
+    <div class="flash" id="s2-fl"></div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.15, filter: "blur(10px)" },
-        { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out", immediateRender: false, ...extra }, t);
-      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.96, duration: 0.2, ease: "power3.in" }, t);
-      const IT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      // Entrada tipo referencia 1: escala + desenfoque + leve subida, con rebote corto
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.35, y: 24, filter: "blur(14px)" },
+        { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "back.out(1.6)", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, t);
+      const LT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 16, scaleX: 1.14 },
+        { opacity: 1, y: 0, scaleX: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, t);
+      const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
+      // Dibuja un icono de línea (stroke-dashoffset)
+      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      // Transición de entrada a cada toma: zoom con desenfoque + destello
+      const ENTER = (tl, cams, flash, o = "540px 700px", s0 = 1.0) => {
+        tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Toma de apoyo: el fondo desenfocado entra y la tarjeta sube con un leve giro 3D
+      const BROLL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.18, ease: "power2.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .bk-card", { y: 160, scale: 0.82, rotateX: 18, rotate: -3, transformPerspective: 1400 },
+          { y: 0, scale: 1, rotateX: 0, rotate: 0, duration: 0.55, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .bk-card video", { scale: 1.12 }, { scale: 1.0, duration: 2.6, ease: "none", immediateRender: false }, t); };
 
-      tl.fromTo(["#s2-cam", "#s2-cam2"], { scale: 1.0, transformOrigin: "540px 620px" }, { scale: 1.05, duration: 4.7, ease: "none" }, 0);
-      // amigo → vecino → familiar: una palabra cada vez, en la palabra exacta
-      IT(tl, "#s2-ese", 0.45); IN(tl, "#s2-amigo", 0.66);
-      tl.set(["#s2-ese", "#s2-amigo"], { opacity: 0 }, 1.20);
-      IN(tl, "#s2-vecino", 1.20);
-      tl.set("#s2-vecino", { opacity: 0 }, 1.64);
-      IT(tl, "#s2-o", 1.64); IN(tl, "#s2-familiar", 1.70);
-      OUT(tl, ["#s2-o", "#s2-familiar"], 2.40);
-      // casa (rellena con una casa publicada en habita.pe) → o terreno
-      IN(tl, "#s2-casa", 3.17);
-      tl.set("#s2-casa", { opacity: 0 }, 3.50);
-      IT(tl, "#s2-o2", 3.48); IN(tl, "#s2-terreno", 3.56);
-      OUT(tl, ["#s2-o2", "#s2-terreno"], 4.22);
-      // «una oportunidad»: punch-in y titular detrás de ella
-      tl.set(["#s2-cam", "#s2-cam2"], { scale: 1.14, transformOrigin: "540px 600px" }, 4.74);
-      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.18, duration: 1.5, ease: "none" }, 4.74);
-      IT(tl, "#s2-una", 4.74); IN(tl, "#s2-oport", 4.88);
+      ENTER(tl, ["#s2-cam", "#s2-cam2"], "#s2-fl", "540px 700px", 1.0);
+      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.04, duration: 4.38, ease: "none" }, 0.34);
+      // amigo → vecino → familiar: se apilan en la palabra exacta (referencia 1)
+      [["#s2-r1", 0.47], ["#s2-r2", 1.22], ["#s2-r3", 1.66]].forEach(([id, t]) => { tl.set(id, { opacity: 1 }, t);
+        IN(tl, id + " .t", id === "#s2-r1" ? 0.69 : (id === "#s2-r3" ? 1.73 : t));
+        if (document.querySelector(id + " .l")) tl.fromTo(id + " .l", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, t); });
+      tl.to(["#s2-r1", "#s2-r2", "#s2-r3"], { opacity: 0, y: -30, filter: "blur(8px)", duration: 0.22, ease: "power3.in", stagger: 0.04 }, 2.30);
+      // casa (icono de línea que se dibuja) → o terreno
+      DRAW(tl, "#s2-casa-i", 3.12);
+      IN(tl, "#s2-casa", 3.20);
+      tl.to(["#s2-casa"], { opacity: 0, filter: "blur(8px)", duration: 0.14, overwrite: "auto" }, 3.46);
+      LT(tl, "#s2-o2", 3.48); IN(tl, "#s2-terreno", 3.56);
+      OUT(tl, ["#s2-casa-i", "#s2-o2", "#s2-terreno"], 4.22);
+      // «una oportunidad»: acercamiento y titular detrás de ella
+      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.1, duration: 0.3, ease: "expo.out" }, 4.72);
+      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.14, duration: 1.2, ease: "none" }, 5.02);
+      LT(tl, "#s2-una", 4.75); GLOW(tl, "#s2-glow", 4.91, 1.2); IN(tl, "#s2-oport", 4.91);
       window.__timelines["s2"] = tl;
     })();
   </script>

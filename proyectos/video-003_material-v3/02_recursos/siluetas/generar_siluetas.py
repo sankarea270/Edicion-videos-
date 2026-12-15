@@ -11,6 +11,8 @@ V = pathlib.Path("03_escenas/reel/assets/video")
 # (segmento, inicio local s, fin local s) — sincronizado con palabras_montaje.json
 import sys
 TODOS = [("seg01_T1", 0.55, 2.45), ("seg02_T2", 4.75, 6.2729), ("seg03_T3", 1.95, 3.3033), ("seg05_T5", 3.15, 4.8382)]
+# v002: tomas con el color del usuario (subidas por la app); se recortan los mismos tramos
+TODOS += [("seg02_T2_color", 4.75, 6.2729), ("seg03_T3_color", 1.95, 3.3033), ("seg05_T5_color", 3.15, 4.8382)]
 TRAMOS = [t for t in TODOS if len(sys.argv) < 2 or t[0] in sys.argv[1:]]  # opcional: solo los segmentos indicados
 s = new_session("u2net_human_seg")
 for seg, a, b in TRAMOS:

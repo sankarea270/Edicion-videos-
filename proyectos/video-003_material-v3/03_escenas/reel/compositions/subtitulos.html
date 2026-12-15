@@ -1,37 +1,38 @@
 <template>
   <style>
-    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
-    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: block; }
-    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Roman.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
     #root { position: absolute; inset: 0; pointer-events: none; }
-    /* Subtítulos como en la referencia 4: serif cursiva blanca, 1–4 palabras. Zona segura x 120–780, y ≤ 1500 */
-    .sub { position: absolute; left: 120px; width: 660px; top: 1160px; text-align: center; font-family: "Cormorant Garamond", serif;
-      font-style: italic; font-weight: 600; font-size: 70px; line-height: 1.1; color: #fff; letter-spacing: -0.005em;
-      text-shadow: 0 2px 14px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.4); opacity: 0; }
+    /* Subtítulos: Poppins semibold blanca, 1–4 palabras, a la altura del pecho. Zona segura x 120–780, y ≤ 1500 */
+    .sub { position: absolute; left: 120px; width: 660px; top: 1110px; text-align: center; font-family: "Poppins", sans-serif;
+      font-weight: 600; font-size: 58px; line-height: 1.12; color: #fff; letter-spacing: -0.015em;
+      text-shadow: 0 2px 14px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.45); opacity: 0; }
   </style>
   <div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
-    <div class="sub" data-t="1.54,2.13">simplemente</div>
-    <div class="sub" data-t="2.13,2.73">por conocer</div>
-    <div class="sub" data-t="2.73,3.6">a alguien que quiere</div>
-    <div class="sub" data-t="4.7,5.4">Así es,</div>
-    <div class="sub" data-t="7.06,8.2">que quiere vender su</div>
-    <div class="sub" data-t="8.84,9.7">puede ser</div>
+    <div class="sub" data-t="1.54,2.2">simplemente</div>
+    <div class="sub" data-t="2.21,2.73">por conocer</div>
+    <div class="sub" data-t="2.77,3.42">a alguien que quiere</div>
+    <div class="sub" data-t="4.7,5.02">Así es,</div>
+    <div class="sub" data-t="7.06,7.72">que quiere vender su</div>
+    <div class="sub" data-t="8.84,9.3">puede ser</div>
     <div class="sub" data-t="9.96,10.8">para ti.</div>
     <div class="sub" data-t="10.98,12.08">Por eso, en Habita.pe</div>
-    <div class="sub" data-t="12.1,12.9">creamos</div>
-    <div class="sub" data-t="14.28,15.1">Solo tienes que</div>
-    <div class="sub" data-t="19.55,21.0">Y si gracias a tu referido</div>
+    <div class="sub" data-t="12.1,12.48">creamos</div>
+    <div class="sub" data-t="14.28,14.74">Solo tienes que</div>
+    <div class="sub" data-t="19.55,20.68">Y si gracias a tu referido</div>
     <div class="sub" data-t="21.97,22.6">tú recibes</div>
     <div class="sub" data-t="23.43,24.25">económica.</div>
-    <div class="sub" data-t="24.45,25.08">Así es,</div>
-    <div class="sub" data-t="28.04,28.95">¡Escríbenos aquí!</div>
+    <div class="sub" data-t="24.45,25.05">Así es,</div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
       document.querySelectorAll(".sub").forEach((g) => {
         const [a, b] = g.dataset.t.split(",").map(Number);
-        tl.fromTo(g, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out", immediateRender: false }, a);
+        tl.fromTo(g, { opacity: 0, y: 14, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.18, ease: "back.out(2)", immediateRender: false }, a);
         tl.to(g, { opacity: 0, duration: 0.1, ease: "power2.in" }, b - 0.1);
       });
       window.__timelines["subs"] = tl;
