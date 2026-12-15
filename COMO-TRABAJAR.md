@@ -23,6 +23,7 @@ Para renderizar no hacen falta los brutos: todo lo que usa el vídeo está ya re
 | --- | --- | --- |
 | `video-002_reel-habita` | Terminado (v008 en `entregas/`) | Todo en `03_escenas/reel/assets/` |
 | `video-003_material-v3` | Terminado (v001 en `entregas/reel-plan-referidos_v001.mp4`) | 6 clips 1080x1920 con audio en `00_fuente_1080/` (ver su `NOTAS.md`) |
+| `video-004_material-v4` | Terminado (v002 en `entregas/reel-encuentra-tu-propiedad_v002.mp4`) | 5 tomas 1080x1920 en `00_fuente_1080/` (ver su `NOTAS.md`) |
 
 ## Proyecto: Reel Habita.pe
 
