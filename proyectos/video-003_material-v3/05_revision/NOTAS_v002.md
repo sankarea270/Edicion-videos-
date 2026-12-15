@@ -37,3 +37,8 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
 - v006: misma imagen. Audio `mezcla_v007.wav`: efectos −4 dB (bus +5 dB) y música −3 dB (−17 dB bajo la voz, −10 dB en el cierre)
   para que la voz mande; se quitan efectos que coincidían en el mismo instante (burbuja 0:14.8, clic 0:17.2, bolsa de dinero 0:22.9);
   el clic de ratón 3 pasa a 0:14.8. −11.7 LUFS, −1 dBTP.
+- v007: misma imagen. Audio `mezcla_v008.wav`. Niveles (LUFS integrados por pista): voz −14.6, efectos −16.8, música −21.8
+  (música del usuario más presente: −7 dB bajo la voz con atenuación de −4 dB, −3 dB en el cierre; efectos −5 dB respecto a v006).
+  Sincronía: cada efecto alineado por su pico con el fotograma en que arranca su animación (tiempos sacados de construir_v007.py):
+  obturadores ahora en los acercamientos con destello (0:09.3 y 0:22.0); «terreno» (0:08.1) lleva un pop y «una» (0:22.6) un clic;
+  se quita el efecto de 0:30.0 (no había movimiento).
