@@ -34,3 +34,6 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
   Riser_1 del usuario de entrada (pico en 0:00.9), clics de ratón y BANT 4 en tarjetas (0:05.3, 0:05.8, 0:14.7, 0:17.2, 0:27.9),
   obturadores en los destellos (0:08.1, 0:22.6), máquina de escribir bajo «¡Escríbenos aquí!» (0:28.1).
   Limitador final con sobremuestreo (pico real −1 dBTP). −10.9 LUFS.
+- v006: misma imagen. Audio `mezcla_v007.wav`: efectos −4 dB (bus +5 dB) y música −3 dB (−17 dB bajo la voz, −10 dB en el cierre)
+  para que la voz mande; se quitan efectos que coincidían en el mismo instante (burbuja 0:14.8, clic 0:17.2, bolsa de dinero 0:22.9);
+  el clic de ratón 3 pasa a 0:14.8. −11.7 LUFS, −1 dBTP.
