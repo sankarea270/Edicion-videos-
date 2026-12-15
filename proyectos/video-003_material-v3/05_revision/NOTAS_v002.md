@@ -46,3 +46,4 @@ Render: `04_versiones/v002.mp4` (1080×1920, 30 fps, 33,1 s; −12,8 LUFS, pico 
 - v009: igual que v008 con los efectos a «40 de 60» (−3.5 dB respecto a v007). Audio `mezcla_v010.wav`.
 - **v009 aprobada por el usuario y copiada a `entregas/video-03_habita-plan-referidos_v009.mp4`.**
 - v010: 0:03.8 el boom «WooshAndBoom 2» (cola larga que chocaba con el whoosh del corte de 0:04.6) se cambia por un pop limpio «GarnaVutka Bright Pops 05» (Drive SFX 1). Audio `mezcla_v011.wav`.
+- v011: el usuario marcó con un clip (0:02.6–0:03.6) el sonido de entrada de la toma del dron (0:03.4, «Infographic Swooshes»); se cambia por «Swoosh Transition 1», un barrido suave. Audio `mezcla_v012.wav`.
