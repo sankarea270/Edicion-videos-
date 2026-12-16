@@ -46,20 +46,20 @@
     .pill svg path, .pill svg circle { fill: none; stroke: #3fd277; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
     .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
       box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.25); }
-    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .card img, .card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    /* Tomas de apoyo (Mixkit): verticales a pantalla completa; horizontales nítidas arriba sobre su copia desenfocada */
+    .broll { position: absolute; inset: 0; opacity: 0; overflow: hidden; background: #050806; }
+    .broll video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .broll .bgv { filter: blur(34px) brightness(.5); transform: scale(1.25); }
+    .broll .fgv { height: 608px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 
-    #s7-logo { position: absolute; left: 190px; top: 700px; width: 700px; height: 227px; object-fit: contain; opacity: 0; }
-    #s7-web { position: absolute; left: 90px; width: 900px; top: 1230px; text-align: center; font-family: "Inter Tight", sans-serif; font-weight: 600;
-      font-size: 48px; letter-spacing: -0.01em; color: #fff; opacity: 0; }
+    #root { background: #5cc3b5; }
+    #s7-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
   </style>
   <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
 
-    <div class="oscuro"></div>
-    <div class="reticula" id="s7-ret"></div>
+    <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
     <div class="flash" id="s7-fl"></div>
-    <img id="s7-logo" src="assets/img/logo-habita-blanco-recorte.png" alt="Habita.pe">
-    <div class="stk " id="s7-a" style="top:980px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">vende tu propiedad</div><div class="bg v" style="font-size:150px"><span class="c">e</span><span class="c">s</span><span class="c">c</span><span class="c">r</span><span class="c">í</span><span class="c">b</span><span class="c">e</span><span class="c">n</span><span class="c">o</span><span class="c">s</span></div><div class="bar"></div></div></div>
-    <div id="s7-web">www.habita.pe · 917 442 678</div>
   </div>
   <script>
     (function () {
@@ -82,15 +82,15 @@
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
         tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
+      const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
+        tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 
-      tl.fromTo("#s7-fl", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, 0);
-      tl.fromTo("#s7-ret", { y: 0 }, { y: 60, duration: 3.5, ease: "none", immediateRender: false }, 0);
-      tl.fromTo("#s7-logo", { opacity: 0, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, 0.1);
-      tl.to("#s7-logo", { scale: 1.04, duration: 2.9, ease: "none" }, 0.6);
-      SM(tl, "#s7-a", 0.5); BG(tl, "#s7-a", 0.7, 0.035);
-      tl.fromTo("#s7-web", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, 1.2);
+      tl.fromTo("#s7-img", { scale: 1.14, filter: "blur(16px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 0);
+      tl.to("#s7-img", { scale: 1.035, duration: 3.05, ease: "none" }, 0.45);
+      tl.fromTo("#s7-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 0);
       window.__timelines["s7"] = tl;
     })();
   </script>

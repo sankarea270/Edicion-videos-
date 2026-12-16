@@ -46,13 +46,18 @@
     .pill svg path, .pill svg circle { fill: none; stroke: #3fd277; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
     .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
       box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.25); }
-    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .card img, .card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    /* Tomas de apoyo (Mixkit): verticales a pantalla completa; horizontales nítidas arriba sobre su copia desenfocada */
+    .broll { position: absolute; inset: 0; opacity: 0; overflow: hidden; background: #050806; }
+    .broll video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .broll .bgv { filter: blur(34px) brightness(.5); transform: scale(1.25); }
+    .broll .fgv { height: 608px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 
     #s2-ret { animation: none; }
     .s2-ico { width: 230px; height: 230px; left: 760px; top: 320px; }
     #s2-card { left: 150px; top: 1180px; width: 780px; height: 520px; }
-    #s2-card img { filter: grayscale(.85) blur(7px) brightness(.55) contrast(.8); }
-    #s2-card .x { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    #s2-card2 { left: 150px; top: 1180px; width: 780px; height: 520px; }
+    #s2-hg { background: transparent; }
     .s2-gente { width: 150px; height: 150px; top: 1320px; }
     .tachado { position: absolute; height: 10px; border-radius: 5px; background: #ff5a4f; transform: scaleX(0); transform-origin: 0 50%;
       box-shadow: 0 0 16px rgba(255,90,79,.5); z-index: 9; }
@@ -61,17 +66,17 @@
 
     <div class="oscuro"></div>
     <div class="reticula" id="s2-ret"></div>
+    <div class="broll" id="s2-hg" data-layout-allow-occlusion><video id="s2-hg-v" class="clip " data-start="9.39" data-duration="4.68" src="assets/broll/mixkit_28901.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video></div>
     <div class="flash" id="s2-fl"></div>
     <div class="stk left" id="s2-n1" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">1</span></div><div class="bar"></div></div></div><div class="stk left" id="s2-n2" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">2</span></div><div class="bar"></div></div></div><div class="stk left" id="s2-n3" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">3</span></div><div class="bar"></div></div></div>
     <svg class="ico" id="s2-i1" viewBox="0 0 200 200" style="left:730px;top:300px;width:240px;height:240px"><rect class="dr" x="22" y="58" width="156" height="110" rx="18"/><path class="dr" d="M70 58 L82 36 L118 36 L130 58"/><circle class="dr" cx="100" cy="112" r="32"/><path class="dr acc" d="M30 180 L174 30"/></svg>
     <svg class="ico" id="s2-i2" viewBox="0 0 200 200" style="left:730px;top:300px;width:240px;height:240px"><path class="dr" d="M108 24 L176 24 L176 92 L96 172 L28 104 Z"/><circle class="dr acc" cx="146" cy="54" r="12"/><path class="dr acc" d="M84 92 C84 78 108 76 108 92 C108 104 94 104 94 118 M94 136 L94 138"/></svg>
-    <svg class="ico" id="s2-i3" viewBox="0 0 200 200" style="left:740px;top:290px;width:220px;height:260px"><path class="dr" d="M56 24 L144 24 M56 176 L144 176"/><path class="dr" d="M64 24 C64 70 136 70 136 100 C136 130 64 130 64 176"/><path class="dr" d="M136 24 C136 70 64 70 64 100 C64 130 136 130 136 176"/><path class="dr acc" d="M80 160 L120 160"/></svg>
     <div class="stk left" id="s2-a1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">publicarla con</div><div class="bg" style="font-size:230px"><span class="c">f</span><span class="c">o</span><span class="c">t</span><span class="c">o</span><span class="c">s</span></div></div></div>
-    <div class="stk left" id="s2-a2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">que no muestran su</div><div class="bg v" style="font-size:112px"><span class="c">v</span><span class="c">e</span><span class="c">r</span><span class="c">d</span><span class="c">a</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c">o</span><span class="c">&nbsp;</span><span class="c">p</span><span class="c">o</span><span class="c">t</span><span class="c">e</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span></div></div></div>
-    <div class="card" id="s2-card"><img src="assets/img/casa-piscina.jpg" alt=""><div class="x"><svg class="ico" id="s2-cx" viewBox="0 0 200 200" style="position:relative;width:200px;height:200px;opacity:1"><rect class="dr" x="22" y="58" width="156" height="110" rx="18"/><path class="dr" d="M70 58 L82 36 L118 36 L130 58"/><circle class="dr" cx="100" cy="112" r="32"/><path class="dr acc" d="M30 180 L174 30"/></svg></div></div>
+    <div class="stk left" id="s2-a2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">que no muestran su</div><div class="bg v" style="font-size:112px"><span class="c">v</span><span class="c">e</span><span class="c">r</span><span class="c">d</span><span class="c">a</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c">o</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">p</span><span class="c">o</span><span class="c">t</span><span class="c">e</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span></div></div></div>
+    <div class="card" id="s2-card"><video id="s2-cam" class="clip" data-start="2.17" data-duration="2.6" src="assets/broll/mixkit_2374.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div class="card" id="s2-card2"><video id="s2-calc" class="clip" data-start="5.33" data-duration="2.4" src="assets/broll/mixkit_34125.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="stk left" id="s2-b1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">ponerle un</div><div class="bg" style="font-size:230px"><span class="c">p</span><span class="c">r</span><span class="c">e</span><span class="c">c</span><span class="c">i</span><span class="c">o</span></div></div></div>
     <div class="stk left" id="s2-b2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">sin analizar el</div><div class="bg v" style="font-size:150px"><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">c</span><span class="c">a</span><span class="c">d</span><span class="c">o</span></div></div></div>
-    <svg class="ico" id="s2-g" viewBox="0 0 200 200" style="left:110px;top:1260px;width:330px;height:330px"><path class="dr" d="M30 30 L30 170 L176 170"/><polyline class="dr acc" points="48,60 88,104 118,88 168,146"/><path class="dr acc" d="M138 146 L168 146 L168 116"/></svg>
     <div class="stk left" id="s2-b3" style="top:1640px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">alejando a posibles</div><div class="bg" style="font-size:96px"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div></div></div>
     <svg class="ico s2-gente" id="s2-p0" viewBox="0 0 200 200" style="left:560px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg><svg class="ico s2-gente" id="s2-p1" viewBox="0 0 200 200" style="left:710px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg><svg class="ico s2-gente" id="s2-p2" viewBox="0 0 200 200" style="left:860px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg>
     <div class="stk left" id="s2-c1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">esperar</div><div class="bg" style="font-size:158px"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div></div></div>
@@ -102,6 +107,9 @@
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
         tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
+      const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
+        tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 
@@ -121,23 +129,25 @@
       DRAW(tl, "#s2-i2", 5.1, 0.6);
       SM(tl, "#s2-b1", 5.33); BG(tl, "#s2-b1", 5.74);
       SM(tl, "#s2-b2", 6.08); BG(tl, "#s2-b2", 7.07);
-      DRAW(tl, "#s2-g", 6.26, 0.8);
+      tl.fromTo("#s2-card2", { opacity: 0, y: 80, rotate: 4 }, { opacity: 1, y: 0, rotate: 2, duration: 0.5, ease: "expo.out", immediateRender: false }, 5.33);
+      tl.to("#s2-card2", { rotate: -1, duration: 1.6, ease: "none" }, 5.83);
+      FADE(tl, "#s2-card2", 7.45);
       SM(tl, "#s2-b3", 7.51); BG(tl, "#s2-b3", 8.54);
       [0, 1, 2].forEach((k) => { DRAW(tl, "#s2-p" + k, 7.86 + k * 0.08, 0.45);
         tl.to("#s2-p" + k, { x: 120 + k * 60, opacity: 0, filter: "blur(6px)", duration: 1.0, ease: "power2.in" }, 8.3 + k * 0.08); });
-      KO(tl, "#s2-n2", 9.15); KO(tl, "#s2-b1", 9.15); KO(tl, "#s2-b2", 9.15); KO(tl, "#s2-b3", 9.15); FADE(tl, ["#s2-i2", "#s2-g"], 9.15);
+      KO(tl, "#s2-n2", 9.15); KO(tl, "#s2-b1", 9.15); KO(tl, "#s2-b2", 9.15); KO(tl, "#s2-b3", 9.15); FADE(tl, "#s2-i2", 9.15);
       tl.fromTo("#s2-fl", { opacity: 0.6 }, { opacity: 0, duration: 0.3, immediateRender: false }, 9.37);
       // 03 · esperar compradores sin estrategia de publicidad ni seguimiento
       SM(tl, "#s2-n3", 9.30); BG(tl, "#s2-n3", 9.39, 0.06);
-      DRAW(tl, "#s2-i3", 9.7, 0.7);
-      tl.to("#s2-i3", { rotate: 180, duration: 0.6, ease: "power3.inOut" }, 11.0);
+      // fondo: reloj de arena real (Mixkit) atenuado detrás del texto
+      tl.fromTo("#s2-hg", { opacity: 0 }, { opacity: 0.5, duration: 0.5, ease: "power2.out", immediateRender: false }, 9.39);
       SM(tl, "#s2-c1", 9.84); BG(tl, "#s2-c1", 10.36);
       SM(tl, "#s2-c2", 10.99); BG(tl, "#s2-c2", 11.47);
       SM(tl, "#s2-c3", 11.92); BG(tl, "#s2-c3", 12.13);
       SM(tl, "#s2-c4", 12.75); BG(tl, "#s2-c4", 13.12);
       tl.to("#s2-t1", { scaleX: 1, duration: 0.3, ease: "power2.out" }, 12.55);
       tl.to("#s2-t2", { scaleX: 1, duration: 0.3, ease: "power2.out" }, 13.55);
-      tl.to(["#s2-n3", "#s2-c1", "#s2-c2", "#s2-c3", "#s2-c4", "#s2-i3", "#s2-t1", "#s2-t2"], { filter: "blur(16px)", opacity: 0, duration: 0.2, ease: "power2.in" }, 13.767);
+      tl.to(["#s2-n3", "#s2-c1", "#s2-c2", "#s2-c3", "#s2-c4", "#s2-hg", "#s2-t1", "#s2-t2"], { filter: "blur(16px)", opacity: 0, duration: 0.2, ease: "power2.in" }, 13.767);
       window.__timelines["s2"] = tl;
     })();
   </script>

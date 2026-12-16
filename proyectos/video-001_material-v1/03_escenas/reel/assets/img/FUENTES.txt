@@ -1,2 +1,3 @@
 Imágenes y logos descargados de https://habita.pe (sitio oficial) el 2026-12-14.
 Uso: material de marca de Habita.pe para el Reel.
+- cierre-habita-usuario.png: imagen de cierre enviada por el usuario (vídeo 3); se usa en el cierre de todos los vídeos.

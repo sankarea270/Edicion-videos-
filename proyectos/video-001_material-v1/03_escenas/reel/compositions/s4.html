@@ -46,7 +46,12 @@
     .pill svg path, .pill svg circle { fill: none; stroke: #3fd277; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
     .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
       box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.25); }
-    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .card img, .card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    /* Tomas de apoyo (Mixkit): verticales a pantalla completa; horizontales nítidas arriba sobre su copia desenfocada */
+    .broll { position: absolute; inset: 0; opacity: 0; overflow: hidden; background: #050806; }
+    .broll video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .broll .bgv { filter: blur(34px) brightness(.5); transform: scale(1.25); }
+    .broll .fgv { height: 608px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 
     #s4-cam, #s4-cam2 { transform-origin: 540px 700px; }
     #s4-glow { top: 330px; }
@@ -63,11 +68,12 @@
       <div id="s4-crm">CRM</div>
     </div>
     <div class="cam" id="s4-cam2"><video id="s4-cut" class="clip" data-start="0.7" data-duration="2.7" src="assets/video/seg04_T4_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="broll" id="s4-br" data-layout-allow-occlusion><video id="s4-br-v" class="clip " data-start="3.9" data-duration="1.5" src="assets/broll/mixkit_41183.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video></div>
     <div class="stk " id="s4-a2" style="top:1260px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:175px"><span class="c">A</span><span class="c">r</span><span class="c">t</span><span class="c">i</span><span class="c">f</span><span class="c">i</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span></div><div class="bar"></div></div></div>
     <svg class="ico" id="s4-i1" viewBox="0 0 200 200" style="left:800px;top:1060px;width:180px;height:180px;z-index:8"><rect class="dr" x="56" y="56" width="88" height="88" rx="14"/><path class="dr acc" d="M100 78 L106 94 L122 100 L106 106 L100 122 L94 106 L78 100 L94 94 Z"/><path class="dr" d="M80 56 L80 30 M120 56 L120 30 M80 144 L80 170 M120 144 L120 170 M56 80 L30 80 M56 120 L30 120 M144 80 L170 80 M144 120 L170 120"/></svg>
-    <div class="stk " id="s4-yun" style="top:1300px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg" style="font-size:90px"><span class="c">y</span><span class="c">&nbsp;</span><span class="c">u</span><span class="c">n</span></div></div></div>
-    <div class="stk " id="s4-b" style="top:1240px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">para gestionar mejor</div><div class="bg" style="font-size:118px"><span class="c">c</span><span class="c">a</span><span class="c">d</span><span class="c">a</span><span class="c">&nbsp;</span><span class="c">o</span><span class="c">p</span><span class="c">o</span><span class="c">r</span><span class="c">t</span><span class="c">u</span><span class="c">n</span><span class="c">i</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
-    <div class="stk " id="s4-b2" style="top:1440px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:118px"><span class="c">d</span><span class="c">e</span><span class="c">&nbsp;</span><span class="c">v</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">a</span></div><div class="bar"></div></div></div>
+    <div class="stk " id="s4-yun" style="top:1300px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg" style="font-size:90px"><span class="c">y</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">u</span><span class="c">n</span></div></div></div>
+    <div class="stk " id="s4-b" style="top:1240px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">para gestionar mejor</div><div class="bg" style="font-size:118px"><span class="c">c</span><span class="c">a</span><span class="c">d</span><span class="c">a</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">o</span><span class="c">p</span><span class="c">o</span><span class="c">r</span><span class="c">t</span><span class="c">u</span><span class="c">n</span><span class="c">i</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
+    <div class="stk " id="s4-b2" style="top:1440px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:118px"><span class="c">d</span><span class="c">e</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">v</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">a</span></div><div class="bar"></div></div></div>
     <div class="flash" id="s4-fl"></div>
   </div>
   <script>
@@ -91,6 +97,9 @@
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
         tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
+      const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
+        tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 
@@ -109,6 +118,7 @@
       FADE(tl, ["#s4-crm"], 3.30); KO(tl, "#s4-yun", 3.30);
       tl.to(["#s4-cam", "#s4-cam2"], { scale: 1.16, duration: 0.4, ease: "expo.out" }, 3.55);
       SM(tl, "#s4-b", 3.58); BG(tl, "#s4-b", 5.33, 0.02);
+      BR(tl, "#s4-br", 3.90, 5.30);
       BG(tl, "#s4-b2", 6.00, 0.03);
       window.__timelines["s4"] = tl;
     })();

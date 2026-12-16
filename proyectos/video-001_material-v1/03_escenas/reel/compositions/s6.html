@@ -46,7 +46,12 @@
     .pill svg path, .pill svg circle { fill: none; stroke: #3fd277; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
     .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
       box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.25); }
-    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .card img, .card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    /* Tomas de apoyo (Mixkit): verticales a pantalla completa; horizontales nítidas arriba sobre su copia desenfocada */
+    .broll { position: absolute; inset: 0; opacity: 0; overflow: hidden; background: #050806; }
+    .broll video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .broll .bgv { filter: blur(34px) brightness(.5); transform: scale(1.25); }
+    .broll .fgv { height: 608px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 
     #s6-cam, #s6-cam2 { transform-origin: 540px 560px; }
     #s6-glow { top: 160px; }
@@ -59,11 +64,12 @@
       <div class="stk " id="s6-b" style="top:170px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">en</div><div class="bg v" style="font-size:300px"><span class="c">C</span><span class="c">u</span><span class="c">s</span><span class="c">c</span><span class="c">o</span></div></div></div>
     </div>
     <div class="cam" id="s6-cam2"><video id="s6-cut" class="clip" data-start="1.95" data-duration="1.15" src="assets/video/seg06_T6_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="broll" id="s6-br" data-layout-allow-occlusion><video id="s6-br-b" class="clip bgv" data-start="2.9" data-duration="0.9" src="assets/broll/mixkit_4915.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video><video id="s6-br-f" class="clip fgv" data-start="2.9" data-duration="0.9" src="assets/broll/mixkit_4915.mp4" data-hf-media-start-basis="local" muted playsinline style="top:330px"></video></div>
     <svg class="ico" id="s6-pin" viewBox="0 0 200 200" style="left:800px;top:700px;width:170px;height:170px;z-index:8"><path class="dr" d="M100 182 C100 182 40 120 40 80 C40 46 68 20 100 20 C132 20 160 46 160 80 C160 120 100 182 100 182 Z"/><circle class="dr acc" cx="100" cy="80" r="22"/></svg>
-    <div class="stk " id="s6-a" style="top:1220px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">así que si quieres</div><div class="bg" style="font-size:100px"><span class="c">v</span><span class="c">e</span><span class="c">n</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c">&nbsp;</span><span class="c">t</span><span class="c">u</span><span class="c">&nbsp;</span><span class="c">p</span><span class="c">r</span><span class="c">o</span><span class="c">p</span><span class="c">i</span><span class="c">e</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
+    <div class="stk " id="s6-a" style="top:1220px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">así que si quieres</div><div class="bg" style="font-size:100px"><span class="c">v</span><span class="c">e</span><span class="c">n</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">t</span><span class="c">u</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">p</span><span class="c">r</span><span class="c">o</span><span class="c">p</span><span class="c">i</span><span class="c">e</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
     <div class="stk " id="s6-c" style="top:1220px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg" style="font-size:190px"><span class="c">e</span><span class="c">s</span><span class="c">c</span><span class="c">r</span><span class="c">í</span><span class="c">b</span><span class="c">e</span><span class="c">n</span><span class="c">o</span><span class="c">s</span></div><div class="bar"></div></div></div>
     <svg class="ico" id="s6-msg" viewBox="0 0 200 200" style="left:780px;top:1040px;width:190px;height:190px;z-index:8"><path class="dr" d="M30 40 L170 40 C176 40 180 44 180 50 L180 126 C180 132 176 136 170 136 L84 136 L46 168 L50 136 L30 136 C24 136 20 132 20 126 L20 50 C20 44 24 40 30 40 Z"/><path class="dr acc" d="M56 78 L144 78 M56 102 L120 102"/></svg>
-    <div class="stk " id="s6-d" style="top:1220px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">y descubre cómo</div><div class="bg v" style="font-size:108px"><span class="c">p</span><span class="c">o</span><span class="c">d</span><span class="c">e</span><span class="c">m</span><span class="c">o</span><span class="c">s</span><span class="c">&nbsp;</span><span class="c">a</span><span class="c">y</span><span class="c">u</span><span class="c">d</span><span class="c">a</span><span class="c">r</span><span class="c">t</span><span class="c">e</span></div><div class="bar"></div></div></div>
+    <div class="stk " id="s6-d" style="top:1220px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">y descubre cómo</div><div class="bg v" style="font-size:108px"><span class="c">p</span><span class="c">o</span><span class="c">d</span><span class="c">e</span><span class="c">m</span><span class="c">o</span><span class="c">s</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">a</span><span class="c">y</span><span class="c">u</span><span class="c">d</span><span class="c">a</span><span class="c">r</span><span class="c">t</span><span class="c">e</span></div><div class="bar"></div></div></div>
     <div class="flash" id="s6-fl"></div>
   </div>
   <script>
@@ -87,6 +93,9 @@
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
         tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
+      const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
+        tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 
@@ -104,6 +113,7 @@
       BG(tl, "#s6-c", 2.92, 0.03);
       DRAW(tl, "#s6-msg", 3.0, 0.55);
       KO(tl, "#s6-c", 3.66); FADE(tl, "#s6-msg", 3.66);
+      BR(tl, "#s6-br", 2.90, 3.70);
       SM(tl, "#s6-d", 3.80); BG(tl, "#s6-d", 4.63, 0.025);
       tl.to(["#s6-cam", "#s6-cam2"], { scale: 1.22, duration: 2.333, ease: "none" }, 3.8);
       tl.to("#s6-fl", { opacity: 1, duration: 0.22, ease: "power2.in" }, 5.913);
