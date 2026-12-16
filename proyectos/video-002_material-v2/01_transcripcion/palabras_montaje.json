@@ -1,0 +1,660 @@
+[
+ {
+  "seg": 1,
+  "text": "¿Eres",
+  "asr": 0,
+  "local": 0,
+  "t": 0.0
+ },
+ {
+  "seg": 1,
+  "text": "agente",
+  "asr": 0.4,
+  "local": 0.39,
+  "t": 0.39
+ },
+ {
+  "seg": 1,
+  "text": "inmobiliario",
+  "asr": 0.72,
+  "local": 0.79,
+  "t": 0.79
+ },
+ {
+  "seg": 1,
+  "text": "y",
+  "asr": 1.55,
+  "local": 1.53,
+  "t": 1.53
+ },
+ {
+  "seg": 1,
+  "text": "quieres",
+  "asr": 1.66,
+  "local": 1.65,
+  "t": 1.65
+ },
+ {
+  "seg": 1,
+  "text": "llevar",
+  "asr": 2.05,
+  "local": 2.13,
+  "t": 2.13
+ },
+ {
+  "seg": 1,
+  "text": "tu",
+  "asr": 2.42,
+  "local": 2.41,
+  "t": 2.41
+ },
+ {
+  "seg": 1,
+  "text": "carrera",
+  "asr": 2.54,
+  "local": 2.52,
+  "t": 2.52
+ },
+ {
+  "seg": 1,
+  "text": "al",
+  "asr": 3.02,
+  "local": 3.02,
+  "t": 3.02
+ },
+ {
+  "seg": 1,
+  "text": "siguiente",
+  "asr": 3.09,
+  "local": 3.15,
+  "t": 3.15
+ },
+ {
+  "seg": 1,
+  "text": "nivel?",
+  "asr": 3.51,
+  "local": 3.51,
+  "t": 3.51
+ },
+ {
+  "seg": 2,
+  "text": "En",
+  "asr": 0.13,
+  "local": 0.22,
+  "t": 4.453
+ },
+ {
+  "seg": 2,
+  "text": "Habita.pe",
+  "asr": 0.23,
+  "local": 0.31,
+  "t": 4.543
+ },
+ {
+  "seg": 2,
+  "text": "ponemos",
+  "asr": 0.96,
+  "local": 0.89,
+  "t": 5.123
+ },
+ {
+  "seg": 2,
+  "text": "a",
+  "asr": 1.52,
+  "local": 1.39,
+  "t": 5.623
+ },
+ {
+  "seg": 2,
+  "text": "tu",
+  "asr": 1.6,
+  "local": 1.72,
+  "t": 5.953
+ },
+ {
+  "seg": 2,
+  "text": "disposición",
+  "asr": 1.76,
+  "local": 1.87,
+  "t": 6.103
+ },
+ {
+  "seg": 2,
+  "text": "todo",
+  "asr": 2.76,
+  "local": 2.75,
+  "t": 6.983
+ },
+ {
+  "seg": 2,
+  "text": "un",
+  "asr": 3,
+  "local": 2.99,
+  "t": 7.223
+ },
+ {
+  "seg": 2,
+  "text": "ecosistema",
+  "asr": 3.1,
+  "local": 3.16,
+  "t": 7.393
+ },
+ {
+  "seg": 2,
+  "text": "tecnológico",
+  "asr": 3.6,
+  "local": 3.56,
+  "t": 7.793
+ },
+ {
+  "seg": 2,
+  "text": "para",
+  "asr": 4.44,
+  "local": 4.36,
+  "t": 8.593
+ },
+ {
+  "seg": 2,
+  "text": "potenciar",
+  "asr": 4.72,
+  "local": 4.66,
+  "t": 8.893
+ },
+ {
+  "seg": 2,
+  "text": "tu",
+  "asr": 5.59,
+  "local": 5.61,
+  "t": 9.843
+ },
+ {
+  "seg": 2,
+  "text": "trabajo.",
+  "asr": 5.62,
+  "local": 5.72,
+  "t": 9.953
+ },
+ {
+  "seg": 3,
+  "text": "Con tasaciones",
+  "asr": 0.14,
+  "local": 0.13,
+  "t": 10.53
+ },
+ {
+  "seg": 3,
+  "text": "automáticas,",
+  "asr": 1.07,
+  "local": 1.06,
+  "t": 11.46
+ },
+ {
+  "seg": 3,
+  "text": "análisis",
+  "asr": 2.44,
+  "local": 2.43,
+  "t": 12.83
+ },
+ {
+  "seg": 3,
+  "text": "de",
+  "asr": 2.82,
+  "local": 2.82,
+  "t": 13.22
+ },
+ {
+  "seg": 3,
+  "text": "mercado",
+  "asr": 2.96,
+  "local": 3.21,
+  "t": 13.61
+ },
+ {
+  "seg": 3,
+  "text": "y",
+  "asr": 3.52,
+  "local": 3.52,
+  "t": 13.92
+ },
+ {
+  "seg": 3,
+  "text": "herramientas",
+  "asr": 3.6,
+  "local": 3.6,
+  "t": 14.0
+ },
+ {
+  "seg": 3,
+  "text": "de",
+  "asr": 4.26,
+  "local": 4.13,
+  "t": 14.53
+ },
+ {
+  "seg": 3,
+  "text": "inteligencia",
+  "asr": 4.44,
+  "local": 4.4,
+  "t": 14.8
+ },
+ {
+  "seg": 3,
+  "text": "artificial.",
+  "asr": 5.08,
+  "local": 5.05,
+  "t": 15.45
+ },
+ {
+  "seg": 4,
+  "text": "Un",
+  "asr": 0.14,
+  "local": 0.13,
+  "t": 16.297
+ },
+ {
+  "seg": 4,
+  "text": "CRM",
+  "asr": 0.16,
+  "local": 0.23,
+  "t": 16.397
+ },
+ {
+  "seg": 4,
+  "text": "para",
+  "asr": 0.4,
+  "local": 0.47,
+  "t": 16.637
+ },
+ {
+  "seg": 4,
+  "text": "gestionar",
+  "asr": 0.72,
+  "local": 0.55,
+  "t": 16.717
+ },
+ {
+  "seg": 4,
+  "text": "clientes,",
+  "asr": 1.48,
+  "local": 1.5,
+  "t": 17.667
+ },
+ {
+  "seg": 4,
+  "text": "automatizar",
+  "asr": 2.33,
+  "local": 2.26,
+  "t": 18.427
+ },
+ {
+  "seg": 4,
+  "text": "procesos",
+  "asr": 3.05,
+  "local": 3.12,
+  "t": 19.287
+ },
+ {
+  "seg": 4,
+  "text": "y",
+  "asr": 3.67,
+  "local": 3.67,
+  "t": 19.837
+ },
+ {
+  "seg": 4,
+  "text": "chatbots",
+  "asr": 3.68,
+  "local": 3.81,
+  "t": 19.977
+ },
+ {
+  "seg": 4,
+  "text": "que",
+  "asr": 4.42,
+  "local": 4.41,
+  "t": 20.577
+ },
+ {
+  "seg": 4,
+  "text": "atienden",
+  "asr": 4.5,
+  "local": 4.51,
+  "t": 20.677
+ },
+ {
+  "seg": 4,
+  "text": "las",
+  "asr": 4.98,
+  "local": 4.73,
+  "t": 20.897
+ },
+ {
+  "seg": 4,
+  "text": "24",
+  "asr": 5.18,
+  "local": 5.28,
+  "t": 21.447
+ },
+ {
+  "seg": 4,
+  "text": "horas",
+  "asr": 5.79,
+  "local": 5.78,
+  "t": 21.947
+ },
+ {
+  "seg": 4,
+  "text": "por",
+  "asr": 6.35,
+  "local": 6.34,
+  "t": 22.507
+ },
+ {
+  "seg": 4,
+  "text": "ti.",
+  "asr": 6.54,
+  "local": 6.54,
+  "t": 22.707
+ },
+ {
+  "seg": 5,
+  "text": "Además,",
+  "asr": 0.03,
+  "local": 0.15,
+  "t": 23.083
+ },
+ {
+  "seg": 5,
+  "text": "tendrás",
+  "asr": 0.65,
+  "local": 0.61,
+  "t": 23.543
+ },
+ {
+  "seg": 5,
+  "text": "a",
+  "asr": 1.22,
+  "local": 1.19,
+  "t": 24.123
+ },
+ {
+  "seg": 5,
+  "text": "tu",
+  "asr": 1.3,
+  "local": 1.27,
+  "t": 24.203
+ },
+ {
+  "seg": 5,
+  "text": "disposición",
+  "asr": 1.46,
+  "local": 1.38,
+  "t": 24.313
+ },
+ {
+  "seg": 5,
+  "text": "total",
+  "asr": 2.4,
+  "local": 2.51,
+  "t": 25.443
+ },
+ {
+  "seg": 5,
+  "text": "una",
+  "asr": 3.02,
+  "local": 3.01,
+  "t": 25.943
+ },
+ {
+  "seg": 5,
+  "text": "agencia",
+  "asr": 3.24,
+  "local": 3.33,
+  "t": 26.263
+ },
+ {
+  "seg": 5,
+  "text": "de",
+  "asr": 3.59,
+  "local": 3.58,
+  "t": 26.513
+ },
+ {
+  "seg": 5,
+  "text": "marketing",
+  "asr": 3.7,
+  "local": 3.76,
+  "t": 26.693
+ },
+ {
+  "seg": 5,
+  "text": "para",
+  "asr": 4.2,
+  "local": 4.09,
+  "t": 27.023
+ },
+ {
+  "seg": 5,
+  "text": "promocionar",
+  "asr": 4.5,
+  "local": 4.44,
+  "t": 27.373
+ },
+ {
+  "seg": 5,
+  "text": "tus",
+  "asr": 5.08,
+  "local": 5.12,
+  "t": 28.053
+ },
+ {
+  "seg": 5,
+  "text": "propiedades.",
+  "asr": 5.39,
+  "local": 5.44,
+  "t": 28.373
+ },
+ {
+  "seg": 6,
+  "text": "Con",
+  "asr": 0.12,
+  "local": 0.12,
+  "t": 29.32
+ },
+ {
+  "seg": 6,
+  "text": "capacitación,",
+  "asr": 0.22,
+  "local": 0.21,
+  "t": 29.41
+ },
+ {
+  "seg": 6,
+  "text": "respaldo",
+  "asr": 1.3,
+  "local": 1.3,
+  "t": 30.5
+ },
+ {
+  "seg": 6,
+  "text": "legal",
+  "asr": 1.81,
+  "local": 1.8,
+  "t": 31.0
+ },
+ {
+  "seg": 6,
+  "text": "y",
+  "asr": 2.23,
+  "local": 2.22,
+  "t": 31.42
+ },
+ {
+  "seg": 6,
+  "text": "un",
+  "asr": 2.26,
+  "local": 2.3,
+  "t": 31.5
+ },
+ {
+  "seg": 6,
+  "text": "equipo",
+  "asr": 2.39,
+  "local": 2.58,
+  "t": 31.78
+ },
+ {
+  "seg": 6,
+  "text": "que",
+  "asr": 2.8,
+  "local": 2.74,
+  "t": 31.94
+ },
+ {
+  "seg": 6,
+  "text": "te",
+  "asr": 3.04,
+  "local": 3.03,
+  "t": 32.23
+ },
+ {
+  "seg": 6,
+  "text": "acompaña",
+  "asr": 3.1,
+  "local": 3.16,
+  "t": 32.36
+ },
+ {
+  "seg": 6,
+  "text": "para",
+  "asr": 3.76,
+  "local": 3.76,
+  "t": 32.96
+ },
+ {
+  "seg": 6,
+  "text": "seguir",
+  "asr": 3.91,
+  "local": 3.96,
+  "t": 33.16
+ },
+ {
+  "seg": 6,
+  "text": "creciendo.",
+  "asr": 4.26,
+  "local": 4.23,
+  "t": 33.43
+ },
+ {
+  "seg": 7,
+  "text": "Ya",
+  "asr": 0.01,
+  "local": 0.01,
+  "t": 34.043
+ },
+ {
+  "seg": 7,
+  "text": "sabes,",
+  "asr": 0.47,
+  "local": 0.47,
+  "t": 34.503
+ },
+ {
+  "seg": 7,
+  "text": "únete",
+  "asr": 0.81,
+  "local": 0.95,
+  "t": 34.983
+ },
+ {
+  "seg": 7,
+  "text": "al",
+  "asr": 1.26,
+  "local": 1.2,
+  "t": 35.233
+ },
+ {
+  "seg": 7,
+  "text": "equipo",
+  "asr": 1.44,
+  "local": 1.54,
+  "t": 35.573
+ },
+ {
+  "seg": 7,
+  "text": "de",
+  "asr": 1.98,
+  "local": 1.89,
+  "t": 35.923
+ },
+ {
+  "seg": 7,
+  "text": "Habita.pe,",
+  "asr": 2.16,
+  "local": 2.18,
+  "t": 36.213
+ },
+ {
+  "seg": 7,
+  "text": "completa",
+  "asr": 3.32,
+  "local": 3.28,
+  "t": 37.313
+ },
+ {
+  "seg": 7,
+  "text": "nuestro",
+  "asr": 3.79,
+  "local": 3.75,
+  "t": 37.783
+ },
+ {
+  "seg": 7,
+  "text": "formulario",
+  "asr": 4.2,
+  "local": 4.19,
+  "t": 38.223
+ },
+ {
+  "seg": 7,
+  "text": "y",
+  "asr": 4.83,
+  "local": 4.82,
+  "t": 38.853
+ },
+ {
+  "seg": 7,
+  "text": "empieza",
+  "asr": 4.96,
+  "local": 4.91,
+  "t": 38.943
+ },
+ {
+  "seg": 7,
+  "text": "a",
+  "asr": 5.24,
+  "local": 5.29,
+  "t": 39.323
+ },
+ {
+  "seg": 7,
+  "text": "crecer",
+  "asr": 5.3,
+  "local": 5.37,
+  "t": 39.403
+ },
+ {
+  "seg": 7,
+  "text": "con",
+  "asr": 5.96,
+  "local": 5.96,
+  "t": 39.993
+ },
+ {
+  "seg": 7,
+  "text": "nosotros.",
+  "asr": 6.61,
+  "local": 6.46,
+  "t": 40.493
+ }
+]

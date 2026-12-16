@@ -1,0 +1,144 @@
+<template>
+  <style>
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c1510; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .t { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: .92; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); opacity: 0; }
+    .l { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 300; color: #fff;
+      text-transform: lowercase; line-height: 1; letter-spacing: -0.01em; white-space: nowrap;
+      text-shadow: 0 0 28px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); opacity: 0; }
+    .g { color: transparent; background: linear-gradient(180deg, #8ff5b4 0%, #3fd277 42%, #1f9a49 100%); -webkit-background-clip: text;
+      background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none;
+      filter: drop-shadow(0 0 22px rgba(63,210,119,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.35)); }
+    .glow { position: absolute; width: 900px; height: 420px; left: 90px; border-radius: 50%; opacity: 0; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(255,255,255,.55), rgba(143,245,180,.28) 45%, rgba(63,210,119,0) 100%); filter: blur(10px); }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
+    .wipe { position: absolute; inset: 0; z-index: 31; pointer-events: none; opacity: 0; background: #fbfbf8; }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); }
+    .ico path, .ico circle, .ico rect, .ico line, .ico polyline { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .ico .acc { stroke: #3fd277; }
+    /* Referencia 2: papel blanco con forma negra en la esquina, tinta oscura y verde liso */
+    .papel { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #ffffff 0%, #f6f7f3 60%, #e9ece6 100%); }
+    .estrella { position: absolute; width: 760px; height: 760px; opacity: 0; }
+    .estrella path { fill: #0d1a12; }
+    .tinta { color: #10241a; text-shadow: none; }
+    .verde { color: #23A74F; text-shadow: none; }
+    .papel-ico { filter: none; }
+    .papel-ico path, .papel-ico circle, .papel-ico rect, .papel-ico line, .papel-ico polyline { stroke: #10241a; }
+    .papel-ico .acc { stroke: #23A74F; }
+    .linea { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 400;
+      font-size: 44px; letter-spacing: -0.01em; white-space: nowrap; color: #10241a; }
+    .linea .ch { opacity: 0; }
+    .linea.blanca { color: #fff; }
+    /* Negro con resplandor verde en las esquinas (corte de la referencia 2) */
+    .negro { position: absolute; inset: 0; background:
+      radial-gradient(55% 32% at 100% 0%, rgba(35,167,79,.55), rgba(35,167,79,0) 70%),
+      radial-gradient(55% 32% at 0% 100%, rgba(35,167,79,.45), rgba(35,167,79,0) 70%), #060907; }
+    .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
+      box-shadow: 0 30px 80px rgba(0,0,0,.35), 0 0 0 2px rgba(255,255,255,.5); }
+    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+    #s7-cam, #s7-cam2 { transform-origin: 540px 480px; }
+    #s7-ya { top: 300px; font-size: 64px; }
+    #s7-glow { top: 360px; }
+    #s7-unete { top: 372px; font-size: 230px; }
+    #s7-logo { position: absolute; left: 286px; top: 300px; width: 508px; height: 204px; background: #fff; border-radius: 30px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.28), 0 0 0 2px rgba(255,255,255,.6); opacity: 0; z-index: 8; }
+    #s7-logo img { position: absolute; left: 44px; top: 34px; width: 420px; height: 136px; object-fit: contain; }
+    #s7-form { position: absolute; left: 160px; top: 930px; width: 760px; padding: 30px 36px 34px; border-radius: 34px; opacity: 0; z-index: 9;
+      background: rgba(255,255,255,.94); box-shadow: 0 24px 70px rgba(0,0,0,.3); font-family: "Poppins", sans-serif; }
+    #s7-form .hd { display: flex; align-items: center; gap: 22px; }
+    #s7-form .av { flex: none; width: 84px; height: 84px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px #23A74F;
+      display: flex; align-items: center; justify-content: center; }
+    #s7-form .av img { width: 54px; height: 54px; }
+    #s7-form .u { font-weight: 400; font-size: 34px; color: #5c6b62; text-transform: lowercase; }
+    #s7-form .m { font-weight: 800; font-size: 58px; color: #12301f; letter-spacing: -0.02em; line-height: 1.05; text-transform: lowercase; }
+    #s7-form .in { height: 54px; border-radius: 14px; background: #eef2ee; margin-top: 22px; }
+    #s7-form .bt { width: 120px; height: 64px; border-radius: 32px; background: #23A74F; margin: 24px 0 0 auto; display: flex;
+      align-items: center; justify-content: center; }
+    #s7-form .bt svg { width: 36px; height: 36px; }
+    #s7-emp { top: 300px; font-size: 64px; }
+    #s7-crecer { top: 362px; font-size: 190px; }
+    #s7-con { top: 300px; font-size: 64px; }
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s7-cam"><video id="s7-v" class="clip" data-start="0" data-duration="6.7333" src="assets/video/seg07_T7.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="0"></video></div>
+    <div class="layer" id="s7-behind" data-layout-allow-occlusion data-layout-allow-overlap>
+      <div class="glow" id="s7-glow"></div>
+      <div class="t g" id="s7-unete">únete</div>
+    </div>
+    <div class="cam" id="s7-cam2"><video id="s7-cut" class="clip" data-start="0.85" data-duration="1.45" src="assets/video/seg07_T7_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div class="l" id="s7-ya" data-layout-allow-overlap>ya sabes,</div>
+    <div id="s7-logo"><img src="assets/img/logo-habita-recorte.png" alt="Habita.pe"></div>
+    <div id="s7-form">
+      <div class="hd"><div class="av"><img src="assets/img/iso-habita.svg" alt=""></div>
+        <div><div class="u">completa nuestro</div><div class="m">formulario</div></div></div>
+      <div class="in"></div><div class="in"></div>
+      <div class="bt"><svg viewBox="0 0 40 40"><path d="M8 20 L30 20 M20 10 L30 20 L20 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </div>
+    <div class="l" id="s7-emp" data-layout-allow-overlap>y empieza a</div>
+    <div class="t g" id="s7-crecer" data-layout-allow-overlap>crecer</div>
+    <div class="l" id="s7-con" data-layout-allow-overlap>con nosotros</div>
+    <div class="flash" id="s7-fl"></div>
+    <div class="wipe" id="s7-wipe"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.35, y: 24, filter: "blur(14px)" },
+        { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "back.out(1.6)", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, t);
+      const LT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 16, scaleX: 1.14 },
+        { opacity: 1, y: 0, scaleX: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, t);
+      const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
+      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      const ENTER = (tl, cams, flash, o = "540px 700px", s0 = 1.0) => {
+        tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Línea que se escribe letra a letra (referencia 2): las letras aparecen repartidas entre a y b
+      const TYPE = (tl, sel, a, b) => { tl.set(sel, { opacity: 1 }, a); const cs = document.querySelectorAll(sel + " .ch");
+        cs.forEach((c, i) => tl.set(c, { opacity: 1 }, +(a + (b - a) * i / cs.length).toFixed(3))); };
+      // Forma negra de la esquina: entra girando y respira despacio
+      const STAR = (tl, sel, t, d) => { tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.6, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { rotate: 12, duration: d, ease: "none" }, t + 0.6); };
+
+      ENTER(tl, ["#s7-cam", "#s7-cam2"], "#s7-fl", "540px 480px", 1.22);
+      tl.set(["#s7-cam", "#s7-cam2"], { y: 130 }, 0);
+      tl.to(["#s7-cam", "#s7-cam2"], { scale: 1.3, duration: 4.5, ease: "none" }, 0.34);
+      LT(tl, "#s7-ya", 0.01);
+      OUT(tl, "#s7-ya", 0.88);
+      GLOW(tl, "#s7-glow", 0.95, 1.1); IN(tl, "#s7-unete", 0.95);
+      OUT(tl, "#s7-unete", 2.10);
+      // «de Habita.pe»: tarjeta con el logo oficial
+      tl.fromTo("#s7-logo", { opacity: 0, y: -40, scale: 0.8, rotateX: 30, transformPerspective: 1200 },
+        { opacity: 1, y: 0, scale: 1, rotateX: 0, duration: 0.5, ease: "back.out(1.5)", immediateRender: false }, 2.18);
+      tl.to("#s7-logo", { opacity: 0, y: -30, scale: 0.94, filter: "blur(6px)", duration: 0.2, ease: "power3.in" }, 3.20);
+      // «completa nuestro formulario»: tarjeta tipo mensaje (sin datos)
+      tl.fromTo("#s7-form", { opacity: 0, y: 140, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, 3.28);
+      tl.fromTo("#s7-form .m", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 4.19);
+      tl.fromTo("#s7-form .in", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.4, ease: "power3.out", stagger: 0.12, immediateRender: false }, 3.55);
+      tl.to("#s7-form", { opacity: 0, y: 80, filter: "blur(6px)", duration: 0.25, ease: "power3.in" }, 4.80);
+      LT(tl, "#s7-emp", 4.91);
+      tl.to(["#s7-cam", "#s7-cam2"], { scale: 1.42, duration: 0.3, ease: "expo.out", overwrite: "auto" }, 5.35);
+      tl.to(["#s7-cam", "#s7-cam2"], { scale: 1.46, duration: 1.1, ease: "none" }, 5.65);
+      IN(tl, "#s7-crecer", 5.37);
+      tl.to("#s7-emp", { opacity: 0, duration: 0.15 }, 5.90);
+      LT(tl, "#s7-con", 5.96);
+      tl.fromTo("#s7-wipe", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.in" }, 6.513);
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

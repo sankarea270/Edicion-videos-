@@ -1,0 +1,108 @@
+<template>
+  <style>
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c1510; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .t { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: .92; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); opacity: 0; }
+    .l { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 300; color: #fff;
+      text-transform: lowercase; line-height: 1; letter-spacing: -0.01em; white-space: nowrap;
+      text-shadow: 0 0 28px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); opacity: 0; }
+    .g { color: transparent; background: linear-gradient(180deg, #8ff5b4 0%, #3fd277 42%, #1f9a49 100%); -webkit-background-clip: text;
+      background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none;
+      filter: drop-shadow(0 0 22px rgba(63,210,119,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.35)); }
+    .glow { position: absolute; width: 900px; height: 420px; left: 90px; border-radius: 50%; opacity: 0; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(255,255,255,.55), rgba(143,245,180,.28) 45%, rgba(63,210,119,0) 100%); filter: blur(10px); }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
+    .wipe { position: absolute; inset: 0; z-index: 31; pointer-events: none; opacity: 0; background: #fbfbf8; }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); }
+    .ico path, .ico circle, .ico rect, .ico line, .ico polyline { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .ico .acc { stroke: #3fd277; }
+    /* Referencia 2: papel blanco con forma negra en la esquina, tinta oscura y verde liso */
+    .papel { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #ffffff 0%, #f6f7f3 60%, #e9ece6 100%); }
+    .estrella { position: absolute; width: 760px; height: 760px; opacity: 0; }
+    .estrella path { fill: #0d1a12; }
+    .tinta { color: #10241a; text-shadow: none; }
+    .verde { color: #23A74F; text-shadow: none; }
+    .papel-ico { filter: none; }
+    .papel-ico path, .papel-ico circle, .papel-ico rect, .papel-ico line, .papel-ico polyline { stroke: #10241a; }
+    .papel-ico .acc { stroke: #23A74F; }
+    .linea { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 400;
+      font-size: 44px; letter-spacing: -0.01em; white-space: nowrap; color: #10241a; }
+    .linea .ch { opacity: 0; }
+    .linea.blanca { color: #fff; }
+    /* Negro con resplandor verde en las esquinas (corte de la referencia 2) */
+    .negro { position: absolute; inset: 0; background:
+      radial-gradient(55% 32% at 100% 0%, rgba(35,167,79,.55), rgba(35,167,79,0) 70%),
+      radial-gradient(55% 32% at 0% 100%, rgba(35,167,79,.45), rgba(35,167,79,0) 70%), #060907; }
+    .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
+      box-shadow: 0 30px 80px rgba(0,0,0,.35), 0 0 0 2px rgba(255,255,255,.5); }
+    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+    .s6-row { position: absolute; left: 120px; width: 840px; height: 170px; opacity: 0; }
+    .s6-row .ico { left: 0; top: 0; width: 150px; height: 150px; }
+    .s6-row .tx { position: absolute; left: 190px; top: 18px; font-family: "Poppins", sans-serif; font-weight: 800; font-size: 84px;
+      letter-spacing: -0.03em; text-transform: lowercase; color: #fff; white-space: nowrap; line-height: 1; }
+    .s6-row .sub2 { position: absolute; left: 192px; top: 106px; font-family: "Poppins", sans-serif; font-weight: 300; font-size: 44px;
+      color: rgba(255,255,255,.8); white-space: nowrap; text-transform: lowercase; }
+    #s6-r1 { top: 520px; } #s6-r2 { top: 760px; } #s6-r3 { top: 1000px; }
+    #s6-seg { top: 640px; font-size: 64px; }
+    #s6-crec { top: 720px; font-size: 165px; }
+    #s6-flecha { left: 465px; top: 990px; width: 150px; height: 150px; }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+
+    <div class="negro"></div>
+    <div class="s6-row" id="s6-r1"><svg class="ico" id="s6-i1" viewBox="0 0 200 200" style=""><path class="dr" d="M100 52 C80 40 50 38 26 44 L26 158 C50 152 80 154 100 166 C120 154 150 152 174 158 L174 44 C150 38 120 40 100 52 Z"/><path class="dr acc" d="M100 52 L100 166"/></svg><div class="tx">capacitación</div></div>
+    <div class="s6-row" id="s6-r2"><svg class="ico" id="s6-i2" viewBox="0 0 200 200" style=""><path class="dr" d="M100 24 L164 48 L164 100 C164 140 136 166 100 178 C64 166 36 140 36 100 L36 48 Z"/><path class="dr acc" d="M72 102 L94 124 L130 82"/></svg><div class="tx">respaldo legal</div></div>
+    <div class="s6-row" id="s6-r3"><svg class="ico" id="s6-i3" viewBox="0 0 200 200" style=""><circle class="dr" cx="72" cy="72" r="26"/><circle class="dr acc" cx="134" cy="78" r="22"/><path class="dr" d="M24 168 C24 128 46 110 72 110 C98 110 120 128 120 168"/><path class="dr acc" d="M112 120 C120 114 128 112 134 112 C156 112 176 128 176 162"/></svg><div class="tx">un equipo</div><div class="sub2">que te acompaña</div></div>
+    <div class="l" id="s6-seg">para seguir</div>
+    <div class="t g" id="s6-crec">creciendo</div>
+    <svg class="ico" id="s6-flecha" viewBox="0 0 200 200" style=""><path class="dr" d="M40 160 L160 40"/><path class="dr acc" d="M88 40 L160 40 L160 112"/></svg>
+    <div class="flash" id="s6-fl"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.35, y: 24, filter: "blur(14px)" },
+        { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "back.out(1.6)", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, t);
+      const LT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 16, scaleX: 1.14 },
+        { opacity: 1, y: 0, scaleX: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, t);
+      const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
+      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      const ENTER = (tl, cams, flash, o = "540px 700px", s0 = 1.0) => {
+        tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Línea que se escribe letra a letra (referencia 2): las letras aparecen repartidas entre a y b
+      const TYPE = (tl, sel, a, b) => { tl.set(sel, { opacity: 1 }, a); const cs = document.querySelectorAll(sel + " .ch");
+        cs.forEach((c, i) => tl.set(c, { opacity: 1 }, +(a + (b - a) * i / cs.length).toFixed(3))); };
+      // Forma negra de la esquina: entra girando y respira despacio
+      const STAR = (tl, sel, t, d) => { tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.6, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { rotate: 12, duration: d, ease: "none" }, t + 0.6); };
+
+      tl.fromTo("#s6-fl", { opacity: 0.5 }, { opacity: 0, duration: 0.3, immediateRender: false }, 0);
+      [["#s6-r1", "#s6-i1", 0.21], ["#s6-r2", "#s6-i2", 1.30], ["#s6-r3", "#s6-i3", 2.58]].forEach(([r, i, t], k, a) => {
+        tl.fromTo(r, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out", immediateRender: false }, t);
+        DRAW(tl, i, t, 0.5);
+        if (k > 0) tl.to(a[k - 1][0], { opacity: 0.35, duration: 0.25 }, t); });
+      tl.fromTo("#s6-r3 .sub2", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, 3.16);
+      tl.to(["#s6-r1", "#s6-r2", "#s6-r3"], { opacity: 0, y: -40, filter: "blur(8px)", duration: 0.18, ease: "power3.in", stagger: 0.02 }, 3.54);
+      LT(tl, "#s6-seg", 3.76);
+      IN(tl, "#s6-crec", 4.23);
+      DRAW(tl, "#s6-flecha", 4.15, 0.5);
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

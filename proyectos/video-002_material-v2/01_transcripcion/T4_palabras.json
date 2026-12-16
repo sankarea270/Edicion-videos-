@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Un",
+    "start": 0.03,
+    "end": 0.19,
+    "id": "w0"
+  },
+  {
+    "text": "CRM",
+    "start": 0.38,
+    "end": 0.47,
+    "id": "w1"
+  },
+  {
+    "text": "para",
+    "start": 0.47,
+    "end": 0.85,
+    "id": "w2"
+  },
+  {
+    "text": "gestionar",
+    "start": 0.85,
+    "end": 1.7,
+    "id": "w3"
+  },
+  {
+    "text": "clientes,",
+    "start": 1.7,
+    "end": 2.6,
+    "id": "w4"
+  },
+  {
+    "text": "automatizar",
+    "start": 2.6,
+    "end": 3.3,
+    "id": "w5"
+  },
+  {
+    "text": "procesos",
+    "start": 3.3,
+    "end": 3.78,
+    "id": "w6"
+  },
+  {
+    "text": "y",
+    "start": 3.78,
+    "end": 3.94,
+    "id": "w7"
+  },
+  {
+    "text": "chatbots",
+    "start": 3.94,
+    "end": 4.59,
+    "id": "w8"
+  },
+  {
+    "text": "que",
+    "start": 4.69,
+    "end": 4.8,
+    "id": "w9"
+  },
+  {
+    "text": "atienden",
+    "start": 4.8,
+    "end": 5.28,
+    "id": "w10"
+  },
+  {
+    "text": "las",
+    "start": 5.28,
+    "end": 5.47,
+    "id": "w11"
+  },
+  {
+    "text": "24",
+    "start": 5.52,
+    "end": 6,
+    "id": "w12"
+  },
+  {
+    "text": "horas",
+    "start": 6.06,
+    "end": 6.44,
+    "id": "w13"
+  },
+  {
+    "text": "por",
+    "start": 6.62,
+    "end": 6.72,
+    "id": "w14"
+  },
+  {
+    "text": "ti.",
+    "start": 6.72,
+    "end": 6.88,
+    "id": "w15"
+  }
+]

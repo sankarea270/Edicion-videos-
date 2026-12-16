@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Contasaciones",
+    "start": 0.02,
+    "end": 1.07,
+    "id": "w0"
+  },
+  {
+    "text": "automáticas,",
+    "start": 1.07,
+    "end": 2.19,
+    "id": "w1"
+  },
+  {
+    "text": "análisis",
+    "start": 2.19,
+    "end": 2.95,
+    "id": "w2"
+  },
+  {
+    "text": "de",
+    "start": 2.95,
+    "end": 3.13,
+    "id": "w3"
+  },
+  {
+    "text": "mercado",
+    "start": 3.13,
+    "end": 3.78,
+    "id": "w4"
+  },
+  {
+    "text": "y",
+    "start": 3.78,
+    "end": 3.96,
+    "id": "w5"
+  },
+  {
+    "text": "herramientas",
+    "start": 3.96,
+    "end": 4.58,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 4.58,
+    "end": 4.7,
+    "id": "w7"
+  },
+  {
+    "text": "inteligencia",
+    "start": 4.7,
+    "end": 5.44,
+    "id": "w8"
+  },
+  {
+    "text": "artificial.",
+    "start": 5.44,
+    "end": 6,
+    "id": "w9"
+  }
+]

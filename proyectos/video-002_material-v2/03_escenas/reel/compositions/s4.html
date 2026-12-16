@@ -1,0 +1,144 @@
+<template>
+  <style>
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c1510; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .t { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 800;
+      text-transform: lowercase; color: #fff; line-height: .92; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.25); opacity: 0; }
+    .l { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 300; color: #fff;
+      text-transform: lowercase; line-height: 1; letter-spacing: -0.01em; white-space: nowrap;
+      text-shadow: 0 0 28px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); opacity: 0; }
+    .g { color: transparent; background: linear-gradient(180deg, #8ff5b4 0%, #3fd277 42%, #1f9a49 100%); -webkit-background-clip: text;
+      background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none;
+      filter: drop-shadow(0 0 22px rgba(63,210,119,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.35)); }
+    .glow { position: absolute; width: 900px; height: 420px; left: 90px; border-radius: 50%; opacity: 0; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(255,255,255,.55), rgba(143,245,180,.28) 45%, rgba(63,210,119,0) 100%); filter: blur(10px); }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
+    .wipe { position: absolute; inset: 0; z-index: 31; pointer-events: none; opacity: 0; background: #fbfbf8; }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); }
+    .ico path, .ico circle, .ico rect, .ico line, .ico polyline { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .ico .acc { stroke: #3fd277; }
+    /* Referencia 2: papel blanco con forma negra en la esquina, tinta oscura y verde liso */
+    .papel { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #ffffff 0%, #f6f7f3 60%, #e9ece6 100%); }
+    .estrella { position: absolute; width: 760px; height: 760px; opacity: 0; }
+    .estrella path { fill: #0d1a12; }
+    .tinta { color: #10241a; text-shadow: none; }
+    .verde { color: #23A74F; text-shadow: none; }
+    .papel-ico { filter: none; }
+    .papel-ico path, .papel-ico circle, .papel-ico rect, .papel-ico line, .papel-ico polyline { stroke: #10241a; }
+    .papel-ico .acc { stroke: #23A74F; }
+    .linea { position: absolute; left: 120px; width: 840px; text-align: center; font-family: "Poppins", sans-serif; font-weight: 400;
+      font-size: 44px; letter-spacing: -0.01em; white-space: nowrap; color: #10241a; }
+    .linea .ch { opacity: 0; }
+    .linea.blanca { color: #fff; }
+    /* Negro con resplandor verde en las esquinas (corte de la referencia 2) */
+    .negro { position: absolute; inset: 0; background:
+      radial-gradient(55% 32% at 100% 0%, rgba(35,167,79,.55), rgba(35,167,79,0) 70%),
+      radial-gradient(55% 32% at 0% 100%, rgba(35,167,79,.45), rgba(35,167,79,0) 70%), #060907; }
+    .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
+      box-shadow: 0 30px 80px rgba(0,0,0,.35), 0 0 0 2px rgba(255,255,255,.5); }
+    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+    #root { background: #f6f7f3; }
+    #s4-star { left: -420px; top: 1380px; }
+    #s4-crm { top: 380px; font-size: 300px; }
+    #s4-cli { top: 690px; font-size: 90px; }
+    #s4-lap { left: 120px; top: 880px; width: 840px; height: 560px; }
+    #s4-aut { top: 400px; font-size: 150px; }
+    #s4-proc { top: 560px; font-size: 150px; }
+    #s4-nodos { left: 290px; top: 760px; width: 500px; height: 500px; }
+    #s4-black { position: absolute; inset: 0; opacity: 0; }
+    .burb { position: absolute; display: flex; align-items: center; gap: 22px; padding: 28px 34px; border-radius: 40px; opacity: 0; }
+    .burb i { width: 22px; height: 22px; border-radius: 50%; background: currentColor; display: block; }
+    #s4-b1 { left: 120px; top: 560px; background: rgba(255,255,255,.12); color: #fff; border-bottom-left-radius: 10px; }
+    #s4-b2 { left: 560px; top: 720px; background: #23A74F; color: #fff; border-bottom-right-radius: 10px; box-shadow: 0 0 40px rgba(35,167,79,.5); }
+    #s4-b2 .av { width: 64px; height: 64px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+    #s4-b2 .av img { width: 42px; height: 42px; }
+    #s4-24 { top: 880px; font-size: 330px; }
+    #s4-horas { top: 1170px; font-size: 120px; }
+    #s4-reloj { left: 440px; top: 640px; width: 200px; height: 200px; }
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+
+    <div class="papel"></div>
+    <svg class="estrella" id="s4-star" viewBox="0 0 200 200" style=""><path d="M100 0 C108 70 130 92 200 100 C130 108 108 130 100 200 C92 130 70 108 0 100 C70 92 92 70 100 0 Z"/></svg>
+    <div class="linea " id="s4-l1" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">u</span><span class="ch">n</span><span class="ch">&nbsp;</span><span class="ch">c</span><span class="ch">r</span><span class="ch">m</span><span class="ch">&nbsp;</span><span class="ch">p</span><span class="ch">a</span><span class="ch">r</span><span class="ch">a</span><span class="ch">&nbsp;</span><span class="ch">g</span><span class="ch">e</span><span class="ch">s</span><span class="ch">t</span><span class="ch">i</span><span class="ch">o</span><span class="ch">n</span><span class="ch">a</span><span class="ch">r</span><span class="ch">&nbsp;</span><span class="ch">c</span><span class="ch">l</span><span class="ch">i</span><span class="ch">e</span><span class="ch">n</span><span class="ch">t</span><span class="ch">e</span><span class="ch">s</span></div>
+    <div class="t tinta" id="s4-crm">crm</div>
+    <div class="t verde" id="s4-cli">gestionar clientes</div>
+    <div class="card" id="s4-lap"><img src="assets/img/Automatizacion-y-Marketing-Inmobiliario.jpg" alt="Panel de Habita.pe en un portátil"></div>
+    <div class="linea " id="s4-l2" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">a</span><span class="ch">u</span><span class="ch">t</span><span class="ch">o</span><span class="ch">m</span><span class="ch">a</span><span class="ch">t</span><span class="ch">i</span><span class="ch">z</span><span class="ch">a</span><span class="ch">r</span><span class="ch">&nbsp;</span><span class="ch">p</span><span class="ch">r</span><span class="ch">o</span><span class="ch">c</span><span class="ch">e</span><span class="ch">s</span><span class="ch">o</span><span class="ch">s</span></div>
+    <div class="t tinta" id="s4-aut">automatizar</div>
+    <div class="t verde" id="s4-proc">procesos</div>
+    <svg class="ico papel-ico" id="s4-nodos" viewBox="0 0 200 200" style=""><circle class="dr" cx="40" cy="100" r="22"/><circle class="dr acc" cx="100" cy="100" r="22"/><circle class="dr" cx="160" cy="100" r="22"/><path class="dr acc" d="M62 100 L78 100 M122 100 L138 100"/></svg>
+    <div id="s4-black"><div class="negro"></div>
+      <div class="linea blanca" id="s4-l3" style="top:300px;font-size:48px" data-layout-allow-overlap><span class="ch">y</span><span class="ch">&nbsp;</span><span class="ch">c</span><span class="ch">h</span><span class="ch">a</span><span class="ch">t</span><span class="ch">b</span><span class="ch">o</span><span class="ch">t</span><span class="ch">s</span><span class="ch">&nbsp;</span><span class="ch">q</span><span class="ch">u</span><span class="ch">e</span><span class="ch">&nbsp;</span><span class="ch">a</span><span class="ch">t</span><span class="ch">i</span><span class="ch">e</span><span class="ch">n</span><span class="ch">d</span><span class="ch">e</span><span class="ch">n</span></div>
+      <div class="burb" id="s4-b1"><i></i><i></i><i></i></div>
+      <div class="burb" id="s4-b2"><div class="av"><img src="assets/img/iso-habita.svg" alt=""></div><i></i><i></i><i></i></div>
+      <svg class="ico" id="s4-reloj" viewBox="0 0 200 200" style=""><circle class="dr" cx="100" cy="100" r="76"/><path class="dr acc" d="M100 56 L100 100 L134 120"/></svg>
+      <div class="t g" id="s4-24">00</div>
+      <div class="t" id="s4-horas">horas por ti</div>
+    </div>
+    <div class="flash" id="s4-fl"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const IN = (tl, sel, t, extra = {}) => tl.fromTo(sel, { opacity: 0, scale: 1.35, y: 24, filter: "blur(14px)" },
+        { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "back.out(1.6)", immediateRender: false, ...extra }, t);
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.92, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, t);
+      const LT = (tl, sel, t) => tl.fromTo(sel, { opacity: 0, y: 16, scaleX: 1.14 },
+        { opacity: 1, y: 0, scaleX: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, t);
+      const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
+      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      const ENTER = (tl, cams, flash, o = "540px 700px", s0 = 1.0) => {
+        tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      // Línea que se escribe letra a letra (referencia 2): las letras aparecen repartidas entre a y b
+      const TYPE = (tl, sel, a, b) => { tl.set(sel, { opacity: 1 }, a); const cs = document.querySelectorAll(sel + " .ch");
+        cs.forEach((c, i) => tl.set(c, { opacity: 1 }, +(a + (b - a) * i / cs.length).toFixed(3))); };
+      // Forma negra de la esquina: entra girando y respira despacio
+      const STAR = (tl, sel, t, d) => { tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.6, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { rotate: 12, duration: d, ease: "none" }, t + 0.6); };
+
+      tl.fromTo("#root", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
+      STAR(tl, "#s4-star", 0.0, 3.0);
+      TYPE(tl, "#s4-l1", 0.13, 1.9);
+      IN(tl, "#s4-crm", 0.23);
+      IN(tl, "#s4-cli", 0.55);
+      tl.fromTo("#s4-lap", { opacity: 0, y: 160, rotateX: 22, transformPerspective: 1400 }, { opacity: 1, y: 0, rotateX: 0, duration: 0.6, ease: "expo.out", immediateRender: false }, 0.55);
+      tl.fromTo("#s4-lap img", { scale: 1.12 }, { scale: 1.0, duration: 1.8, ease: "none", immediateRender: false }, 0.55);
+      tl.to(["#s4-crm", "#s4-cli", "#s4-l1", "#s4-lap"], { opacity: 0, y: -40, filter: "blur(10px)", duration: 0.22, ease: "power3.in" }, 2.05);
+      // automatizar procesos: tres nodos que se conectan
+      TYPE(tl, "#s4-l2", 2.26, 3.3);
+      IN(tl, "#s4-aut", 2.26);
+      IN(tl, "#s4-proc", 3.12);
+      DRAW(tl, "#s4-nodos", 2.40, 0.9);
+      // corte a negro con resplandor verde (referencia 2): chatbots que atienden las 24 horas
+      tl.set("#s4-black", { opacity: 1 }, 3.67);
+      tl.fromTo("#s4-fl", { opacity: 0.8 }, { opacity: 0, duration: 0.3, immediateRender: false }, 3.67);
+      TYPE(tl, "#s4-l3", 3.70, 5.1);
+      tl.fromTo("#s4-b1", { opacity: 0, scale: 0.6, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.8)", immediateRender: false }, 3.81);
+      tl.fromTo("#s4-b2", { opacity: 0, scale: 0.6, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.8)", immediateRender: false }, 4.51);
+      tl.fromTo(".burb i", { y: 0 }, { y: -10, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 5, stagger: 0.08, immediateRender: false }, 3.95);
+      tl.to(["#s4-b1", "#s4-b2"], { opacity: 0, y: -40, duration: 0.25, ease: "power3.in" }, 5.10);
+      DRAW(tl, "#s4-reloj", 5.15, 0.6);
+      IN(tl, "#s4-24", 5.28);
+      const n = { v: 0 }; const el = document.querySelector("#s4-24");
+      tl.fromTo(n, { v: 0 }, { v: 24, duration: 0.5, ease: "power2.out", immediateRender: false,
+        onUpdate: () => { el.textContent = String(Math.round(n.v)).padStart(2, "0"); } }, 5.28);
+      IN(tl, "#s4-horas", 5.78);
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

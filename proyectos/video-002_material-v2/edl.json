@@ -1,0 +1,69 @@
+{
+ "fps": 30,
+ "duracion_voz": 40.7665,
+ "segmentos": [
+  {
+   "seg": 1,
+   "clip": "T1V2_1080.mp4",
+   "fuente_in": 0.5333,
+   "fuente_out": 4.7667,
+   "inicio": 0.0,
+   "duracion": 4.2334,
+   "imagen": true
+  },
+  {
+   "seg": 2,
+   "clip": "T2V2_1080.mp4",
+   "fuente_in": 0.4667,
+   "fuente_out": 6.6333,
+   "inicio": 4.2334,
+   "duracion": 6.1666,
+   "imagen": true
+  },
+  {
+   "seg": 3,
+   "clip": "T3V2_1080.mp4",
+   "fuente_in": 0.3667,
+   "fuente_out": 6.1333,
+   "inicio": 10.4,
+   "duracion": 5.7666,
+   "imagen": true
+  },
+  {
+   "seg": 4,
+   "clip": "T4V2_off.mp4",
+   "fuente_in": 0.2667,
+   "fuente_out": 7.0333,
+   "inicio": 16.1666,
+   "duracion": 6.7666,
+   "imagen": false
+  },
+  {
+   "seg": 5,
+   "clip": "T5V2_1080.mp4",
+   "fuente_in": 0.0,
+   "fuente_out": 6.2667,
+   "inicio": 22.9332,
+   "duracion": 6.2667,
+   "imagen": true
+  },
+  {
+   "seg": 6,
+   "clip": "T6V2_off.mp4",
+   "fuente_in": 0.2,
+   "fuente_out": 5.0333,
+   "inicio": 29.1999,
+   "duracion": 4.8333,
+   "imagen": false
+  },
+  {
+   "seg": 7,
+   "clip": "T7V2_1080.mp4",
+   "fuente_in": 0.0,
+   "fuente_out": 6.7333,
+   "inicio": 34.0332,
+   "duracion": 6.7333,
+   "imagen": true
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "text": "¿Eres",
+    "start": 0.01,
+    "end": 0.36,
+    "id": "w0"
+  },
+  {
+    "text": "agente",
+    "start": 0.36,
+    "end": 0.8,
+    "id": "w1"
+  },
+  {
+    "text": "inmobiliario",
+    "start": 0.93,
+    "end": 1.7,
+    "id": "w2"
+  },
+  {
+    "text": "y",
+    "start": 1.7,
+    "end": 1.77,
+    "id": "w3"
+  },
+  {
+    "text": "quieres",
+    "start": 1.77,
+    "end": 2.25,
+    "id": "w4"
+  },
+  {
+    "text": "llevar",
+    "start": 2.38,
+    "end": 2.74,
+    "id": "w5"
+  },
+  {
+    "text": "tu",
+    "start": 2.74,
+    "end": 2.88,
+    "id": "w6"
+  },
+  {
+    "text": "carrera",
+    "start": 2.95,
+    "end": 3.43,
+    "id": "w7"
+  },
+  {
+    "text": "al",
+    "start": 3.55,
+    "end": 3.58,
+    "id": "w8"
+  },
+  {
+    "text": "siguiente",
+    "start": 3.58,
+    "end": 4.07,
+    "id": "w9"
+  },
+  {
+    "text": "nivel?",
+    "start": 4.07,
+    "end": 4.42,
+    "id": "w10"
+  }
+]
