@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Además,",
+    "start": 0.01,
+    "end": 0.66,
+    "id": "w0"
+  },
+  {
+    "text": "usamos",
+    "start": 0.66,
+    "end": 1.06,
+    "id": "w1"
+  },
+  {
+    "text": "Inteligencia",
+    "start": 1.19,
+    "end": 2.1,
+    "id": "w2"
+  },
+  {
+    "text": "Artificial",
+    "start": 2.16,
+    "end": 3,
+    "id": "w3"
+  },
+  {
+    "text": "y",
+    "start": 3,
+    "end": 3.16,
+    "id": "w4"
+  },
+  {
+    "text": "un",
+    "start": 3.16,
+    "end": 3.49,
+    "id": "w5"
+  },
+  {
+    "text": "CRM",
+    "start": 3.49,
+    "end": 3.96,
+    "id": "w6"
+  },
+  {
+    "text": "para",
+    "start": 4.09,
+    "end": 4.26,
+    "id": "w7"
+  },
+  {
+    "text": "poder",
+    "start": 4.36,
+    "end": 4.67,
+    "id": "w8"
+  },
+  {
+    "text": "gestionar",
+    "start": 4.68,
+    "end": 5.3,
+    "id": "w9"
+  },
+  {
+    "text": "mejor",
+    "start": 5.42,
+    "end": 5.56,
+    "id": "w10"
+  },
+  {
+    "text": "cada",
+    "start": 5.84,
+    "end": 6.04,
+    "id": "w11"
+  },
+  {
+    "text": "oportunidad",
+    "start": 6.04,
+    "end": 6.64,
+    "id": "w12"
+  },
+  {
+    "text": "de",
+    "start": 6.64,
+    "end": 6.71,
+    "id": "w13"
+  },
+  {
+    "text": "venta.",
+    "start": 6.71,
+    "end": 7,
+    "id": "w14"
+  }
+]

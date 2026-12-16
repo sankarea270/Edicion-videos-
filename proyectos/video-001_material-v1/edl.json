@@ -1,0 +1,60 @@
+{
+ "fps": 30,
+ "duracion_voz": 54.6333,
+ "segmentos": [
+  {
+   "seg": 1,
+   "clip": "T1V1_1080.mp4",
+   "fuente_in": 0.5,
+   "fuente_out": 6.7,
+   "inicio": 0.0,
+   "duracion": 6.2,
+   "imagen": true
+  },
+  {
+   "seg": 2,
+   "clip": "T2V1_off.mp4",
+   "fuente_in": 0.1333,
+   "fuente_out": 14.1,
+   "inicio": 6.2,
+   "duracion": 13.9667,
+   "imagen": false
+  },
+  {
+   "seg": 3,
+   "clip": "T3V1_1080.mp4",
+   "fuente_in": 0.1,
+   "fuente_out": 10.3,
+   "inicio": 20.1667,
+   "duracion": 10.2,
+   "imagen": true
+  },
+  {
+   "seg": 4,
+   "clip": "T4V1_1080.mp4",
+   "fuente_in": 0.5,
+   "fuente_out": 7.2,
+   "inicio": 30.3667,
+   "duracion": 6.7,
+   "imagen": true
+  },
+  {
+   "seg": 5,
+   "clip": "T5V1_1080.mp4",
+   "fuente_in": 0.0667,
+   "fuente_out": 11.5,
+   "inicio": 37.0667,
+   "duracion": 11.4333,
+   "imagen": true
+  },
+  {
+   "seg": 6,
+   "clip": "T6V1_1080.mp4",
+   "fuente_in": 1.1667,
+   "fuente_out": 7.3,
+   "inicio": 48.5,
+   "duracion": 6.1333,
+   "imagen": true
+  }
+ ]
+}

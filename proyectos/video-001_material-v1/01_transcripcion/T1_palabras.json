@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Tu",
+    "start": 0.01,
+    "end": 0.2,
+    "id": "w0"
+  },
+  {
+    "text": "propia",
+    "start": 0.65,
+    "end": 0.81,
+    "id": "w1"
+  },
+  {
+    "text": "lleva",
+    "start": 0.81,
+    "end": 1.32,
+    "id": "w2"
+  },
+  {
+    "text": "meses",
+    "start": 1.32,
+    "end": 1.83,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 1.83,
+    "end": 2.03,
+    "id": "w4"
+  },
+  {
+    "text": "venta",
+    "start": 2.03,
+    "end": 2.52,
+    "id": "w5"
+  },
+  {
+    "text": "y",
+    "start": 2.52,
+    "end": 2.68,
+    "id": "w6"
+  },
+  {
+    "text": "nadie",
+    "start": 2.68,
+    "end": 3.06,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 3.06,
+    "end": 3.16,
+    "id": "w8"
+  },
+  {
+    "text": "compra,",
+    "start": 3.25,
+    "end": 3.86,
+    "id": "w9"
+  },
+  {
+    "text": "quizá",
+    "start": 3.86,
+    "end": 4.11,
+    "id": "w10"
+  },
+  {
+    "text": "estés",
+    "start": 4.11,
+    "end": 4.38,
+    "id": "w11"
+  },
+  {
+    "text": "cometiendo",
+    "start": 4.38,
+    "end": 4.94,
+    "id": "w12"
+  },
+  {
+    "text": "estos",
+    "start": 5.1,
+    "end": 5.47,
+    "id": "w13"
+  },
+  {
+    "text": "13",
+    "start": 5.48,
+    "end": 6.16,
+    "id": "w14"
+  },
+  {
+    "text": "errores.",
+    "start": 6.16,
+    "end": 6.4,
+    "id": "w15"
+  }
+]

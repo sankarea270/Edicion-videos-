@@ -1,0 +1,98 @@
+[
+  {
+    "text": "¿Tu",
+    "start": 0.01,
+    "end": 0.26,
+    "id": "w0"
+  },
+  {
+    "text": "propiedad",
+    "start": 0.61,
+    "end": 1.04,
+    "id": "w1"
+  },
+  {
+    "text": "lleva",
+    "start": 1.04,
+    "end": 1.48,
+    "id": "w2"
+  },
+  {
+    "text": "meses",
+    "start": 1.48,
+    "end": 1.92,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 1.92,
+    "end": 2.09,
+    "id": "w4"
+  },
+  {
+    "text": "venta",
+    "start": 2.09,
+    "end": 2.52,
+    "id": "w5"
+  },
+  {
+    "text": "y",
+    "start": 2.67,
+    "end": 2.68,
+    "id": "w6"
+  },
+  {
+    "text": "nadie",
+    "start": 2.68,
+    "end": 3.1,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 3.1,
+    "end": 3.26,
+    "id": "w8"
+  },
+  {
+    "text": "compra?",
+    "start": 3.26,
+    "end": 4.04,
+    "id": "w9"
+  },
+  {
+    "text": "Quizá",
+    "start": 4.05,
+    "end": 4.38,
+    "id": "w10"
+  },
+  {
+    "text": "estés",
+    "start": 4.4,
+    "end": 4.72,
+    "id": "w11"
+  },
+  {
+    "text": "cometiendo",
+    "start": 4.72,
+    "end": 5.41,
+    "id": "w12"
+  },
+  {
+    "text": "estos",
+    "start": 5.41,
+    "end": 5.75,
+    "id": "w13"
+  },
+  {
+    "text": "tres",
+    "start": 5.75,
+    "end": 6.04,
+    "id": "w14"
+  },
+  {
+    "text": "errores.",
+    "start": 6.04,
+    "end": 6.56,
+    "id": "w15"
+  }
+]

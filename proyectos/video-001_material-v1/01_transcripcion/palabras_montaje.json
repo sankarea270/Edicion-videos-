@@ -1,0 +1,856 @@
+[
+ {
+  "seg": 1,
+  "text": "¿Tu",
+  "asr": 0.15,
+  "local": 0.14,
+  "t": 0.14
+ },
+ {
+  "seg": 1,
+  "text": "propiedad",
+  "asr": 0.16,
+  "local": 0.27,
+  "t": 0.27
+ },
+ {
+  "seg": 1,
+  "text": "lleva",
+  "asr": 0.63,
+  "local": 0.55,
+  "t": 0.55
+ },
+ {
+  "seg": 1,
+  "text": "meses",
+  "asr": 1.02,
+  "local": 0.83,
+  "t": 0.83
+ },
+ {
+  "seg": 1,
+  "text": "en",
+  "asr": 1.41,
+  "local": 1.38,
+  "t": 1.38
+ },
+ {
+  "seg": 1,
+  "text": "venta",
+  "asr": 1.57,
+  "local": 1.55,
+  "t": 1.55
+ },
+ {
+  "seg": 1,
+  "text": "y",
+  "asr": 2,
+  "local": 1.98,
+  "t": 1.98
+ },
+ {
+  "seg": 1,
+  "text": "nadie",
+  "asr": 2.18,
+  "local": 2.16,
+  "t": 2.16
+ },
+ {
+  "seg": 1,
+  "text": "la",
+  "asr": 2.5,
+  "local": 2.74,
+  "t": 2.74
+ },
+ {
+  "seg": 1,
+  "text": "compra?",
+  "asr": 2.66,
+  "local": 2.94,
+  "t": 2.94
+ },
+ {
+  "seg": 1,
+  "text": "Quizá",
+  "asr": 3.34,
+  "local": 3.33,
+  "t": 3.33
+ },
+ {
+  "seg": 1,
+  "text": "estés",
+  "asr": 3.59,
+  "local": 3.49,
+  "t": 3.49
+ },
+ {
+  "seg": 1,
+  "text": "cometiendo",
+  "asr": 3.87,
+  "local": 3.84,
+  "t": 3.84
+ },
+ {
+  "seg": 1,
+  "text": "estos",
+  "asr": 4.6,
+  "local": 4.59,
+  "t": 4.59
+ },
+ {
+  "seg": 1,
+  "text": "tres",
+  "asr": 5.04,
+  "local": 5.04,
+  "t": 5.04
+ },
+ {
+  "seg": 1,
+  "text": "errores.",
+  "asr": 5.44,
+  "local": 5.42,
+  "t": 5.42
+ },
+ {
+  "seg": 2,
+  "text": "Primero,",
+  "asr": 0.1,
+  "local": 0.13,
+  "t": 6.33
+ },
+ {
+  "seg": 2,
+  "text": "publicarla",
+  "asr": 0.7,
+  "local": 0.68,
+  "t": 6.88
+ },
+ {
+  "seg": 2,
+  "text": "con",
+  "asr": 1.42,
+  "local": 1.41,
+  "t": 7.61
+ },
+ {
+  "seg": 2,
+  "text": "fotos",
+  "asr": 1.68,
+  "local": 1.65,
+  "t": 7.85
+ },
+ {
+  "seg": 2,
+  "text": "que",
+  "asr": 2,
+  "local": 1.96,
+  "t": 8.16
+ },
+ {
+  "seg": 2,
+  "text": "no",
+  "asr": 2.19,
+  "local": 2.17,
+  "t": 8.37
+ },
+ {
+  "seg": 2,
+  "text": "muestran",
+  "asr": 2.31,
+  "local": 2.27,
+  "t": 8.47
+ },
+ {
+  "seg": 2,
+  "text": "su",
+  "asr": 2.81,
+  "local": 2.77,
+  "t": 8.97
+ },
+ {
+  "seg": 2,
+  "text": "verdadero",
+  "asr": 2.93,
+  "local": 2.95,
+  "t": 9.15
+ },
+ {
+  "seg": 2,
+  "text": "potencial.",
+  "asr": 3.5,
+  "local": 3.57,
+  "t": 9.77
+ },
+ {
+  "seg": 2,
+  "text": "Segundo,",
+  "asr": 4.72,
+  "local": 4.7,
+  "t": 10.9
+ },
+ {
+  "seg": 2,
+  "text": "ponerle",
+  "asr": 5.31,
+  "local": 5.33,
+  "t": 11.53
+ },
+ {
+  "seg": 2,
+  "text": "un",
+  "asr": 5.62,
+  "local": 5.65,
+  "t": 11.85
+ },
+ {
+  "seg": 2,
+  "text": "precio",
+  "asr": 5.74,
+  "local": 5.74,
+  "t": 11.94
+ },
+ {
+  "seg": 2,
+  "text": "sin",
+  "asr": 6.12,
+  "local": 6.08,
+  "t": 12.28
+ },
+ {
+  "seg": 2,
+  "text": "analizar",
+  "asr": 6.31,
+  "local": 6.26,
+  "t": 12.46
+ },
+ {
+  "seg": 2,
+  "text": "el",
+  "asr": 6.81,
+  "local": 6.67,
+  "t": 12.87
+ },
+ {
+  "seg": 2,
+  "text": "mercado,",
+  "asr": 6.93,
+  "local": 7.07,
+  "t": 13.27
+ },
+ {
+  "seg": 2,
+  "text": "alejando",
+  "asr": 7.54,
+  "local": 7.51,
+  "t": 13.71
+ },
+ {
+  "seg": 2,
+  "text": "a",
+  "asr": 7.96,
+  "local": 7.86,
+  "t": 14.06
+ },
+ {
+  "seg": 2,
+  "text": "posibles",
+  "asr": 8.01,
+  "local": 8.1,
+  "t": 14.3
+ },
+ {
+  "seg": 2,
+  "text": "compradores.",
+  "asr": 8.46,
+  "local": 8.54,
+  "t": 14.74
+ },
+ {
+  "seg": 2,
+  "text": "Y tercero,",
+  "asr": 9.4,
+  "local": 9.39,
+  "t": 15.59
+ },
+ {
+  "seg": 2,
+  "text": "esperar",
+  "asr": 10.04,
+  "local": 9.84,
+  "t": 16.04
+ },
+ {
+  "seg": 2,
+  "text": "compradores",
+  "asr": 10.38,
+  "local": 10.36,
+  "t": 16.56
+ },
+ {
+  "seg": 2,
+  "text": "sin",
+  "asr": 11.04,
+  "local": 10.99,
+  "t": 17.19
+ },
+ {
+  "seg": 2,
+  "text": "una",
+  "asr": 11.22,
+  "local": 11.39,
+  "t": 17.59
+ },
+ {
+  "seg": 2,
+  "text": "estrategia",
+  "asr": 11.44,
+  "local": 11.47,
+  "t": 17.67
+ },
+ {
+  "seg": 2,
+  "text": "de",
+  "asr": 12,
+  "local": 11.92,
+  "t": 18.12
+ },
+ {
+  "seg": 2,
+  "text": "publicidad",
+  "asr": 12.12,
+  "local": 12.13,
+  "t": 18.33
+ },
+ {
+  "seg": 2,
+  "text": "ni",
+  "asr": 12.73,
+  "local": 12.75,
+  "t": 18.95
+ },
+ {
+  "seg": 2,
+  "text": "seguimiento.",
+  "asr": 12.92,
+  "local": 13.12,
+  "t": 19.32
+ },
+ {
+  "seg": 3,
+  "text": "En",
+  "asr": 0,
+  "local": 0.12,
+  "t": 20.287
+ },
+ {
+  "seg": 3,
+  "text": "Habita.pe",
+  "asr": 0.24,
+  "local": 0.24,
+  "t": 20.407
+ },
+ {
+  "seg": 3,
+  "text": "creamos",
+  "asr": 1.41,
+  "local": 1.39,
+  "t": 21.557
+ },
+ {
+  "seg": 3,
+  "text": "videos",
+  "asr": 2.28,
+  "local": 2.29,
+  "t": 22.457
+ },
+ {
+  "seg": 3,
+  "text": "profesionales,",
+  "asr": 2.72,
+  "local": 2.84,
+  "t": 23.007
+ },
+ {
+  "seg": 3,
+  "text": "lanzamos",
+  "asr": 3.83,
+  "local": 3.87,
+  "t": 24.037
+ },
+ {
+  "seg": 3,
+  "text": "anuncios",
+  "asr": 4.55,
+  "local": 4.54,
+  "t": 24.707
+ },
+ {
+  "seg": 3,
+  "text": "segmentados",
+  "asr": 5.05,
+  "local": 5.07,
+  "t": 25.237
+ },
+ {
+  "seg": 3,
+  "text": "y",
+  "asr": 6.16,
+  "local": 6.15,
+  "t": 26.317
+ },
+ {
+  "seg": 3,
+  "text": "promocionamos",
+  "asr": 6.2,
+  "local": 6.28,
+  "t": 26.447
+ },
+ {
+  "seg": 3,
+  "text": "tu",
+  "asr": 6.88,
+  "local": 6.94,
+  "t": 27.107
+ },
+ {
+  "seg": 3,
+  "text": "propiedad",
+  "asr": 7.02,
+  "local": 7.06,
+  "t": 27.227
+ },
+ {
+  "seg": 3,
+  "text": "para",
+  "asr": 7.63,
+  "local": 7.63,
+  "t": 27.797
+ },
+ {
+  "seg": 3,
+  "text": "llegar",
+  "asr": 7.97,
+  "local": 7.98,
+  "t": 28.147
+ },
+ {
+  "seg": 3,
+  "text": "a",
+  "asr": 8.33,
+  "local": 8.34,
+  "t": 28.507
+ },
+ {
+  "seg": 3,
+  "text": "potenciales",
+  "asr": 8.43,
+  "local": 8.49,
+  "t": 28.657
+ },
+ {
+  "seg": 3,
+  "text": "compradores.",
+  "asr": 9.15,
+  "local": 9.27,
+  "t": 29.437
+ },
+ {
+  "seg": 4,
+  "text": "Además,",
+  "asr": 0.14,
+  "local": 0.12,
+  "t": 30.487
+ },
+ {
+  "seg": 4,
+  "text": "usamos",
+  "asr": 0.56,
+  "local": 0.68,
+  "t": 31.047
+ },
+ {
+  "seg": 4,
+  "text": "Inteligencia",
+  "asr": 0.98,
+  "local": 0.86,
+  "t": 31.227
+ },
+ {
+  "seg": 4,
+  "text": "Artificial",
+  "asr": 1.81,
+  "local": 1.87,
+  "t": 32.237
+ },
+ {
+  "seg": 4,
+  "text": "y",
+  "asr": 2.61,
+  "local": 2.59,
+  "t": 32.957
+ },
+ {
+  "seg": 4,
+  "text": "un",
+  "asr": 2.69,
+  "local": 2.67,
+  "t": 33.037
+ },
+ {
+  "seg": 4,
+  "text": "CRM",
+  "asr": 3,
+  "local": 2.99,
+  "t": 33.357
+ },
+ {
+  "seg": 4,
+  "text": "para",
+  "asr": 3.59,
+  "local": 3.58,
+  "t": 33.947
+ },
+ {
+  "seg": 4,
+  "text": "poder",
+  "asr": 3.86,
+  "local": 3.85,
+  "t": 34.217
+ },
+ {
+  "seg": 4,
+  "text": "gestionar",
+  "asr": 4,
+  "local": 4.0,
+  "t": 34.367
+ },
+ {
+  "seg": 4,
+  "text": "mejor",
+  "asr": 4.8,
+  "local": 4.91,
+  "t": 35.277
+ },
+ {
+  "seg": 4,
+  "text": "cada",
+  "asr": 5.34,
+  "local": 5.33,
+  "t": 35.697
+ },
+ {
+  "seg": 4,
+  "text": "oportunidad",
+  "asr": 5.5,
+  "local": 5.41,
+  "t": 35.777
+ },
+ {
+  "seg": 4,
+  "text": "de",
+  "asr": 6.12,
+  "local": 6.0,
+  "t": 36.367
+ },
+ {
+  "seg": 4,
+  "text": "venta.",
+  "asr": 6.24,
+  "local": 6.24,
+  "t": 36.607
+ },
+ {
+  "seg": 5,
+  "text": "Porque",
+  "asr": 0,
+  "local": 0,
+  "t": 37.067
+ },
+ {
+  "seg": 5,
+  "text": "para",
+  "asr": 0.7,
+  "local": 0.69,
+  "t": 37.757
+ },
+ {
+  "seg": 5,
+  "text": "poder",
+  "asr": 0.82,
+  "local": 0.79,
+  "t": 37.857
+ },
+ {
+  "seg": 5,
+  "text": "vender",
+  "asr": 1.23,
+  "local": 1.14,
+  "t": 38.207
+ },
+ {
+  "seg": 5,
+  "text": "tu",
+  "asr": 1.72,
+  "local": 1.82,
+  "t": 38.887
+ },
+ {
+  "seg": 5,
+  "text": "propiedad",
+  "asr": 1.88,
+  "local": 1.9,
+  "t": 38.967
+ },
+ {
+  "seg": 5,
+  "text": "no",
+  "asr": 2.77,
+  "local": 2.76,
+  "t": 39.827
+ },
+ {
+  "seg": 5,
+  "text": "basta",
+  "asr": 2.83,
+  "local": 2.85,
+  "t": 39.917
+ },
+ {
+  "seg": 5,
+  "text": "solo",
+  "asr": 3.31,
+  "local": 3.35,
+  "t": 40.417
+ },
+ {
+  "seg": 5,
+  "text": "con",
+  "asr": 3.6,
+  "local": 3.54,
+  "t": 40.607
+ },
+ {
+  "seg": 5,
+  "text": "publicarla,",
+  "asr": 3.78,
+  "local": 3.74,
+  "t": 40.807
+ },
+ {
+  "seg": 5,
+  "text": "necesitas",
+  "asr": 4.58,
+  "local": 4.54,
+  "t": 41.607
+ },
+ {
+  "seg": 5,
+  "text": "fijar",
+  "asr": 5.14,
+  "local": 5.16,
+  "t": 42.227
+ },
+ {
+  "seg": 5,
+  "text": "el",
+  "asr": 5.76,
+  "local": 5.75,
+  "t": 42.817
+ },
+ {
+  "seg": 5,
+  "text": "precio",
+  "asr": 5.84,
+  "local": 5.92,
+  "t": 42.987
+ },
+ {
+  "seg": 5,
+  "text": "correcto,",
+  "asr": 6.14,
+  "local": 6.21,
+  "t": 43.277
+ },
+ {
+  "seg": 5,
+  "text": "llegar",
+  "asr": 6.84,
+  "local": 6.77,
+  "t": 43.837
+ },
+ {
+  "seg": 5,
+  "text": "a",
+  "asr": 7.2,
+  "local": 7.44,
+  "t": 44.507
+ },
+ {
+  "seg": 5,
+  "text": "los",
+  "asr": 7.26,
+  "local": 7.54,
+  "t": 44.607
+ },
+ {
+  "seg": 5,
+  "text": "compradores",
+  "asr": 7.48,
+  "local": 7.69,
+  "t": 44.757
+ },
+ {
+  "seg": 5,
+  "text": "adecuados",
+  "asr": 8.19,
+  "local": 8.14,
+  "t": 45.207
+ },
+ {
+  "seg": 5,
+  "text": "y",
+  "asr": 8.72,
+  "local": 8.88,
+  "t": 45.947
+ },
+ {
+  "seg": 5,
+  "text": "hacer",
+  "asr": 8.91,
+  "local": 9.12,
+  "t": 46.187
+ },
+ {
+  "seg": 5,
+  "text": "seguimiento",
+  "asr": 9.15,
+  "local": 9.17,
+  "t": 46.237
+ },
+ {
+  "seg": 5,
+  "text": "a",
+  "asr": 9.86,
+  "local": 9.94,
+  "t": 47.007
+ },
+ {
+  "seg": 5,
+  "text": "cada",
+  "asr": 10.02,
+  "local": 10.15,
+  "t": 47.217
+ },
+ {
+  "seg": 5,
+  "text": "interesado.",
+  "asr": 10.24,
+  "local": 10.23,
+  "t": 47.297
+ },
+ {
+  "seg": 6,
+  "text": "Así",
+  "asr": 0.19,
+  "local": 0.19,
+  "t": 48.69
+ },
+ {
+  "seg": 6,
+  "text": "que",
+  "asr": 0.2,
+  "local": 0.28,
+  "t": 48.78
+ },
+ {
+  "seg": 6,
+  "text": "si",
+  "asr": 0.45,
+  "local": 0.43,
+  "t": 48.93
+ },
+ {
+  "seg": 6,
+  "text": "quieres",
+  "asr": 0.53,
+  "local": 0.51,
+  "t": 49.01
+ },
+ {
+  "seg": 6,
+  "text": "vender",
+  "asr": 1,
+  "local": 0.82,
+  "t": 49.32
+ },
+ {
+  "seg": 6,
+  "text": "tu",
+  "asr": 1.41,
+  "local": 1.4,
+  "t": 49.9
+ },
+ {
+  "seg": 6,
+  "text": "propiedad",
+  "asr": 1.55,
+  "local": 1.53,
+  "t": 50.03
+ },
+ {
+  "seg": 6,
+  "text": "en",
+  "asr": 2.12,
+  "local": 2.08,
+  "t": 50.58
+ },
+ {
+  "seg": 6,
+  "text": "Cusco,",
+  "asr": 2.25,
+  "local": 2.18,
+  "t": 50.68
+ },
+ {
+  "seg": 6,
+  "text": "escríbenos",
+  "asr": 2.95,
+  "local": 2.92,
+  "t": 51.42
+ },
+ {
+  "seg": 6,
+  "text": "y",
+  "asr": 3.7,
+  "local": 3.76,
+  "t": 52.26
+ },
+ {
+  "seg": 6,
+  "text": "descubre",
+  "asr": 3.76,
+  "local": 3.85,
+  "t": 52.35
+ },
+ {
+  "seg": 6,
+  "text": "cómo",
+  "asr": 4.3,
+  "local": 4.33,
+  "t": 52.83
+ },
+ {
+  "seg": 6,
+  "text": "podemos",
+  "asr": 4.64,
+  "local": 4.63,
+  "t": 53.13
+ },
+ {
+  "seg": 6,
+  "text": "ayudarte.",
+  "asr": 5.25,
+  "local": 5.32,
+  "t": 53.82
+ }
+]

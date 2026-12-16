@@ -1,0 +1,144 @@
+<template>
+  <style>
+    @font-face { font-family: "Inter Tight"; src: url("assets/fonts/inter-tight-latin-300-normal.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter Tight"; src: url("assets/fonts/inter-tight-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter Tight"; src: url("assets/fonts/inter-tight-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter Tight"; src: url("assets/fonts/inter-tight-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter Tight"; src: url("assets/fonts/inter-tight-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #070c09; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* Referencia 7: bloque de dos palabras (pequeña arriba a la derecha, grande debajo) */
+    .stk { position: absolute; left: 60px; width: 960px; text-align: center; font-family: "Inter Tight", sans-serif; color: #fff; }
+    .stk .in { display: inline-block; position: relative; text-align: left; }
+    .stk .sm { display: block; text-align: right; font-weight: 300; font-size: 60px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
+      margin-bottom: -6px; padding-right: 6px; white-space: nowrap;
+      text-shadow: 0 0 26px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.5); }
+    .stk .bg { display: block; font-weight: 800; line-height: .9; letter-spacing: -0.055em; white-space: nowrap;
+      text-shadow: 0 8px 34px rgba(0,0,0,.42), 0 2px 8px rgba(0,0,0,.35); }
+    .stk .c { display: inline-block; opacity: 0; }
+    .stk .bar { position: absolute; left: 4px; bottom: -22px; width: 34%; height: 14px; border-radius: 3px; background: #23A74F;
+      transform: scaleX(0); transform-origin: 0 50%; box-shadow: 0 0 18px rgba(35,167,79,.55); }
+    .stk.left { text-align: left; left: 90px; }
+    .stk .bg.v { color: #5ee28f; }
+    .glow { position: absolute; width: 980px; height: 520px; left: 50px; border-radius: 50%; opacity: 0; pointer-events: none;
+      background: radial-gradient(closest-side, rgba(255,255,255,.42), rgba(143,245,180,.22) 45%, rgba(63,210,119,0) 100%); filter: blur(12px); }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.5)); }
+    .ico path, .ico circle, .ico rect, .ico line, .ico polyline { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .ico .acc { stroke: #3fd277; }
+    .ico .fill { fill: #3fd277; stroke: none; }
+    /* Fondo de los tramos sin imagen: negro cinematográfico con halos verdes y una retícula muy fina */
+    .oscuro { position: absolute; inset: 0; background:
+      radial-gradient(60% 34% at 85% 8%, rgba(35,167,79,.42), rgba(35,167,79,0) 70%),
+      radial-gradient(60% 34% at 10% 96%, rgba(35,167,79,.32), rgba(35,167,79,0) 70%), #050806; }
+    .reticula { position: absolute; inset: -200px; opacity: .10;
+      background-image: linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px);
+      background-size: 120px 120px; }
+    .pill { position: absolute; left: 110px; width: 860px; height: 128px; border-radius: 64px; opacity: 0;
+      background: rgba(8,14,10,.55); border: 2px solid rgba(255,255,255,.22); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 18px 50px rgba(0,0,0,.35); font-family: "Inter Tight", sans-serif; color: #fff; }
+    .pill .tx { position: absolute; left: 132px; top: 0; height: 128px; line-height: 128px; font-weight: 600; font-size: 54px; letter-spacing: -0.03em; white-space: nowrap; }
+    .pill .tx b { font-weight: 800; color: #5ee28f; }
+    .pill svg { position: absolute; left: 26px; top: 18px; width: 92px; height: 92px; }
+    .pill svg path, .pill svg circle { fill: none; stroke: #3fd277; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+    .card { position: absolute; border-radius: 30px; overflow: hidden; opacity: 0;
+      box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 2px rgba(255,255,255,.25); }
+    .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+    #s2-ret { animation: none; }
+    .s2-ico { width: 230px; height: 230px; left: 760px; top: 320px; }
+    #s2-card { left: 150px; top: 1180px; width: 780px; height: 520px; }
+    #s2-card img { filter: grayscale(.85) blur(7px) brightness(.55) contrast(.8); }
+    #s2-card .x { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .s2-gente { width: 150px; height: 150px; top: 1320px; }
+    .tachado { position: absolute; height: 10px; border-radius: 5px; background: #ff5a4f; transform: scaleX(0); transform-origin: 0 50%;
+      box-shadow: 0 0 16px rgba(255,90,79,.5); z-index: 9; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+
+    <div class="oscuro"></div>
+    <div class="reticula" id="s2-ret"></div>
+    <div class="flash" id="s2-fl"></div>
+    <div class="stk left" id="s2-n1" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">1</span></div><div class="bar"></div></div></div><div class="stk left" id="s2-n2" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">2</span></div><div class="bar"></div></div></div><div class="stk left" id="s2-n3" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm" style="font-size:56px">error</div><div class="bg" style="font-size:330px"><span class="c">0</span><span class="c">3</span></div><div class="bar"></div></div></div>
+    <svg class="ico" id="s2-i1" viewBox="0 0 200 200" style="left:730px;top:300px;width:240px;height:240px"><rect class="dr" x="22" y="58" width="156" height="110" rx="18"/><path class="dr" d="M70 58 L82 36 L118 36 L130 58"/><circle class="dr" cx="100" cy="112" r="32"/><path class="dr acc" d="M30 180 L174 30"/></svg>
+    <svg class="ico" id="s2-i2" viewBox="0 0 200 200" style="left:730px;top:300px;width:240px;height:240px"><path class="dr" d="M108 24 L176 24 L176 92 L96 172 L28 104 Z"/><circle class="dr acc" cx="146" cy="54" r="12"/><path class="dr acc" d="M84 92 C84 78 108 76 108 92 C108 104 94 104 94 118 M94 136 L94 138"/></svg>
+    <svg class="ico" id="s2-i3" viewBox="0 0 200 200" style="left:740px;top:290px;width:220px;height:260px"><path class="dr" d="M56 24 L144 24 M56 176 L144 176"/><path class="dr" d="M64 24 C64 70 136 70 136 100 C136 130 64 130 64 176"/><path class="dr" d="M136 24 C136 70 64 70 64 100 C64 130 136 130 136 176"/><path class="dr acc" d="M80 160 L120 160"/></svg>
+    <div class="stk left" id="s2-a1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">publicarla con</div><div class="bg" style="font-size:230px"><span class="c">f</span><span class="c">o</span><span class="c">t</span><span class="c">o</span><span class="c">s</span></div></div></div>
+    <div class="stk left" id="s2-a2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">que no muestran su</div><div class="bg v" style="font-size:112px"><span class="c">v</span><span class="c">e</span><span class="c">r</span><span class="c">d</span><span class="c">a</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c">o</span><span class="c">&nbsp;</span><span class="c">p</span><span class="c">o</span><span class="c">t</span><span class="c">e</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span></div></div></div>
+    <div class="card" id="s2-card"><img src="assets/img/casa-piscina.jpg" alt=""><div class="x"><svg class="ico" id="s2-cx" viewBox="0 0 200 200" style="position:relative;width:200px;height:200px;opacity:1"><rect class="dr" x="22" y="58" width="156" height="110" rx="18"/><path class="dr" d="M70 58 L82 36 L118 36 L130 58"/><circle class="dr" cx="100" cy="112" r="32"/><path class="dr acc" d="M30 180 L174 30"/></svg></div></div>
+    <div class="stk left" id="s2-b1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">ponerle un</div><div class="bg" style="font-size:230px"><span class="c">p</span><span class="c">r</span><span class="c">e</span><span class="c">c</span><span class="c">i</span><span class="c">o</span></div></div></div>
+    <div class="stk left" id="s2-b2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">sin analizar el</div><div class="bg v" style="font-size:150px"><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">c</span><span class="c">a</span><span class="c">d</span><span class="c">o</span></div></div></div>
+    <svg class="ico" id="s2-g" viewBox="0 0 200 200" style="left:110px;top:1260px;width:330px;height:330px"><path class="dr" d="M30 30 L30 170 L176 170"/><polyline class="dr acc" points="48,60 88,104 118,88 168,146"/><path class="dr acc" d="M138 146 L168 146 L168 116"/></svg>
+    <div class="stk left" id="s2-b3" style="top:1640px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">alejando a posibles</div><div class="bg" style="font-size:96px"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div></div></div>
+    <svg class="ico s2-gente" id="s2-p0" viewBox="0 0 200 200" style="left:560px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg><svg class="ico s2-gente" id="s2-p1" viewBox="0 0 200 200" style="left:710px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg><svg class="ico s2-gente" id="s2-p2" viewBox="0 0 200 200" style="left:860px"><circle class="dr" cx="70" cy="66" r="24"/><path class="dr" d="M26 160 C26 122 46 104 70 104 C94 104 114 122 114 160"/><circle class="dr acc" cx="140" cy="74" r="20"/><path class="dr acc" d="M122 116 C128 112 134 110 140 110 C160 110 176 126 176 156"/></svg>
+    <div class="stk left" id="s2-c1" style="top:700px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">esperar</div><div class="bg" style="font-size:158px"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div></div></div>
+    <div class="stk left" id="s2-c2" style="top:990px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">sin una</div><div class="bg v" style="font-size:150px"><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">r</span><span class="c">a</span><span class="c">t</span><span class="c">e</span><span class="c">g</span><span class="c">i</span><span class="c">a</span></div></div></div>
+    <div class="stk left" id="s2-c3" style="top:1300px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">de</div><div class="bg" style="font-size:120px"><span class="c">p</span><span class="c">u</span><span class="c">b</span><span class="c">l</span><span class="c">i</span><span class="c">c</span><span class="c">i</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
+    <div class="stk left" id="s2-c4" style="top:1500px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">ni</div><div class="bg" style="font-size:120px"><span class="c">s</span><span class="c">e</span><span class="c">g</span><span class="c">u</span><span class="c">i</span><span class="c">m</span><span class="c">i</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">o</span></div></div></div>
+    <div class="tachado" id="s2-t1" style="left:96px;top:1408px;width:600px"></div>
+    <div class="tachado" id="s2-t2" style="left:96px;top:1608px;width:700px"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Referencia 7: la palabra pequeña entra deslizando; las letras grandes entran una a una, estiradas y desenfocadas
+      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, x: 40, filter: "blur(8px)" },
+        { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.32, ease: "power3.out", immediateRender: false }, t);
+      const BG = (tl, sel, t, st = 0.028) => { tl.fromTo(sel + " .c", { opacity: 0, x: -36, scaleX: 1.9, filter: "blur(12px)" },
+        { opacity: 1, x: 0, scaleX: 1, filter: "blur(0px)", duration: 0.34, ease: "expo.out", stagger: st, immediateRender: false }, t);
+        tl.fromTo(sel + " .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t + 0.22); };
+      const KO = (tl, sel, t) => { tl.to(sel + " .c", { opacity: 0, x: 40, scaleX: 1.6, filter: "blur(12px)", duration: 0.18, ease: "power2.in", stagger: 0.015 }, t);
+        tl.to([sel + " .sm", sel + " .bar"], { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, t); };
+      const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
+        tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
+      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      const FADE = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.94, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, t);
+      // Referencia 6: cada corte entra con zoom que se asienta, desenfoque y destello
+      const ENTER = (tl, cams, flash, o, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.85 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
+
+      tl.fromTo("#s2-fl", { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s2-ret", { y: 0 }, { y: 120, duration: 13.9667, ease: "none", immediateRender: false }, 0);
+      // 01 · fotos que no muestran su verdadero potencial
+      SM(tl, "#s2-n1", 0.0); BG(tl, "#s2-n1", 0.13, 0.06);
+      DRAW(tl, "#s2-i1", 0.5, 0.6);
+      SM(tl, "#s2-a1", 0.68); BG(tl, "#s2-a1", 1.65);
+      SM(tl, "#s2-a2", 1.96); BG(tl, "#s2-a2", 2.95, 0.02);
+      tl.fromTo("#s2-card", { opacity: 0, y: 80, rotate: -4 }, { opacity: 1, y: 0, rotate: -2, duration: 0.5, ease: "expo.out", immediateRender: false }, 2.17);
+      tl.to("#s2-card", { rotate: 1, duration: 2.0, ease: "none" }, 2.67);
+      KO(tl, "#s2-n1", 4.45); KO(tl, "#s2-a1", 4.45); KO(tl, "#s2-a2", 4.45); FADE(tl, ["#s2-i1", "#s2-card"], 4.45);
+      tl.fromTo("#s2-fl", { opacity: 0.6 }, { opacity: 0, duration: 0.3, immediateRender: false }, 4.68);
+      // 02 · precio sin analizar el mercado, alejando a posibles compradores
+      SM(tl, "#s2-n2", 4.62); BG(tl, "#s2-n2", 4.70, 0.06);
+      DRAW(tl, "#s2-i2", 5.1, 0.6);
+      SM(tl, "#s2-b1", 5.33); BG(tl, "#s2-b1", 5.74);
+      SM(tl, "#s2-b2", 6.08); BG(tl, "#s2-b2", 7.07);
+      DRAW(tl, "#s2-g", 6.26, 0.8);
+      SM(tl, "#s2-b3", 7.51); BG(tl, "#s2-b3", 8.54);
+      [0, 1, 2].forEach((k) => { DRAW(tl, "#s2-p" + k, 7.86 + k * 0.08, 0.45);
+        tl.to("#s2-p" + k, { x: 120 + k * 60, opacity: 0, filter: "blur(6px)", duration: 1.0, ease: "power2.in" }, 8.3 + k * 0.08); });
+      KO(tl, "#s2-n2", 9.15); KO(tl, "#s2-b1", 9.15); KO(tl, "#s2-b2", 9.15); KO(tl, "#s2-b3", 9.15); FADE(tl, ["#s2-i2", "#s2-g"], 9.15);
+      tl.fromTo("#s2-fl", { opacity: 0.6 }, { opacity: 0, duration: 0.3, immediateRender: false }, 9.37);
+      // 03 · esperar compradores sin estrategia de publicidad ni seguimiento
+      SM(tl, "#s2-n3", 9.30); BG(tl, "#s2-n3", 9.39, 0.06);
+      DRAW(tl, "#s2-i3", 9.7, 0.7);
+      tl.to("#s2-i3", { rotate: 180, duration: 0.6, ease: "power3.inOut" }, 11.0);
+      SM(tl, "#s2-c1", 9.84); BG(tl, "#s2-c1", 10.36);
+      SM(tl, "#s2-c2", 10.99); BG(tl, "#s2-c2", 11.47);
+      SM(tl, "#s2-c3", 11.92); BG(tl, "#s2-c3", 12.13);
+      SM(tl, "#s2-c4", 12.75); BG(tl, "#s2-c4", 13.12);
+      tl.to("#s2-t1", { scaleX: 1, duration: 0.3, ease: "power2.out" }, 12.55);
+      tl.to("#s2-t2", { scaleX: 1, duration: 0.3, ease: "power2.out" }, 13.55);
+      tl.to(["#s2-n3", "#s2-c1", "#s2-c2", "#s2-c3", "#s2-c4", "#s2-i3", "#s2-t1", "#s2-t2"], { filter: "blur(16px)", opacity: 0, duration: 0.2, ease: "power2.in" }, 13.767);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>
