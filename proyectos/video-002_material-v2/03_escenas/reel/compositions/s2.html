@@ -48,9 +48,10 @@
     .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
     #root { background: #f6f7f3; }
-    #s2-per { transform-origin: 540px 1920px; }
-    /* la persona se funde hacia abajo: retrato editorial y sin restos de la baranda del parque */
-    #s2-cut { -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 43%, transparent 57%); mask-image: linear-gradient(to bottom, #000 0%, #000 43%, transparent 57%); }
+    /* v002: la toma real dentro de una tarjeta redondeada (sin recorte: la persona y el fondo quedan intactos) */
+    #s2-per { position: absolute; left: 110px; top: 760px; width: 860px; height: 1060px; border-radius: 34px; overflow: hidden;
+              box-shadow: 0 30px 70px rgba(16,36,26,0.28), 0 0 0 1px rgba(16,36,26,0.08); transform-origin: 430px 530px; opacity: 0; }
+    #s2-per #s2-cut { left: -100px; top: -400px; width: 1060px; height: 1884px; object-fit: cover; }
     #s2-star { left: 640px; top: -300px; }
     #s2-logo { position: absolute; left: 250px; top: 380px; width: 580px; height: 188px; object-fit: contain; opacity: 0; }
     #s2-eco { top: 420px; font-size: 138px; }
@@ -69,7 +70,7 @@
       <div class="t tinta" id="s2-trab">tu trabajo</div>
     </div>
     <img id="s2-logo" src="assets/img/logo-habita-recorte.png" alt="Habita.pe">
-    <div class="cam" id="s2-per"><video id="s2-cut" class="clip" data-start="0" data-duration="6.1666" src="assets/video/seg02_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
+    <div id="s2-per"><video id="s2-cut" class="clip" data-start="0" data-duration="6.1666" src="assets/video/seg02_T2.mp4" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
     <div class="linea " id="s2-l1" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">e</span><span class="ch">n</span><span class="ch">&nbsp;</span><span class="ch">h</span><span class="ch">a</span><span class="ch">b</span><span class="ch">i</span><span class="ch">t</span><span class="ch">a</span><span class="ch">.</span><span class="ch">p</span><span class="ch">e</span><span class="ch">&nbsp;</span><span class="ch">p</span><span class="ch">o</span><span class="ch">n</span><span class="ch">e</span><span class="ch">m</span><span class="ch">o</span><span class="ch">s</span><span class="ch">&nbsp;</span><span class="ch">a</span><span class="ch">&nbsp;</span><span class="ch">t</span><span class="ch">u</span><span class="ch">&nbsp;</span><span class="ch">d</span><span class="ch">i</span><span class="ch">s</span><span class="ch">p</span><span class="ch">o</span><span class="ch">s</span><span class="ch">i</span><span class="ch">c</span><span class="ch">i</span><span class="ch">ó</span><span class="ch">n</span></div>
     <div class="linea " id="s2-l2" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">t</span><span class="ch">o</span><span class="ch">d</span><span class="ch">o</span><span class="ch">&nbsp;</span><span class="ch">u</span><span class="ch">n</span><span class="ch">&nbsp;</span><span class="ch">e</span><span class="ch">c</span><span class="ch">o</span><span class="ch">s</span><span class="ch">i</span><span class="ch">s</span><span class="ch">t</span><span class="ch">e</span><span class="ch">m</span><span class="ch">a</span><span class="ch">&nbsp;</span><span class="ch">t</span><span class="ch">e</span><span class="ch">c</span><span class="ch">n</span><span class="ch">o</span><span class="ch">l</span><span class="ch">ó</span><span class="ch">g</span><span class="ch">i</span><span class="ch">c</span><span class="ch">o</span></div>
     <div class="linea " id="s2-l3" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">p</span><span class="ch">a</span><span class="ch">r</span><span class="ch">a</span><span class="ch">&nbsp;</span><span class="ch">p</span><span class="ch">o</span><span class="ch">t</span><span class="ch">e</span><span class="ch">n</span><span class="ch">c</span><span class="ch">i</span><span class="ch">a</span><span class="ch">r</span><span class="ch">&nbsp;</span><span class="ch">t</span><span class="ch">u</span><span class="ch">&nbsp;</span><span class="ch">t</span><span class="ch">r</span><span class="ch">a</span><span class="ch">b</span><span class="ch">a</span><span class="ch">j</span><span class="ch">o</span></div>
@@ -97,9 +98,9 @@
       const STAR = (tl, sel, t, d) => { tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.6, ease: "expo.out", immediateRender: false }, t);
         tl.to(sel, { rotate: 12, duration: d, ease: "none" }, t + 0.6); };
 
-      // la persona recortada sube sobre el papel (desplazada hacia abajo para dejar aire arriba)
-      tl.fromTo("#s2-per", { y: 680, scale: 1.0, opacity: 0 }, { y: 560, scale: 1.0, opacity: 1, duration: 0.5, ease: "expo.out", immediateRender: false }, 0);
-      tl.to("#s2-per", { y: 540, scale: 1.03, duration: 5.667, ease: "none" }, 0.5);
+      // la tarjeta con la toma sube sobre el papel y la cámara se acerca despacio dentro de ella
+      tl.fromTo("#s2-per", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out", immediateRender: false }, 0);
+      tl.fromTo("#s2-cut", { scale: 1.0 }, { scale: 1.06, duration: 6.1666, ease: "none", immediateRender: false }, 0);
       STAR(tl, "#s2-star", 0.05, 5.467);
       TYPE(tl, "#s2-l1", 0.22, 2.40);
       tl.fromTo("#s2-logo", { opacity: 0, scale: 1.3, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 0.31);
