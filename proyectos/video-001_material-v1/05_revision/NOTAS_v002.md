@@ -18,3 +18,10 @@ Voz −17.4 LUFS · música −21.7 · bus de efectos −19.9 · total −14.8 L
 ## v003
 v002 mostraba «y un» como «yun» en 0:33 (espacio demasiado estrecho en los titulares grandes). v003 ensancha el espacio (`construir_v003.py`);
 el resto es idéntico. Check: 0 errores. **Versión a revisar: v003.**
+
+## v004
+- «estos tres errores» (0:05–0:06): el 3 verde gigante iba detrás de la cabeza usando el recorte de la persona; el recorte fallaba en el
+  micrófono y el pelo, y el verde se colaba sobre la cara. Ahora el 3 va delante, a la derecha del cuerpo, junto a «estos errores»,
+  sin tocar la cara; se quitó también el resplandor verde detrás de la cabeza. (`construir_v004.py`)
+- Efectos −2 dB y música −2 dB (`mezcla_v003.py`). Voz igual. Total −15.6 LUFS, pico −2.4 dBFS.
+- Check: 0 errores. **Versión a revisar: v004.**

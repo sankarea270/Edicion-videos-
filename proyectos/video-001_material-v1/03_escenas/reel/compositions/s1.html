@@ -55,9 +55,8 @@
 
     #s1-cam, #s1-cam2 { transform-origin: 520px 470px; }
     #s1-glow { top: 170px; }
-    #s1-glow2 { top: 120px; }
-    #s1-3 { position: absolute; left: 0; width: 1080px; top: -40px; text-align: center; font-family: "Inter Tight", sans-serif; font-weight: 900;
-      font-size: 760px; line-height: 1; letter-spacing: -0.06em; color: #5ee28f; opacity: 0;
+        #s1-3 { position: absolute; z-index: 9; right: 70px; width: 420px; top: 690px; text-align: right; font-family: "Inter Tight", sans-serif; font-weight: 900;
+      font-size: 430px; line-height: 1; letter-spacing: -0.06em; color: #5ee28f; opacity: 0;
       text-shadow: 0 0 60px rgba(63,210,119,.45), 0 12px 40px rgba(0,0,0,.35); }
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
@@ -66,14 +65,13 @@
     <div class="layer" id="s1-behind" data-layout-allow-occlusion data-layout-allow-overlap>
       <div class="glow" id="s1-glow"></div>
       <div class="stk " id="s1-a" style="top:250px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">¿tu</div><div class="bg" style="font-size:205px"><span class="c">P</span><span class="c">r</span><span class="c">o</span><span class="c">p</span><span class="c">i</span><span class="c">e</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
-      <div class="glow" id="s1-glow2"></div>
-      <div id="s1-3">3</div>
     </div>
     <div class="cam" id="s1-cam2"><video id="s1-cut" class="clip" data-start="0" data-duration="6.2" src="assets/video/seg01_T1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
     <div class="stk " id="s1-b" style="top:1130px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">lleva meses</div><div class="bg" style="font-size:190px"><span class="c">e</span><span class="c">n</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">v</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">a</span></div></div></div>
     <div class="stk " id="s1-c" style="top:1130px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">y nadie</div><div class="bg" style="font-size:175px"><span class="c">l</span><span class="c">a</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">?</span></div><div class="bar"></div></div></div>
     <div class="stk " id="s1-d" style="top:300px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg" style="font-size:84px"><span class="c">q</span><span class="c">u</span><span class="c">i</span><span class="c">z</span><span class="c">á</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">é</span><span class="c">s</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">e</span><span class="c">t</span><span class="c">i</span><span class="c">e</span><span class="c">n</span><span class="c">d</span><span class="c">o</span></div></div></div>
     <div class="stk " id="s1-e" style="top:1150px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">estos</div><div class="bg" style="font-size:200px"><span class="c">e</span><span class="c">r</span><span class="c">r</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div><div class="bar"></div></div></div>
+    <div id="s1-3">3</div>
     <div class="flash" id="s1-fl"></div>
   </div>
   <script>
@@ -114,16 +112,15 @@
       KO(tl, "#s1-c", 3.25);
       BG(tl, "#s1-d", 3.33, 0.04);
       KO(tl, "#s1-d", 4.45);
-      // «estos tres errores»: golpe de zoom y un 3 gigante detrás de la cabeza
+      // «estos tres errores»: golpe de zoom y un 3 verde junto a «errores», delante del cuerpo y lejos de la cara (v004)
       tl.to(["#s1-cam", "#s1-cam2"], { scale: 1.62, duration: 0.3, ease: "expo.out" }, 4.55);
       tl.to(["#s1-cam", "#s1-cam2"], { scale: 1.68, duration: 1.35, ease: "none" }, 4.85);
       tl.fromTo("#s1-fl", { opacity: 0.55 }, { opacity: 0, duration: 0.3, immediateRender: false }, 4.55);
       SM(tl, "#s1-e", 4.59);
-      GLOW(tl, "#s1-glow2", 5.04, 1.0);
-      tl.fromTo("#s1-3", { opacity: 0, scale: 1.6, filter: "blur(30px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 5.04);
+      tl.fromTo("#s1-3", { opacity: 0, scale: 1.4, filter: "blur(24px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 5.04);
       BG(tl, "#s1-e", 5.42);
       // salida: desenfoque y destello hacia las escenas gráficas
-      tl.to(["#s1-cam", "#s1-cam2", "#s1-behind", "#s1-e"], { filter: "blur(18px)", duration: 0.22, ease: "power2.in" }, 5.98);
+      tl.to(["#s1-cam", "#s1-cam2", "#s1-behind", "#s1-e", "#s1-3"], { filter: "blur(18px)", duration: 0.22, ease: "power2.in" }, 5.98);
       tl.to("#s1-fl", { opacity: 1, duration: 0.22, ease: "power2.in" }, 5.98);
       window.__timelines["s1"] = tl;
     })();
