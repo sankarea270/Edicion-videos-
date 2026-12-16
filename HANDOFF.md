@@ -15,6 +15,11 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 
 Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
 
+## Espacio Prestaclick (cliente nuevo)
+Carpeta `PRESTACLICK/` separada de Habita: `CLAUDE.md` propio, `MARCA/` (logos, paleta #021242 #002BE8 #DEF989 #CAD2F8 #F8F7F4,
+tipografía Rubik, imagen de cierre que va al final de cada vídeo), `REFERENCIAS/ref01` y `ref02`, `brutos/`, `proyectos/`, `entregas/`.
+Aún sin vídeos: esperando las grabaciones del usuario.
+
 ## Decisiones del usuario que hay que respetar
 - Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
 - Efectos de sonido: marcados, tipo reel. Volumen alto. Sonidos modernos (golpes graves, glitch, barridos, pitidos).

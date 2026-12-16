@@ -23,3 +23,8 @@ Thumbs.db
 desktop.ini
 .claude/settings.local.json
 .env
+
+# Espacio Prestaclick: mismas reglas que Habita
+PRESTACLICK/proyectos/*/00_fuente/*.mp4
+PRESTACLICK/proyectos/*/04_versiones/
+PRESTACLICK/proyectos/*/05_revision/snapshots/
