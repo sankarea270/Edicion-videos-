@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Utiliza",
+    "start": 0.1,
+    "end": 0.38,
+    "id": "w0"
+  },
+  {
+    "text": "una",
+    "start": 0.38,
+    "end": 0.54,
+    "id": "w1"
+  },
+  {
+    "text": "de",
+    "start": 0.54,
+    "end": 0.65,
+    "id": "w2"
+  },
+  {
+    "text": "tus",
+    "start": 0.65,
+    "end": 0.8,
+    "id": "w3"
+  },
+  {
+    "text": "artículos",
+    "start": 0.8,
+    "end": 1.3,
+    "id": "w4"
+  },
+  {
+    "text": "electrónicos",
+    "start": 1.3,
+    "end": 1.95,
+    "id": "w5"
+  },
+  {
+    "text": "como",
+    "start": 2.13,
+    "end": 2.33,
+    "id": "w6"
+  },
+  {
+    "text": "garantía.",
+    "start": 2.33,
+    "end": 3,
+    "id": "w7"
+  }
+]

@@ -1,0 +1,105 @@
+<template>
+  <style>
+    @font-face { font-family: "Rubik"; src: url("assets/fonts/Rubik-variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #021242; font-family: "Rubik", sans-serif; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    /* sombra superior azul noche para leer los titulares sobre el cielo (no llega a la cara) */
+    .sombra { position: absolute; left: 0; top: 0; width: 1080px; height: 640px; pointer-events: none;
+      background: linear-gradient(180deg, rgba(2,18,66,.62) 0%, rgba(2,18,66,.42) 45%, rgba(2,18,66,0) 100%); }
+    /* Ref 01: frase pequeña + palabra grande, centradas arriba */
+    .tt { position: absolute; left: 60px; width: 960px; text-align: center; color: #fff; z-index: 8; }
+    .tt .sm { display: block; font-weight: 500; font-size: 54px; line-height: 1.1; letter-spacing: -0.01em; opacity: 0; margin-bottom: 4px;
+      text-shadow: 0 2px 14px rgba(2,18,66,.75), 0 1px 3px rgba(2,18,66,.6); }
+    .tt .bg { display: block; font-weight: 800; line-height: .98; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(2,18,66,.6), 0 2px 6px rgba(2,18,66,.5); }
+    .tt .c { display: inline-block; opacity: 0; }
+    .tt.navy { color: #021242; } .tt.navy .sm, .tt.navy .bg { text-shadow: none; }
+    .tt.blue .bg { color: #002BE8; text-shadow: none; }
+    /* caja lima del logo («click»): palabra clave */
+    .chip { display: inline-block; position: relative; margin-top: 10px; padding: .04em .2em .08em; border-radius: .16em; transform: rotate(-2.5deg);
+      background: #DEF989; color: #021242; font-weight: 800; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; opacity: 0;
+      box-shadow: 0 14px 40px rgba(2,18,66,.35); }
+    .chip .c { display: inline-block; opacity: 0; }
+    /* Ref 02: baldosa «3D» azul con icono blanco */
+    .tile { position: absolute; width: 200px; height: 200px; border-radius: 46px; opacity: 0; z-index: 7;
+      background: linear-gradient(145deg, #3a63ff 0%, #002BE8 55%, #0020b0 100%);
+      box-shadow: inset 0 6px 0 rgba(255,255,255,.28), inset 0 -10px 0 rgba(0,10,60,.25), 0 26px 50px rgba(2,18,66,.38); }
+    .tile svg { position: absolute; left: 30px; top: 30px; width: 140px; height: 140px; overflow: visible; }
+    .tile svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .tile svg .lima { stroke: #DEF989; }
+    .tile.lima { background: linear-gradient(145deg, #f0ffbe 0%, #DEF989 55%, #b9d968 100%); }
+    .tile.lima svg * { stroke: #021242; }
+    /* cursor del isotipo con destellos */
+    .cursor { position: absolute; width: 130px; height: 130px; opacity: 0; z-index: 12; overflow: visible; }
+    .cursor .flecha { fill: #021242; stroke: #fff; stroke-width: 5; stroke-linejoin: round; }
+    .cursor .rayo { fill: none; stroke: #002BE8; stroke-width: 9; stroke-linecap: round; }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 40%, rgba(255,255,255,.95), rgba(222,249,137,.45) 50%, rgba(248,247,244,0) 85%); }
+    .crema { position: absolute; inset: 0; background: #F8F7F4; overflow: hidden; }
+    .crema .marca { position: absolute; opacity: .55; }
+
+    #s7-wa { position: absolute; left: 240px; top: 410px; width: 600px; height: 88px; border-radius: 52px; background: #002BE8; color: #fff; opacity: 0; z-index: 8;
+      box-shadow: 0 18px 44px rgba(2,18,66,.45); font-weight: 700; font-size: 48px; line-height: 88px; text-align: center; letter-spacing: .01em; }
+    #s7-wa svg { display: inline-block; width: 56px; height: 56px; vertical-align: -12px; margin-left: 14px; }
+    #s7-wa svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    #s7-cot { position: absolute; left: 60px; width: 960px; top: 345px; text-align: center; font-weight: 500; font-size: 44px; color: #fff; opacity: 0; z-index: 8;
+      text-shadow: 0 2px 14px rgba(2,18,66,.8), 0 1px 3px rgba(2,18,66,.6); }
+    #s7-cot b { font-weight: 800; color: #DEF989; }
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s7-cam"><video id="s7-v" class="clip" data-start="0" data-duration="4.78" src="assets/video/seg07_T7V1.mp4" data-hf-media-start-basis="local" muted playsinline></video></div>
+    <div class="sombra"></div>
+    <div class="tt " id="s7-a" style="top:205px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="bg" style="font-size:128px"><span class="c">e</span><span class="c">s</span><span class="c">c</span><span class="c">r</span><span class="c">í</span><span class="c">b</span><span class="c">e</span><span class="c">n</span><span class="c">o</span><span class="c">s</span></div></div>
+    <div id="s7-wa" data-layout-allow-overlap>917 661 758<svg viewBox="0 0 100 100"><path d="M50 12 C72 12 88 26 88 46 C88 66 72 80 50 80 C44 80 38 79 33 77 L14 86 L20 70 C14 63 12 55 12 46 C12 26 28 12 50 12 Z"/><path class="lima" d="M36 38 C36 52 48 62 62 62 L66 54 L58 50 L54 54 C48 52 44 48 42 42 L46 38 L42 30 Z"/></svg></div>
+    <div id="s7-cot" data-layout-allow-overlap>y <b>cotiza</b> tu artículo</div>
+    <div class="tt " id="s7-b" style="top:200px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">¿no tienes dinero?</div><div class="bg" style="font-size:104px"><span class="c">t</span><span class="c">e</span><span class="c">&nbsp;</span><span class="c">p</span><span class="c">r</span><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">a</span><span class="c">m</span><span class="c">o</span><span class="c">s</span></div><div class="chip" style="font-size:90px"><span class="c">e</span><span class="c">n</span><span class="c">&nbsp;</span><span class="c">u</span><span class="c">n</span><span class="c">&nbsp;</span><span class="c">c</span><span class="c">l</span><span class="c">i</span><span class="c">c</span><span class="c">k</span></div></div>
+    <svg class="cursor" id="s7-cur" viewBox="0 0 100 100" style="left:790px;top:375px" data-layout-allow-overlap><path class="rayo" d="M30 14 L30 2"/><path class="rayo" d="M44 22 L54 12"/><path class="rayo" d="M50 36 L62 36"/><path class="flecha" d="M24 30 L80 58 L56 64 L70 92 L58 98 L44 70 L26 86 Z"/></svg>
+    <div class="flash" id="s7-fl"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, y: 18, filter: "blur(8px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+      // Ref 01: las letras grandes saltan desde abajo, una a una
+      const BG = (tl, sel, t, st = 0.025) => tl.fromTo(sel + " .bg .c", { opacity: 0, y: 60, scale: 1.25, filter: "blur(10px)" },
+        { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.36, ease: "back.out(1.8)", stagger: st, immediateRender: false }, t);
+      // caja lima: se abre de izquierda a derecha y luego entran las letras
+      const CHIP = (tl, sel, t, st = 0.025) => {
+        tl.fromTo(sel + " .chip", { opacity: 0, scaleX: 0, rotate: -8, transformOrigin: "0% 50%" },
+          { opacity: 1, scaleX: 1, rotate: -2.5, duration: 0.32, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .chip .c", { opacity: 0, y: 30, filter: "blur(6px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.26, ease: "power3.out", stagger: st, immediateRender: false }, t + 0.1);
+        tl.fromTo(sel + " .chip", { scale: 1 }, { scale: 1.06, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.32); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, y: -30, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, t);
+      // baldosa: entra girando con rebote; el icono se dibuja
+      const TILE = (tl, sel, t, rot = -14) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.3, rotate: rot, y: 40 }, { opacity: 1, scale: 1, rotate: rot / 3, y: 0, duration: 0.5, ease: "back.out(2)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
+        tl.to(sel, { y: -14, duration: 1.4, ease: "sine.inOut" }, t + 0.5); };
+      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.6, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, t);
+      // cursor que llega y hace clic (destellos del isotipo)
+      const CLICK = (tl, sel, t, dx = 160, dy = 140) => {
+        tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
+        tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
+        tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.4, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+      // corte: zoom que se asienta con desenfoque y destello
+      const ENTER = (tl, cams, flash, o, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.12, filter: "blur(14px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.8 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+
+      ENTER(tl, "#s7-cam", "#s7-fl", "540px 620px", 1.0);
+      tl.to("#s7-cam", { scale: 1.07, duration: 4.44, ease: "none" }, 0.34);
+      BG(tl, "#s7-a", 0.12, 0.03);
+      tl.fromTo("#s7-wa", { opacity: 0, scale: 0.5, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 0.5);
+      tl.fromTo("#s7-cot", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 0.86);
+      OUT(tl, ["#s7-a", "#s7-wa", "#s7-cot"], 2.2);
+      SM(tl, "#s7-b", 2.3); BG(tl, "#s7-b", 3.15, 0.03); CHIP(tl, "#s7-b", 3.78, 0.03);
+      CLICK(tl, "#s7-cur", 4.11);
+      tl.to("#s7-fl", { opacity: 1, duration: 0.2, ease: "power2.in" }, 4.58);
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

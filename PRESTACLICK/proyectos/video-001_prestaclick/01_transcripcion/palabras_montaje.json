@@ -1,0 +1,458 @@
+[
+ {
+  "text": "¿Tienes",
+  "start": 0.15,
+  "end": 0.52,
+  "seg": 1
+ },
+ {
+  "text": "un",
+  "start": 0.52,
+  "end": 0.65,
+  "seg": 1
+ },
+ {
+  "text": "negocio",
+  "start": 0.65,
+  "end": 1.13,
+  "seg": 1
+ },
+ {
+  "text": "y",
+  "start": 1.13,
+  "end": 1.14,
+  "seg": 1
+ },
+ {
+  "text": "te",
+  "start": 1.25,
+  "end": 1.28,
+  "seg": 1
+ },
+ {
+  "text": "falta",
+  "start": 1.35,
+  "end": 1.62,
+  "seg": 1
+ },
+ {
+  "text": "capital",
+  "start": 1.62,
+  "end": 2.09,
+  "seg": 1
+ },
+ {
+  "text": "para",
+  "start": 2.09,
+  "end": 2.37,
+  "seg": 1
+ },
+ {
+  "text": "esta",
+  "start": 2.37,
+  "end": 2.65,
+  "seg": 1
+ },
+ {
+  "text": "campaña",
+  "start": 2.65,
+  "end": 3.14,
+  "seg": 1
+ },
+ {
+  "text": "navideña?",
+  "start": 3.14,
+  "end": 3.93,
+  "seg": 1
+ },
+ {
+  "text": "más",
+  "start": 4.125,
+  "end": 4.515,
+  "seg": 2
+ },
+ {
+  "text": "mercadería,",
+  "start": 4.515,
+  "end": 6.115,
+  "seg": 2
+ },
+ {
+  "text": "más",
+  "start": 6.115,
+  "end": 6.235,
+  "seg": 2
+ },
+ {
+  "text": "productos,",
+  "start": 6.335,
+  "end": 6.815,
+  "seg": 2
+ },
+ {
+  "text": "más",
+  "start": 6.835,
+  "end": 6.965,
+  "seg": 2
+ },
+ {
+  "text": "oportunidades",
+  "start": 7.025,
+  "end": 7.625,
+  "seg": 2
+ },
+ {
+  "text": "de",
+  "start": 7.685,
+  "end": 7.775,
+  "seg": 2
+ },
+ {
+  "text": "venta",
+  "start": 7.815,
+  "end": 8.115,
+  "seg": 2
+ },
+ {
+  "text": "y",
+  "start": 8.115,
+  "end": 8.285,
+  "seg": 2
+ },
+ {
+  "text": "para",
+  "start": 8.385,
+  "end": 8.555,
+  "seg": 2
+ },
+ {
+  "text": "todo",
+  "start": 8.655,
+  "end": 8.815,
+  "seg": 2
+ },
+ {
+  "text": "esto",
+  "start": 8.815,
+  "end": 9.115,
+  "seg": 2
+ },
+ {
+  "text": "necesitas",
+  "start": 9.115,
+  "end": 9.595,
+  "seg": 2
+ },
+ {
+  "text": "más",
+  "start": 9.595,
+  "end": 9.885,
+  "seg": 2
+ },
+ {
+  "text": "capital.",
+  "start": 9.975,
+  "end": 10.395,
+  "seg": 2
+ },
+ {
+  "text": "Por",
+  "start": 10.775,
+  "end": 10.885,
+  "seg": 3
+ },
+ {
+  "text": "eso",
+  "start": 10.885,
+  "end": 11.015,
+  "seg": 3
+ },
+ {
+  "text": "en",
+  "start": 11.105,
+  "end": 11.215,
+  "seg": 3
+ },
+ {
+  "text": "Prestaclick",
+  "start": 11.215,
+  "end": 11.855,
+  "seg": 3
+ },
+ {
+  "text": "te",
+  "start": 11.945,
+  "end": 12.025,
+  "seg": 3
+ },
+ {
+  "text": "ofrecemos",
+  "start": 12.085,
+  "end": 12.645,
+  "seg": 3
+ },
+ {
+  "text": "préstamos",
+  "start": 12.645,
+  "end": 13.175,
+  "seg": 3
+ },
+ {
+  "text": "de",
+  "start": 13.175,
+  "end": 13.305,
+  "seg": 3
+ },
+ {
+  "text": "hasta",
+  "start": 13.305,
+  "end": 13.635,
+  "seg": 3
+ },
+ {
+  "text": "dos mil",
+  "start": 13.635,
+  "end": 14.375,
+  "seg": 3
+ },
+ {
+  "text": "soles.",
+  "start": 14.665,
+  "end": 14.685,
+  "seg": 3
+ },
+ {
+  "text": "Utiliza",
+  "start": 15.075,
+  "end": 15.355,
+  "seg": 4
+ },
+ {
+  "text": "una",
+  "start": 15.355,
+  "end": 15.515,
+  "seg": 4
+ },
+ {
+  "text": "de",
+  "start": 15.515,
+  "end": 15.625,
+  "seg": 4
+ },
+ {
+  "text": "tus",
+  "start": 15.625,
+  "end": 15.775,
+  "seg": 4
+ },
+ {
+  "text": "artículos",
+  "start": 15.775,
+  "end": 16.275,
+  "seg": 4
+ },
+ {
+  "text": "electrónicos",
+  "start": 16.275,
+  "end": 16.925,
+  "seg": 4
+ },
+ {
+  "text": "como",
+  "start": 17.105,
+  "end": 17.305,
+  "seg": 4
+ },
+ {
+  "text": "garantía.",
+  "start": 17.305,
+  "end": 17.975,
+  "seg": 4
+ },
+ {
+  "text": "y",
+  "start": 18.315,
+  "end": 18.355,
+  "seg": 5
+ },
+ {
+  "text": "lo",
+  "start": 18.355,
+  "end": 18.475,
+  "seg": 5
+ },
+ {
+  "text": "mejor,",
+  "start": 18.475,
+  "end": 18.975,
+  "seg": 5
+ },
+ {
+  "text": "sin",
+  "start": 19.125,
+  "end": 19.225,
+  "seg": 5
+ },
+ {
+  "text": "tener",
+  "start": 19.225,
+  "end": 19.465,
+  "seg": 5
+ },
+ {
+  "text": "que",
+  "start": 19.475,
+  "end": 19.625,
+  "seg": 5
+ },
+ {
+  "text": "vender",
+  "start": 19.625,
+  "end": 19.885,
+  "seg": 5
+ },
+ {
+  "text": "tus",
+  "start": 19.995,
+  "end": 20.035,
+  "seg": 5
+ },
+ {
+  "text": "artículos",
+  "start": 20.095,
+  "end": 20.565,
+  "seg": 5
+ },
+ {
+  "text": "electrónicos.",
+  "start": 20.565,
+  "end": 21.375,
+  "seg": 5
+ },
+ {
+  "text": "Así",
+  "start": 21.745,
+  "end": 21.835,
+  "seg": 6
+ },
+ {
+  "text": "puedes",
+  "start": 21.905,
+  "end": 22.265,
+  "seg": 6
+ },
+ {
+  "text": "darles",
+  "start": 22.305,
+  "end": 22.745,
+  "seg": 6
+ },
+ {
+  "text": "impulso",
+  "start": 22.745,
+  "end": 23.255,
+  "seg": 6
+ },
+ {
+  "text": "extra",
+  "start": 23.255,
+  "end": 23.645,
+  "seg": 6
+ },
+ {
+  "text": "a",
+  "start": 23.645,
+  "end": 23.695,
+  "seg": 6
+ },
+ {
+  "text": "tu",
+  "start": 23.765,
+  "end": 23.945,
+  "seg": 6
+ },
+ {
+  "text": "negocio.",
+  "start": 23.945,
+  "end": 24.885,
+  "seg": 6
+ },
+ {
+  "text": "Escríbenos",
+  "start": 25.215,
+  "end": 25.875,
+  "seg": 7
+ },
+ {
+  "text": "y",
+  "start": 25.875,
+  "end": 25.905,
+  "seg": 7
+ },
+ {
+  "text": "cotiza",
+  "start": 25.965,
+  "end": 26.425,
+  "seg": 7
+ },
+ {
+  "text": "tu",
+  "start": 26.425,
+  "end": 26.525,
+  "seg": 7
+ },
+ {
+  "text": "artículo.",
+  "start": 26.625,
+  "end": 27.275,
+  "seg": 7
+ },
+ {
+  "text": "¿No",
+  "start": 27.375,
+  "end": 27.395,
+  "seg": 7
+ },
+ {
+  "text": "tienes",
+  "start": 27.395,
+  "end": 27.745,
+  "seg": 7
+ },
+ {
+  "text": "dinero?",
+  "start": 27.745,
+  "end": 28.235,
+  "seg": 7
+ },
+ {
+  "text": "te",
+  "start": 28.235,
+  "end": 28.355,
+  "seg": 7
+ },
+ {
+  "text": "prestamos",
+  "start": 28.355,
+  "end": 28.875,
+  "seg": 7
+ },
+ {
+  "text": "en",
+  "start": 28.875,
+  "end": 28.905,
+  "seg": 7
+ },
+ {
+  "text": "un",
+  "start": 29.005,
+  "end": 29.095,
+  "seg": 7
+ },
+ {
+  "text": "click.",
+  "start": 29.175,
+  "end": 29.555,
+  "seg": 7
+ }
+]

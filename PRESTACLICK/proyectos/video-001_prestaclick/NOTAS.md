@@ -1,0 +1,22 @@
+# Prestaclick · vídeo 1 — «¿Tienes un negocio y te falta capital…?»
+
+- Originales (solo lectura, no se suben): `PRESTACLICK/brutos/video-001/` — T1V1, T3V1–T7V1 (4K vertical), «T2V1 off» (4K, la mano y
+  luego el cielo: se usa su voz y solo los 2 primeros segundos de imagen), música `the_mountain-new-pop-131377.mp3` (enviada por el usuario).
+- Copias 1080×1920: `00_fuente/`. Color sin tocar.
+- Transcripción: Whisper medium en español, recortando el silencio inicial y sumando el desfase (`01_transcripcion/`).
+  Correcciones evidentes: «precemos» → préstamos, «$2,000» → dos mil, «PrestaClick/clic» → Prestaclick/click, «Ylo» → y lo.
+- Montaje: `montar_edl.py` → `edl.json` (T1→T7, 29,8 s de voz) + cierre del cliente 3,5 s = 33,3 s.
+- Composición: `03_escenas/reel/construir_v001.py` · Voz: `02_recursos/audio/voz.py` · Mezcla: `02_recursos/audio/mezcla_v001.py`.
+
+## v001
+Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul noche, azul eléctrico, lima, crema).
+- Titulares arriba (frase pequeña + palabra grande), palabra clave en la caja lima del logo, cursor del isotipo que hace clic
+  («más capital», «S/ 2,000», «en un click»). Subtítulos en grupos de 2–3 palabras en píldora azul noche.
+- T2 (voz en off): la mano en la plaza y, al subir la cámara, una hoja crema (ref 02) con la lista «más mercadería / más productos /
+  más oportunidades de venta» en baldosas azules y lima con iconos dibujados aquí.
+- Cifra: «préstamos de hasta dos mil soles» la dice la presentadora (S/ 2,000). Contacto: solo el de la imagen de cierre (917 661 758).
+- Cierre: `MARCA/cierre/cierre-prestaclick.png` a pantalla completa.
+- Audio: voz −16 LUFS limpia; música del usuario bajo la voz (−7 dB, −4 dB más mientras habla, sube en el cierre);
+  67 efectos de la carpeta «SFX 1» (sin repetir), igualados en sonoridad. Total −14,6 LUFS, pico −2,8 dBFS.
+- Revisión: titulares sin tocar la cara en ninguna toma (snapshots en `05_revision/snapshots/`).
+  Avisos menores aceptados: márgenes de plataforma en la franja superior y subtítulos que siguen el ritmo de la voz.

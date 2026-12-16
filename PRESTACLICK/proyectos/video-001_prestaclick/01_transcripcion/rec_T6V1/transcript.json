@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Así",
+    "start": 0.1,
+    "end": 0.19,
+    "id": "w0"
+  },
+  {
+    "text": "puedes",
+    "start": 0.26,
+    "end": 0.62,
+    "id": "w1"
+  },
+  {
+    "text": "darles",
+    "start": 0.66,
+    "end": 1.1,
+    "id": "w2"
+  },
+  {
+    "text": "impulso",
+    "start": 1.1,
+    "end": 1.61,
+    "id": "w3"
+  },
+  {
+    "text": "extra",
+    "start": 1.61,
+    "end": 2,
+    "id": "w4"
+  },
+  {
+    "text": "a",
+    "start": 2,
+    "end": 2.05,
+    "id": "w5"
+  },
+  {
+    "text": "tu",
+    "start": 2.12,
+    "end": 2.3,
+    "id": "w6"
+  },
+  {
+    "text": "negocio.",
+    "start": 2.3,
+    "end": 3.24,
+    "id": "w7"
+  }
+]

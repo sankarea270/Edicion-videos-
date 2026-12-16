@@ -1,0 +1,62 @@
+[
+  {
+    "text": "y",
+    "start": 0.08,
+    "end": 0.12,
+    "id": "w0"
+  },
+  {
+    "text": "lo",
+    "start": 0.12,
+    "end": 0.24,
+    "id": "w1"
+  },
+  {
+    "text": "mejor,",
+    "start": 0.24,
+    "end": 0.74,
+    "id": "w2"
+  },
+  {
+    "text": "sin",
+    "start": 0.89,
+    "end": 0.99,
+    "id": "w3"
+  },
+  {
+    "text": "tener",
+    "start": 0.99,
+    "end": 1.23,
+    "id": "w4"
+  },
+  {
+    "text": "que",
+    "start": 1.24,
+    "end": 1.39,
+    "id": "w5"
+  },
+  {
+    "text": "vender",
+    "start": 1.39,
+    "end": 1.65,
+    "id": "w6"
+  },
+  {
+    "text": "tus",
+    "start": 1.76,
+    "end": 1.8,
+    "id": "w7"
+  },
+  {
+    "text": "artículos",
+    "start": 1.86,
+    "end": 2.33,
+    "id": "w8"
+  },
+  {
+    "text": "electrónicos.",
+    "start": 2.33,
+    "end": 3.14,
+    "id": "w9"
+  }
+]

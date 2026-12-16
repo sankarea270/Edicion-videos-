@@ -1,0 +1,37 @@
+{
+ "T1V1": {
+  "voz_inicio": 0.73,
+  "voz_fin": 4.03,
+  "dur": 4.565
+ },
+ "T2V1off": {
+  "voz_inicio": 0.44,
+  "voz_fin": 6.61,
+  "dur": 7.019
+ },
+ "T3V1": {
+  "voz_inicio": 0.61,
+  "voz_fin": 4.17,
+  "dur": 5.056
+ },
+ "T4V1": {
+  "voz_inicio": 0.83,
+  "voz_fin": 3.67,
+  "dur": 4.565
+ },
+ "T5V1": {
+  "voz_inicio": 0.46,
+  "voz_fin": 3.31,
+  "dur": 4.053
+ },
+ "T6V1": {
+  "voz_inicio": 0.58,
+  "voz_fin": 3.41,
+  "dur": 4.053
+ },
+ "T7V1": {
+  "voz_inicio": 0.67,
+  "voz_fin": 4.93,
+  "dur": 5.568
+ }
+}

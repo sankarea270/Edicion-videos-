@@ -1,0 +1,92 @@
+[
+  {
+    "text": "más",
+    "start": 0.01,
+    "end": 0.4,
+    "id": "w0"
+  },
+  {
+    "text": "mercadería,",
+    "start": 0.4,
+    "end": 2,
+    "id": "w1"
+  },
+  {
+    "text": "más",
+    "start": 2,
+    "end": 2.12,
+    "id": "w2"
+  },
+  {
+    "text": "productos,",
+    "start": 2.22,
+    "end": 2.7,
+    "id": "w3"
+  },
+  {
+    "text": "más",
+    "start": 2.72,
+    "end": 2.85,
+    "id": "w4"
+  },
+  {
+    "text": "oportunidades",
+    "start": 2.91,
+    "end": 3.51,
+    "id": "w5"
+  },
+  {
+    "text": "de",
+    "start": 3.57,
+    "end": 3.66,
+    "id": "w6"
+  },
+  {
+    "text": "venta",
+    "start": 3.7,
+    "end": 4,
+    "id": "w7"
+  },
+  {
+    "text": "y",
+    "start": 4,
+    "end": 4.17,
+    "id": "w8"
+  },
+  {
+    "text": "para",
+    "start": 4.27,
+    "end": 4.44,
+    "id": "w9"
+  },
+  {
+    "text": "todo",
+    "start": 4.54,
+    "end": 4.7,
+    "id": "w10"
+  },
+  {
+    "text": "esto",
+    "start": 4.7,
+    "end": 5,
+    "id": "w11"
+  },
+  {
+    "text": "necesitas",
+    "start": 5,
+    "end": 5.48,
+    "id": "w12"
+  },
+  {
+    "text": "más",
+    "start": 5.48,
+    "end": 5.77,
+    "id": "w13"
+  },
+  {
+    "text": "capital.",
+    "start": 5.86,
+    "end": 6.28,
+    "id": "w14"
+  }
+]

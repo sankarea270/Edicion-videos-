@@ -1,0 +1,68 @@
+[
+  {
+    "text": "¿Tienes",
+    "start": 0,
+    "end": 0.57,
+    "id": "w0"
+  },
+  {
+    "text": "un",
+    "start": 0.72,
+    "end": 0.74,
+    "id": "w1"
+  },
+  {
+    "text": "negocio",
+    "start": 0.74,
+    "end": 1.33,
+    "id": "w2"
+  },
+  {
+    "text": "y",
+    "start": 1.33,
+    "end": 1.41,
+    "id": "w3"
+  },
+  {
+    "text": "te",
+    "start": 1.41,
+    "end": 1.58,
+    "id": "w4"
+  },
+  {
+    "text": "falta",
+    "start": 1.58,
+    "end": 1.97,
+    "id": "w5"
+  },
+  {
+    "text": "capital",
+    "start": 2.03,
+    "end": 2.64,
+    "id": "w6"
+  },
+  {
+    "text": "para",
+    "start": 2.64,
+    "end": 3.12,
+    "id": "w7"
+  },
+  {
+    "text": "esta",
+    "start": 3.12,
+    "end": 3.6,
+    "id": "w8"
+  },
+  {
+    "text": "campaña",
+    "start": 3.6,
+    "end": 4.44,
+    "id": "w9"
+  },
+  {
+    "text": "navideña?",
+    "start": 4.44,
+    "end": 4.56,
+    "id": "w10"
+  }
+]

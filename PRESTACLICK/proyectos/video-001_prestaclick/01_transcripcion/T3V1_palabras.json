@@ -1,0 +1,68 @@
+[
+ {
+  "text": "Por",
+  "start": 0.6,
+  "end": 0.71,
+  "id": "w0"
+ },
+ {
+  "text": "eso",
+  "start": 0.71,
+  "end": 0.84,
+  "id": "w1"
+ },
+ {
+  "text": "en",
+  "start": 0.93,
+  "end": 1.04,
+  "id": "w2"
+ },
+ {
+  "text": "PrestaClick",
+  "start": 1.04,
+  "end": 1.68,
+  "id": "w3"
+ },
+ {
+  "text": "te",
+  "start": 1.77,
+  "end": 1.85,
+  "id": "w4"
+ },
+ {
+  "text": "ofrecemos",
+  "start": 1.91,
+  "end": 2.47,
+  "id": "w5"
+ },
+ {
+  "text": "precemos",
+  "start": 2.47,
+  "end": 3.0,
+  "id": "w6"
+ },
+ {
+  "text": "de",
+  "start": 3.0,
+  "end": 3.13,
+  "id": "w7"
+ },
+ {
+  "text": "hasta",
+  "start": 3.13,
+  "end": 3.46,
+  "id": "w8"
+ },
+ {
+  "text": "$2,000",
+  "start": 3.46,
+  "end": 4.2,
+  "id": "w9"
+ },
+ {
+  "text": "soles.",
+  "start": 4.49,
+  "end": 4.51,
+  "id": "w10"
+ }
+]
