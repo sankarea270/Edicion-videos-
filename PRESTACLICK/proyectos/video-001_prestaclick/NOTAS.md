@@ -20,3 +20,9 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
   67 efectos de la carpeta «SFX 1» (sin repetir), igualados en sonoridad. Total −14,6 LUFS, pico −2,8 dBFS.
 - Revisión: titulares sin tocar la cara en ninguna toma (snapshots en `05_revision/snapshots/`).
   Avisos menores aceptados: márgenes de plataforma en la franja superior y subtítulos que siguen el ritmo de la voz.
+
+## v002
+- Pedido del usuario: la toma T2 es voz en off: no se muestra la mano, solo se recupera su audio.
+- S2 es ahora toda la escena crema (ref 02): «más mercadería» entra grande en el centro y sube a la lista cuando llega
+  «más productos»; luego «más oportunidades de venta» y «necesitas más capital». Voz y mezcla iguales (mezcla_v001.wav).
+- Generador `03_escenas/reel/construir_v002.py`. Check: 0 errores.

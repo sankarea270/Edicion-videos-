@@ -48,10 +48,6 @@
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
 
-    <div class="cam" id="s2-cam"><video id="s2-v" class="clip" data-start="0" data-duration="6.6" src="assets/video/seg02_T2V1off.mp4" data-hf-media-start-basis="local" muted playsinline></video></div>
-    <div class="sombra"></div>
-    <div class="tt " id="s2-a" style="top:230px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">más</div><div class="bg" style="font-size:140px"><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">c</span><span class="c">a</span><span class="c">d</span><span class="c">e</span><span class="c">r</span><span class="c">í</span><span class="c">a</span></div></div>
-    <div class="tile " id="s2-t1" style="left:790px;top:1180px" data-layout-allow-overlap><svg viewBox="0 0 100 100"><path d="M50 12 L86 30 L86 70 L50 88 L14 70 L14 30 Z"/><path d="M14 30 L50 48 L86 30"/><path d="M50 48 L50 88"/><path class="lima" d="M32 21 L68 39"/></svg></div>
     <div class="crema" id="s2-crema" data-layout-allow-occlusion>
       <img class="marca" src="assets/img/isotipo-prestaclick_transparente.png" style="left:-220px;top:1060px;width:1050px;opacity:.13" alt="">
       <div class="row" id="s2-r1" style="top:330px" data-layout-allow-overlap><div class="tile " id="s2-rt1" style="left:0px;top:0px;width:190px;height:190px;border-radius:44px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:28px;top:28px;width:133px;height:133px"><path d="M50 12 L86 30 L86 70 L50 88 L14 70 L14 30 Z"/><path d="M14 30 L50 48 L86 30"/><path d="M50 48 L50 88"/><path class="lima" d="M32 21 L68 39"/></svg></div><div class="lbl"><b>más</b>mercadería</div></div>
@@ -96,17 +92,16 @@
         tl.fromTo(cams, { scale: s0 + 0.12, filter: "blur(14px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
         tl.fromTo(flash, { opacity: 0.8 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
 
-      ENTER(tl, "#s2-cam", "#s2-fl", "540px 900px", 1.0);
-      tl.to("#s2-cam", { scale: 1.08, duration: 2.0, ease: "none" }, 0.34);
-      SM(tl, "#s2-a", 0.08); BG(tl, "#s2-a", 0.47, 0.025);
-      TILE(tl, "#s2-t1", 0.62, 14);
+      // T2 es voz en off: solo escena gráfica (ref 02); entra con el destello del corte
+      tl.fromTo("#s2-crema", { scale: 1.08, filter: "blur(14px)" }, { scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, 0);
+      tl.fromTo("#s2-fl", { opacity: 0.8 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 0);
       // la escena crema sube como una hoja y la lista empieza con «mercadería» ya dicha
-      tl.fromTo("#s2-crema", { y: 1920 }, { y: 0, duration: 0.42, ease: "expo.inOut" }, 1.82);
-      tl.to(["#s2-a", "#s2-t1"], { y: -260, opacity: 0, duration: 0.3, ease: "power2.in" }, 1.86);
-      [["#s2-r1", 2.12], ["#s2-r2", 2.31], ["#s2-r3", 3.0]].forEach(([s, t]) => {
+      [["#s2-r1", 0.45], ["#s2-r2", 2.31], ["#s2-r3", 3.0]].forEach(([s, t]) => {
         tl.fromTo(s, { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.38, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(s + " .tile", { scale: 0.3, rotate: -16 }, { scale: 1, rotate: -4, duration: 0.5, ease: "back.out(2)", immediateRender: false }, t);
         tl.fromTo(s + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.1); });
+      // «más mercadería» entra grande en el centro y sube a la lista cuando llega «más productos»
+      tl.fromTo("#s2-r1", { y: 470, scale: 1.2, transformOrigin: "0% 50%" }, { y: 0, scale: 1, duration: 0.42, ease: "expo.inOut" }, 2.0);
       // «y para todo esto necesitas más capital»: la lista se va y llega la caja lima con clic
       tl.to(["#s2-r1", "#s2-r2", "#s2-r3"], { opacity: 0, y: -120, filter: "blur(8px)", duration: 0.3, ease: "power2.in", stagger: 0.04 }, 4.0);
       SM(tl, "#s2-b", 4.30); BG(tl, "#s2-b", 5.05, 0.03);
