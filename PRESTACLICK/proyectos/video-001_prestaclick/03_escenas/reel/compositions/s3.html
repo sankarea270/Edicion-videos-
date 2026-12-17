@@ -36,24 +36,27 @@
     .cursor .rayo { fill: none; stroke: #002BE8; stroke-width: 9; stroke-linecap: round; }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
       background: radial-gradient(70% 55% at 50% 40%, rgba(255,255,255,.95), rgba(222,249,137,.45) 50%, rgba(248,247,244,0) 85%); }
+    /* velo azul noche suave a la altura del ombligo, solo mientras hay rótulo ahí */
+    .sombrab { position: absolute; left: 0; top: 900px; width: 1080px; height: 620px; pointer-events: none; opacity: 0; z-index: 6;
+      background: radial-gradient(60% 50% at 50% 50%, rgba(2,18,66,.42) 0%, rgba(2,18,66,.22) 55%, rgba(2,18,66,0) 100%); }
     .crema { position: absolute; inset: 0; background: #F8F7F4; overflow: hidden; }
     .crema .marca { position: absolute; opacity: .55; }
 
-    #s3-logo { position: absolute; left: 190px; top: 305px; width: 700px; height: 190px; border-radius: 40px; background: #F8F7F4; opacity: 0; z-index: 8;
+    #s3-logo { position: absolute; left: 215px; top: 1150px; width: 650px; height: 176px; border-radius: 38px; background: #F8F7F4; opacity: 0; z-index: 8;
       box-shadow: 0 24px 60px rgba(2,18,66,.4); }
-    #s3-logo img { position: absolute; left: 60px; top: 38px; width: 580px; height: 114px; object-fit: contain; }
-    #s3-por { top: 225px; }
+    #s3-logo img { position: absolute; left: 56px; top: 35px; width: 538px; height: 106px; object-fit: contain; }
+    #s3-por { top: 1075px; }
   </style>
   <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
 
     <div class="cam" id="s3-cam"><video id="s3-v" class="clip" data-start="0" data-duration="4.3" src="assets/video/seg03_T3V1.mp4" data-hf-media-start-basis="local" muted playsinline></video></div>
     <div class="sombra"></div>
-    <div class="tt " id="s3-por" style="top:225px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">por eso en</div></div>
+    <div class="sombrab" id="s3-sb"></div>
+    <div class="tt " id="s3-por" style="top:1075px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">por eso en</div></div>
     <div id="s3-logo"><img src="assets/img/logo-prestaclick_transparente.png" alt="Prestaclick"></div>
     <div class="tt " id="s3-b" style="top:230px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">te ofrecemos</div><div class="bg" style="font-size:150px"><span class="c">p</span><span class="c">r</span><span class="c">é</span><span class="c">s</span><span class="c">t</span><span class="c">a</span><span class="c">m</span><span class="c">o</span><span class="c">s</span></div></div>
-    <div class="tt " id="s3-c" style="top:215px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">de hasta</div><div class="chip" style="font-size:158px"><span class="c">S</span><span class="c">/</span><span class="c">&nbsp;</span><span class="c">2</span><span class="c">,</span><span class="c">0</span><span class="c">0</span><span class="c">0</span></div></div>
-    <div class="tile lima" id="s3-t" style="left:70px;top:1040px" data-layout-allow-overlap><svg viewBox="0 0 100 100"><rect x="8" y="26" width="84" height="48" rx="8"/><circle class="lima" cx="50" cy="50" r="12"/><path d="M20 38 L20 38 M80 62 L80 62"/></svg></div>
-    <svg class="cursor" id="s3-cur" viewBox="0 0 100 100" style="left:835px;top:330px" data-layout-allow-overlap><path class="rayo" d="M30 14 L30 2"/><path class="rayo" d="M44 22 L54 12"/><path class="rayo" d="M50 36 L62 36"/><path class="flecha" d="M24 30 L80 58 L56 64 L70 92 L58 98 L44 70 L26 86 Z"/></svg>
+    <div class="tt " id="s3-c" style="top:1090px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">de hasta</div><div class="chip" style="font-size:140px"><span class="c">S</span><span class="c">/</span><span class="c">&nbsp;</span><span class="c">2</span><span class="c">,</span><span class="c">0</span><span class="c">0</span><span class="c">0</span></div></div>
+    <svg class="cursor" id="s3-cur" viewBox="0 0 100 100" style="left:770px;top:1200px" data-layout-allow-overlap><path class="rayo" d="M30 14 L30 2"/><path class="rayo" d="M44 22 L54 12"/><path class="rayo" d="M50 36 L62 36"/><path class="flecha" d="M24 30 L80 58 L56 64 L70 92 L58 98 L44 70 L26 86 Z"/></svg>
     <div class="flash" id="s3-fl"></div>
   </div>
   <script>
@@ -83,6 +86,8 @@
         tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
         tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
         tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.6, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(1.8)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+      const SBIN = (tl, sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      const SBOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, t);
       // corte: zoom que se asienta con desenfoque y destello
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.06, filter: "blur(7px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.36, ease: "expo.out", immediateRender: false }, 0);
@@ -90,14 +95,13 @@
 
       ENTER(tl, "#s3-cam", "#s3-fl", "540px 560px", 1.0);
       tl.to("#s3-cam", { scale: 1.07, duration: 3.96, ease: "none" }, 0.34);
-      SM(tl, "#s3-por", 0.15);
+      SBIN(tl, "#s3-sb", 0.1); SM(tl, "#s3-por", 0.15);
       tl.fromTo("#s3-logo", { opacity: 0, scale: 0.8, rotate: -3, y: 24 }, { opacity: 1, scale: 1, rotate: 0, y: 0, duration: 0.5, ease: "back.out(1.3)", immediateRender: false }, 0.55);
       tl.to("#s3-logo", { scale: 1.04, duration: 0.6, ease: "none" }, 1.05);
-      OUT(tl, ["#s3-por", "#s3-logo"], 1.26);
+      OUT(tl, ["#s3-por", "#s3-logo"], 1.26); SBOUT(tl, "#s3-sb", 1.28);
       SM(tl, "#s3-b", 1.32); BG(tl, "#s3-b", 1.98, 0.03);
       OUT(tl, "#s3-b", 2.5);
-      SM(tl, "#s3-c", 2.55); CHIP(tl, "#s3-c", 2.98, 0.035);
-      TILE(tl, "#s3-t", 3.05, 12);
+      SBIN(tl, "#s3-sb", 2.5); SM(tl, "#s3-c", 2.55); CHIP(tl, "#s3-c", 2.98, 0.035);
       CLICK(tl, "#s3-cur", 3.55);
       window.__timelines["s3"] = tl;
     })();

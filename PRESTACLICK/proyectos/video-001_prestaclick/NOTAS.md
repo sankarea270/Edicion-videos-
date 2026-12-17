@@ -50,3 +50,14 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
 - Animaciones (`construir_v006.py`): rebote back.out 1.8–2 → 1.2–1.4; letras entran desde 36 px y escala 1,1 (antes 60 px y 1,25);
   desenfoques a la mitad; corte con zoom +0,06 y desenfoque 7 px (antes +0,12 y 14 px); destellos 0,35–0,55 (antes 0,6–1);
   baldosas que giran la mitad y flotan 8 px (antes 14); pulso de la caja lima 1,03; subtítulos con entrada más suave.
+
+## v007 (17-12-2026)
+
+Pedido del usuario sobre v006:
+- Sin subtítulos básicos (los titulares de arriba ya repiten el texto): se quitó la composición `subtitulos`.
+- Lo secundario baja a la franja del ombligo (y≈1080–1300), con un velo azul noche suave solo mientras está:
+  logo «por eso en Prestaclick» (0:10), «de hasta S/ 2,000» con cursor, «como garantía» entre candado y escudo (0:16),
+  «extra» con el cohete (0:22), «a tu negocio» con la tienda (0:23), el WhatsApp 917 661 758 y «en un click» con cursor.
+- Titulares de arriba más pequeños donde se acercaban a la cara («artículos electrónicos», «impulso», «te prestamos»).
+- Audio `mezcla_v006`: sin el swoosh de succión de 0:07 (infographic_swooshes), efectos −1,5 dB, música −1 dB, voz +1,5 dB.
+- check: 0 errores. Render 04_versiones/v007.mp4: 32,3 s, −14,1 LUFS, pico −2,7 dBFS.

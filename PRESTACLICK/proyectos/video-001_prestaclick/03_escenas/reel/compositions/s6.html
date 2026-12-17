@@ -36,6 +36,9 @@
     .cursor .rayo { fill: none; stroke: #002BE8; stroke-width: 9; stroke-linecap: round; }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
       background: radial-gradient(70% 55% at 50% 40%, rgba(255,255,255,.95), rgba(222,249,137,.45) 50%, rgba(248,247,244,0) 85%); }
+    /* velo azul noche suave a la altura del ombligo, solo mientras hay rótulo ahí */
+    .sombrab { position: absolute; left: 0; top: 900px; width: 1080px; height: 620px; pointer-events: none; opacity: 0; z-index: 6;
+      background: radial-gradient(60% 50% at 50% 50%, rgba(2,18,66,.42) 0%, rgba(2,18,66,.22) 55%, rgba(2,18,66,0) 100%); }
     .crema { position: absolute; inset: 0; background: #F8F7F4; overflow: hidden; }
     .crema .marca { position: absolute; opacity: .55; }
 
@@ -44,10 +47,12 @@
 
     <div class="cam" id="s6-cam"><video id="s6-v" class="clip" data-start="0" data-duration="3.47" src="assets/video/seg06_T6V1.mp4" data-hf-media-start-basis="local" muted playsinline></video></div>
     <div class="sombra"></div>
-    <div class="tt " id="s6-a" style="top:215px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">así puedes darle un</div><div class="bg" style="font-size:130px"><span class="c">i</span><span class="c">m</span><span class="c">p</span><span class="c">u</span><span class="c">l</span><span class="c">s</span><span class="c">o</span></div><div class="chip" style="font-size:112px"><span class="c">e</span><span class="c">x</span><span class="c">t</span><span class="c">r</span><span class="c">a</span></div></div>
-    <div class="tt " id="s6-b" style="top:240px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">a tu</div><div class="bg" style="font-size:160px"><span class="c">n</span><span class="c">e</span><span class="c">g</span><span class="c">o</span><span class="c">c</span><span class="c">i</span><span class="c">o</span></div></div>
-    <div class="tile lima" id="s6-t1" style="left:820px;top:1020px" data-layout-allow-overlap><svg viewBox="0 0 100 100"><path d="M50 10 C66 22 70 44 64 66 L36 66 C30 44 34 22 50 10 Z"/><circle cx="50" cy="38" r="8"/><path d="M36 54 L22 70 L36 70 M64 54 L78 70 L64 70"/><path class="lima" d="M44 76 L42 90 M56 76 L58 90 M50 76 L50 94"/></svg></div>
-    <div class="tile " id="s6-t2" style="left:60px;top:1020px" data-layout-allow-overlap><svg viewBox="0 0 100 100"><path d="M14 40 L20 18 L80 18 L86 40"/><path d="M14 40 C14 50 30 50 30 40 C30 50 46 50 46 40 C46 50 62 50 62 40 C62 50 86 50 86 40"/><path d="M20 50 L20 84 L80 84 L80 50"/><path class="lima" d="M40 84 L40 64 L60 64 L60 84"/></svg></div>
+    <div class="tt " id="s6-a" style="top:210px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">así puedes darle un</div><div class="bg" style="font-size:128px"><span class="c">i</span><span class="c">m</span><span class="c">p</span><span class="c">u</span><span class="c">l</span><span class="c">s</span><span class="c">o</span></div></div>
+    <div class="sombrab" id="s6-sb"></div>
+    <div class="tt " id="s6-x" style="top:1120px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="chip" style="font-size:130px"><span class="c">e</span><span class="c">x</span><span class="c">t</span><span class="c">r</span><span class="c">a</span></div></div>
+    <div class="tt " id="s6-b" style="top:1085px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">a tu</div><div class="chip" style="font-size:120px"><span class="c">n</span><span class="c">e</span><span class="c">g</span><span class="c">o</span><span class="c">c</span><span class="c">i</span><span class="c">o</span></div></div>
+    <div class="tile lima" id="s6-t1" style="left:790px;top:1110px;width:180px;height:180px;border-radius:41px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:27px;top:27px;width:126px;height:126px"><path d="M50 10 C66 22 70 44 64 66 L36 66 C30 44 34 22 50 10 Z"/><circle cx="50" cy="38" r="8"/><path d="M36 54 L22 70 L36 70 M64 54 L78 70 L64 70"/><path class="lima" d="M44 76 L42 90 M56 76 L58 90 M50 76 L50 94"/></svg></div>
+    <div class="tile " id="s6-t2" style="left:70px;top:1110px;width:180px;height:180px;border-radius:41px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:27px;top:27px;width:126px;height:126px"><path d="M14 40 L20 18 L80 18 L86 40"/><path d="M14 40 C14 50 30 50 30 40 C30 50 46 50 46 40 C46 50 62 50 62 40 C62 50 86 50 86 40"/><path d="M20 50 L20 84 L80 84 L80 50"/><path class="lima" d="M40 84 L40 64 L60 64 L60 84"/></svg></div>
     <div class="flash" id="s6-fl"></div>
   </div>
   <script>
@@ -77,6 +82,8 @@
         tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
         tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
         tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.6, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(1.8)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+      const SBIN = (tl, sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      const SBOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, t);
       // corte: zoom que se asienta con desenfoque y destello
       const ENTER = (tl, cams, flash, o, s0) => {
         tl.fromTo(cams, { scale: s0 + 0.06, filter: "blur(7px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.36, ease: "expo.out", immediateRender: false }, 0);
@@ -84,11 +91,11 @@
 
       ENTER(tl, "#s6-cam", "#s6-fl", "540px 560px", 1.0);
       tl.to("#s6-cam", { scale: 1.07, duration: 3.13, ease: "none" }, 0.34);
-      SM(tl, "#s6-a", 0.15); BG(tl, "#s6-a", 1.12, 0.03); CHIP(tl, "#s6-a", 1.62, 0.04);
-      TILE(tl, "#s6-t1", 1.2, 12);
-      tl.to("#s6-t1", { y: -220, opacity: 0, duration: 0.5, ease: "power2.in" }, 2.0);
-      OUT(tl, "#s6-a", 2.0);
-      SM(tl, "#s6-b", 2.05); BG(tl, "#s6-b", 2.32, 0.03);
+      SM(tl, "#s6-a", 0.15); BG(tl, "#s6-a", 1.12, 0.03);
+      SBIN(tl, "#s6-sb", 1.2); TILE(tl, "#s6-t1", 1.2, 12); CHIP(tl, "#s6-x", 1.62, 0.04);
+      tl.to("#s6-t1", { y: -160, opacity: 0, duration: 0.45, ease: "power2.in" }, 1.98);
+      OUT(tl, ["#s6-a", "#s6-x"], 2.0);
+      SM(tl, "#s6-b", 2.05); CHIP(tl, "#s6-b", 2.3, 0.03);
       TILE(tl, "#s6-t2", 2.35, -12);
       tl.to("#s6-fl", { opacity: 0.55, duration: 0.18, ease: "power2.in" }, 3.29);
       window.__timelines["s6"] = tl;
