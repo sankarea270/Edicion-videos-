@@ -37,3 +37,9 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
 - Pedido del usuario: en 0:03.9 se oía una voz de hombre. Era una persona de fondo (tono ~85–100 Hz; la presentadora ~230 Hz):
   la cola de T1 tras «navideña» y el arranque de T2 antes de «más». Se silencian esos tramos con fundidos (`voz_v002.py`):
   silencio de 0:03.55 a 0:04.15, sin tocar ninguna palabra. Mezcla `mezcla_v003.py`; imagen igual que v003 (`construir_v004.py`).
+
+## v005
+- Pedido del usuario: seguía la voz de hombre (toma off T2). Análisis de tono de T2: de 0.42 a 0.78 s habla un hombre (~140–180 Hz)
+  y hay murmullo hasta 1.30 s; ella empieza «más mercadería» en 1.35 s (~250–330 Hz). Whisper había unido ambas voces.
+- T2 se recorta desde 1.30 s (`montar_edl.py`): no queda nada de la voz de hombre. S2 dura 1.05 s menos y sus animaciones y efectos
+  se adelantan lo mismo (`construir_v005.py`, `mezcla_v004.py`). Duración total 32,3 s. Check: 0 errores.

@@ -11,9 +11,9 @@
   {
    "seg": 2,
    "toma": "T2V1off",
-   "entrada": 0.25,
+   "entrada": 1.3,
    "salida": 6.85,
-   "duracion": 6.6,
+   "duracion": 5.55,
    "inicio": 4.025
   },
   {
@@ -22,7 +22,7 @@
    "entrada": 0.45,
    "salida": 4.75,
    "duracion": 4.3,
-   "inicio": 10.625
+   "inicio": 9.575
   },
   {
    "seg": 4,
@@ -30,7 +30,7 @@
    "entrada": 0.68,
    "salida": 3.95,
    "duracion": 3.27,
-   "inicio": 14.925
+   "inicio": 13.875
   },
   {
    "seg": 5,
@@ -38,7 +38,7 @@
    "entrada": 0.32,
    "salida": 3.72,
    "duracion": 3.4,
-   "inicio": 18.195
+   "inicio": 17.145
   },
   {
    "seg": 6,
@@ -46,7 +46,7 @@
    "entrada": 0.43,
    "salida": 3.9,
    "duracion": 3.47,
-   "inicio": 21.595
+   "inicio": 20.545
   },
   {
    "seg": 7,
@@ -54,8 +54,8 @@
    "entrada": 0.52,
    "salida": 5.3,
    "duracion": 4.78,
-   "inicio": 25.065
+   "inicio": 24.015
   }
  ],
- "fin_voz": 29.845
+ "fin_voz": 28.795
 }

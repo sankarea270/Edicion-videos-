@@ -3,7 +3,7 @@ Paso alto 80 Hz, reducción de ruido leve (afftdn 10 dB: la plaza tiene gente y 
 v002 (pedido del usuario): se silencia una voz de hombre de fondo cerca de 0:04 — cola de T1 tras «navideña»
 (desde 3.50 s locales) y arranque de T2 antes de «más» (hasta 0.15 s locales), con fundidos cortos. Las palabras no cambian.
 Uso (desde video-001_prestaclick): python3 02_recursos/audio/voz_v002.py"""
-SILENCIAR = {1: ("fin", 3.50), 2: ("ini", 0.15)}  # seg: (tramo, segundo local)
+SILENCIAR = {1: ("fin", 3.50), 2: ("ini", 0.02)}  # seg: (tramo, segundo local)
 import json, subprocess
 E = json.load(open("edl.json"))["segmentos"]
 ins, f = [], []

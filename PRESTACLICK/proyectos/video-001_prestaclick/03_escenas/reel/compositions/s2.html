@@ -96,19 +96,19 @@
       tl.fromTo("#s2-crema", { scale: 1.08, filter: "blur(14px)" }, { scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, 0);
       tl.fromTo("#s2-fl", { opacity: 0.8 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 0);
       // la escena crema sube como una hoja y la lista empieza con «mercadería» ya dicha
-      [["#s2-r1", 0.45], ["#s2-r2", 2.31], ["#s2-r3", 3.0]].forEach(([s, t]) => {
+      [["#s2-r1", 0.08], ["#s2-r2", 1.26], ["#s2-r3", 1.95]].forEach(([s, t]) => {
         tl.fromTo(s, { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.38, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(s + " .tile", { scale: 0.3, rotate: -16 }, { scale: 1, rotate: -4, duration: 0.5, ease: "back.out(2)", immediateRender: false }, t);
         tl.fromTo(s + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.1); });
       // «más mercadería» entra grande en el centro y sube a la lista cuando llega «más productos»
-      tl.fromTo("#s2-r1", { y: 470, scale: 1.2, transformOrigin: "0% 50%" }, { y: 0, scale: 1, duration: 0.42, ease: "expo.inOut" }, 2.0);
+      tl.fromTo("#s2-r1", { y: 470, scale: 1.2, transformOrigin: "0% 50%" }, { y: 0, scale: 1, duration: 0.42, ease: "expo.inOut" }, 0.98);
       // «y para todo esto necesitas más capital»: la lista se va y llega la caja lima con clic
-      tl.to(["#s2-r1", "#s2-r2", "#s2-r3"], { opacity: 0, y: -120, filter: "blur(8px)", duration: 0.3, ease: "power2.in", stagger: 0.04 }, 4.0);
-      SM(tl, "#s2-b", 4.30); BG(tl, "#s2-b", 5.05, 0.03);
-      CHIP(tl, "#s2-c", 5.55, 0.025);
-      TILE(tl, "#s2-t2", 5.95, 12);
-      CLICK(tl, "#s2-cur", 6.0);
-      tl.to("#s2-fl", { opacity: 1, duration: 0.18, ease: "power2.in" }, 6.42);
+      tl.to(["#s2-r1", "#s2-r2", "#s2-r3"], { opacity: 0, y: -120, filter: "blur(8px)", duration: 0.3, ease: "power2.in", stagger: 0.04 }, 2.95);
+      SM(tl, "#s2-b", 3.25); BG(tl, "#s2-b", 4.00, 0.03);
+      CHIP(tl, "#s2-c", 4.50, 0.025);
+      TILE(tl, "#s2-t2", 4.90, 12);
+      CLICK(tl, "#s2-cur", 4.95);
+      tl.to("#s2-fl", { opacity: 1, duration: 0.18, ease: "power2.in" }, 5.37);
       window.__timelines["s2"] = tl;
     })();
   </script>
