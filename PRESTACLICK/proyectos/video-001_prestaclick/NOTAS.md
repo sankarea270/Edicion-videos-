@@ -43,3 +43,10 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
   y hay murmullo hasta 1.30 s; ella empieza «más mercadería» en 1.35 s (~250–330 Hz). Whisper había unido ambas voces.
 - T2 se recorta desde 1.30 s (`montar_edl.py`): no queda nada de la voz de hombre. S2 dura 1.05 s menos y sus animaciones y efectos
   se adelantan lo mismo (`construir_v005.py`, `mezcla_v004.py`). Duración total 32,3 s. Check: 0 errores.
+
+## v006
+- Pedido del usuario: efectos −15 % y animaciones atenuadas pero dinámicas.
+- Efectos: bus a −5,71 dB (×0,85 = −1,41 dB) en `mezcla_v005.py`. Voz y música iguales. Total −14,9 LUFS, pico −3,3 dBFS.
+- Animaciones (`construir_v006.py`): rebote back.out 1.8–2 → 1.2–1.4; letras entran desde 36 px y escala 1,1 (antes 60 px y 1,25);
+  desenfoques a la mitad; corte con zoom +0,06 y desenfoque 7 px (antes +0,12 y 14 px); destellos 0,35–0,55 (antes 0,6–1);
+  baldosas que giran la mitad y flotan 8 px (antes 14); pulso de la caja lima 1,03; subtítulos con entrada más suave.

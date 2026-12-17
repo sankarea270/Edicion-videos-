@@ -84,69 +84,69 @@
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, y: 18, filter: "blur(8px)" },
+      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, y: 12, filter: "blur(5px)" },
         { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
       // Ref 01: las letras grandes saltan desde abajo, una a una
-      const BG = (tl, sel, t, st = 0.025) => tl.fromTo(sel + " .bg .c", { opacity: 0, y: 60, scale: 1.25, filter: "blur(10px)" },
-        { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.36, ease: "back.out(1.8)", stagger: st, immediateRender: false }, t);
+      const BG = (tl, sel, t, st = 0.025) => tl.fromTo(sel + " .bg .c", { opacity: 0, y: 36, scale: 1.1, filter: "blur(6px)" },
+        { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "back.out(1.2)", stagger: st, immediateRender: false }, t);
       // caja lima: se abre de izquierda a derecha y luego entran las letras
       const CHIP = (tl, sel, t, st = 0.025) => {
-        tl.fromTo(sel + " .chip", { opacity: 0, scaleX: 0, rotate: -8, transformOrigin: "0% 50%" },
+        tl.fromTo(sel + " .chip", { opacity: 0, scaleX: 0, rotate: -5, transformOrigin: "0% 50%" },
           { opacity: 1, scaleX: 1, rotate: -2.5, duration: 0.32, ease: "expo.out", immediateRender: false }, t);
-        tl.fromTo(sel + " .chip .c", { opacity: 0, y: 30, filter: "blur(6px)" },
-          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.26, ease: "power3.out", stagger: st, immediateRender: false }, t + 0.1);
-        tl.fromTo(sel + " .chip", { scale: 1 }, { scale: 1.06, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.32); };
-      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, y: -30, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, t);
+        tl.fromTo(sel + " .chip .c", { opacity: 0, y: 18, filter: "blur(4px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.28, ease: "power3.out", stagger: st, immediateRender: false }, t + 0.1);
+        tl.fromTo(sel + " .chip", { scale: 1 }, { scale: 1.03, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.32); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, y: -18, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, t);
       // baldosa: entra girando con rebote; el icono se dibuja
       const TILE = (tl, sel, t, rot = -14) => {
-        tl.fromTo(sel, { opacity: 0, scale: 0.3, rotate: rot, y: 40 }, { opacity: 1, scale: 1, rotate: rot / 3, y: 0, duration: 0.5, ease: "back.out(2)", immediateRender: false }, t);
+        tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: rot * 0.5, y: 24 }, { opacity: 1, scale: 1, rotate: rot / 4, y: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, t);
         tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
-        tl.to(sel, { y: -14, duration: 1.4, ease: "sine.inOut" }, t + 0.5); };
-      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.6, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, t);
+        tl.to(sel, { y: -8, duration: 1.4, ease: "sine.inOut" }, t + 0.5); };
+      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, filter: "blur(5px)", duration: 0.24, ease: "power2.in" }, t);
       // cursor que llega y hace clic (destellos del isotipo)
       const CLICK = (tl, sel, t, dx = 160, dy = 140) => {
         tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
         tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
-        tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.4, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+        tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.6, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(1.8)", stagger: 0.04, immediateRender: false }, t + 0.04); };
       // corte: zoom que se asienta con desenfoque y destello
       const ENTER = (tl, cams, flash, o, s0) => {
-        tl.fromTo(cams, { scale: s0 + 0.12, filter: "blur(14px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
-        tl.fromTo(flash, { opacity: 0.8 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
-      tl.fromTo("#w0", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 0.15); tl.set("#w0", { opacity: 0 }, 1.13);
-      tl.fromTo("#w1", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 1.13); tl.set("#w1", { opacity: 0 }, 1.62);
-      tl.fromTo("#w2", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 1.62); tl.set("#w2", { opacity: 0 }, 2.37);
-      tl.fromTo("#w3", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 2.37); tl.set("#w3", { opacity: 0 }, 3.14);
-      tl.fromTo("#w4", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 3.14); tl.set("#w4", { opacity: 0 }, 3.975);
-      tl.fromTo("#w5", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 4.075); tl.set("#w5", { opacity: 0 }, 5.065);
-      tl.fromTo("#w6", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 5.065); tl.set("#w6", { opacity: 0 }, 5.785);
-      tl.fromTo("#w7", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 5.785); tl.set("#w7", { opacity: 0 }, 6.635);
-      tl.fromTo("#w8", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 6.635); tl.set("#w8", { opacity: 0 }, 7.335);
-      tl.fromTo("#w9", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 7.335); tl.set("#w9", { opacity: 0 }, 8.065);
-      tl.fromTo("#w10", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 8.065); tl.set("#w10", { opacity: 0 }, 8.925);
-      tl.fromTo("#w11", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 8.925); tl.set("#w11", { opacity: 0 }, 9.525);
-      tl.fromTo("#w12", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 9.725); tl.set("#w12", { opacity: 0 }, 10.165);
-      tl.fromTo("#w13", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 10.165); tl.set("#w13", { opacity: 0 }, 11.035);
-      tl.fromTo("#w14", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 11.035); tl.set("#w14", { opacity: 0 }, 12.125);
-      tl.fromTo("#w15", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 12.125); tl.set("#w15", { opacity: 0 }, 13.615);
-      tl.fromTo("#w16", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 13.615); tl.set("#w16", { opacity: 0 }, 14.035);
-      tl.fromTo("#w17", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 14.025); tl.set("#w17", { opacity: 0 }, 14.575);
-      tl.fromTo("#w18", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 14.575); tl.set("#w18", { opacity: 0 }, 15.225);
-      tl.fromTo("#w19", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 15.225); tl.set("#w19", { opacity: 0 }, 16.255);
-      tl.fromTo("#w20", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 16.255); tl.set("#w20", { opacity: 0 }, 17.095);
-      tl.fromTo("#w21", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 17.265); tl.set("#w21", { opacity: 0 }, 18.075);
-      tl.fromTo("#w22", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 18.075); tl.set("#w22", { opacity: 0 }, 18.575);
-      tl.fromTo("#w23", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 18.575); tl.set("#w23", { opacity: 0 }, 19.515);
-      tl.fromTo("#w24", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 19.515); tl.set("#w24", { opacity: 0 }, 20.495);
-      tl.fromTo("#w25", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 20.695); tl.set("#w25", { opacity: 0 }, 21.255);
-      tl.fromTo("#w26", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 21.255); tl.set("#w26", { opacity: 0 }, 22.205);
-      tl.fromTo("#w27", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 22.205); tl.set("#w27", { opacity: 0 }, 22.895);
-      tl.fromTo("#w28", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 22.895); tl.set("#w28", { opacity: 0 }, 23.965);
-      tl.fromTo("#w29", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 24.165); tl.set("#w29", { opacity: 0 }, 24.915);
-      tl.fromTo("#w30", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 24.915); tl.set("#w30", { opacity: 0 }, 25.575);
-      tl.fromTo("#w31", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 25.575); tl.set("#w31", { opacity: 0 }, 26.325);
-      tl.fromTo("#w32", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 26.325); tl.set("#w32", { opacity: 0 }, 27.185);
-      tl.fromTo("#w33", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 27.185); tl.set("#w33", { opacity: 0 }, 27.825);
-      tl.fromTo("#w34", { opacity: 0, scale: 0.8, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: "back.out(2.5)", immediateRender: false }, 27.825); tl.set("#w34", { opacity: 0 }, 28.745);
+        tl.fromTo(cams, { scale: s0 + 0.06, filter: "blur(7px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.36, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.45 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+      tl.fromTo("#w0", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 0.15); tl.set("#w0", { opacity: 0 }, 1.13);
+      tl.fromTo("#w1", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 1.13); tl.set("#w1", { opacity: 0 }, 1.62);
+      tl.fromTo("#w2", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 1.62); tl.set("#w2", { opacity: 0 }, 2.37);
+      tl.fromTo("#w3", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 2.37); tl.set("#w3", { opacity: 0 }, 3.14);
+      tl.fromTo("#w4", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 3.14); tl.set("#w4", { opacity: 0 }, 3.975);
+      tl.fromTo("#w5", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 4.075); tl.set("#w5", { opacity: 0 }, 5.065);
+      tl.fromTo("#w6", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 5.065); tl.set("#w6", { opacity: 0 }, 5.785);
+      tl.fromTo("#w7", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 5.785); tl.set("#w7", { opacity: 0 }, 6.635);
+      tl.fromTo("#w8", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 6.635); tl.set("#w8", { opacity: 0 }, 7.335);
+      tl.fromTo("#w9", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 7.335); tl.set("#w9", { opacity: 0 }, 8.065);
+      tl.fromTo("#w10", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 8.065); tl.set("#w10", { opacity: 0 }, 8.925);
+      tl.fromTo("#w11", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 8.925); tl.set("#w11", { opacity: 0 }, 9.525);
+      tl.fromTo("#w12", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 9.725); tl.set("#w12", { opacity: 0 }, 10.165);
+      tl.fromTo("#w13", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 10.165); tl.set("#w13", { opacity: 0 }, 11.035);
+      tl.fromTo("#w14", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 11.035); tl.set("#w14", { opacity: 0 }, 12.125);
+      tl.fromTo("#w15", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 12.125); tl.set("#w15", { opacity: 0 }, 13.615);
+      tl.fromTo("#w16", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 13.615); tl.set("#w16", { opacity: 0 }, 14.035);
+      tl.fromTo("#w17", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 14.025); tl.set("#w17", { opacity: 0 }, 14.575);
+      tl.fromTo("#w18", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 14.575); tl.set("#w18", { opacity: 0 }, 15.225);
+      tl.fromTo("#w19", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 15.225); tl.set("#w19", { opacity: 0 }, 16.255);
+      tl.fromTo("#w20", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 16.255); tl.set("#w20", { opacity: 0 }, 17.095);
+      tl.fromTo("#w21", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 17.265); tl.set("#w21", { opacity: 0 }, 18.075);
+      tl.fromTo("#w22", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 18.075); tl.set("#w22", { opacity: 0 }, 18.575);
+      tl.fromTo("#w23", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 18.575); tl.set("#w23", { opacity: 0 }, 19.515);
+      tl.fromTo("#w24", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 19.515); tl.set("#w24", { opacity: 0 }, 20.495);
+      tl.fromTo("#w25", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 20.695); tl.set("#w25", { opacity: 0 }, 21.255);
+      tl.fromTo("#w26", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 21.255); tl.set("#w26", { opacity: 0 }, 22.205);
+      tl.fromTo("#w27", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 22.205); tl.set("#w27", { opacity: 0 }, 22.895);
+      tl.fromTo("#w28", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 22.895); tl.set("#w28", { opacity: 0 }, 23.965);
+      tl.fromTo("#w29", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 24.165); tl.set("#w29", { opacity: 0 }, 24.915);
+      tl.fromTo("#w30", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 24.915); tl.set("#w30", { opacity: 0 }, 25.575);
+      tl.fromTo("#w31", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 25.575); tl.set("#w31", { opacity: 0 }, 26.325);
+      tl.fromTo("#w32", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 26.325); tl.set("#w32", { opacity: 0 }, 27.185);
+      tl.fromTo("#w33", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 27.185); tl.set("#w33", { opacity: 0 }, 27.825);
+      tl.fromTo("#w34", { opacity: 0, scale: 0.92, y: 6 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(1.6)", immediateRender: false }, 27.825); tl.set("#w34", { opacity: 0 }, 28.745);
       window.__timelines["subtitulos"] = tl;
     })();
   </script>
