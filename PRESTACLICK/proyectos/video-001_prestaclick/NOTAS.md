@@ -26,3 +26,9 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
 - S2 es ahora toda la escena crema (ref 02): «más mercadería» entra grande en el centro y sube a la lista cuando llega
   «más productos»; luego «más oportunidades de venta» y «necesitas más capital». Voz y mezcla iguales (mezcla_v001.wav).
 - Generador `03_escenas/reel/construir_v002.py`. Check: 0 errores.
+
+## v003
+- Pedido del usuario (0:17): equilibrar y dar ritmo a los iconos de «artículos electrónicos».
+- Cuadrícula 2×2 en espejo (celular / laptop arriba, audífonos / cámara abajo), colores en damero azul–lima, entrada en zigzag
+  cada 0,25 s sincronizada con «artículos… electrónicos», salida conjunta. «Garantía»: escudo y candado en espejo.
+- Audio `mezcla_v002.py`: igual que v001 + un pop para la 4.ª baldosa (68 efectos, sin repetir). Generador `construir_v003.py`.
