@@ -32,3 +32,8 @@ Estilo: referencias 01 y 02 del usuario con la marca Prestaclick (Rubik; azul no
 - Cuadrícula 2×2 en espejo (celular / laptop arriba, audífonos / cámara abajo), colores en damero azul–lima, entrada en zigzag
   cada 0,25 s sincronizada con «artículos… electrónicos», salida conjunta. «Garantía»: escudo y candado en espejo.
 - Audio `mezcla_v002.py`: igual que v001 + un pop para la 4.ª baldosa (68 efectos, sin repetir). Generador `construir_v003.py`.
+
+## v004
+- Pedido del usuario: en 0:03.9 se oía una voz de hombre. Era una persona de fondo (tono ~85–100 Hz; la presentadora ~230 Hz):
+  la cola de T1 tras «navideña» y el arranque de T2 antes de «más». Se silencian esos tramos con fundidos (`voz_v002.py`):
+  silencio de 0:03.55 a 0:04.15, sin tocar ninguna palabra. Mezcla `mezcla_v003.py`; imagen igual que v003 (`construir_v004.py`).
