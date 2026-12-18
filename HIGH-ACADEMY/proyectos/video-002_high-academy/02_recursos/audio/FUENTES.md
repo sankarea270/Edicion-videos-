@@ -8,3 +8,10 @@
   silly pop cluster (2359), soft quick punch (2151), cartoon toy whistle (616), revealing bonus notification (958), metal hit woosh (1485).
   Descargados sin usar en v001: clown horn at circus (715), game show uplifting (944).
 - Memes: audio original de los clips del usuario (`../memes/`), igualado a la voz.
+
+## v002 (efectos acordes con la música)
+Mixkit, licencia gratuita: hand tribal drum (562), tribal dry drum (558), toy drums and bell ding (560), bad joke drums (2893),
+drum bass hit (2294), fast small sweep transition (166), short transition sweep (175), bubble pop up alert (2357),
+dry pop up notification (2356), message pop alert (2354), tribal ritual drums (567, recortado a 1,6 s).
+Siguen de v001: correct answer reward (952), revealing bonus notification (958). Descargados sin usar: joke drums (578),
+spring metal hit (2302), funny cartoon tones (2892). Pulso y tonalidad: `ritmo.py` / `ritmo.json`.

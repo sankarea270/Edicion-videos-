@@ -24,7 +24,7 @@ Vídeo 1 (`PRESTACLICK/proyectos/video-001_prestaclick/`): **v007 en revisión**
 Carpeta `HIGH-ACADEMY/` separada: `CLAUDE.md` propio, `MARCA/` (logo transparente y con disco blanco, paleta medida del logo,
 imagen de cierre `cierre/cierre-high-academy.png` que va al final de cada vídeo), `brutos/video-001/` (T1–T4, 720p vertical).
 Vídeo 1 (`HIGH-ACADEMY/proyectos/video-001_high-academy/`): **v005 APROBADO** → `HIGH-ACADEMY/entregas/high-academy_video-001_v005.mp4` (no se sube a git).
-Vídeo 2 (`HIGH-ACADEMY/proyectos/video-002_high-academy/`, profe Miguel Monroy, historia): **v001 en revisión** (memes, música «Games Worldbeat» y efectos distintos al vídeo 1). Notas `05_revision/NOTAS_v001.md`. Vídeo 3: tomas aún no recibidas.
+Vídeo 2 (`HIGH-ACADEMY/proyectos/video-002_high-academy/`, profe Miguel Monroy, historia): **v002 en revisión** (tipografía palabra a palabra con entradas variadas, efectos percusivos al pulso de la música y afinados; memes y música de v001). Notas `05_revision/NOTAS_v002.md`. Vídeo 3: tomas aún no recibidas.
 
 ## Decisiones del usuario que hay que respetar
 - Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
