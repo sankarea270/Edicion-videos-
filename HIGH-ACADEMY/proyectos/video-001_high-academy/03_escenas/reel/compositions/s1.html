@@ -23,13 +23,14 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
+    #s1-uns { position: absolute; left: 375px; top: 90px; width: 330px; height: 436px; object-fit: contain; opacity: 0; z-index: 2; }
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
 
     <div class="cam" id="s1-cam"><video id="s1-v" class="clip" data-start="0" data-duration="3.61" src="assets/video/m01_T1V1_1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="cam" id="s1-cam2" style="z-index:5"><video id="s1-sil" class="clip" data-start="0.0" data-duration="3.61" src="assets/video/m01_T1V1_1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     <div class="tras" id="s1-2027" style="top:300px;font-size:380px;color:#610074;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">2</span><span class="c">0</span><span class="c">2</span><span class="c">7</span></div>
-    <div class="tras" id="s1-uns" style="top:340px;font-size:200px;color:#E51D27;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">U</span><span class="c">N</span><span class="c">S</span><span class="c">A</span><span class="c">A</span><span class="c">C</span></div>
+    <img id="s1-uns" src="assets/img/logo-unsaac.png" alt="UNSAAC" data-layout-allow-occlusion>
     <div class="sub" id="s1-a" style="z-index:20" data-layout-allow-overlap>Este <b>verano</b></div>
     <div class="sub" id="s1-b" style="z-index:20" data-layout-allow-overlap>asegura tu <b>ingreso</b></div>
     <div class="sub" id="s1-c" style="z-index:20" data-layout-allow-overlap>a la <b>UNSAAC</b></div>
@@ -67,7 +68,8 @@
       TRAS(tl, "#s1-2027", 0.66, 1.52);
       SUB(tl, "#s1-b", 1.52, 2.6);
       SUB(tl, "#s1-c", 2.6, 3.61);
-      TRAS(tl, "#s1-uns", 2.76, 3.61);
+      tl.fromTo("#s1-uns", { opacity: 0, scale: 0.4, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.42, ease: "back.out(1.7)", immediateRender: false }, 2.76);
+      tl.to("#s1-uns", { scale: 1.05, duration: 0.43, ease: "none" }, 3.18);
       tl.to("#s1-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 3.51);
       window.__timelines["s1"] = tl;
     })();
