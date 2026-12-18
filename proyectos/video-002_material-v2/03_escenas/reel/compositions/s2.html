@@ -52,7 +52,6 @@
     #s2-per { position: absolute; left: 110px; top: 760px; width: 860px; height: 1060px; border-radius: 34px; overflow: hidden;
               box-shadow: 0 30px 70px rgba(16,36,26,0.28), 0 0 0 1px rgba(16,36,26,0.08); transform-origin: 430px 530px; opacity: 0; }
     #s2-per #s2-cut { left: -100px; top: -400px; width: 1060px; height: 1884px; object-fit: cover; }
-    #s2-star { left: 640px; top: -300px; }
     #s2-logo { position: absolute; left: 250px; top: 380px; width: 580px; height: 188px; object-fit: contain; opacity: 0; }
     #s2-eco { top: 420px; font-size: 138px; }
     #s2-tec { top: 548px; font-size: 138px; }
@@ -62,7 +61,6 @@
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
 
     <div class="papel"></div>
-    <svg class="estrella" id="s2-star" viewBox="0 0 200 200" style=""><path d="M100 0 C108 70 130 92 200 100 C130 108 108 130 100 200 C92 130 70 108 0 100 C70 92 92 70 100 0 Z"/></svg>
     <div class="layer" id="s2-behind" data-layout-allow-occlusion data-layout-allow-overlap>
       <div class="t tinta" id="s2-eco">ecosistema</div>
       <div class="t verde" id="s2-tec">tecnológico</div>
@@ -101,7 +99,6 @@
       // la tarjeta con la toma sube sobre el papel y la cámara se acerca despacio dentro de ella
       tl.fromTo("#s2-per", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out", immediateRender: false }, 0);
       tl.fromTo("#s2-cut", { scale: 1.0 }, { scale: 1.06, duration: 6.1666, ease: "none", immediateRender: false }, 0);
-      STAR(tl, "#s2-star", 0.05, 5.467);
       TYPE(tl, "#s2-l1", 0.22, 2.40);
       tl.fromTo("#s2-logo", { opacity: 0, scale: 1.3, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 0.31);
       OUT(tl, ["#s2-logo", "#s2-l1"], 2.55);
@@ -112,7 +109,7 @@
       TYPE(tl, "#s2-l3", 4.36, 5.9);
       IN(tl, "#s2-pot", 4.66);
       IN(tl, "#s2-trab", 5.61);
-      tl.to(["#s2-per", "#s2-behind", "#s2-l3", "#s2-star"], { opacity: 0, scale: 1.12, filter: "blur(14px)", duration: 0.25, ease: "power3.in" }, 5.917);
+      tl.to(["#s2-per", "#s2-behind", "#s2-l3"], { opacity: 0, scale: 1.12, filter: "blur(14px)", duration: 0.25, ease: "power3.in" }, 5.917);
       window.__timelines["s2"] = tl;
     })();
   </script>

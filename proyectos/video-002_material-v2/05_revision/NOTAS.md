@@ -7,3 +7,7 @@
 - 0:36 solo el isotipo de Habita, simétrico y centrado a la altura del ombligo.
 - 0:40 imagen de cierre (ya presente).
 - Mezcla v003: efectos −2 dB, música −2 dB, voz +2 dB. Render 44,27 s, −14,7 LUFS, pico −2,9 dBFS.
+
+## v005 (18-12-2026)
+- Quitadas las estrellas decorativas oscuras (S2 y S4) a pedido del usuario.
+- S4: portátil más grande (940×626) y nodos de «automatizar procesos» más grandes para aprovechar el espacio. Audio igual (mezcla v003).

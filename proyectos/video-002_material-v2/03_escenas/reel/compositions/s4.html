@@ -48,13 +48,12 @@
     .card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
     #root { background: #f6f7f3; }
-    #s4-star { left: -420px; top: 1380px; }
     #s4-crm { top: 380px; font-size: 300px; }
     #s4-cli { top: 690px; font-size: 90px; }
-    #s4-lap { left: 120px; top: 880px; width: 840px; height: 560px; }
+    #s4-lap { left: 70px; top: 880px; width: 940px; height: 626px; }
     #s4-aut { top: 400px; font-size: 150px; }
     #s4-proc { top: 560px; font-size: 150px; }
-    #s4-nodos { left: 290px; top: 760px; width: 500px; height: 500px; }
+    #s4-nodos { left: 250px; top: 780px; width: 580px; height: 580px; }
     #s4-black { position: absolute; inset: 0; opacity: 0; }
     .burb { position: absolute; display: flex; align-items: center; gap: 22px; padding: 28px 34px; border-radius: 40px; opacity: 0; }
     .burb i { width: 22px; height: 22px; border-radius: 50%; background: currentColor; display: block; }
@@ -75,7 +74,6 @@
   <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
 
     <div class="papel"></div>
-    <svg class="estrella" id="s4-star" viewBox="0 0 200 200" style=""><path d="M100 0 C108 70 130 92 200 100 C130 108 108 130 100 200 C92 130 70 108 0 100 C70 92 92 70 100 0 Z"/></svg>
     <div class="linea " id="s4-l1" style="top:300px;font-size:44px" data-layout-allow-overlap><span class="ch">u</span><span class="ch">n</span><span class="ch">&nbsp;</span><span class="ch">c</span><span class="ch">r</span><span class="ch">m</span><span class="ch">&nbsp;</span><span class="ch">p</span><span class="ch">a</span><span class="ch">r</span><span class="ch">a</span><span class="ch">&nbsp;</span><span class="ch">g</span><span class="ch">e</span><span class="ch">s</span><span class="ch">t</span><span class="ch">i</span><span class="ch">o</span><span class="ch">n</span><span class="ch">a</span><span class="ch">r</span><span class="ch">&nbsp;</span><span class="ch">c</span><span class="ch">l</span><span class="ch">i</span><span class="ch">e</span><span class="ch">n</span><span class="ch">t</span><span class="ch">e</span><span class="ch">s</span></div>
     <div class="t tinta" id="s4-crm">crm</div>
     <div class="t verde" id="s4-cli">gestionar clientes</div>
@@ -117,7 +115,6 @@
         tl.to(sel, { rotate: 12, duration: d, ease: "none" }, t + 0.6); };
 
       tl.fromTo("#root", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
-      STAR(tl, "#s4-star", 0.0, 3.0);
       TYPE(tl, "#s4-l1", 0.13, 1.9);
       IN(tl, "#s4-crm", 0.23);
       IN(tl, "#s4-cli", 0.55);
