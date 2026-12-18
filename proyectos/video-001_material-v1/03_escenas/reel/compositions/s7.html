@@ -85,6 +85,14 @@
       // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
       const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
         tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
+      // métrica: la fila entra, la barra crece y cada cifra gira como un odómetro hasta su valor (solo transformaciones: seek seguro)
+      const MET = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, a);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, a + 0.05);
+        tl.fromTo(sel + " .barra i", { scaleX: 0.04 }, { scaleX: 1, duration: b - a, ease: "power2.out", immediateRender: false }, a);
+        document.querySelectorAll(sel + " .tira").forEach((el) => {
+          tl.fromTo(el, { y: 0 }, { y: -96 * Number(el.dataset.p), duration: b - a - 0.15 * Number(el.dataset.k), ease: "power3.out", immediateRender: false }, a + 0.1); });
+        tl.fromTo(sel + " .sube", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)", immediateRender: false }, b - 0.5); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 

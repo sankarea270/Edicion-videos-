@@ -1,0 +1,34 @@
+{
+ "fps": 30,
+ "duracion_voz": 54.6333,
+ "segmentos": [
+  {
+   "seg": 1,
+   "clip": "T1V1_1080.mp4",
+   "fuente_in": 0.5,
+   "fuente_out": 6.7,
+   "inicio": 0.0,
+   "duracion": 6.2,
+   "imagen": true
+  },
+  {
+   "seg": 2,
+   "clip": "T2V1_off.mp4",
+   "fuente_in": 0.1333,
+   "fuente_out": 14.1,
+   "inicio": 6.2,
+   "duracion": 13.9667,
+   "imagen": false
+  },
+  {
+   "seg": 3,
+   "clip": "T3V1_1080.mp4",
+   "fuente_in": 0.1,
+   "fuente_out": 10.3,
+   "inicio": 20.1667,
+   "duracion": 10.2,
+   "imagen": true
+  }
+ ],
+ "nota": "v005: el vídeo termina tras «potenciales compradores» (0:29) con la tarjeta final, a pedido del usuario (18-12-2026)."
+}

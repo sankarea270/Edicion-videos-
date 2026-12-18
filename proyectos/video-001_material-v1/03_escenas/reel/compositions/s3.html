@@ -57,6 +57,27 @@
     #s3-glow { top: 40px; }
     #s3-logo { position: absolute; left: 240px; top: 1300px; width: 600px; height: 195px; object-fit: contain; opacity: 0; z-index: 8;
       filter: drop-shadow(0 6px 24px rgba(0,0,0,.45)); }
+    #s3-lw { position: absolute; left: 240px; top: 1300px; width: 600px; height: 195px; z-index: 8; }
+    #s3-lw #s3-logo { left: 0; top: 0; }
+    #s3-luz { position: absolute; top: 1270px; left: 0; width: 70px; height: 255px; z-index: 9; opacity: 0; border-radius: 35px;
+      background: linear-gradient(90deg, rgba(94,226,143,0), rgba(220,255,230,.95), rgba(94,226,143,0)); filter: blur(6px); }
+    #s3-anillo { position: absolute; left: 290px; top: 1148px; width: 500px; height: 500px; border-radius: 50%; z-index: 7; opacity: 0;
+      border: 6px solid #3fd277; box-shadow: 0 0 40px rgba(63,210,119,.6), inset 0 0 40px rgba(63,210,119,.35); }
+    #s3-met { position: absolute; inset: 0; opacity: 0; z-index: 7; overflow: hidden; }
+    .mpanel { position: absolute; left: 90px; top: 700px; width: 900px; height: 900px; border-radius: 44px;
+      background: rgba(10,18,13,.72); border: 2px solid rgba(255,255,255,.14); box-shadow: 0 40px 90px rgba(0,0,0,.55); }
+    .mrow { position: absolute; left: 50px; width: 800px; height: 210px; opacity: 0; font-family: "Inter Tight", sans-serif; color: #fff; }
+    .mrow svg { position: absolute; left: 0; top: 20px; width: 120px; height: 120px; overflow: visible; }
+    .mrow svg * { fill: none; stroke: #3fd277; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .mrow .lb { position: absolute; left: 150px; top: 14px; font-weight: 500; font-size: 44px; color: rgba(255,255,255,.72); }
+    .mrow .num { position: absolute; left: 150px; top: 66px; height: 96px; overflow: hidden; font-weight: 800; font-size: 92px; line-height: 96px;
+      letter-spacing: -.03em; display: flex; font-variant-numeric: tabular-nums; }
+    .mrow .num .col { display: block; height: 96px; overflow: hidden; }
+    .mrow .num .tira { display: block; }
+    .mrow .num .tira span, .mrow .num .fx { display: block; height: 96px; }
+    .mrow .sube { position: absolute; right: 0; top: 72px; font-weight: 800; font-size: 46px; color: #5ee28f; opacity: 0; }
+    .mrow .barra { position: absolute; left: 150px; top: 180px; width: 650px; height: 12px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; }
+    .mrow .barra i { position: absolute; inset: 0; border-radius: 6px; background: linear-gradient(90deg, #23a74f, #5ee28f); transform-origin: 0 50%; }
     #s3-en { position: absolute; left: 240px; top: 1240px; width: 600px; text-align: center; font-family: "Inter Tight", sans-serif; font-weight: 300;
       font-size: 60px; color: #fff; opacity: 0; z-index: 8; text-shadow: 0 0 26px rgba(0,0,0,.55), 0 2px 10px rgba(0,0,0,.55); }
   </style>
@@ -69,16 +90,24 @@
     </div>
     <div class="cam" id="s3-cam2"><video id="s3-cut" class="clip" data-start="2.1" data-duration="1.9" src="assets/video/seg03_T3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
     <div class="broll" id="s3-br1" data-layout-allow-occlusion><video id="s3-br1-b" class="clip bgv" data-start="3.0" data-duration="0.85" src="assets/broll/mixkit_44644.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video><video id="s3-br1-f" class="clip fgv" data-start="3.0" data-duration="0.85" src="assets/broll/mixkit_44644.mp4" data-hf-media-start-basis="local" muted playsinline style="top:330px"></video></div>
-    <div class="broll" id="s3-br2" data-layout-allow-occlusion><video id="s3-br2-v" class="clip " data-start="4.45" data-duration="1.6" src="assets/broll/mixkit_41185.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video></div>
+    <div id="s3-met" data-layout-allow-occlusion data-layout-allow-overlap>
+      <div class="oscuro"></div><div class="reticula" id="s3-ret"></div>
+      <div class="mpanel"></div>
+      <div class="mrow" id="s3-m1" style="top:760px"><svg viewBox="0 0 200 200"><path d="M14 100 C50 44 150 44 186 100 C150 156 50 156 14 100 Z"/><circle cx="100" cy="100" r="30"/></svg><div class="lb">vistas</div><div class="num"><span class="col"><span class="tira" data-p="1" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="2" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="fx" style="width:.28em">&nbsp;</span><span class="col"><span class="tira" data-p="4" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="18" data-k="1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="20" data-k="0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span></div><div class="sube">▲</div><div class="barra"><i></i></div></div>
+      <div class="mrow" id="s3-m2" style="top:1040px"><svg viewBox="0 0 200 200"><path d="M52 24 L148 24 L148 178 L100 140 L52 178 Z"/></svg><div class="lb">guardados</div><div class="num"><span class="col"><span class="tira" data-p="1" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="fx" style="width:.28em">&nbsp;</span><span class="col"><span class="tira" data-p="2" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="16" data-k="1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="20" data-k="0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span></div><div class="sube">▲</div><div class="barra"><i></i></div></div>
+      <div class="mrow" id="s3-m3" style="top:1320px"><svg viewBox="0 0 200 200"><path d="M30 40 L170 40 C176 40 180 44 180 50 L180 126 C180 132 176 136 170 136 L84 136 L46 168 L50 136 L30 136 C24 136 20 132 20 126 L20 50 C20 44 24 40 30 40 Z"/><path d="M56 78 L144 78 M56 102 L120 102"/></svg><div class="lb">mensajes</div><div class="num"><span class="col"><span class="tira" data-p="3" data-k="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="11" data-k="1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span><span class="col"><span class="tira" data-p="28" data-k="0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span></div><div class="sube">▲</div><div class="barra"><i></i></div></div>
+    </div>
     <div class="broll" id="s3-br3" data-layout-allow-occlusion><video id="s3-br3-b" class="clip bgv" data-start="8.4" data-duration="1.9" src="assets/broll/mixkit_36087.mp4" data-hf-media-start-basis="local" muted playsinline style=""></video><video id="s3-br3-f" class="clip fgv" data-start="8.4" data-duration="1.9" src="assets/broll/mixkit_36087.mp4" data-hf-media-start-basis="local" muted playsinline style="top:300px"></video></div>
     <div id="s3-en">en</div>
-    <img id="s3-logo" src="assets/img/logo-habita-blanco-recorte.png" alt="Habita.pe">
+    <div id="s3-anillo"></div>
+    <div id="s3-lw"><img id="s3-logo" src="assets/img/logo-habita-blanco-recorte.png" alt="Habita.pe"></div>
+    <div id="s3-luz"></div>
     <div class="stk " id="s3-a2" style="top:1240px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:150px"><span class="c">p</span><span class="c">r</span><span class="c">o</span><span class="c">f</span><span class="c">e</span><span class="c">s</span><span class="c">i</span><span class="c">o</span><span class="c">n</span><span class="c">a</span><span class="c">l</span><span class="c">e</span><span class="c">s</span></div><div class="bar"></div></div></div>
     <svg class="ico" id="s3-i1" viewBox="0 0 200 200" style="left:440px;top:1480px;width:200px;height:200px;z-index:8"><rect class="dr" x="18" y="52" width="120" height="96" rx="16"/><path class="dr acc" d="M138 88 L182 62 L182 138 L138 112"/><path class="dr acc" d="M66 80 L94 100 L66 120 Z"/></svg>
-    <div class="stk " id="s3-b" style="top:1180px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">lanzamos</div><div class="bg" style="font-size:200px"><span class="c">a</span><span class="c">n</span><span class="c">u</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">o</span><span class="c">s</span></div></div></div>
-    <div class="stk " id="s3-b2" style="top:1420px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:150px"><span class="c">s</span><span class="c">e</span><span class="c">g</span><span class="c">m</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">s</span></div><div class="bar"></div></div></div>
-    <svg class="ico" id="s3-i2" viewBox="0 0 200 200" style="left:770px;top:1000px;width:200px;height:200px;z-index:8"><circle class="dr" cx="96" cy="104" r="72"/><circle class="dr" cx="96" cy="104" r="42"/><circle class="dr acc" cx="96" cy="104" r="12"/><path class="dr acc" d="M96 104 L170 30 M146 30 L170 30 L170 54"/></svg>
-    <div class="stk " id="s3-c" style="top:1200px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">promocionamos</div><div class="bg" style="font-size:165px"><span class="c">t</span><span class="c">u</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">p</span><span class="c">r</span><span class="c">o</span><span class="c">p</span><span class="c">i</span><span class="c">e</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
+    <div class="stk " id="s3-b" style="top:170px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">lanzamos</div><div class="bg" style="font-size:190px"><span class="c">a</span><span class="c">n</span><span class="c">u</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">o</span><span class="c">s</span></div></div></div>
+    <div class="stk " id="s3-b2" style="top:420px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:130px"><span class="c">s</span><span class="c">e</span><span class="c">g</span><span class="c">m</span><span class="c">e</span><span class="c">n</span><span class="c">t</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">s</span></div><div class="bar"></div></div></div>
+    <svg class="ico" id="s3-i2" viewBox="0 0 200 200" style="left:800px;top:150px;width:170px;height:170px;z-index:8"><circle class="dr" cx="96" cy="104" r="72"/><circle class="dr" cx="96" cy="104" r="42"/><circle class="dr acc" cx="96" cy="104" r="12"/><path class="dr acc" d="M96 104 L170 30 M146 30 L170 30 L170 54"/></svg>
+    <div class="stk " id="s3-c" style="top:200px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">promocionamos</div><div class="bg" style="font-size:150px"><span class="c">t</span><span class="c">u</span><span class="c" style="width:.34em">&nbsp;</span><span class="c">p</span><span class="c">r</span><span class="c">o</span><span class="c">p</span><span class="c">i</span><span class="c">e</span><span class="c">d</span><span class="c">a</span><span class="c">d</span></div></div></div>
     <div class="stk " id="s3-d" style="top:1180px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="sm">para llegar a</div><div class="bg" style="font-size:175px"><span class="c">p</span><span class="c">o</span><span class="c">t</span><span class="c">e</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">a</span><span class="c">l</span><span class="c">e</span><span class="c">s</span></div></div></div>
     <div class="stk " id="s3-d2" style="top:1400px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><div class="bg v" style="font-size:160px"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">r</span><span class="c">a</span><span class="c">d</span><span class="c">o</span><span class="c">r</span><span class="c">e</span><span class="c">s</span></div><div class="bar"></div></div></div>
     <div class="flash" id="s3-fl"></div>
@@ -107,34 +136,49 @@
       // Toma de apoyo: entra con zoom que se asienta y desenfoque (referencia 6) y sale en corte
       const BR = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0, scale: 1.12, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, a);
         tl.to(sel, { scale: 1.05, duration: b - a - 0.3, ease: "none" }, a + 0.3); tl.set(sel, { opacity: 0 }, b); };
+      // métrica: la fila entra, la barra crece y cada cifra gira como un odómetro hasta su valor (solo transformaciones: seek seguro)
+      const MET = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, a);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, a + 0.05);
+        tl.fromTo(sel + " .barra i", { scaleX: 0.04 }, { scaleX: 1, duration: b - a, ease: "power2.out", immediateRender: false }, a);
+        document.querySelectorAll(sel + " .tira").forEach((el) => {
+          tl.fromTo(el, { y: 0 }, { y: -96 * Number(el.dataset.p), duration: b - a - 0.15 * Number(el.dataset.k), ease: "power3.out", immediateRender: false }, a + 0.1); });
+        tl.fromTo(sel + " .sube", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)", immediateRender: false }, b - 0.5); };
       const PILL = (tl, sel, t) => { tl.fromTo(sel, { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg path", { strokeDasharray: 300, strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t + 0.15); };
 
       ENTER(tl, ["#s3-cam", "#s3-cam2"], "#s3-fl", "540px 420px", 1.08);
       tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.14, duration: 6.0, ease: "none" }, 0.34);
       tl.fromTo("#s3-en", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 0.12);
-      tl.fromTo("#s3-logo", { opacity: 0, scale: 1.3, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, 0.24);
-      tl.to("#s3-logo", { scale: 1.05, duration: 0.9, ease: "none" }, 0.7);
-      FADE(tl, ["#s3-logo", "#s3-en"], 1.25);
+      // logo: un barrido de luz verde lo revela de izquierda a derecha, anillo que se expande y leve flotación
+      tl.set("#s3-logo", { opacity: 1 }, 0.2);
+      tl.fromTo("#s3-lw", { clipPath: "inset(0% 100% 0% 0%)", scale: 0.92 }, { clipPath: "inset(0% 0% 0% 0%)", scale: 1, duration: 0.42, ease: "power3.inOut", immediateRender: false }, 0.2);
+      tl.fromTo("#s3-luz", { opacity: 1, x: 200 }, { opacity: 1, x: 860, duration: 0.42, ease: "power3.inOut", immediateRender: false }, 0.2);
+      tl.to("#s3-luz", { opacity: 0, duration: 0.12 }, 0.6);
+      tl.fromTo("#s3-anillo", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.25, duration: 0.6, ease: "expo.out", immediateRender: false }, 0.62);
+      tl.fromTo("#s3-lw", { y: 0 }, { y: -10, scale: 1.04, duration: 0.6, ease: "sine.inOut", immediateRender: false }, 0.64);
+      FADE(tl, ["#s3-lw", "#s3-en"], 1.25);
       SM(tl, "#s3-a", 1.39);
       GLOW(tl, "#s3-glow", 2.29, 1.4);
       BG(tl, "#s3-a", 2.29, 0.05);
       BG(tl, "#s3-a2", 2.84, 0.02);
       DRAW(tl, "#s3-i1", 3.0, 0.5);
       KO(tl, "#s3-a", 3.72); KO(tl, "#s3-a2", 3.72); FADE(tl, "#s3-i1", 3.72);
+      // 3.87–7.58 · métricas subiendo (vistas, guardados, mensajes) mientras dice «lanzamos anuncios… promocionamos tu propiedad»
+      tl.fromTo("#s3-met", { opacity: 0, scale: 1.08, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out", immediateRender: false }, 3.82);
+      tl.fromTo("#s3-ret", { y: 0 }, { y: 120, duration: 3.8, ease: "none", immediateRender: false }, 3.82);
       SM(tl, "#s3-b", 3.87); BG(tl, "#s3-b", 4.54);
       BG(tl, "#s3-b2", 5.07, 0.02);
       DRAW(tl, "#s3-i2", 4.9, 0.6);
+      MET(tl, "#s3-m1", 4.60, 7.40); MET(tl, "#s3-m2", 4.85, 7.40); MET(tl, "#s3-m3", 5.10, 7.40);
       KO(tl, "#s3-b", 6.0); KO(tl, "#s3-b2", 6.0); FADE(tl, "#s3-i2", 6.0);
-      // «promocionamos tu propiedad»: golpe de zoom
-      tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.34, duration: 0.3, ease: "expo.out" }, 6.25);
-      tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.38, duration: 1.2, ease: "none" }, 6.55);
       SM(tl, "#s3-c", 6.28); BG(tl, "#s3-c", 7.06);
       KO(tl, "#s3-c", 7.55);
+      tl.to("#s3-met", { opacity: 0, scale: 0.96, filter: "blur(12px)", duration: 0.2, ease: "power2.in" }, 7.5);
       tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.14, duration: 0.35, ease: "expo.out" }, 7.63);
       SM(tl, "#s3-d", 7.63); BG(tl, "#s3-d", 8.49);
       BG(tl, "#s3-d2", 9.27, 0.025);
-      BR(tl, "#s3-br1", 3.00, 3.75); BR(tl, "#s3-br2", 4.45, 5.95); BR(tl, "#s3-br3", 8.40, 10.20);
+      BR(tl, "#s3-br1", 3.00, 3.75); BR(tl, "#s3-br3", 8.40, 10.20);
       window.__timelines["s3"] = tl;
     })();
   </script>

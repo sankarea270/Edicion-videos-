@@ -13,3 +13,12 @@ Son ilustraciones genéricas: no se presentan como propiedades, clientes ni ofic
 | mixkit_41183.mp4 | Working on a MacBook Pro (id 41183) | «un CRM para gestionar…» |
 | mixkit_4915.mp4 | Hands of a person typing on a cell phone (id 4915) | «escríbenos» |
 Descarga: https://assets.mixkit.co/videos/<id>/<id>-720.mp4 (16-12-2026). Los recortes para la composición están en 03_escenas/reel/assets/broll/.
+
+## v005 (18-12-2026) — nuevas tomas de Mixkit (misma licencia gratuita, uso comercial)
+| Archivo | Clip de Mixkit | Uso |
+| --- | --- | --- |
+| mixkit_4029.mp4 | Interior of a room with terrace (id 4029), tramo 12–16 s | 0:07 «publicarla con fotos…»: casa bien mostrada (ilustrativa, no es una propiedad de Habita) |
+| mixkit_9069.mp4 | Digital marketing team leader explains strategy on whiteboard (id 9069), 4–7 s, recorte vertical | 0:15–0:18 «sin una estrategia de publicidad» |
+| mixkit_8932.mp4 | Man explains growth to team with whiteboard (id 8932), 1–3,6 s, recorte vertical | 0:18–0:20 «ni seguimiento» |
+| mixkit_24945.mp4 | Modern houses at the edge of town (id 24945) | Alternativa, sin usar |
+Música: `02_recursos/audio/musica/mixkit_33_motivating-mornings.mp3` — «Motivating Mornings» (Mixkit, id 33), desde el segundo 10.

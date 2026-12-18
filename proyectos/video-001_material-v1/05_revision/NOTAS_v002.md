@@ -25,3 +25,14 @@ el resto es idéntico. Check: 0 errores. **Versión a revisar: v003.**
   sin tocar la cara; se quitó también el resplandor verde detrás de la cabeza. (`construir_v004.py`)
 - Efectos −2 dB y música −2 dB (`mezcla_v003.py`). Voz igual. Total −15.6 LUFS, pico −2.4 dBFS.
 - Check: 0 errores. **Versión a revisar: v004.**
+
+## v005 (18-12-2026)
+Pedido del usuario sobre v004:
+- 0:07: toma de una casa bonita (interior luminoso con terraza, Mixkit 4029) en la tarjeta de «fotos», desde «publicarla».
+- 0:19: en lugar del reloj de arena, tomas de marketing con pizarra (Mixkit 9069 y 8932) con velo oscuro para leer el texto.
+- 0:21: entrada nueva del logo Habita.pe: barrido de luz verde que lo revela, anillo que se expande y flotación; efectos nuevos.
+- 0:24–0:28: sin la toma del celular; animación de métricas (vistas 12 480, guardados 1 260, mensajes 318) con cifras que giran
+  como un odómetro y barras que crecen. **Cifras ilustrativas**: cambiarlas si el usuario da las reales.
+- 0:29: el vídeo termina tras «potenciales compradores» con la tarjeta final (edl_v005.json; T4–T6 fuera). Duración 33,9 s.
+- Música nueva: «Motivating Mornings» (Mixkit 33). Efectos +3,5 dB y colocados en el fotograma de cada animación (mezcla_v004).
+- Check: 0 errores. Render 04_versiones/v005.mp4: −14,1 LUFS, pico −2,7 dBFS.
