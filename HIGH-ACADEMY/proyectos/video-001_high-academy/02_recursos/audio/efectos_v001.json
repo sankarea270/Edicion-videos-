@@ -1,0 +1,87 @@
+[
+ {
+  "t": 0.0,
+  "archivo": "mixkit/air_woosh.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 0.92,
+  "archivo": "mixkit/short_bass_hit.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 4.45,
+  "archivo": "mixkit/hard_pop_click.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 5.42,
+  "archivo": "mixkit/fast_whoosh.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 6.3,
+  "archivo": "mixkit/long_pop.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 8.45,
+  "archivo": "mixkit/hard_pop_click.mp3",
+  "ajuste_db": -1
+ },
+ {
+  "t": 9.8,
+  "archivo": "mixkit/whoosh_impact.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 11.42,
+  "archivo": "mixkit/air_woosh.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 12.02,
+  "archivo": "mixkit/cool_impact.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 14.25,
+  "archivo": "mixkit/drum_joke_accent.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 15.9,
+  "archivo": "mixkit/winning_bonus.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 17.42,
+  "archivo": "mixkit/fast_whoosh.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 17.55,
+  "archivo": "mixkit/boing_hit.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 18.73,
+  "archivo": "mixkit/cartoon_dazzle_birds.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 22.4,
+  "archivo": "mixkit/magic_sparkle_whoosh.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 23.88,
+  "archivo": "mixkit/short_bass_hit.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 24.05,
+  "archivo": "mixkit/achievement_win_drums.mp3",
+  "ajuste_db": -3
+ }
+]

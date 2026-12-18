@@ -1,0 +1,290 @@
+[
+ {
+  "toma": "T1V1_1",
+  "text": "Este",
+  "start": 0.01,
+  "end": 0.32
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "verano",
+  "start": 0.32,
+  "end": 0.79
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "2027.",
+  "start": 0.95,
+  "end": 2.0
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "Asegura",
+  "start": 2.0,
+  "end": 2.87
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "tu",
+  "start": 2.87,
+  "end": 3.16
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "ingreso",
+  "start": 3.16,
+  "end": 4.32
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "a",
+  "start": 4.32,
+  "end": 4.84
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "la",
+  "start": 4.84,
+  "end": 5.26
+ },
+ {
+  "toma": "T1V1_1",
+  "text": "UNSAAC.",
+  "start": 5.26,
+  "end": 5.53
+ },
+ {
+  "toma": "T2V1",
+  "text": "Con",
+  "start": 5.51,
+  "end": 5.83
+ },
+ {
+  "toma": "T2V1",
+  "text": "grupos",
+  "start": 6.28,
+  "end": 6.49
+ },
+ {
+  "toma": "T2V1",
+  "text": "reducidos,",
+  "start": 6.49,
+  "end": 7.65
+ },
+ {
+  "toma": "T2V1",
+  "text": "profes",
+  "start": 7.9,
+  "end": 8.16
+ },
+ {
+  "toma": "T2V1",
+  "text": "con",
+  "start": 8.16,
+  "end": 8.28
+ },
+ {
+  "toma": "T2V1",
+  "text": "alto",
+  "start": 8.42,
+  "end": 8.7
+ },
+ {
+  "toma": "T2V1",
+  "text": "nivel",
+  "start": 8.7,
+  "end": 9.1
+ },
+ {
+  "toma": "T2V1",
+  "text": "académico",
+  "start": 9.1,
+  "end": 9.76
+ },
+ {
+  "toma": "T2V1",
+  "text": "y",
+  "start": 9.76,
+  "end": 9.8
+ },
+ {
+  "toma": "T2V1",
+  "text": "material",
+  "start": 9.83,
+  "end": 10.42
+ },
+ {
+  "toma": "T2V1",
+  "text": "actualizado.",
+  "start": 10.42,
+  "end": 11.5
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "Soy",
+  "start": 11.51,
+  "end": 11.83
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "El",
+  "start": 11.83,
+  "end": 12.05
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "Tony",
+  "start": 12.05,
+  "end": 12.49
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "Montana",
+  "start": 12.79,
+  "end": 13.26
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "de",
+  "start": 13.26,
+  "end": 13.48
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "La",
+  "start": 13.48,
+  "end": 13.7
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "Química",
+  "start": 13.7,
+  "end": 14.5
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "y",
+  "start": 14.5,
+  "end": 14.58
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "conmigo",
+  "start": 14.65,
+  "end": 15.3
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "elevarás",
+  "start": 15.3,
+  "end": 15.92
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "tu",
+  "start": 15.92,
+  "end": 15.99
+ },
+ {
+  "toma": "T3V1_2",
+  "text": "nivel.",
+  "start": 16.19,
+  "end": 16.5
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "¡No",
+  "start": 17.51,
+  "end": 17.86
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "lo",
+  "start": 17.86,
+  "end": 18.11
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "dudes",
+  "start": 18.45,
+  "end": 18.73
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "más!",
+  "start": 18.73,
+  "end": 19.5
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "Ven",
+  "start": 19.5,
+  "end": 19.83
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "y",
+  "start": 19.83,
+  "end": 19.94
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "únete",
+  "start": 19.94,
+  "end": 20.5
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "a",
+  "start": 20.5,
+  "end": 20.54
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "la",
+  "start": 20.54,
+  "end": 20.62
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "academia",
+  "start": 20.62,
+  "end": 20.98
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "más",
+  "start": 20.98,
+  "end": 21.14
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "exclusiva",
+  "start": 21.17,
+  "end": 21.75
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "del",
+  "start": 21.75,
+  "end": 21.83
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "Cusco,",
+  "start": 21.94,
+  "end": 22.48
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "High",
+  "start": 22.48,
+  "end": 22.84
+ },
+ {
+  "toma": "T4V1_1",
+  "text": "Academy.",
+  "start": 22.84,
+  "end": 23.5
+ }
+]

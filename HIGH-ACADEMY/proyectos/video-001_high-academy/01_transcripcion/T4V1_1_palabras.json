@@ -1,0 +1,98 @@
+[
+  {
+    "text": "¡No",
+    "start": 0.01,
+    "end": 0.36,
+    "id": "w0"
+  },
+  {
+    "text": "lo",
+    "start": 0.36,
+    "end": 0.61,
+    "id": "w1"
+  },
+  {
+    "text": "dudes",
+    "start": 0.95,
+    "end": 1.23,
+    "id": "w2"
+  },
+  {
+    "text": "más!",
+    "start": 1.23,
+    "end": 2,
+    "id": "w3"
+  },
+  {
+    "text": "Ven",
+    "start": 2,
+    "end": 2.33,
+    "id": "w4"
+  },
+  {
+    "text": "y",
+    "start": 2.33,
+    "end": 2.44,
+    "id": "w5"
+  },
+  {
+    "text": "unete",
+    "start": 2.44,
+    "end": 3,
+    "id": "w6"
+  },
+  {
+    "text": "a",
+    "start": 3,
+    "end": 3.04,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 3.04,
+    "end": 3.12,
+    "id": "w8"
+  },
+  {
+    "text": "academia",
+    "start": 3.12,
+    "end": 3.48,
+    "id": "w9"
+  },
+  {
+    "text": "más",
+    "start": 3.48,
+    "end": 3.64,
+    "id": "w10"
+  },
+  {
+    "text": "exclusiva",
+    "start": 3.67,
+    "end": 4.25,
+    "id": "w11"
+  },
+  {
+    "text": "del",
+    "start": 4.25,
+    "end": 4.33,
+    "id": "w12"
+  },
+  {
+    "text": "Cusco,",
+    "start": 4.44,
+    "end": 4.98,
+    "id": "w13"
+  },
+  {
+    "text": "High",
+    "start": 4.98,
+    "end": 5.34,
+    "id": "w14"
+  },
+  {
+    "text": "Academy.",
+    "start": 5.34,
+    "end": 6,
+    "id": "w15"
+  }
+]

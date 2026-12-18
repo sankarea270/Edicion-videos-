@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Este",
+    "start": 0.01,
+    "end": 0.32,
+    "id": "w0"
+  },
+  {
+    "text": "verano",
+    "start": 0.32,
+    "end": 0.79,
+    "id": "w1"
+  },
+  {
+    "text": "20",
+    "start": 0.95,
+    "end": 1.27,
+    "id": "w2"
+  },
+  {
+    "text": "27.",
+    "start": 1.27,
+    "end": 2,
+    "id": "w3"
+  },
+  {
+    "text": "Asegura",
+    "start": 2,
+    "end": 2.87,
+    "id": "w4"
+  },
+  {
+    "text": "tu",
+    "start": 2.87,
+    "end": 3.16,
+    "id": "w5"
+  },
+  {
+    "text": "ingreso",
+    "start": 3.16,
+    "end": 4.32,
+    "id": "w6"
+  },
+  {
+    "text": "a",
+    "start": 4.32,
+    "end": 4.84,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 4.84,
+    "end": 5.26,
+    "id": "w8"
+  },
+  {
+    "text": "UNSAR.",
+    "start": 5.26,
+    "end": 5.53,
+    "id": "w9"
+  }
+]
