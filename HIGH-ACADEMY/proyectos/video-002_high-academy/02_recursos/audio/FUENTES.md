@@ -15,3 +15,7 @@ drum bass hit (2294), fast small sweep transition (166), short transition sweep 
 dry pop up notification (2356), message pop alert (2354), tribal ritual drums (567, recortado a 1,6 s).
 Siguen de v001: correct answer reward (952), revealing bonus notification (958). Descargados sin usar: joke drums (578),
 spring metal hit (2302), funny cartoon tones (2892). Pulso y tonalidad: `ritmo.py` / `ritmo.json`.
+
+## v007 · voces de los memes sin música
+- Modelo de separación de voces: «Kim_Vocal_2.onnx» de Ultimate Vocal Remover (https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models).
+  No se sube al repositorio (66 MB); `separar_voz.py` lo usa con onnxruntime. Solo procesa el audio de los clips del usuario.
