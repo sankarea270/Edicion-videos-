@@ -9,12 +9,11 @@
     .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     /* palabra grande detrás de la cabeza */
     .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
-      white-space: nowrap; opacity: 0; -webkit-text-stroke: 10px #fff; paint-order: stroke fill;
-      text-shadow: 0 12px 30px rgba(0,0,0,.28); }
+      white-space: nowrap; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,.18); }
     .tras .c { display: inline-block; }
     /* subtítulo a la altura del ombligo */
     .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
-      line-height: 1.05; letter-spacing: -0.01em; opacity: 0; -webkit-text-stroke: 5px rgba(0,0,0,.72); paint-order: stroke fill;
+      line-height: 1.05; letter-spacing: -0.01em; opacity: 0;
       text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
     .sub b { color: #F9D14E; font-weight: 900; }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
@@ -23,92 +22,62 @@
     .ico path, .ico circle, .ico rect, .ico polyline { fill: none; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
-    /* v002: subtítulos palabra a palabra; la palabra clave va en caja amarilla de marca */
-    .sub .w { display: inline-block; margin: 0 .1em; will-change: transform; }
-    .sub .k { background: #F9D14E; color: #111; padding: .02em .2em .06em; border-radius: 14px; -webkit-text-stroke: 0;
-      text-shadow: none; box-shadow: 0 7px 0 rgba(0,0,0,.75); transform: rotate(-3deg); }
-    .tras2 { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
-      white-space: nowrap; -webkit-text-stroke: 10px #fff; paint-order: stroke fill; text-shadow: 0 12px 30px rgba(0,0,0,.28); }
-    .tras2 .c { display: inline-block; }
-    .chispa { position: absolute; width: 70px; height: 70px; opacity: 0; z-index: 3; }
 
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
 
     <div class="cam" id="s1-cam"><video id="s1-v" class="clip" data-start="0" data-duration="6.38" src="assets/video/m01_T1V2_1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="cam" id="s1-cam2" style="z-index:5"><video id="s1-sil" class="clip" data-start="0.0" data-duration="6.38" src="assets/video/m01_T1V2_1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
-    <div class="tras2" id="s1-capo" style="top:100px;font-size:290px;color:#E51D27;z-index:2;opacity:0" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">C</span><span class="c">A</span><span class="c">P</span><span class="c">O</span></div>
-    <div class="tras2" id="s1-de" style="top:370px;font-size:120px;color:#1D5BA6;z-index:2;opacity:0" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">D</span><span class="c">E</span></div>
-    <div class="tras2" id="s1-capos" style="top:370px;font-size:120px;color:#1D5BA6;z-index:2;opacity:0" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">C</span><span class="c">A</span><span class="c">P</span><span class="c">O</span><span class="c">S</span></div>
+    <div class="tras" id="s1-capo" style="top:100px;font-size:290px;color:#E51D27;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">C</span><span class="c">A</span><span class="c">P</span><span class="c">O</span></div>
+    <div class="tras" id="s1-decapos" style="top:370px;font-size:120px;color:#1D5BA6;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">D</span><span class="c">E</span><span class="c" style="width:.3em">&nbsp;</span><span class="c">C</span><span class="c">A</span><span class="c">P</span><span class="c">O</span><span class="c">S</span></div>
     <svg class="ico" id="s1-lib" viewBox="0 0 200 200" style="left:800px;top:930px;width:180px;height:180px;stroke:#fff"><path class="dr" d="M100 52 C76 36 44 34 18 40 L18 160 C44 154 76 156 100 172 C124 156 156 154 182 160 L182 40 C156 34 124 36 100 52 Z"/><path class="dr" d="M100 52 L100 172"/></svg>
     <svg class="ico" id="s1-est" viewBox="0 0 200 200" style="left:800px;top:930px;width:180px;height:180px;stroke:#F9D14E"><path class="dr" d="M100 18 L122 74 L182 76 L134 112 L152 172 L100 136 L48 172 L66 112 L18 76 L78 74 Z"/></svg>
-    <div class="sub" id="s1-l0" style="z-index:20" data-layout-allow-overlap><span class="w">Si</span><span class="w">quieres</span><span class="w">ser</span></div>
-    <div class="sub" id="s1-l1" style="z-index:20" data-layout-allow-overlap><span class="w">en</span><span class="w k">historia</span></div>
-    <div class="sub" id="s1-l2" style="z-index:20" data-layout-allow-overlap><span class="w">ven</span><span class="w">y</span><span class="w k">únete</span></div>
-    <div class="sub" id="s1-l3" style="z-index:20" data-layout-allow-overlap><span class="w">a</span><span class="w">la</span><span class="w">academia</span></div>
-    <div class="sub" id="s1-l4" style="z-index:20" data-layout-allow-overlap><span class="w">más</span><span class="w k">exclusiva</span></div>
-    <div class="sub" id="s1-l5" style="z-index:20" data-layout-allow-overlap><span class="w">del</span><span class="w k">Cusco</span></div>
+    <div class="sub" id="s1-a" style="z-index:20" data-layout-allow-overlap>Si quieres ser</div>
+    <div class="sub" id="s1-b" style="z-index:20" data-layout-allow-overlap>en <b>historia</b></div>
+    <div class="sub" id="s1-c" style="z-index:20" data-layout-allow-overlap>ven y <b>únete</b></div>
+    <div class="sub" id="s1-d" style="z-index:20" data-layout-allow-overlap>a la academia</div>
+    <div class="sub" id="s1-e" style="z-index:20" data-layout-allow-overlap>más <b>exclusiva</b></div>
+    <div class="sub" id="s1-f" style="z-index:20" data-layout-allow-overlap>del <b>Cusco</b></div>
     <div class="flash" id="s1-fl"></div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      // entrada de la palabra según el estilo de la frase (cada frase entra distinto)
-      const EST = {
-        pop:     [{ scale: 0, y: 50, opacity: 0 }, { ease: "back.out(3.2)", duration: 0.24 }],
-        drop:    [{ y: -140, opacity: 0, rotate: 8 }, { ease: "bounce.out", duration: 0.34 }],
-        slide:   [{ x: -90, skewX: -25, opacity: 0 }, { ease: "expo.out", duration: 0.22 }],
-        stretch: [{ scaleX: 2.4, scaleY: 0.2, opacity: 0 }, { ease: "elastic.out(1, 0.5)", duration: 0.45 }],
-        spin:    [{ rotate: -40, scale: 0.2, opacity: 0 }, { ease: "back.out(2.4)", duration: 0.28 }],
-        blur:    [{ scale: 1.9, opacity: 0, filter: "blur(14px)" }, { ease: "expo.out", duration: 0.25 }],
-      };
-      const LINEA = (tl, sel, est, ts, fin) => {
-        tl.set(sel, { opacity: 1 }, ts[0]);
-        ts.forEach((t, i) => {
-          const w = sel + " .w:nth-child(" + (i + 1) + ")";
-          const [desde, cfg] = EST[est];
-          const hasta = { opacity: 1, x: 0, y: 0, scale: 1, scaleX: 1, scaleY: 1, skewX: 0, filter: "blur(0px)", immediateRender: false, ...cfg };
-          if (w && document.querySelector(w + ".k")) { hasta.rotate = -3; } else { hasta.rotate = 0; }
-          tl.fromTo(w, desde, hasta, t);
-          if (document.querySelector(w + ".k")) tl.fromTo(w, { scale: 1 }, { scale: 1.14, yoyo: true, repeat: 1, duration: 0.1, ease: "power1.inOut", immediateRender: false }, t + cfg.duration);
-        });
-        tl.to(sel, { opacity: 0, y: 24, scale: 0.9, duration: 0.09, ease: "power2.in" }, fin - 0.09); };
-      const SALE = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 1.1, filter: "blur(12px)", duration: 0.2, ease: "power2.in" }, t);
-      // reencuadre digital (acercamiento de golpe con temblor corto)
-      const PUNCH = (tl, cams, origin, t, s, shake) => {
-        tl.set(cams, { transformOrigin: origin }, t);
-        tl.to(cams, { scale: s, duration: 0.14, ease: "expo.out" }, t);
-        if (shake) tl.to(cams, { x: "+=12", yoyo: true, repeat: 5, duration: 0.035, ease: "none" }, t + 0.14); };
+      // entrada de cada toma: zoom que se asienta con un destello corto
+      const ENTER = (tl, cams, fl, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.10, filter: "blur(10px)" }, { scale: s0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(fl, { opacity: 0.6 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, 0); };
+      // subtítulo: entra con un pequeño salto y sale rápido
+      const SUB = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.82, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.18, ease: "back.out(2.2)", immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 0.94, duration: 0.1, ease: "power2.in" }, b - 0.1); };
+      // palabra detrás de la cabeza: letras que caen y rebotan
+      const TRAS = (tl, sel, a, b) => {
+        tl.set(sel, { opacity: 1 }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: -120, scale: 1.4 }, { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.8)", stagger: 0.035, immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 1.08, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
+      // golpe de zoom tipo meme sobre la cara, con temblor
+      const MEME = (tl, cams, origin, a, s0, s1, d) => {
+        tl.set(cams, { transformOrigin: origin }, a);
+        tl.to(cams, { scale: s1, duration: 0.12, ease: "expo.out" }, a);
+        tl.to(cams, { x: "+=14", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, a + 0.12);
+        tl.to(cams, { scale: s0, x: 0, duration: 0.25, ease: "power3.inOut" }, a + d); };
       const DRAW = (tl, sel, t) => { tl.set(sel, { opacity: 1 }, t);
         tl.fromTo(sel + " .dr", { strokeDasharray: 900, strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.06, immediateRender: false }, t);
         tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
-      const cam = ["#s1-cam", "#s1-cam2"];
-      tl.set(cam, { transformOrigin: "540px 700px" }, 0);
-      tl.fromTo(cam, { scale: 1.0 }, { scale: 1.04, duration: 1.227, ease: "none" }, 0);
-      LINEA(tl, "#s1-l0", "pop", [0.01, 0.17, 0.76], 1.227);
-      LINEA(tl, "#s1-l1", "drop", [2.1, 2.27], 3.17);
-      LINEA(tl, "#s1-l2", "slide", [3.19, 3.49, 3.68], 3.93);
-      LINEA(tl, "#s1-l3", "stretch", [3.94, 4.01, 4.16], 4.78);
-      LINEA(tl, "#s1-l4", "spin", [4.8, 5.23], 5.79);
-      LINEA(tl, "#s1-l5", "blur", [5.8, 5.96], 6.38);
-      // CAPO: cae de golpe enorme y tiembla
-      tl.set("#s1-capo", { opacity: 1 }, 1.227);
-      tl.fromTo("#s1-capo", { scale: 3.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "expo.out", immediateRender: false }, 1.227);
-      tl.to("#s1-capo", { x: "+=16", yoyo: true, repeat: 5, duration: 0.035, ease: "none" }, 1.407);
-      PUNCH(tl, cam, "540px 700px", 1.227, 1.1, true);
-      // DE ← y → CAPOS entran desde los lados
-      tl.set(["#s1-de", "#s1-capos"], { opacity: 1 }, 1.483);
-      tl.fromTo("#s1-de", { x: -760 }, { x: -235, duration: 0.3, ease: "back.out(1.6)", immediateRender: false }, 1.483);
-      tl.fromTo("#s1-capos", { x: 760 }, { x: 110, duration: 0.3, ease: "back.out(1.6)", immediateRender: false }, 1.483);
-      SALE(tl, ["#s1-capo", "#s1-de", "#s1-capos"], 1.98);
-      tl.to(cam, { scale: 1.03, duration: 0.25, ease: "power2.out" }, 2.1);
-      DRAW(tl, "#s1-lib", 2.249); OUT(tl, "#s1-lib", 3.0);
-      PUNCH(tl, cam, "540px 700px", 3.271, 1.2, true);
-      tl.to(cam, { scale: 1.03, duration: 0.2, ease: "power2.out" }, 4.072);
-      DRAW(tl, "#s1-est", 5.23); tl.to("#s1-est", { rotate: 144, scale: 1.2, duration: 0.6, ease: "power1.inOut" }, 5.680000000000001); OUT(tl, "#s1-est", 6.2);
-      PUNCH(tl, cam, "540px 700px", 5.23, 1.12, false);
+      tl.fromTo(["#s1-cam", "#s1-cam2"], { scale: 1.0, transformOrigin: "540px 650px" }, { scale: 1.05, duration: 3.0, ease: "none" }, 0);
+      SUB(tl, "#s1-a", 0.04, 1.227);
+      TRAS(tl, "#s1-capo", 1.227, 2.12); TRAS(tl, "#s1-decapos", 1.483, 2.12);
+      SUB(tl, "#s1-b", 2.12, 3.05); DRAW(tl, "#s1-lib", 2.25); OUT(tl, "#s1-lib", 2.95);
+      MEME(tl, ["#s1-cam", "#s1-cam2"], "540px 640px", 3.271, 1.05, 1.25, 0.45);
+      SUB(tl, "#s1-c", 3.05, 4.0);
+      SUB(tl, "#s1-d", 4.0, 4.75);
+      SUB(tl, "#s1-e", 4.75, 5.75);
+      DRAW(tl, "#s1-est", 5.23); tl.to("#s1-est", { rotate: 72, duration: 0.6, ease: "power1.inOut" }, 5.57); OUT(tl, "#s1-est", 6.2);
+      SUB(tl, "#s1-f", 5.75, 6.38);
+      tl.to(["#s1-cam", "#s1-cam2"], { scale: 1.1, transformOrigin: "540px 650px", duration: 0.6, ease: "power2.in" }, 5.78);
       tl.to("#s1-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 6.28);
       window.__timelines["s1"] = tl;
     })();
