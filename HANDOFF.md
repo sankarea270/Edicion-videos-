@@ -9,7 +9,22 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 | --- | --- | --- | --- |
 | 2 · Reel Habita.pe | `proyectos/video-002_reel-habita/` | `reel-habita_v008.mp4` | Aprobado. `reel-habita_v005.mp4` sigue como anterior. |
 | 3 · Plan de referidos | `proyectos/video-003_material-v3/` | `video-03_habita-plan-referidos_v011.mp4` | **v011 entregada; v012 en revisión** (voz +15 %). v011: 0:03.4 y 0:03.8 sonidos cambiados; v009 también en entregas. Antes: **Aprobado v009** (referencia 6, tipografía ref. 1 en verde, tomas Mixkit, tarjeta de cierre del cliente, música y efectos del usuario + carpeta Drive «SFX 1», efectos a «40 de 60»). Generador `construir_v009.py`, audio `02_recursos/audio/mezcla_v010.py`. Pendiente: T1 con color (el arranque usa T1 sin color). |
-| 1b · Vídeo 1 material V1 | `proyectos/video-001_material-v1/` | — | **v006 en revisión** (estilo del vídeo 1 idéntico —subtítulos blancos/amarillo, titulares sin borde— y solo cambio de color de los titulares que se perdían: DE CAPOS marrón, EXCLUSIVOS rojo; memes de v005, distintos al vídeo 1). Notas `05_revision/NOTAS_v006.md`. Regla del cliente: no añadir niebla/resplandor ni fondos al texto; para legibilidad, solo cambiar el color. Memes de cada vídeo distintos a los de los anteriores. Regla: el estilo de High Academy es el del vídeo 1; no usar el de Prestaclick. Vídeo 3: tomas aún no recibidas.
+| 1b · Vídeo 1 material V1 | `proyectos/video-001_material-v1/` | — | **v004 en revisión** (3 sin tocar la cara, efectos y música −2 dB; música del usuario, efectos igualados, cierre con imagen del usuario, tomas de apoyo Mixkit). Generador `03_escenas/reel/construir_v004.py`, audio `02_recursos/audio/mezcla_v003.py`. Notas `05_revision/NOTAS_v002.md`. |
+| 2b · Vídeo 2 material V2 | `proyectos/video-002_material-v2/` | — | **v003 en revisión** (cierre con la imagen del usuario) (S2 con la toma real en tarjeta, sin recorte; referencias 6 + 2, música del usuario WA0044, efectos Drive «SFX 1»). Generador `03_escenas/reel/construir_v002.py`, audio `02_recursos/audio/mezcla_v001.py`. Notas `05_revision/NOTAS_v002.md`. |
+| 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
+
+Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
+
+## Espacio Prestaclick (cliente nuevo)
+Carpeta `PRESTACLICK/` separada de Habita: `CLAUDE.md` propio, `MARCA/` (logos, paleta #021242 #002BE8 #DEF989 #CAD2F8 #F8F7F4,
+tipografía Rubik, imagen de cierre que va al final de cada vídeo), `REFERENCIAS/ref01` y `ref02`, `brutos/`, `proyectos/`, `entregas/`.
+Vídeo 1 (`PRESTACLICK/proyectos/video-001_prestaclick/`): **v007 en revisión** (sin subtítulos, rótulos secundarios a la altura del ombligo). Historial en su `NOTAS.md`.
+
+## Espacio High Academy (cliente nuevo, 18-12-2026)
+Carpeta `HIGH-ACADEMY/` separada: `CLAUDE.md` propio, `MARCA/` (logo transparente y con disco blanco, paleta medida del logo,
+imagen de cierre `cierre/cierre-high-academy.png` que va al final de cada vídeo), `brutos/video-001/` (T1–T4, 720p vertical).
+Vídeo 1 (`HIGH-ACADEMY/proyectos/video-001_high-academy/`): **v005 APROBADO** → `HIGH-ACADEMY/entregas/high-academy_video-001_v005.mp4` (no se sube a git).
+Vídeo 2 (`HIGH-ACADEMY/proyectos/video-002_high-academy/`, profe Miguel Monroy, historia): **v006 en revisión** (estilo del vídeo 1 idéntico —subtítulos blancos con clave amarilla, titulares sin borde— y solo cambio de color de los titulares que se perdían en la lona morada: DE CAPOS marrón, EXCLUSIVOS rojo; memes de recopilacion_tiktok_1 que no salen en el vídeo 1: niño «¡Gaaa!» y «¡Papi, papi!»). Notas `05_revision/NOTAS_v006.md`. Reglas del cliente: el estilo de High Academy es el del vídeo 1 tal cual; para legibilidad solo cambiar el color (sin resplandor, sin fondos, sin bordes); memes distintos a los de vídeos anteriores. Regla: el estilo de High Academy es el del vídeo 1; no usar el de Prestaclick. Vídeo 3: tomas aún no recibidas.
 
 ## Decisiones del usuario que hay que respetar
 - Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
