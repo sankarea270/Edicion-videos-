@@ -1,0 +1,63 @@
+{
+ "voz": [
+  0.75,
+  5.5
+ ],
+ "palabras": [
+  {
+   "text": "Con",
+   "start": 0.75,
+   "end": 1.004
+  },
+  {
+   "text": "grupos",
+   "start": 1.361,
+   "end": 1.527
+  },
+  {
+   "text": "reducidos,",
+   "start": 1.527,
+   "end": 2.368
+  },
+  {
+   "text": "profes",
+   "start": 2.4,
+   "end": 2.804
+  },
+  {
+   "text": "con",
+   "start": 2.9,
+   "end": 2.9
+  },
+  {
+   "text": "alto",
+   "start": 2.9,
+   "end": 3.216
+  },
+  {
+   "text": "nivel",
+   "start": 3.216,
+   "end": 3.51
+  },
+  {
+   "text": "académico",
+   "start": 3.51,
+   "end": 4.073
+  },
+  {
+   "text": "y",
+   "start": 4.1,
+   "end": 4.1
+  },
+  {
+   "text": "material",
+   "start": 4.1,
+   "end": 4.699
+  },
+  {
+   "text": "actualizado.",
+   "start": 4.755,
+   "end": 5.5
+  }
+ ]
+}

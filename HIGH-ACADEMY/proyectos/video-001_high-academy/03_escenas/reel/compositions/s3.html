@@ -26,17 +26,15 @@
   </style>
   <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
 
-    <div class="cam" id="s3-cam"><video id="s3-v" class="clip" data-start="0" data-duration="6.0" src="assets/video/seg03_T3V1_2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
-    <div class="cam" id="s3-cam2" style="z-index:5"><video id="s3-sil" class="clip" data-start="0.3" data-duration="2.8" src="assets/video/seg03_T3V1_2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
-    <div class="tras" id="s3-tony" style="top:250px;font-size:330px;color:#E51D27;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">T</span><span class="c">O</span><span class="c">N</span><span class="c">Y</span></div>
-    <div class="tras" id="s3-mont" style="top:520px;font-size:200px;color:#111;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">M</span><span class="c">O</span><span class="c">N</span><span class="c">T</span><span class="c">A</span><span class="c">N</span><span class="c">A</span></div>
-    <div class="barra" id="s3-b1" style="top:0"></div><div class="barra" id="s3-b2" style="bottom:0"></div>
-    <svg class="ico" id="s3-mz" viewBox="0 0 200 200" style="left:790px;top:930px;width:200px;height:200px;stroke:#F9D14E"><path class="dr" d="M78 24 L122 24 M86 24 L86 82 L34 166 C28 176 34 184 46 184 L154 184 C166 184 172 176 166 166 L114 82 L114 24"/><path class="dr" d="M56 136 L144 136"/><circle class="dr" cx="92" cy="158" r="6"/><circle class="dr" cx="118" cy="150" r="8"/></svg>
-    <svg class="ico" id="s3-up" viewBox="0 0 200 200" style="left:780px;top:930px;width:220px;height:220px;stroke:#3fdc7f"><polyline class="dr" points="20,170 70,120 104,146 176,62"/><path class="dr" d="M128 62 L176 62 L176 110"/></svg>
-    <div class="sub" id="s3-a" style="z-index:20" data-layout-allow-overlap>soy el</div>
-    <div class="sub" id="s3-b" style="z-index:20" data-layout-allow-overlap>de la <b>química</b></div>
-    <div class="sub" id="s3-c" style="z-index:20" data-layout-allow-overlap>y conmigo</div>
-    <div class="sub" id="s3-d" style="z-index:20" data-layout-allow-overlap>elevarás tu <b>nivel</b></div>
+    <div class="cam" id="s3-cam"><video id="s3-v" class="clip" data-start="0" data-duration="4.91" src="assets/video/m03_T2V1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div class="cam" id="s3-cam2" style="z-index:5"><video id="s3-sil" class="clip" data-start="3.25" data-duration="1.66" src="assets/video/m03_T2V1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+    <div class="tras" id="s3-mat" style="top:320px;font-size:180px;color:#1D5BA6;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">M</span><span class="c">A</span><span class="c">T</span><span class="c">E</span><span class="c">R</span><span class="c">I</span><span class="c">A</span><span class="c">L</span></div>
+    <div class="tras" id="s3-act" style="top:500px;font-size:128px;color:#029C53;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">A</span><span class="c">C</span><span class="c">T</span><span class="c">U</span><span class="c">A</span><span class="c">L</span><span class="c">I</span><span class="c">Z</span><span class="c">A</span><span class="c">D</span><span class="c">O</span></div>
+    <svg class="ico" id="s3-i1" viewBox="0 0 200 200" style="left:780px;top:960px;width:190px;height:190px;stroke:#fff"><circle class="dr" cx="100" cy="62" r="24"/><path class="dr" d="M58 150 C58 116 76 100 100 100 C124 100 142 116 142 150"/><circle class="dr" cx="44" cy="86" r="17"/><path class="dr" d="M14 160 C14 134 26 120 44 120"/><circle class="dr" cx="156" cy="86" r="17"/><path class="dr" d="M186 160 C186 134 174 120 156 120"/></svg>
+    <svg class="ico" id="s3-i2" viewBox="0 0 200 200" style="left:110px;top:960px;width:190px;height:190px;stroke:#fff"><path class="dr" d="M100 40 L188 80 L100 120 L12 80 Z"/><path class="dr" d="M52 98 L52 140 C70 160 130 160 148 140 L148 98"/><path class="dr" d="M176 86 L176 140"/></svg>
+    <div class="sub" id="s3-a" style="z-index:20" data-layout-allow-overlap>con grupos <b>reducidos</b></div>
+    <div class="sub" id="s3-b" style="z-index:20" data-layout-allow-overlap>profes con <b>alto nivel</b><br>académico</div>
+    <div class="sub" id="s3-c" style="z-index:20" data-layout-allow-overlap>y material actualizado</div>
     <div class="flash" id="s3-fl"></div>
   </div>
   <script>
@@ -67,18 +65,12 @@
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
       ENTER(tl, ["#s3-cam", "#s3-cam2"], "#s3-fl", 1.0);
-      SUB(tl, "#s3-a", 0.02, 0.5);
-      // «Tony Montana»: golpe de zoom a la cara, franjas de cine y el nombre detrás de la cabeza
-      MEME(tl, ["#s3-cam", "#s3-cam2"], "540px 560px", 0.52, 1.0, 1.32, 1.2);
-      tl.fromTo(["#s3-b1", "#s3-b2"], { height: 0 }, { height: 150, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.52);
-      tl.to(["#s3-b1", "#s3-b2"], { height: 0, duration: 0.2, ease: "power3.in" }, 1.72);
-      TRAS(tl, "#s3-tony", 0.55, 1.95); TRAS(tl, "#s3-mont", 1.25, 1.95);
-      SUB(tl, "#s3-b", 1.76, 2.95); DRAW(tl, "#s3-mz", 2.1); OUT(tl, "#s3-mz", 2.85);
-      SUB(tl, "#s3-c", 3.0, 3.78);
-      SUB(tl, "#s3-d", 3.8, 6.0); DRAW(tl, "#s3-up", 4.4);
-      tl.fromTo("#s3-up", { y: 0 }, { y: -40, duration: 1.2, ease: "power1.out", immediateRender: false }, 4.85);
-      tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.1, duration: 2.2, ease: "power1.inOut" }, 3.8);
-      tl.to("#s3-fl", { opacity: 0.7, duration: 0.12, ease: "power2.in" }, 5.88);
+      tl.to(["#s3-cam", "#s3-cam2"], { scale: 1.06, transformOrigin: "600px 600px", duration: 4.61, ease: "none" }, 0.3);
+      SUB(tl, "#s3-a", 0.04, 1.72); DRAW(tl, "#s3-i1", 0.7); OUT(tl, "#s3-i1", 1.6);
+      SUB(tl, "#s3-b", 1.73, 3.42); DRAW(tl, "#s3-i2", 2.25); OUT(tl, "#s3-i2", 3.3);
+      SUB(tl, "#s3-c", 3.43, 4.91);
+      TRAS(tl, "#s3-mat", 3.43, 4.91); TRAS(tl, "#s3-act", 4.05, 4.91);
+      tl.to("#s3-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 4.81);
       window.__timelines["s3"] = tl;
     })();
   </script>

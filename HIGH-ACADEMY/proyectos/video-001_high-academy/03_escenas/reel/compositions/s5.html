@@ -23,11 +23,16 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
-    #s5-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #root { background: #1a120a; }
+    #s5-bg { position: absolute; inset: 0; overflow: hidden; }
+    #s5-bg video { position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(40px) brightness(.55); }
+    #s5-fg { position: absolute; left: 0; top: 352px; width: 1080px; height: 1216px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
+    #s5-fg video { position: absolute; inset: 0; width: 1080px; height: 1216px; object-fit: cover; }
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
 
-    <img id="s5-img" data-layout-allow-overflow src="assets/img/cierre-high-academy.png" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 04 de enero · 963 846 115">
+    <div id="s5-bg"><video id="s5-vb" class="clip" data-start="0" data-duration="3.3" src="assets/video/m05_MEME.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div id="s5-fg"><video id="s5-vf" class="clip" data-start="0" data-duration="3.3" src="assets/video/m05_MEME.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="flash" id="s5-fl"></div>
   </div>
   <script>
@@ -57,9 +62,11 @@
         tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
-      tl.fromTo("#s5-img", { scale: 1.12, filter: "blur(14px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 0);
-      tl.to("#s5-img", { scale: 1.03, duration: 3.05, ease: "none" }, 0.45);
-      tl.fromTo("#s5-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s5-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.2, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s5-fg", { scale: 1.35, rotate: -3 }, { scale: 1, rotate: 0, duration: 0.22, ease: "expo.out", immediateRender: false }, 0);
+      tl.to("#s5-fg", { x: "+=12", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, 0.22);
+      tl.to("#s5-fg", { scale: 1.08, duration: 2.8, ease: "none" }, 0.5);
+      tl.to("#s5-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 3.2);
       window.__timelines["s5"] = tl;
     })();
   </script>

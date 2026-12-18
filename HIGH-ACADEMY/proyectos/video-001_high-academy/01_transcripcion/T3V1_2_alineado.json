@@ -1,0 +1,68 @@
+{
+ "voz": [
+  1.2,
+  5.2
+ ],
+ "palabras": [
+  {
+   "text": "Soy",
+   "start": 1.2,
+   "end": 1.2
+  },
+  {
+   "text": "el",
+   "start": 1.2,
+   "end": 1.561
+  },
+  {
+   "text": "Tony",
+   "start": 1.561,
+   "end": 1.854
+  },
+  {
+   "text": "Montana",
+   "start": 2.055,
+   "end": 2.369
+  },
+  {
+   "text": "de",
+   "start": 2.369,
+   "end": 2.516
+  },
+  {
+   "text": "la",
+   "start": 2.516,
+   "end": 2.662
+  },
+  {
+   "text": "Química",
+   "start": 2.662,
+   "end": 3.197
+  },
+  {
+   "text": "y",
+   "start": 3.197,
+   "end": 3.277
+  },
+  {
+   "text": "conmigo",
+   "start": 3.297,
+   "end": 3.864
+  },
+  {
+   "text": "elevarás",
+   "start": 3.864,
+   "end": 4.566
+  },
+  {
+   "text": "tu",
+   "start": 4.7,
+   "end": 4.7
+  },
+  {
+   "text": "nivel.",
+   "start": 4.7,
+   "end": 5.2
+  }
+ ]
+}

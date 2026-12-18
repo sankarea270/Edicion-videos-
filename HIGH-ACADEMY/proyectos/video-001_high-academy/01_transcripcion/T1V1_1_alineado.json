@@ -1,0 +1,53 @@
+{
+ "voz": [
+  0.95,
+  4.4
+ ],
+ "palabras": [
+  {
+   "text": "Este",
+   "start": 0.95,
+   "end": 0.95
+  },
+  {
+   "text": "verano",
+   "start": 0.95,
+   "end": 1.551
+  },
+  {
+   "text": "2027.",
+   "start": 1.551,
+   "end": 2.406
+  },
+  {
+   "text": "asegura",
+   "start": 2.406,
+   "end": 2.83
+  },
+  {
+   "text": "tu",
+   "start": 2.83,
+   "end": 2.969
+  },
+  {
+   "text": "ingreso",
+   "start": 2.969,
+   "end": 3.495
+  },
+  {
+   "text": "a",
+   "start": 3.495,
+   "end": 3.575
+  },
+  {
+   "text": "la",
+   "start": 3.577,
+   "end": 3.685
+  },
+  {
+   "text": "UNSAAC.",
+   "start": 3.685,
+   "end": 4.4
+  }
+ ]
+}

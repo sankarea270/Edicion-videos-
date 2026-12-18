@@ -23,18 +23,16 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
+    #root { background: #1a120a; }
+    #s2-bg { position: absolute; inset: 0; overflow: hidden; }
+    #s2-bg video { position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(40px) brightness(.55); }
+    #s2-fg { position: absolute; left: 0; top: 558px; width: 1080px; height: 804px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
+    #s2-fg video { position: absolute; inset: 0; width: 1080px; height: 804px; object-fit: cover; }
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
 
-    <div class="cam" id="s2-cam"><video id="s2-v" class="clip" data-start="0" data-duration="6.0" src="assets/video/seg02_T2V1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
-    <div class="cam" id="s2-cam2" style="z-index:5"><video id="s2-sil" class="clip" data-start="4.1" data-duration="1.9" src="assets/video/seg02_T2V1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
-    <div class="tras" id="s2-mat" style="top:320px;font-size:180px;color:#1D5BA6;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">M</span><span class="c">A</span><span class="c">T</span><span class="c">E</span><span class="c">R</span><span class="c">I</span><span class="c">A</span><span class="c">L</span></div>
-    <div class="tras" id="s2-act" style="top:500px;font-size:128px;color:#029C53;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">A</span><span class="c">C</span><span class="c">T</span><span class="c">U</span><span class="c">A</span><span class="c">L</span><span class="c">I</span><span class="c">Z</span><span class="c">A</span><span class="c">D</span><span class="c">O</span></div>
-    <svg class="ico" id="s2-i1" viewBox="0 0 200 200" style="left:780px;top:960px;width:190px;height:190px;stroke:#fff"><circle class="dr" cx="100" cy="62" r="24"/><path class="dr" d="M58 150 C58 116 76 100 100 100 C124 100 142 116 142 150"/><circle class="dr" cx="44" cy="86" r="17"/><path class="dr" d="M14 160 C14 134 26 120 44 120"/><circle class="dr" cx="156" cy="86" r="17"/><path class="dr" d="M186 160 C186 134 174 120 156 120"/></svg>
-    <svg class="ico" id="s2-i2" viewBox="0 0 200 200" style="left:110px;top:960px;width:190px;height:190px;stroke:#fff"><path class="dr" d="M100 40 L188 80 L100 120 L12 80 Z"/><path class="dr" d="M52 98 L52 140 C70 160 130 160 148 140 L148 98"/><path class="dr" d="M176 86 L176 140"/></svg>
-    <div class="sub" id="s2-a" style="z-index:20" data-layout-allow-overlap>con grupos <b>reducidos</b></div>
-    <div class="sub" id="s2-b" style="z-index:20" data-layout-allow-overlap>profes con <b>alto nivel</b><br>académico</div>
-    <div class="sub" id="s2-c" style="z-index:20" data-layout-allow-overlap>y material actualizado</div>
+    <div id="s2-bg"><video id="s2-vb" class="clip" data-start="0" data-duration="3.6" src="assets/video/m02_MEME2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div id="s2-fg"><video id="s2-vf" class="clip" data-start="0" data-duration="3.6" src="assets/video/m02_MEME2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="flash" id="s2-fl"></div>
   </div>
   <script>
@@ -64,13 +62,11 @@
         tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
-      ENTER(tl, ["#s2-cam", "#s2-cam2"], "#s2-fl", 1.0);
-      tl.to(["#s2-cam", "#s2-cam2"], { scale: 1.07, transformOrigin: "600px 600px", duration: 5.7, ease: "none" }, 0.3);
-      SUB(tl, "#s2-a", 0.02, 2.35); DRAW(tl, "#s2-i1", 0.8); OUT(tl, "#s2-i1", 2.2);
-      SUB(tl, "#s2-b", 2.4, 4.22); DRAW(tl, "#s2-i2", 2.95); OUT(tl, "#s2-i2", 4.1);
-      SUB(tl, "#s2-c", 4.26, 6.0);
-      TRAS(tl, "#s2-mat", 4.3, 6.0); TRAS(tl, "#s2-act", 4.85, 6.0);
-      tl.to("#s2-fl", { opacity: 0.7, duration: 0.12, ease: "power2.in" }, 5.88);
+      tl.fromTo("#s2-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.2, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s2-fg", { scale: 1.35, rotate: -3 }, { scale: 1, rotate: 0, duration: 0.22, ease: "expo.out", immediateRender: false }, 0);
+      tl.to("#s2-fg", { x: "+=12", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, 0.22);
+      tl.to("#s2-fg", { scale: 1.08, duration: 3.1, ease: "none" }, 0.5);
+      tl.to("#s2-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 3.5);
       window.__timelines["s2"] = tl;
     })();
   </script>

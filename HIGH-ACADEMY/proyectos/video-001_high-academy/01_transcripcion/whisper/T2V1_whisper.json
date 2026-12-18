@@ -1,0 +1,68 @@
+[
+  {
+    "text": "Con",
+    "start": 0.01,
+    "end": 0.33,
+    "id": "w0"
+  },
+  {
+    "text": "grupos",
+    "start": 0.78,
+    "end": 0.99,
+    "id": "w1"
+  },
+  {
+    "text": "reducidos,",
+    "start": 0.99,
+    "end": 2.05,
+    "id": "w2"
+  },
+  {
+    "text": "profes",
+    "start": 2.4,
+    "end": 2.6,
+    "id": "w3"
+  },
+  {
+    "text": "con",
+    "start": 2.6,
+    "end": 2.75,
+    "id": "w4"
+  },
+  {
+    "text": "alto",
+    "start": 2.82,
+    "end": 3.12,
+    "id": "w5"
+  },
+  {
+    "text": "nivel",
+    "start": 3.12,
+    "end": 3.49,
+    "id": "w6"
+  },
+  {
+    "text": "académico",
+    "start": 3.49,
+    "end": 4.2,
+    "id": "w7"
+  },
+  {
+    "text": "y",
+    "start": 4.2,
+    "end": 4.29,
+    "id": "w8"
+  },
+  {
+    "text": "material",
+    "start": 4.29,
+    "end": 4.99,
+    "id": "w9"
+  },
+  {
+    "text": "actualizado.",
+    "start": 5.06,
+    "end": 6,
+    "id": "w10"
+  }
+]

@@ -1,0 +1,83 @@
+{
+ "voz": [
+  0.95,
+  5.55
+ ],
+ "palabras": [
+  {
+   "text": "¡No",
+   "start": 0.95,
+   "end": 0.95
+  },
+  {
+   "text": "lo",
+   "start": 0.95,
+   "end": 1.359
+  },
+  {
+   "text": "dudes",
+   "start": 1.705,
+   "end": 1.881
+  },
+  {
+   "text": "más!",
+   "start": 1.881,
+   "end": 2.371
+  },
+  {
+   "text": "ven",
+   "start": 2.467,
+   "end": 2.716
+  },
+  {
+   "text": "y",
+   "start": 2.716,
+   "end": 2.821
+  },
+  {
+   "text": "únete",
+   "start": 2.821,
+   "end": 3.35
+  },
+  {
+   "text": "a",
+   "start": 3.35,
+   "end": 3.35
+  },
+  {
+   "text": "la",
+   "start": 3.35,
+   "end": 3.366
+  },
+  {
+   "text": "academia",
+   "start": 3.366,
+   "end": 3.639
+  },
+  {
+   "text": "más",
+   "start": 3.639,
+   "end": 3.848
+  },
+  {
+   "text": "exclusiva",
+   "start": 3.864,
+   "end": 4.378
+  },
+  {
+   "text": "del",
+   "start": 4.378,
+   "end": 4.547
+  },
+  {
+   "text": "Cusco,",
+   "start": 4.547,
+   "end": 4.9
+  },
+  {
+   "text": "High Academy.",
+   "start": 4.9,
+   "end": 5.55
+  }
+ ]
+}

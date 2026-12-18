@@ -1,0 +1,83 @@
+<template>
+  <style>
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("assets/fonts/poppins-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f4f4f4; font-family: "Poppins", sans-serif; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    /* palabra grande detrás de la cabeza */
+    .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
+      white-space: nowrap; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,.18); }
+    .tras .c { display: inline-block; }
+    /* subtítulo a la altura del ombligo */
+    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
+      line-height: 1.05; letter-spacing: -0.01em; opacity: 0;
+      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
+    .sub b { color: #F9D14E; font-weight: 900; }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
+    .barra { position: absolute; left: 0; width: 1080px; height: 0; background: #000; z-index: 25; }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 12px rgba(0,0,0,.35)); z-index: 12; }
+    .ico path, .ico circle, .ico rect, .ico polyline { fill: none; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+    .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
+      box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
+
+    #s7-st { left: 120px; top: 1080px; font-size: 76px; background: #F9D14E; color: #111; transform: rotate(-5deg); }
+    #s7-logo { position: absolute; left: 190px; top: 150px; width: 700px; height: 694px; object-fit: contain; opacity: 0; z-index: 2; }
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s7-cam"><video id="s7-v" class="clip" data-start="0" data-duration="4.76" src="assets/video/m07_T4V1_1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div class="cam" id="s7-cam2" style="z-index:5"><video id="s7-sil" class="clip" data-start="3.85" data-duration="0.91" src="assets/video/m07_T4V1_1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+    <img id="s7-logo" src="assets/img/logo-high-academy_disco-blanco.png" alt="High Academy" data-layout-allow-occlusion>
+    <div class="sticker" id="s7-st">¡NO LO DUDES MÁS!</div>
+    <div class="sub" id="s7-a" style="z-index:20" data-layout-allow-overlap>ven y <b>únete</b></div>
+    <div class="sub" id="s7-b" style="z-index:20" data-layout-allow-overlap>a la academia<br>más <b>exclusiva</b></div>
+    <div class="sub" id="s7-c" style="z-index:20" data-layout-allow-overlap>del <b>Cusco</b></div>
+    <div class="sub" id="s7-d" style="z-index:20" data-layout-allow-overlap><b>High Academy</b></div>
+    <div class="flash" id="s7-fl"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // entrada de cada toma: zoom que se asienta con un destello corto
+      const ENTER = (tl, cams, fl, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.10, filter: "blur(10px)" }, { scale: s0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(fl, { opacity: 0.6 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, 0); };
+      // subtítulo: entra con un pequeño salto y sale rápido
+      const SUB = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.82, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.18, ease: "back.out(2.2)", immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 0.94, duration: 0.1, ease: "power2.in" }, b - 0.1); };
+      // palabra detrás de la cabeza: letras que caen y rebotan
+      const TRAS = (tl, sel, a, b) => {
+        tl.set(sel, { opacity: 1 }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: -120, scale: 1.4 }, { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.8)", stagger: 0.035, immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 1.08, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
+      // golpe de zoom tipo meme sobre la cara, con temblor
+      const MEME = (tl, cams, origin, a, s0, s1, d) => {
+        tl.set(cams, { transformOrigin: origin }, a);
+        tl.to(cams, { scale: s1, duration: 0.12, ease: "expo.out" }, a);
+        tl.to(cams, { x: "+=14", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, a + 0.12);
+        tl.to(cams, { scale: s0, x: 0, duration: 0.25, ease: "power3.inOut" }, a + d); };
+      const DRAW = (tl, sel, t) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 900, strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.06, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
+
+      ENTER(tl, ["#s7-cam", "#s7-cam2"], "#s7-fl", 1.0);
+      tl.fromTo("#s7-st", { opacity: 0, scale: 2.4, rotate: -16 }, { opacity: 1, scale: 1, rotate: -5, duration: 0.22, ease: "expo.out", immediateRender: false }, 0.05);
+      MEME(tl, ["#s7-cam", "#s7-cam2"], "520px 600px", 1.0, 1.0, 1.22, 0.5);
+      tl.to("#s7-st", { opacity: 0, y: 40, duration: 0.15, ease: "power2.in" }, 1.45);
+      SUB(tl, "#s7-a", 1.6, 2.48);
+      SUB(tl, "#s7-b", 2.48, 3.51);
+      SUB(tl, "#s7-c", 3.51, 4.03);
+      SUB(tl, "#s7-d", 4.03, 4.76);
+      tl.fromTo("#s7-logo", { opacity: 0, scale: 0.3, rotate: -90 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.45, ease: "back.out(1.6)", immediateRender: false }, 3.95);
+      tl.to("#s7-logo", { rotate: 10, duration: 0.36, ease: "none" }, 4.4);
+      tl.to(["#s7-cam", "#s7-cam2"], { scale: 1.07, transformOrigin: "520px 640px", duration: 1.6, ease: "power1.inOut" }, 3.0);
+      tl.to("#s7-fl", { opacity: 0.8, duration: 0.12, ease: "power2.in" }, 4.64);
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

@@ -11,7 +11,7 @@ from rembg import remove, new_session
 V = pathlib.Path("03_escenas/reel/assets/video")
 # (segmento, inicio local s, fin local s) — sincronizado con palabras_montaje.json
 import sys
-TODOS = [("seg01_T1V1_1", 0.0, 5.5), ("seg02_T2V1", 4.1, 6.0), ("seg03_T3V1_2", 0.3, 3.1), ("seg04_T4V1_1", 4.7, 6.5)]
+TODOS = [("m01_T1V1_1", 0.0, 3.61), ("m03_T2V1", 3.25, 4.91), ("m04_T3V1_2", 0.25, 2.047), ("m07_T4V1_1", 3.85, 4.76)]  # v002
 TRAMOS = [t for t in TODOS if len(sys.argv) < 2 or t[0] in sys.argv[1:]]  # opcional: solo los segmentos indicados
 s = new_session("u2net_human_seg")
 for seg, a, b in TRAMOS:
