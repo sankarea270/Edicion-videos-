@@ -9,15 +9,13 @@
     .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     /* palabra grande detrás de la cabeza */
     .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
-      white-space: nowrap; opacity: 0;
-      text-shadow: 0 0 26px rgba(255,255,255,.95), 0 0 52px rgba(255,255,255,.75), 0 0 90px rgba(255,255,255,.5), 0 10px 30px rgba(0,0,0,.18); }
+      white-space: nowrap; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,.18); }
     .tras .c { display: inline-block; }
     /* subtítulo a la altura del ombligo */
-    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
+    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #111; font-weight: 800; font-size: 74px;
       line-height: 1.05; letter-spacing: -0.01em; opacity: 0;
-      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 0 16px rgba(0,0,0,.75), 0 6px 30px rgba(0,0,0,.65); }
-    .sub .fondo { display: inline-block; background: rgba(14,10,28,.62); padding: 4px 30px 12px; border-radius: 26px; }
-    .sub b { color: #F9D14E; font-weight: 900; }
+      }
+    .sub b { color: #1D5BA6; font-weight: 900; }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
     .barra { position: absolute; left: 0; width: 1080px; height: 0; background: #000; z-index: 25; }
     .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 12px rgba(0,0,0,.35)); z-index: 12; }
@@ -31,16 +29,16 @@
 
     <div class="cam" id="s3-cam"><video id="s3-v" class="clip" data-start="0" data-duration="6.83" src="assets/video/m03_T2V2_1.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="cam" id="s3-cam2" style="z-index:5"><video id="s3-sil" class="clip" data-start="1.4" data-duration="5.43" src="assets/video/m03_T2V2_1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
-    <div class="tras" id="s3-amauta" style="top:300px;font-size:230px;color:#029C53;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">A</span><span class="c">M</span><span class="c">A</span><span class="c">U</span><span class="c">T</span><span class="c">A</span></div>
+    <div class="tras" id="s3-amauta" style="top:300px;font-size:230px;color:#111;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion><span class="c">A</span><span class="c">M</span><span class="c">A</span><span class="c">U</span><span class="c">T</span><span class="c">A</span></div>
     <img id="s3-uns" src="assets/img/logo-unsaac.png" alt="UNSAAC" data-layout-allow-occlusion>
     <svg class="ico" id="s3-ok" viewBox="0 0 200 200" style="left:800px;top:930px;width:180px;height:180px;stroke:#3fdc7f"><circle class="dr" cx="100" cy="100" r="84"/><polyline class="dr" points="58,104 88,134 146,70"/></svg>
-    <div class="sub" id="s3-a" style="z-index:20" data-layout-allow-overlap><span class="fondo">Soy <b>Miguel Monroy</b></span></div>
-    <div class="sub" id="s3-b" style="z-index:20" data-layout-allow-overlap><span class="fondo">el</span></div>
-    <div class="sub" id="s3-c" style="z-index:20" data-layout-allow-overlap><span class="fondo">de la <b>historia</b></span></div>
-    <div class="sub" id="s3-d" style="z-index:20" data-layout-allow-overlap><span class="fondo"><b>Ven</b>, te espero</span></div>
-    <div class="sub" id="s3-e" style="z-index:20" data-layout-allow-overlap><span class="fondo">para que asegures</span></div>
-    <div class="sub" id="s3-f" style="z-index:20" data-layout-allow-overlap><span class="fondo">tu <b>ingreso</b></span></div>
-    <div class="sub" id="s3-g" style="z-index:20" data-layout-allow-overlap><span class="fondo">a la <b>UNSAAC</b></span></div>
+    <div class="sub" id="s3-a" style="z-index:20" data-layout-allow-overlap>Soy <b>Miguel Monroy</b></div>
+    <div class="sub" id="s3-b" style="z-index:20" data-layout-allow-overlap>el</div>
+    <div class="sub" id="s3-c" style="z-index:20" data-layout-allow-overlap>de la <b>historia</b></div>
+    <div class="sub" id="s3-d" style="z-index:20" data-layout-allow-overlap><b>Ven</b>, te espero</div>
+    <div class="sub" id="s3-e" style="z-index:20" data-layout-allow-overlap>para que asegures</div>
+    <div class="sub" id="s3-f" style="z-index:20" data-layout-allow-overlap>tu <b>ingreso</b></div>
+    <div class="sub" id="s3-g" style="z-index:20" data-layout-allow-overlap>a la <b>UNSAAC</b></div>
     <div class="flash" id="s3-fl"></div>
   </div>
   <script>

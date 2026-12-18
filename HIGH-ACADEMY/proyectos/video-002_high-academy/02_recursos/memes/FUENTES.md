@@ -5,3 +5,5 @@
 Se descartaron los fragmentos con groserías.
 - v004: `recopilacion_te-lo-juras.mp4` (copia del clip del usuario del vídeo 1) 7,15–9,561 s: «¿Te lo juras? ¡Te lo juro, jajaja!»,
   reemplaza a «¡No te lo puedo creer!» a pedido del cliente. Recorte 730×576 desde x=150 (sin textos ni marca de TikTok).
+- v005 (cliente: memes distintos a los del vídeo 1): solo `recopilacion_tiktok_1.mp4`. Meme 1 niño «…¡causa! ¡Gaaa!» 2,05–3,95 s
+  (recorte 470×470 desde 106,106); meme 2 «¡Papi, papi!» 10,76–12,416 s (recorte 470×470 desde 40,0). Sin marca de TikTok.

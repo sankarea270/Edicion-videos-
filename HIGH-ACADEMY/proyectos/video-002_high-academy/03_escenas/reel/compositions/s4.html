@@ -9,15 +9,13 @@
     .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
     /* palabra grande detrás de la cabeza */
     .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
-      white-space: nowrap; opacity: 0;
-      text-shadow: 0 0 26px rgba(255,255,255,.95), 0 0 52px rgba(255,255,255,.75), 0 0 90px rgba(255,255,255,.5), 0 10px 30px rgba(0,0,0,.18); }
+      white-space: nowrap; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,.18); }
     .tras .c { display: inline-block; }
     /* subtítulo a la altura del ombligo */
-    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
+    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #111; font-weight: 800; font-size: 74px;
       line-height: 1.05; letter-spacing: -0.01em; opacity: 0;
-      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 0 16px rgba(0,0,0,.75), 0 6px 30px rgba(0,0,0,.65); }
-    .sub .fondo { display: inline-block; background: rgba(14,10,28,.62); padding: 4px 30px 12px; border-radius: 26px; }
-    .sub b { color: #F9D14E; font-weight: 900; }
+      }
+    .sub b { color: #1D5BA6; font-weight: 900; }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
     .barra { position: absolute; left: 0; width: 1080px; height: 0; background: #000; z-index: 25; }
     .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 12px rgba(0,0,0,.35)); z-index: 12; }
@@ -28,13 +26,13 @@
     #root { background: #1a120a; }
     #s4-bg { position: absolute; inset: 0; overflow: hidden; }
     #s4-bg video { position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(40px) brightness(.55); }
-    #s4-fg { position: absolute; left: 0; top: 558px; width: 1080px; height: 804px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
-    #s4-fg video { position: absolute; inset: 0; width: 1080px; height: 804px; object-fit: cover; }
+    #s4-fg { position: absolute; left: 0; top: 420px; width: 1080px; height: 1080px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
+    #s4-fg video { position: absolute; inset: 0; width: 1080px; height: 1080px; object-fit: cover; }
   </style>
   <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
 
-    <div id="s4-bg"><video id="s4-vb" class="clip" data-start="0" data-duration="3.7" src="assets/video/m04_MEME2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
-    <div id="s4-fg"><video id="s4-vf" class="clip" data-start="0" data-duration="3.7" src="assets/video/m04_MEME2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div id="s4-bg"><video id="s4-vb" class="clip" data-start="0" data-duration="1.656" src="assets/video/m04_MEMEpapi_v005.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    <div id="s4-fg"><video id="s4-vf" class="clip" data-start="0" data-duration="1.656" src="assets/video/m04_MEMEpapi_v005.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     <div class="flash" id="s4-fl"></div>
   </div>
   <script>
@@ -67,8 +65,8 @@
       tl.fromTo("#s4-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.2, ease: "power2.out", immediateRender: false }, 0);
       tl.fromTo("#s4-fg", { scale: 1.35, rotate: -3 }, { scale: 1, rotate: 0, duration: 0.22, ease: "expo.out", immediateRender: false }, 0);
       tl.to("#s4-fg", { x: "+=12", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, 0.22);
-      tl.to("#s4-fg", { scale: 1.08, duration: 3.2, ease: "none" }, 0.5);
-      tl.to("#s4-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 3.6);
+      tl.to("#s4-fg", { scale: 1.08, duration: 1.156, ease: "none" }, 0.5);
+      tl.to("#s4-fl", { opacity: 0.7, duration: 0.1, ease: "power2.in" }, 1.556);
       window.__timelines["s4"] = tl;
     })();
   </script>
