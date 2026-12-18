@@ -1,0 +1,758 @@
+[
+  {
+    "text": "Tu",
+    "start": 0.01,
+    "end": 0.18,
+    "id": "w0"
+  },
+  {
+    "text": "propiedad",
+    "start": 0.18,
+    "end": 0.93,
+    "id": "w1"
+  },
+  {
+    "text": "lleva",
+    "start": 1.01,
+    "end": 1.46,
+    "id": "w2"
+  },
+  {
+    "text": "meses",
+    "start": 1.46,
+    "end": 1.91,
+    "id": "w3"
+  },
+  {
+    "text": "en",
+    "start": 1.91,
+    "end": 2.1,
+    "id": "w4"
+  },
+  {
+    "text": "venta",
+    "start": 2.1,
+    "end": 2.56,
+    "id": "w5"
+  },
+  {
+    "text": "y",
+    "start": 2.56,
+    "end": 2.7,
+    "id": "w6"
+  },
+  {
+    "text": "nadie",
+    "start": 2.7,
+    "end": 3.1,
+    "id": "w7"
+  },
+  {
+    "text": "la",
+    "start": 3.1,
+    "end": 3.2,
+    "id": "w8"
+  },
+  {
+    "text": "compra?",
+    "start": 3.28,
+    "end": 3.8,
+    "id": "w9"
+  },
+  {
+    "text": "Quizás",
+    "start": 3.81,
+    "end": 4.23,
+    "id": "w10"
+  },
+  {
+    "text": "estés",
+    "start": 4.23,
+    "end": 4.56,
+    "id": "w11"
+  },
+  {
+    "text": "cometiendo",
+    "start": 4.61,
+    "end": 5.29,
+    "id": "w12"
+  },
+  {
+    "text": "estos",
+    "start": 5.3,
+    "end": 5.66,
+    "id": "w13"
+  },
+  {
+    "text": "tres",
+    "start": 5.66,
+    "end": 5.95,
+    "id": "w14"
+  },
+  {
+    "text": "errores.",
+    "start": 5.95,
+    "end": 6.6,
+    "id": "w15"
+  },
+  {
+    "text": "Primero,",
+    "start": 6.61,
+    "end": 7.45,
+    "id": "w16"
+  },
+  {
+    "text": "publicarla",
+    "start": 7.45,
+    "end": 8.39,
+    "id": "w17"
+  },
+  {
+    "text": "con",
+    "start": 8.4,
+    "end": 8.68,
+    "id": "w18"
+  },
+  {
+    "text": "fotos",
+    "start": 8.68,
+    "end": 9.15,
+    "id": "w19"
+  },
+  {
+    "text": "que",
+    "start": 9.3,
+    "end": 9.31,
+    "id": "w20"
+  },
+  {
+    "text": "no",
+    "start": 9.31,
+    "end": 9.4,
+    "id": "w21"
+  },
+  {
+    "text": "muestran",
+    "start": 9.4,
+    "end": 9.8,
+    "id": "w22"
+  },
+  {
+    "text": "su",
+    "start": 9.88,
+    "end": 10.02,
+    "id": "w23"
+  },
+  {
+    "text": "verdadero",
+    "start": 10.02,
+    "end": 10.65,
+    "id": "w24"
+  },
+  {
+    "text": "potencial.",
+    "start": 10.65,
+    "end": 11.3,
+    "id": "w25"
+  },
+  {
+    "text": "Segundo,",
+    "start": 11.31,
+    "end": 11.82,
+    "id": "w26"
+  },
+  {
+    "text": "ponerle",
+    "start": 11.98,
+    "end": 12.42,
+    "id": "w27"
+  },
+  {
+    "text": "un",
+    "start": 12.42,
+    "end": 12.5,
+    "id": "w28"
+  },
+  {
+    "text": "precio",
+    "start": 12.56,
+    "end": 12.98,
+    "id": "w29"
+  },
+  {
+    "text": "sin",
+    "start": 12.98,
+    "end": 13.18,
+    "id": "w30"
+  },
+  {
+    "text": "analizar",
+    "start": 13.19,
+    "end": 13.8,
+    "id": "w31"
+  },
+  {
+    "text": "el",
+    "start": 13.8,
+    "end": 13.85,
+    "id": "w32"
+  },
+  {
+    "text": "mercado,",
+    "start": 14,
+    "end": 14.71,
+    "id": "w33"
+  },
+  {
+    "text": "alejando",
+    "start": 14.71,
+    "end": 15.15,
+    "id": "w34"
+  },
+  {
+    "text": "a",
+    "start": 15.15,
+    "end": 15.2,
+    "id": "w35"
+  },
+  {
+    "text": "posibles",
+    "start": 15.2,
+    "end": 15.6,
+    "id": "w36"
+  },
+  {
+    "text": "compradores.",
+    "start": 15.66,
+    "end": 16.4,
+    "id": "w37"
+  },
+  {
+    "text": "Ytercero,",
+    "start": 16.41,
+    "end": 17.13,
+    "id": "w38"
+  },
+  {
+    "text": "esperar",
+    "start": 17.13,
+    "end": 17.62,
+    "id": "w39"
+  },
+  {
+    "text": "compradores",
+    "start": 17.66,
+    "end": 18.5,
+    "id": "w40"
+  },
+  {
+    "text": "sin",
+    "start": 18.5,
+    "end": 18.68,
+    "id": "w41"
+  },
+  {
+    "text": "una",
+    "start": 18.68,
+    "end": 18.86,
+    "id": "w42"
+  },
+  {
+    "text": "estrategia",
+    "start": 18.86,
+    "end": 19.46,
+    "id": "w43"
+  },
+  {
+    "text": "de",
+    "start": 19.46,
+    "end": 19.58,
+    "id": "w44"
+  },
+  {
+    "text": "publicidad",
+    "start": 19.58,
+    "end": 20.07,
+    "id": "w45"
+  },
+  {
+    "text": "ni",
+    "start": 20.24,
+    "end": 20.3,
+    "id": "w46"
+  },
+  {
+    "text": "seguimiento.",
+    "start": 20.3,
+    "end": 21,
+    "id": "w47"
+  },
+  {
+    "text": "En",
+    "start": 21.01,
+    "end": 21.19,
+    "id": "w48"
+  },
+  {
+    "text": "Habitat.p",
+    "start": 21.19,
+    "end": 22.2,
+    "id": "w49"
+  },
+  {
+    "text": "creamos",
+    "start": 22.26,
+    "end": 22.91,
+    "id": "w50"
+  },
+  {
+    "text": "videos",
+    "start": 22.91,
+    "end": 23.49,
+    "id": "w51"
+  },
+  {
+    "text": "profesionales,",
+    "start": 23.49,
+    "end": 24.8,
+    "id": "w52"
+  },
+  {
+    "text": "lanzamos",
+    "start": 24.81,
+    "end": 25.33,
+    "id": "w53"
+  },
+  {
+    "text": "anuncios",
+    "start": 25.48,
+    "end": 26.08,
+    "id": "w54"
+  },
+  {
+    "text": "segmentados",
+    "start": 26.08,
+    "end": 27,
+    "id": "w55"
+  },
+  {
+    "text": "y",
+    "start": 27,
+    "end": 27.15,
+    "id": "w56"
+  },
+  {
+    "text": "promocionamos",
+    "start": 27.22,
+    "end": 28,
+    "id": "w57"
+  },
+  {
+    "text": "su",
+    "start": 28,
+    "end": 28.12,
+    "id": "w58"
+  },
+  {
+    "text": "propiedad",
+    "start": 28.12,
+    "end": 28.7,
+    "id": "w59"
+  },
+  {
+    "text": "para",
+    "start": 28.71,
+    "end": 29.02,
+    "id": "w60"
+  },
+  {
+    "text": "llegar",
+    "start": 29.03,
+    "end": 29.47,
+    "id": "w61"
+  },
+  {
+    "text": "a",
+    "start": 29.51,
+    "end": 29.58,
+    "id": "w62"
+  },
+  {
+    "text": "potenciales",
+    "start": 29.58,
+    "end": 30.46,
+    "id": "w63"
+  },
+  {
+    "text": "compradores.",
+    "start": 30.46,
+    "end": 31.6,
+    "id": "w64"
+  },
+  {
+    "text": "Además,",
+    "start": 31.61,
+    "end": 32.16,
+    "id": "w65"
+  },
+  {
+    "text": "usamos",
+    "start": 32.27,
+    "end": 32.53,
+    "id": "w66"
+  },
+  {
+    "text": "Inteligencia",
+    "start": 32.61,
+    "end": 33.43,
+    "id": "w67"
+  },
+  {
+    "text": "Artificial",
+    "start": 33.43,
+    "end": 34.15,
+    "id": "w68"
+  },
+  {
+    "text": "y",
+    "start": 34.3,
+    "end": 34.35,
+    "id": "w69"
+  },
+  {
+    "text": "un",
+    "start": 34.35,
+    "end": 34.65,
+    "id": "w70"
+  },
+  {
+    "text": "CRM",
+    "start": 34.65,
+    "end": 35.1,
+    "id": "w71"
+  },
+  {
+    "text": "para",
+    "start": 35.11,
+    "end": 35.42,
+    "id": "w72"
+  },
+  {
+    "text": "poder",
+    "start": 35.43,
+    "end": 35.83,
+    "id": "w73"
+  },
+  {
+    "text": "gestionar",
+    "start": 35.83,
+    "end": 36.56,
+    "id": "w74"
+  },
+  {
+    "text": "mejor",
+    "start": 36.56,
+    "end": 36.97,
+    "id": "w75"
+  },
+  {
+    "text": "cada",
+    "start": 36.97,
+    "end": 37.29,
+    "id": "w76"
+  },
+  {
+    "text": "oportunidad",
+    "start": 37.29,
+    "end": 38.19,
+    "id": "w77"
+  },
+  {
+    "text": "de",
+    "start": 38.19,
+    "end": 38.3,
+    "id": "w78"
+  },
+  {
+    "text": "venta.",
+    "start": 38.38,
+    "end": 38.8,
+    "id": "w79"
+  },
+  {
+    "text": "Porque",
+    "start": 38.81,
+    "end": 39.21,
+    "id": "w80"
+  },
+  {
+    "text": "para",
+    "start": 39.21,
+    "end": 39.48,
+    "id": "w81"
+  },
+  {
+    "text": "poder",
+    "start": 39.48,
+    "end": 39.82,
+    "id": "w82"
+  },
+  {
+    "text": "vender",
+    "start": 39.82,
+    "end": 40.23,
+    "id": "w83"
+  },
+  {
+    "text": "tu",
+    "start": 40.23,
+    "end": 40.36,
+    "id": "w84"
+  },
+  {
+    "text": "propiedad",
+    "start": 40.36,
+    "end": 41,
+    "id": "w85"
+  },
+  {
+    "text": "no",
+    "start": 41,
+    "end": 41.15,
+    "id": "w86"
+  },
+  {
+    "text": "basta",
+    "start": 41.15,
+    "end": 41.52,
+    "id": "w87"
+  },
+  {
+    "text": "solo",
+    "start": 41.52,
+    "end": 41.82,
+    "id": "w88"
+  },
+  {
+    "text": "con",
+    "start": 41.82,
+    "end": 42,
+    "id": "w89"
+  },
+  {
+    "text": "publicarla,",
+    "start": 42.08,
+    "end": 42.8,
+    "id": "w90"
+  },
+  {
+    "text": "necesitas",
+    "start": 42.81,
+    "end": 43.33,
+    "id": "w91"
+  },
+  {
+    "text": "fijar",
+    "start": 43.48,
+    "end": 43.73,
+    "id": "w92"
+  },
+  {
+    "text": "el",
+    "start": 43.81,
+    "end": 43.87,
+    "id": "w93"
+  },
+  {
+    "text": "precio",
+    "start": 43.87,
+    "end": 44.28,
+    "id": "w94"
+  },
+  {
+    "text": "correcto,",
+    "start": 44.28,
+    "end": 45,
+    "id": "w95"
+  },
+  {
+    "text": "llegar",
+    "start": 45,
+    "end": 45.35,
+    "id": "w96"
+  },
+  {
+    "text": "a",
+    "start": 45.35,
+    "end": 45.5,
+    "id": "w97"
+  },
+  {
+    "text": "los",
+    "start": 45.5,
+    "end": 45.7,
+    "id": "w98"
+  },
+  {
+    "text": "compradores",
+    "start": 45.7,
+    "end": 46.45,
+    "id": "w99"
+  },
+  {
+    "text": "adecuados",
+    "start": 46.45,
+    "end": 47.1,
+    "id": "w100"
+  },
+  {
+    "text": "y",
+    "start": 47.11,
+    "end": 47.17,
+    "id": "w101"
+  },
+  {
+    "text": "hacer",
+    "start": 47.17,
+    "end": 47.54,
+    "id": "w102"
+  },
+  {
+    "text": "seguimiento",
+    "start": 47.54,
+    "end": 48.32,
+    "id": "w103"
+  },
+  {
+    "text": "a",
+    "start": 48.36,
+    "end": 48.41,
+    "id": "w104"
+  },
+  {
+    "text": "cada",
+    "start": 48.41,
+    "end": 48.7,
+    "id": "w105"
+  },
+  {
+    "text": "interesado.",
+    "start": 48.7,
+    "end": 49.65,
+    "id": "w106"
+  },
+  {
+    "text": "Así",
+    "start": 49.71,
+    "end": 49.9,
+    "id": "w107"
+  },
+  {
+    "text": "que",
+    "start": 49.9,
+    "end": 50.1,
+    "id": "w108"
+  },
+  {
+    "text": "si",
+    "start": 50.1,
+    "end": 50.23,
+    "id": "w109"
+  },
+  {
+    "text": "quieres",
+    "start": 50.38,
+    "end": 50.64,
+    "id": "w110"
+  },
+  {
+    "text": "vender",
+    "start": 50.71,
+    "end": 51.12,
+    "id": "w111"
+  },
+  {
+    "text": "tu",
+    "start": 51.12,
+    "end": 51.25,
+    "id": "w112"
+  },
+  {
+    "text": "propiedad",
+    "start": 51.25,
+    "end": 51.85,
+    "id": "w113"
+  },
+  {
+    "text": "en",
+    "start": 51.85,
+    "end": 51.98,
+    "id": "w114"
+  },
+  {
+    "text": "Cusco,",
+    "start": 51.98,
+    "end": 52.4,
+    "id": "w115"
+  },
+  {
+    "text": "escríbenos",
+    "start": 52.41,
+    "end": 53.16,
+    "id": "w116"
+  },
+  {
+    "text": "y",
+    "start": 53.16,
+    "end": 53.23,
+    "id": "w117"
+  },
+  {
+    "text": "descubre",
+    "start": 53.23,
+    "end": 53.84,
+    "id": "w118"
+  },
+  {
+    "text": "cómo",
+    "start": 53.84,
+    "end": 54.15,
+    "id": "w119"
+  },
+  {
+    "text": "podemos",
+    "start": 54.15,
+    "end": 54.69,
+    "id": "w120"
+  },
+  {
+    "text": "ayudarte.",
+    "start": 54.69,
+    "end": 55.6,
+    "id": "w121"
+  },
+  {
+    "text": "y",
+    "start": 58.71,
+    "end": 58.76,
+    "id": "w122"
+  },
+  {
+    "text": "no",
+    "start": 58.76,
+    "end": 58.89,
+    "id": "w123"
+  },
+  {
+    "text": "te",
+    "start": 58.89,
+    "end": 59.02,
+    "id": "w124"
+  },
+  {
+    "text": "pierdas.",
+    "start": 59.02,
+    "end": 59.63,
+    "id": "w125"
+  }
+]
