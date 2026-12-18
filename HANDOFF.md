@@ -20,6 +20,11 @@ Carpeta `PRESTACLICK/` separada de Habita: `CLAUDE.md` propio, `MARCA/` (logos, 
 tipografía Rubik, imagen de cierre que va al final de cada vídeo), `REFERENCIAS/ref01` y `ref02`, `brutos/`, `proyectos/`, `entregas/`.
 Vídeo 1 (`PRESTACLICK/proyectos/video-001_prestaclick/`): **v007 en revisión** (sin subtítulos, rótulos secundarios a la altura del ombligo). Historial en su `NOTAS.md`.
 
+## Espacio High Academy (cliente nuevo, 18-12-2026)
+Carpeta `HIGH-ACADEMY/` separada: `CLAUDE.md` propio, `MARCA/` (logo transparente y con disco blanco, paleta medida del logo,
+imagen de cierre `cierre/cierre-high-academy.png` que va al final de cada vídeo), `brutos/video-001/` (T1–T4, 720p vertical).
+Vídeo 1 (`HIGH-ACADEMY/proyectos/video-001_high-academy/`): material organizado; **esperando referencias** del usuario.
+
 ## Decisiones del usuario que hay que respetar
 - Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
 - Efectos de sonido: marcados, tipo reel. Volumen alto. Sonidos modernos (golpes graves, glitch, barridos, pitidos).
