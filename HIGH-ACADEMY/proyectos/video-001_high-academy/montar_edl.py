@@ -15,7 +15,7 @@ T = pathlib.Path("01_transcripcion")
 V = pathlib.Path("03_escenas/reel/assets/video")
 AUD = pathlib.Path("02_recursos/audio")
 MEMES = {  # archivo y recorte (solo la imagen del programa: sin textos, emojis ni marca de TikTok)
-    "MEME": (pathlib.Path("02_recursos/memes/meme_no-lo-puedo-creer.mp4"), "crop=476:536:100:276"),
+    "MEME": (pathlib.Path("02_recursos/memes/recopilacion_te-lo-juras.mp4"), "crop=730:576:150:0"),   # v003: «¿de serio? jajaja»
     "MEME2": (pathlib.Path("02_recursos/memes/recopilacion_piensa-pe-chato.mp4"), "crop=572:426:2:300"),
 }
 TOMAS = {"T1V1_1": "seg01_T1V1_1", "T2V1": "seg02_T2V1", "T3V1_2": "seg03_T3V1_2", "T4V1_1": "seg04_T4V1_1"}
@@ -63,10 +63,10 @@ AIRE = 0.08
 v = lambda t: palabras[t]["voz"]
 EDL = [
     ("T1V1_1", v("T1V1_1")[0] - AIRE, v("T1V1_1")[1] + AIRE),
-    ("MEME2", 62.95, 66.55),                                  # «Piensa pe, chato, piensa. ¡Estudia, sonso!»
+    ("MEME2", 62.95, 67.4),                                   # «Piensa pe, chato, piensa. ¡Estudia, sonso!» completo (v003)
     ("T2V1", v("T2V1")[0] - AIRE, v("T2V1")[1] + AIRE),
     ("T3V1_2", v("T3V1_2")[0] - AIRE, CORTE3),
-    ("MEME", 1.65, 4.95),                                     # «Pero qué ven mis oídos, mano. No lo puedo creer.»
+    ("MEME", 3.3, 6.05),                                      # «¿De serio? jajajaja» (v003; antes «no lo puedo creer»)
     ("T3V1_2", CORTE3, v("T3V1_2")[1] + AIRE),
     ("T4V1_1", v("T4V1_1")[0] - AIRE, v("T4V1_1")[1] + AIRE),
 ]
