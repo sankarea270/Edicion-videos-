@@ -1,0 +1,103 @@
+{
+ "voz": [
+  0.0,
+  6.75
+ ],
+ "palabras": [
+  {
+   "text": "Soy",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "text": "Miguel",
+   "start": 0.45,
+   "end": 0.781
+  },
+  {
+   "text": "Monroy,",
+   "start": 1.1,
+   "end": 1.485
+  },
+  {
+   "text": "el",
+   "start": 1.485,
+   "end": 1.661
+  },
+  {
+   "text": "amauta",
+   "start": 1.661,
+   "end": 2.188
+  },
+  {
+   "text": "de",
+   "start": 2.25,
+   "end": 2.25
+  },
+  {
+   "text": "la",
+   "start": 2.25,
+   "end": 2.54
+  },
+  {
+   "text": "historia.",
+   "start": 2.54,
+   "end": 3.37
+  },
+  {
+   "text": "Ven,",
+   "start": 3.8,
+   "end": 3.8
+  },
+  {
+   "text": "te",
+   "start": 3.8,
+   "end": 3.8
+  },
+  {
+   "text": "espero",
+   "start": 3.8,
+   "end": 4.435
+  },
+  {
+   "text": "para",
+   "start": 4.5,
+   "end": 4.5
+  },
+  {
+   "text": "que",
+   "start": 4.5,
+   "end": 4.914
+  },
+  {
+   "text": "asegures",
+   "start": 5.0,
+   "end": 5.461
+  },
+  {
+   "text": "tu",
+   "start": 5.461,
+   "end": 5.541
+  },
+  {
+   "text": "ingreso",
+   "start": 5.9,
+   "end": 5.9
+  },
+  {
+   "text": "a",
+   "start": 5.9,
+   "end": 5.9
+  },
+  {
+   "text": "la",
+   "start": 5.9,
+   "end": 6.223
+  },
+  {
+   "text": "UNSAAC.",
+   "start": 6.281,
+   "end": 6.75
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+"""High Academy · vídeo 2 «Capo de capos en historia» (profe Miguel Monroy), v001. Genera compositions/ e index.html.
+
+Mismo estilo de marca que el vídeo 1 (aprobado en v005): plano entero, subtítulos blancos Poppins a la altura del ombligo
+con palabra clave en amarillo, palabras grandes detrás de la cabeza (ahora con contorno blanco para leerse sobre la lona
+morada), logo de High Academy sin disco blanco, escudo de la UNSAAC arriba cuando la voz dice «UNSAAC» (abajo solo texto),
+memes peruanos del usuario distintos a los del vídeo 1 y cierre del cliente de 6 s.
+Regla del cliente: la misma palabra no se repite arriba y abajo a la vez.
+El color de las tomas no se toca. Datos: solo lo que dice la voz y la imagen de cierre.
+Montaje: ../../edl.json (montar_edl.py). Palabras: ../../01_transcripcion/palabras_montaje.json.
+"""
+import pathlib
+
+R = pathlib.Path(__file__).resolve().parent
+C = R / "compositions"
+C.mkdir(exist_ok=True)
+
+AZUL, VERDE, ROJO, AMARILLO, MORADO = "#1D5BA6", "#029C53", "#E51D27", "#F9D14E", "#610074"
+import json as _json
+EDL = _json.loads((R.parent.parent / "edl.json").read_text())
+SEG = {s["seg"]: (s["clip"], s["inicio"], s["duracion"]) for s in EDL["segmentos"]}
+SIL = {1: 0.0, 3: 1.4, 5: 0.0}                   # inicio local de cada silueta (generar_siluetas.py)
+SIL_D = {n: round(SEG[n][2] - SIL[n], 3) for n in SIL}
+CIERRE = 6.0   # el cliente pidió 6 s de cierre (vídeo 1 v004)
+
+FONTS = "".join(
+    f'\n    @font-face {{ font-family: "Poppins"; src: url("assets/fonts/poppins-latin-{w}-normal.woff2") format("woff2"); font-weight: {w}; font-style: normal; font-display: block; }}'
+    for w in (400, 600, 800, 900))
+
+BASE = """
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f4f4f4; font-family: "Poppins", sans-serif; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    /* palabra grande detrás de la cabeza */
+    .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
+      white-space: nowrap; opacity: 0; -webkit-text-stroke: 10px #fff; paint-order: stroke fill;
+      text-shadow: 0 12px 30px rgba(0,0,0,.28); }
+    .tras .c { display: inline-block; }
+    /* subtítulo a la altura del ombligo */
+    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
+      line-height: 1.05; letter-spacing: -0.01em; opacity: 0; -webkit-text-stroke: 5px rgba(0,0,0,.72); paint-order: stroke fill;
+      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
+    .sub b { color: """ + AMARILLO + """; font-weight: 900; }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
+    .barra { position: absolute; left: 0; width: 1080px; height: 0; background: #000; z-index: 25; }
+    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 12px rgba(0,0,0,.35)); z-index: 12; }
+    .ico path, .ico circle, .ico rect, .ico polyline { fill: none; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+    .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
+      box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }"""
+
+JS = """
+      // entrada de cada toma: zoom que se asienta con un destello corto
+      const ENTER = (tl, cams, fl, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.10, filter: "blur(10px)" }, { scale: s0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(fl, { opacity: 0.6 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, 0); };
+      // subtítulo: entra con un pequeño salto y sale rápido
+      const SUB = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.82, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.18, ease: "back.out(2.2)", immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 0.94, duration: 0.1, ease: "power2.in" }, b - 0.1); };
+      // palabra detrás de la cabeza: letras que caen y rebotan
+      const TRAS = (tl, sel, a, b) => {
+        tl.set(sel, { opacity: 1 }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: -120, scale: 1.4 }, { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.8)", stagger: 0.035, immediateRender: false }, a);
+        tl.to(sel, { opacity: 0, scale: 1.08, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
+      // golpe de zoom tipo meme sobre la cara, con temblor
+      const MEME = (tl, cams, origin, a, s0, s1, d) => {
+        tl.set(cams, { transformOrigin: origin }, a);
+        tl.to(cams, { scale: s1, duration: 0.12, ease: "expo.out" }, a);
+        tl.to(cams, { x: "+=14", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, a + 0.12);
+        tl.to(cams, { scale: s0, x: 0, duration: 0.25, ease: "power3.inOut" }, a + d); };
+      const DRAW = (tl, sel, t) => { tl.set(sel, { opacity: 1 }, t);
+        tl.fromTo(sel + " .dr", { strokeDasharray: 900, strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.06, immediateRender: false }, t);
+        tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);"""
+
+
+def comp(cid, dur, css, body, js):
+    (C / f"{cid}.html").write_text(f"""<template>
+  <style>{FONTS}{BASE}
+{css}
+  </style>
+  <div id="root" data-composition-id="{cid}" data-width="1080" data-height="1920">
+{body}
+  </div>
+  <script>
+    (function () {{
+      const tl = gsap.timeline({{ paused: true }});{JS}
+{js}
+      window.__timelines["{cid}"] = tl;
+    }})();
+  </script>
+</template>
+""")
+
+
+def vid(id_, src, start, dur, extra=""):
+    return (f'<video id="{id_}" class="clip" data-start="{start}" data-duration="{dur}" src="{src}" '
+            f'data-hf-media-start-basis="local" muted playsinline {extra}></video>')
+
+
+def cams(n, cid):
+    """Toma completa + su silueta (encima) para poner palabras detrás de la cabeza."""
+    seg, _, d = SEG[n]
+    base = f'<div class="cam" id="{cid}-cam">{vid(cid + "-v", f"assets/video/{seg}.mp4", 0, d)}</div>'
+    if n not in SIL:
+        return base + f'\n    <div class="cam" id="{cid}-cam2"></div>'
+    return (base + '\n'
+            f'    <div class="cam" id="{cid}-cam2" style="z-index:5">{vid(cid + "-sil", f"assets/video/{seg}_silueta.webm", SIL[n], SIL_D[n], "data-layout-allow-occlusion")}</div>')
+
+
+def tras(id_, text, top, size, color, z=2):
+    letters = "".join(f'<span class="c">{c}</span>' if c != " " else '<span class="c" style="width:.3em">&nbsp;</span>' for c in text)
+    return f'<div class="tras" id="{id_}" style="top:{top}px;font-size:{size}px;color:{color};z-index:{z}" data-layout-allow-overlap data-layout-allow-occlusion>{letters}</div>'
+
+
+def sub(id_, html):
+    return f'<div class="sub" id="{id_}" style="z-index:20" data-layout-allow-overlap>{html}</div>'
+
+
+def ico(id_, paths, st, color="#fff"):
+    return f'<svg class="ico" id="{id_}" viewBox="0 0 200 200" style="{st};stroke:{color}">{paths}</svg>'
+
+
+P_GRUPO = ('<circle class="dr" cx="100" cy="62" r="24"/><path class="dr" d="M58 150 C58 116 76 100 100 100 C124 100 142 116 142 150"/>'
+           '<circle class="dr" cx="44" cy="86" r="17"/><path class="dr" d="M14 160 C14 134 26 120 44 120"/>'
+           '<circle class="dr" cx="156" cy="86" r="17"/><path class="dr" d="M186 160 C186 134 174 120 156 120"/>')
+P_BIRRETE = ('<path class="dr" d="M100 40 L188 80 L100 120 L12 80 Z"/><path class="dr" d="M52 98 L52 140 C70 160 130 160 148 140 L148 98"/>'
+             '<path class="dr" d="M176 86 L176 140"/>')
+P_MATRAZ = ('<path class="dr" d="M78 24 L122 24 M86 24 L86 82 L34 166 C28 176 34 184 46 184 L154 184 C166 184 172 176 166 166 L114 82 L114 24"/>'
+            '<path class="dr" d="M56 136 L144 136"/><circle class="dr" cx="92" cy="158" r="6"/><circle class="dr" cx="118" cy="150" r="8"/>')
+P_SUBE = '<polyline class="dr" points="20,170 70,120 104,146 176,62"/><path class="dr" d="M128 62 L176 62 L176 110"/>'
+
+W = lambda n, cid: [f"#{cid}-cam", f"#{cid}-cam2"]
+
+D = {n: SEG[n][2] for n in SEG}
+FL = lambda n: f'tl.to("#s{n}-fl", {{ opacity: 0.7, duration: 0.1, ease: "power2.in" }}, {round(D[n] - 0.1, 3)});'
+
+def meme(n, alto):
+    """Meme del usuario a lo ancho, sobre su propia copia desenfocada; entra con golpe de zoom y temblor."""
+    top = round((1920 - alto) / 2)
+    comp(f"s{n}", D[n], f"""
+    #root {{ background: #1a120a; }}
+    #s{n}-bg {{ position: absolute; inset: 0; overflow: hidden; }}
+    #s{n}-bg video {{ position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(40px) brightness(.55); }}
+    #s{n}-fg {{ position: absolute; left: 0; top: {top}px; width: 1080px; height: {alto}px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }}
+    #s{n}-fg video {{ position: absolute; inset: 0; width: 1080px; height: {alto}px; object-fit: cover; }}""", f"""
+    <div id="s{n}-bg">{vid(f"s{n}-vb", f"assets/video/{SEG[n][0]}.mp4", 0, D[n])}</div>
+    <div id="s{n}-fg">{vid(f"s{n}-vf", f"assets/video/{SEG[n][0]}.mp4", 0, D[n])}</div>
+    <div class="flash" id="s{n}-fl"></div>""", f"""
+      tl.fromTo("#s{n}-fl", {{ opacity: 0.9 }}, {{ opacity: 0, duration: 0.2, ease: "power2.out", immediateRender: false }}, 0);
+      tl.fromTo("#s{n}-fg", {{ scale: 1.35, rotate: -3 }}, {{ scale: 1, rotate: 0, duration: 0.22, ease: "expo.out", immediateRender: false }}, 0);
+      tl.to("#s{n}-fg", {{ x: "+=12", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }}, 0.22);
+      tl.to("#s{n}-fg", {{ scale: 1.08, duration: {round(D[n] - 0.5, 3)}, ease: "none" }}, 0.5);
+      {FL(n)}""")
+
+
+
+P_CHECK = '<circle class="dr" cx="100" cy="100" r="84"/><polyline class="dr" points="58,104 88,134 146,70"/>'
+P_LIBRO = ('<path class="dr" d="M100 52 C76 36 44 34 18 40 L18 160 C44 154 76 156 100 172 C124 156 156 154 182 160 L182 40 C156 34 124 36 100 52 Z"/>'
+           '<path class="dr" d="M100 52 L100 172"/>')
+P_ESTRELLA = '<path class="dr" d="M100 18 L122 74 L182 76 L134 112 L152 172 L100 136 L48 172 L66 112 L18 76 L78 74 Z"/>'
+
+# ---------------------------------------------------------------- S2 · meme «¡No te lo puedo creer!» (señor de terno bailando)
+meme(2, 1080)   # 480×480 → 1080×1080
+
+# ---------------------------------------------------------------- S4 · meme «Ubícate en primer lugar, hoy. ¡Ubícate!»
+meme(4, 804)    # 572×426 → 1080×804
+
+# ---------------------------------------------------------------- S1 · T1 «Si quieres ser un capo de capos en historia, ven y únete a la academia más exclusiva del Cusco.»
+comp("s1", D[1], "", f"""
+    {cams(1, "s1")}
+    {tras("s1-capo", "CAPO", 100, 290, ROJO)}
+    {tras("s1-decapos", "DE CAPOS", 370, 120, AZUL)}
+    {ico("s1-lib", P_LIBRO, "left:800px;top:930px;width:180px;height:180px", "#fff")}
+    {ico("s1-est", P_ESTRELLA, "left:800px;top:930px;width:180px;height:180px", AMARILLO)}
+    {sub("s1-a", "Si quieres ser")}
+    {sub("s1-b", "en <b>historia</b>")}
+    {sub("s1-c", "ven y <b>únete</b>")}
+    {sub("s1-d", "a la academia")}
+    {sub("s1-e", "más <b>exclusiva</b>")}
+    {sub("s1-f", "del <b>Cusco</b>")}
+    <div class="flash" id="s1-fl"></div>""", f"""
+      tl.fromTo(["#s1-cam", "#s1-cam2"], {{ scale: 1.0, transformOrigin: "540px 650px" }}, {{ scale: 1.05, duration: 3.0, ease: "none" }}, 0);
+      SUB(tl, "#s1-a", 0.04, 1.12);
+      TRAS(tl, "#s1-capo", 1.12, 2.12); TRAS(tl, "#s1-decapos", 1.48, 2.12);
+      SUB(tl, "#s1-b", 2.12, 3.05); DRAW(tl, "#s1-lib", 2.25); OUT(tl, "#s1-lib", 2.95);
+      MEME(tl, ["#s1-cam", "#s1-cam2"], "540px 640px", 3.08, 1.05, 1.25, 0.45);
+      SUB(tl, "#s1-c", 3.05, 4.0);
+      SUB(tl, "#s1-d", 4.0, 4.75);
+      SUB(tl, "#s1-e", 4.75, 5.75);
+      DRAW(tl, "#s1-est", 5.12); tl.to("#s1-est", {{ rotate: 72, duration: 0.6, ease: "power1.inOut" }}, 5.57); OUT(tl, "#s1-est", 6.2);
+      SUB(tl, "#s1-f", 5.75, {D[1]});
+      tl.to(["#s1-cam", "#s1-cam2"], {{ scale: 1.1, transformOrigin: "540px 650px", duration: 0.6, ease: "power2.in" }}, {round(D[1] - 0.6, 3)});
+      {FL(1)}""")
+
+# ---------------------------------------------------------------- S3 · T2 «Soy Miguel Monroy, el amauta de la historia. Ven, te espero para que asegures tu ingreso a la UNSAAC.»
+comp("s3", D[3], """
+    #s3-uns { position: absolute; left: 375px; top: 90px; width: 330px; height: 436px; object-fit: contain; opacity: 0; z-index: 2; }""", f"""
+    {cams(3, "s3")}
+    {tras("s3-amauta", "AMAUTA", 300, 230, VERDE)}
+    <img id="s3-uns" src="assets/img/logo-unsaac.png" alt="UNSAAC" data-layout-allow-occlusion>
+    {ico("s3-ok", P_CHECK, "left:800px;top:930px;width:180px;height:180px", "#3fdc7f")}
+    {sub("s3-a", "Soy <b>Miguel Monroy</b>")}
+    {sub("s3-b", "el")}
+    {sub("s3-c", "de la <b>historia</b>")}
+    {sub("s3-d", "<b>Ven</b>, te espero")}
+    {sub("s3-e", "para que asegures")}
+    {sub("s3-f", "tu <b>ingreso</b>")}
+    {sub("s3-g", "a la <b>UNSAAC</b>")}
+    <div class="flash" id="s3-fl"></div>""", f"""
+      ENTER(tl, ["#s3-cam", "#s3-cam2"], "#s3-fl", 1.0);
+      tl.to(["#s3-cam", "#s3-cam2"], {{ scale: 1.05, transformOrigin: "540px 650px", duration: 3.3, ease: "none" }}, 0.3);
+      SUB(tl, "#s3-a", 0.04, 1.5);
+      SUB(tl, "#s3-b", 1.5, 1.72);
+      TRAS(tl, "#s3-amauta", 1.72, 3.55);
+      SUB(tl, "#s3-c", 2.25, 3.6);
+      MEME(tl, ["#s3-cam", "#s3-cam2"], "540px 640px", 3.65, 1.05, 1.22, 0.5);
+      SUB(tl, "#s3-d", 3.6, 4.62);
+      SUB(tl, "#s3-e", 4.62, 5.55);
+      SUB(tl, "#s3-f", 5.55, 6.2); DRAW(tl, "#s3-ok", 5.6); OUT(tl, "#s3-ok", 6.15);
+      SUB(tl, "#s3-g", 6.16, {D[3]});
+      tl.fromTo("#s3-uns", {{ opacity: 0, scale: 0.4, y: 40 }}, {{ opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(1.7)", immediateRender: false }}, 6.22);
+      {FL(3)}""")
+
+# ---------------------------------------------------------------- S5 · T3 «High Academy: no únicos, pero sí exclusivos.»
+comp("s5", D[5], """
+    #s5-logo { position: absolute; left: 190px; top: 130px; width: 700px; height: 694px; object-fit: contain; opacity: 0; z-index: 2; }""", f"""
+    {cams(5, "s5")}
+    <img id="s5-logo" src="assets/img/logo-high-academy_transparente.png" alt="High Academy" data-layout-allow-occlusion>
+    {tras("s5-excl", "EXCLUSIVOS", 170, 135, MORADO)}
+    {sub("s5-a", "<b>High Academy</b>")}
+    {sub("s5-b", "no únicos,")}
+    {sub("s5-c", "pero <b>sí</b>")}
+    <div class="flash" id="s5-fl"></div>""", f"""
+      ENTER(tl, ["#s5-cam", "#s5-cam2"], "#s5-fl", 1.0);
+      tl.fromTo("#s5-logo", {{ opacity: 0, scale: 0.3, rotate: -90 }}, {{ opacity: 1, scale: 1, rotate: 0, duration: 0.45, ease: "back.out(1.6)", immediateRender: false }}, 0.08);
+      tl.to("#s5-logo", {{ rotate: 12, duration: 1.8, ease: "none" }}, 0.53);
+      tl.to("#s5-logo", {{ opacity: 0, scale: 1.15, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }}, 2.75);
+      SUB(tl, "#s5-a", 0.04, 1.55);
+      SUB(tl, "#s5-b", 1.55, 2.35);
+      SUB(tl, "#s5-c", 2.35, {D[5]});
+      MEME(tl, ["#s5-cam", "#s5-cam2"], "540px 640px", 2.95, 1.0, 1.2, 0.6);
+      TRAS(tl, "#s5-excl", 2.98, {D[5]});
+      tl.to("#s5-fl", {{ opacity: 0.8, duration: 0.12, ease: "power2.in" }}, {round(D[5] - 0.12, 3)});""")
+
+# ---------------------------------------------------------------- S6 · cierre del cliente
+comp("s6", CIERRE, """
+    #s6-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }""", """
+    <img id="s6-img" data-layout-allow-overflow src="assets/img/cierre-high-academy.png" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 04 de enero · 963 846 115">
+    <div class="flash" id="s6-fl"></div>""", f"""
+      tl.fromTo("#s6-img", {{ scale: 1.12, filter: "blur(14px)" }}, {{ scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }}, 0);
+      tl.to("#s6-img", {{ scale: 1.03, duration: {CIERRE - 0.45}, ease: "none" }}, 0.45);
+      tl.fromTo("#s6-fl", {{ opacity: 0.9 }}, {{ opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }}, 0);""")
+
+# ---------------------------------------------------------------- index
+FIN_VOZ = EDL["fin_voz"]
+TOTAL = round(FIN_VOZ + CIERRE, 3)
+AUDIO = "assets/audio/mezcla_v001.wav"
+scenes = "\n".join(
+    f'      <div id="s{i}" data-composition-id="s{i}" data-composition-src="compositions/s{i}.html" data-start="{SEG[i][1]}" data-duration="{SEG[i][2]}" data-track-index="1" data-width="1080" data-height="1920" style="z-index:1"></div>'
+    for i in range(1, 6))
+(R / "index.html").write_text(f"""<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>High Academy — Ciclo Verano 2027 (vídeo 2, v001)</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * {{ margin: 0; padding: 0; box-sizing: border-box; }}
+      html, body {{ margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #f4f4f4; }}
+      #root {{ position: relative; width: 100%; height: 100%; }}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
+      <!-- Generado por construir_v001.py (EDL: ../../edl.json) -->
+{scenes}
+      <div id="s6" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="{FIN_VOZ}" data-duration="{CIERRE}" data-track-index="1" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <audio id="audio" class="clip" src="{AUDIO}" data-start="0" data-duration="{TOTAL}" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {{}};
+      window.__timelines["main"] = gsap.timeline({{ paused: true }});
+    </script>
+  </body>
+</html>
+""")
+print("ok", TOTAL)

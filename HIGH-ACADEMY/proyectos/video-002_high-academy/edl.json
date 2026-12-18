@@ -1,0 +1,50 @@
+{
+ "segmentos": [
+  {
+   "seg": 1,
+   "toma": "T1V2_1",
+   "clip": "m01_T1V2_1",
+   "entrada": 0.0,
+   "salida": 6.38,
+   "inicio": 0.0,
+   "duracion": 6.38
+  },
+  {
+   "seg": 2,
+   "toma": "MEME",
+   "clip": "m02_MEME",
+   "entrada": 15.1,
+   "salida": 17.0,
+   "inicio": 6.38,
+   "duracion": 1.9
+  },
+  {
+   "seg": 3,
+   "toma": "T2V2_1",
+   "clip": "m03_T2V2_1",
+   "entrada": 0.0,
+   "salida": 6.83,
+   "inicio": 8.28,
+   "duracion": 6.83
+  },
+  {
+   "seg": 4,
+   "toma": "MEME2",
+   "clip": "m04_MEME2",
+   "entrada": 13.75,
+   "salida": 17.45,
+   "inicio": 15.11,
+   "duracion": 3.7
+  },
+  {
+   "seg": 5,
+   "toma": "T3V2_1",
+   "clip": "m05_T3V2_1",
+   "entrada": 0.0,
+   "salida": 4.2,
+   "inicio": 18.81,
+   "duracion": 4.2
+  }
+ ],
+ "fin_voz": 23.01
+}

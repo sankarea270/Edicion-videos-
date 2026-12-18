@@ -1,0 +1,43 @@
+{
+ "voz": [
+  0.0,
+  3.75
+ ],
+ "palabras": [
+  {
+   "text": "High",
+   "start": 0.0,
+   "end": 0.357
+  },
+  {
+   "text": "Academy,",
+   "start": 0.7,
+   "end": 1.452
+  },
+  {
+   "text": "no",
+   "start": 1.6,
+   "end": 1.6
+  },
+  {
+   "text": "únicos,",
+   "start": 1.6,
+   "end": 2.35
+  },
+  {
+   "text": "pero",
+   "start": 2.35,
+   "end": 2.887
+  },
+  {
+   "text": "sí",
+   "start": 3.05,
+   "end": 3.05
+  },
+  {
+   "text": "exclusivos.",
+   "start": 3.05,
+   "end": 3.75
+  }
+ ]
+}

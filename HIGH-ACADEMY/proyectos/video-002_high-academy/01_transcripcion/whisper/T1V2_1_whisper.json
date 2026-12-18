@@ -1,0 +1,116 @@
+[
+  {
+    "text": "Si",
+    "start": 0.01,
+    "end": 0.17,
+    "id": "w0"
+  },
+  {
+    "text": "quieres",
+    "start": 0.17,
+    "end": 0.76,
+    "id": "w1"
+  },
+  {
+    "text": "ser",
+    "start": 0.76,
+    "end": 1.01,
+    "id": "w2"
+  },
+  {
+    "text": "un",
+    "start": 1.01,
+    "end": 1.11,
+    "id": "w3"
+  },
+  {
+    "text": "capo",
+    "start": 1.19,
+    "end": 1.5,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 1.51,
+    "end": 1.68,
+    "id": "w5"
+  },
+  {
+    "text": "capos",
+    "start": 1.68,
+    "end": 2.09,
+    "id": "w6"
+  },
+  {
+    "text": "en",
+    "start": 2.1,
+    "end": 2.24,
+    "id": "w7"
+  },
+  {
+    "text": "historia,",
+    "start": 2.27,
+    "end": 3.19,
+    "id": "w8"
+  },
+  {
+    "text": "ven",
+    "start": 3.19,
+    "end": 3.47,
+    "id": "w9"
+  },
+  {
+    "text": "y",
+    "start": 3.49,
+    "end": 3.56,
+    "id": "w10"
+  },
+  {
+    "text": "únete",
+    "start": 3.68,
+    "end": 3.94,
+    "id": "w11"
+  },
+  {
+    "text": "a",
+    "start": 3.94,
+    "end": 4.01,
+    "id": "w12"
+  },
+  {
+    "text": "la",
+    "start": 4.01,
+    "end": 4.16,
+    "id": "w13"
+  },
+  {
+    "text": "academia",
+    "start": 4.16,
+    "end": 4.8,
+    "id": "w14"
+  },
+  {
+    "text": "más",
+    "start": 4.8,
+    "end": 5.21,
+    "id": "w15"
+  },
+  {
+    "text": "exclusiva",
+    "start": 5.23,
+    "end": 5.8,
+    "id": "w16"
+  },
+  {
+    "text": "del",
+    "start": 5.8,
+    "end": 5.91,
+    "id": "w17"
+  },
+  {
+    "text": "Cusco.",
+    "start": 5.96,
+    "end": 6.41,
+    "id": "w18"
+  }
+]

@@ -1,0 +1,103 @@
+{
+ "voz": [
+  0.0,
+  6.3
+ ],
+ "palabras": [
+  {
+   "text": "Si",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "text": "quieres",
+   "start": 0.0,
+   "end": 0.738
+  },
+  {
+   "text": "ser",
+   "start": 0.75,
+   "end": 0.75
+  },
+  {
+   "text": "un",
+   "start": 0.75,
+   "end": 1.083
+  },
+  {
+   "text": "capo",
+   "start": 1.162,
+   "end": 1.467
+  },
+  {
+   "text": "de",
+   "start": 1.477,
+   "end": 1.644
+  },
+  {
+   "text": "capos",
+   "start": 1.644,
+   "end": 2.048
+  },
+  {
+   "text": "en",
+   "start": 2.057,
+   "end": 2.195
+  },
+  {
+   "text": "historia,",
+   "start": 2.225,
+   "end": 3.1
+  },
+  {
+   "text": "ven",
+   "start": 3.1,
+   "end": 3.406
+  },
+  {
+   "text": "y",
+   "start": 3.65,
+   "end": 3.65
+  },
+  {
+   "text": "únete",
+   "start": 3.65,
+   "end": 3.65
+  },
+  {
+   "text": "a",
+   "start": 3.65,
+   "end": 3.938
+  },
+  {
+   "text": "la",
+   "start": 3.938,
+   "end": 4.085
+  },
+  {
+   "text": "academia",
+   "start": 4.085,
+   "end": 4.715
+  },
+  {
+   "text": "más",
+   "start": 4.715,
+   "end": 5.119
+  },
+  {
+   "text": "exclusiva",
+   "start": 5.138,
+   "end": 5.45
+  },
+  {
+   "text": "del",
+   "start": 5.45,
+   "end": 5.808
+  },
+  {
+   "text": "Cusco.",
+   "start": 5.857,
+   "end": 6.3
+  }
+ ]
+}

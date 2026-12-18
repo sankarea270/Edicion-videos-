@@ -1,0 +1,92 @@
+[
+ {
+  "t": 0.0,
+  "archivo": "mixkit/arrow_whoosh.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 1.12,
+  "archivo": "mixkit/metallic_boing.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 2.25,
+  "archivo": "mixkit/toy_whistle.mp3",
+  "ajuste_db": -4
+ },
+ {
+  "t": 3.08,
+  "archivo": "mixkit/soft_quick_punch.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 5.12,
+  "archivo": "mixkit/silly_pop_cluster.mp3",
+  "ajuste_db": -1
+ },
+ {
+  "t": 6.3,
+  "archivo": "mixkit/cinematic_whoosh_fast.mp3",
+  "ajuste_db": -1
+ },
+ {
+  "t": 8.22,
+  "archivo": "mixkit/arrow_whoosh.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 10.0,
+  "archivo": "mixkit/medieval_fanfare.mp3",
+  "ajuste_db": -5
+ },
+ {
+  "t": 11.93,
+  "archivo": "mixkit/soft_quick_punch.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 13.88,
+  "archivo": "mixkit/correct_answer_reward.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 14.5,
+  "archivo": "mixkit/pops_whoosh.mp3",
+  "ajuste_db": 0
+ },
+ {
+  "t": 15.05,
+  "archivo": "mixkit/cinematic_whoosh_fast.mp3",
+  "ajuste_db": -1
+ },
+ {
+  "t": 18.75,
+  "archivo": "mixkit/arrow_whoosh.mp3",
+  "ajuste_db": -3
+ },
+ {
+  "t": 18.89,
+  "archivo": "mixkit/metal_hit_woosh.mp3",
+  "ajuste_db": -1
+ },
+ {
+  "t": 21.76,
+  "archivo": "mixkit/squeaky_toy.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 21.8,
+  "archivo": "mixkit/metallic_boing.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 22.95,
+  "archivo": "mixkit/metal_hit_woosh.mp3",
+  "ajuste_db": -2
+ },
+ {
+  "t": 23.05,
+  "archivo": "mixkit/revealing_bonus.mp3",
+  "ajuste_db": -2
+ }
+]

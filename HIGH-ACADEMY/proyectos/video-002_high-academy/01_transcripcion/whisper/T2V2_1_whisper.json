@@ -1,0 +1,116 @@
+[
+  {
+    "text": "Soy",
+    "start": 0.01,
+    "end": 0.26,
+    "id": "w0"
+  },
+  {
+    "text": "Miguel",
+    "start": 0.27,
+    "end": 0.81,
+    "id": "w1"
+  },
+  {
+    "text": "Monroy,",
+    "start": 1.02,
+    "end": 1.53,
+    "id": "w2"
+  },
+  {
+    "text": "el",
+    "start": 1.53,
+    "end": 1.71,
+    "id": "w3"
+  },
+  {
+    "text": "amauta",
+    "start": 1.71,
+    "end": 2.25,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 2.26,
+    "end": 2.43,
+    "id": "w5"
+  },
+  {
+    "text": "la",
+    "start": 2.43,
+    "end": 2.61,
+    "id": "w6"
+  },
+  {
+    "text": "historia.",
+    "start": 2.61,
+    "end": 3.46,
+    "id": "w7"
+  },
+  {
+    "text": "Ven,",
+    "start": 3.65,
+    "end": 3.99,
+    "id": "w8"
+  },
+  {
+    "text": "te",
+    "start": 3.99,
+    "end": 4.13,
+    "id": "w9"
+  },
+  {
+    "text": "espero",
+    "start": 4.13,
+    "end": 4.55,
+    "id": "w10"
+  },
+  {
+    "text": "para",
+    "start": 4.66,
+    "end": 4.83,
+    "id": "w11"
+  },
+  {
+    "text": "que",
+    "start": 4.83,
+    "end": 5.04,
+    "id": "w12"
+  },
+  {
+    "text": "asegures",
+    "start": 5.04,
+    "end": 5.6,
+    "id": "w13"
+  },
+  {
+    "text": "tu",
+    "start": 5.6,
+    "end": 5.67,
+    "id": "w14"
+  },
+  {
+    "text": "ingreso",
+    "start": 5.9,
+    "end": 6.23,
+    "id": "w15"
+  },
+  {
+    "text": "a",
+    "start": 6.23,
+    "end": 6.3,
+    "id": "w16"
+  },
+  {
+    "text": "la",
+    "start": 6.3,
+    "end": 6.38,
+    "id": "w17"
+  },
+  {
+    "text": "UNSAC.",
+    "start": 6.44,
+    "end": 6.92,
+    "id": "w18"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Hay",
+    "start": 0.01,
+    "end": 0.44,
+    "id": "w0"
+  },
+  {
+    "text": "Academy,",
+    "start": 0.74,
+    "end": 1.76,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 1.76,
+    "end": 2.05,
+    "id": "w2"
+  },
+  {
+    "text": "únicos",
+    "start": 2.05,
+    "end": 2.91,
+    "id": "w3"
+  },
+  {
+    "text": "pero",
+    "start": 2.95,
+    "end": 3.49,
+    "id": "w4"
+  },
+  {
+    "text": "sí",
+    "start": 3.51,
+    "end": 3.77,
+    "id": "w5"
+  },
+  {
+    "text": "exclusivos.",
+    "start": 3.77,
+    "end": 4.53,
+    "id": "w6"
+  }
+]

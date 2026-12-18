@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Haya",
+    "start": 0.01,
+    "end": 0.39,
+    "id": "w0"
+  },
+  {
+    "text": "Kadevi,",
+    "start": 0.39,
+    "end": 1.19,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 1.19,
+    "end": 1.39,
+    "id": "w2"
+  },
+  {
+    "text": "únicos,",
+    "start": 1.39,
+    "end": 2.19,
+    "id": "w3"
+  },
+  {
+    "text": "pero",
+    "start": 2.2,
+    "end": 2.65,
+    "id": "w4"
+  },
+  {
+    "text": "sí",
+    "start": 2.65,
+    "end": 2.87,
+    "id": "w5"
+  },
+  {
+    "text": "exclusivos.",
+    "start": 2.87,
+    "end": 4.48,
+    "id": "w6"
+  }
+]
