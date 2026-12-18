@@ -7,3 +7,5 @@ Se descartaron los fragmentos con groserías.
   reemplaza a «¡No te lo puedo creer!» a pedido del cliente. Recorte 730×576 desde x=150 (sin textos ni marca de TikTok).
 - v005 (cliente: memes distintos a los del vídeo 1): solo `recopilacion_tiktok_1.mp4`. Meme 1 niño «…¡causa! ¡Gaaa!» 2,05–3,95 s
   (recorte 470×470 desde 106,106); meme 2 «¡Papi, papi!» 10,76–12,416 s (recorte 470×470 desde 40,0). Sin marca de TikTok.
+- v008 (cliente: frases completas): meme 1 niño «¿Qué pasa, causa? ¡Gaaa!» audio 1,57–3,981 s (imagen limpia desde 1,833 s, primer
+  cuadro sostenido); meme 2 «¡Papi! ¿Qué haces aquí?» 10,814–12,47 s. Mismos recortes que v005.

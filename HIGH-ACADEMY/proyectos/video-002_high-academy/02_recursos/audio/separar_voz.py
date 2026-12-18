@@ -5,7 +5,8 @@ all_public_uvr_models), ejecutado con onnxruntime: STFT n_fft 7680, salto 1024, 
 (misma forma de cálculo que Ultimate Vocal Remover). El modelo no se sube al repositorio (66 MB): se descarga a la ruta MODELO.
 Para cada meme se separa un tramo con 1 s de margen a cada lado (más contexto) y luego se recorta el tramo exacto del montaje.
 Salida: 02_recursos/audio/<clip>_voz.wav (mono, 48 kHz). No modifica los clips ni los audios anteriores.
-Uso (desde video-002_high-academy): python3 02_recursos/audio/separar_voz.py [ruta_al_modelo.onnx]"""
+Uso (desde video-002_high-academy): python3 02_recursos/audio/separar_voz.py [ruta_al_modelo.onnx] [edl, por defecto edl_v005.json]
+v008: python3 02_recursos/audio/separar_voz.py <modelo> edl_v008.json (memes con la frase completa)."""
 import json, subprocess, sys, pathlib
 import numpy as np
 import librosa
@@ -52,7 +53,7 @@ def voces(mix):
     return np.concatenate(out, 1)[:, :n]
 
 
-edl = json.load(open("edl_v005.json"))
+edl = json.load(open(sys.argv[2] if len(sys.argv) > 2 else "edl_v005.json"))
 for s in edl["segmentos"]:
     if not s["toma"].startswith("MEME"):
         continue
