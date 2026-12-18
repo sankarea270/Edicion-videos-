@@ -51,9 +51,11 @@
     #s7-ya { top: 300px; font-size: 64px; }
     #s7-glow { top: 360px; }
     #s7-unete { top: 372px; font-size: 230px; }
-    #s7-logo { position: absolute; left: 286px; top: 300px; width: 508px; height: 204px; background: #fff; border-radius: 30px;
-      box-shadow: 0 20px 60px rgba(0,0,0,.28), 0 0 0 2px rgba(255,255,255,.6); opacity: 0; z-index: 8; }
-    #s7-logo img { position: absolute; left: 44px; top: 34px; width: 420px; height: 136px; object-fit: contain; }
+    #s7-logo { position: absolute; left: 400px; top: 1290px; width: 280px; height: 280px; border-radius: 50%; background: #fff;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35), 0 0 0 6px rgba(35,167,79,.35); opacity: 0; z-index: 8; }
+    #s7-logo img { position: absolute; left: 73px; top: 62px; width: 134px; height: 155px; object-fit: contain; }
+    #s7-aro { position: absolute; left: 380px; top: 1270px; width: 320px; height: 320px; border-radius: 50%; border: 5px solid #23A74F;
+      opacity: 0; z-index: 7; }
     #s7-form { position: absolute; left: 160px; top: 930px; width: 760px; padding: 30px 36px 34px; border-radius: 34px; opacity: 0; z-index: 9;
       background: rgba(255,255,255,.94); box-shadow: 0 24px 70px rgba(0,0,0,.3); font-family: "Poppins", sans-serif; }
     #s7-form .hd { display: flex; align-items: center; gap: 22px; }
@@ -79,7 +81,8 @@
     </div>
     <div class="cam" id="s7-cam2"><video id="s7-cut" class="clip" data-start="0.85" data-duration="1.45" src="assets/video/seg07_T7_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="1" data-layout-allow-occlusion></video></div>
     <div class="l" id="s7-ya" data-layout-allow-overlap>ya sabes,</div>
-    <div id="s7-logo"><img src="assets/img/logo-habita-recorte.png" alt="Habita.pe"></div>
+    <div id="s7-aro"></div>
+    <div id="s7-logo"><img src="assets/img/iso-habita.svg" alt="Habita.pe"></div>
     <div id="s7-form">
       <div class="hd"><div class="av"><img src="assets/img/iso-habita.svg" alt=""></div>
         <div><div class="u">completa nuestro</div><div class="m">formulario</div></div></div>
@@ -123,9 +126,11 @@
       GLOW(tl, "#s7-glow", 0.95, 1.1); IN(tl, "#s7-unete", 0.95);
       OUT(tl, "#s7-unete", 2.10);
       // «de Habita.pe»: tarjeta con el logo oficial
-      tl.fromTo("#s7-logo", { opacity: 0, y: -40, scale: 0.8, rotateX: 30, transformPerspective: 1200 },
-        { opacity: 1, y: 0, scale: 1, rotateX: 0, duration: 0.5, ease: "back.out(1.5)", immediateRender: false }, 2.18);
-      tl.to("#s7-logo", { opacity: 0, y: -30, scale: 0.94, filter: "blur(6px)", duration: 0.2, ease: "power3.in" }, 3.20);
+      // «de Habita.pe»: solo el isotipo, centrado y simétrico, a la altura del ombligo (la cara queda libre)
+      tl.fromTo("#s7-logo", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.8)", immediateRender: false }, 2.18);
+      tl.fromTo("#s7-logo img", { scale: 0.6, rotate: -20 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(2)", immediateRender: false }, 2.24);
+      tl.fromTo("#s7-aro", { opacity: 0.9, scale: 0.8 }, { opacity: 0, scale: 1.4, duration: 0.6, ease: "expo.out", immediateRender: false }, 2.4);
+      tl.to("#s7-logo", { opacity: 0, scale: 0.9, filter: "blur(6px)", duration: 0.2, ease: "power3.in" }, 3.20);
       // «completa nuestro formulario»: tarjeta tipo mensaje (sin datos)
       tl.fromTo("#s7-form", { opacity: 0, y: 140, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, 3.28);
       tl.fromTo("#s7-form .m", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 4.19);

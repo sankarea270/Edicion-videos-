@@ -1,3 +1,13 @@
 Imágenes y logos descargados de https://habita.pe (sitio oficial) el 2026-12-14.
 Uso: material de marca de Habita.pe para el Reel.
 cierre-habita-usuario.png — imagen de cierre proporcionada por el usuario (Habita.pe), usada en todos los vídeos.
+
+v004 (18-12-2026), a pedido del usuario:
+m1-dron.jpg — https://dronescan.cl/wp-content/uploads/2026/06/drone-dji-para-inmobiliarias-cual-conviene-featured.webp (indicada por el usuario).
+m2-fotografo.jpg — https://i0.wp.com/blog.floorfy.com/wp-content/uploads/2026/06/exec-b8eb6278-6c8e-4291-a3bc-07ebfb40c7e8.png (indicada por el usuario).
+m3-lotes-3d.jpg — https://tours360.pe/wp-content/uploads/2026/10/geoportal-lotes-plano-interactivo-3d.webp (indicada por el usuario).
+  Originales en 02_recursos/imagenes/. Son imágenes de esas webs: confirmar con el usuario que tiene permiso para usarlas.
+crm-portatil-habita.jpg — Automatizacion-y-Marketing-Inmobiliario.jpg (habita.pe) con la pantalla reemplazada por una recreación del
+  panel «Habby» de Habita (02_recursos/imagenes/panel-crm-habby.html, maquetada a partir de las grabaciones reales del panel:
+  menú, Dashboard, Leads del periodo / Cerrados / En proceso / Agendados, Prioridades del equipo, Leads por nivel y por fuente,
+  Tendencia mensual), sin cifras.
