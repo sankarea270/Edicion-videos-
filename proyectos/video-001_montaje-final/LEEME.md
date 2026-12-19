@@ -35,3 +35,10 @@
   mensajes 27) con cifra que sube, «▲ subiendo» y curva ascendente.
 - Efectos re-alineados con esas transiciones; voz +2,5 dB. Generador `construir_v003.py`, mezcla `mezcla_v003.py`.
 - Check: 0 errores. Render `04_versiones/v003.mp4`: 62,5 s, −13,7 LUFS, pico −1,6 dBFS.
+
+## v004 (19-12-2026) — carrusel sin piscinas
+- 0:21–0:27: el carrusel del montaje tenía imágenes con piscina/lago. Se tapa con la toma limpia T3 (sin gráficos,
+  alineada a 21,043 s, `assets/video/t3_limpia.mp4`) y se rehace el carrusel solo con las imágenes del propio usuario sin
+  piscina ni lago (lotes, camino, casa, entrada; `02_recursos/imagenes/`), más los rótulos «en habita.pe», «creamos videos»,
+  «lanzamos anuncios», ahora sincronizados con la voz. Efectos de esos rótulos re-sincronizados (`mezcla_v004.py`).
+- Check: 0 errores. Render `04_versiones/v004.mp4`.
