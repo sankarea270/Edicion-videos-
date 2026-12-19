@@ -1,0 +1,50 @@
+[
+  {
+    "text": "una",
+    "start": 0.1,
+    "end": 0.17,
+    "id": "w0"
+  },
+  {
+    "text": "alternativa",
+    "start": 0.17,
+    "end": 0.79,
+    "id": "w1"
+  },
+  {
+    "text": "de",
+    "start": 0.79,
+    "end": 0.88,
+    "id": "w2"
+  },
+  {
+    "text": "présemos",
+    "start": 0.97,
+    "end": 1.35,
+    "id": "w3"
+  },
+  {
+    "text": "rápidos",
+    "start": 1.35,
+    "end": 1.68,
+    "id": "w4"
+  },
+  {
+    "text": "con",
+    "start": 1.84,
+    "end": 1.92,
+    "id": "w5"
+  },
+  {
+    "text": "garantía",
+    "start": 1.92,
+    "end": 2.36,
+    "id": "w6"
+  },
+  {
+    "text": "electrónica.",
+    "start": 2.36,
+    "end": 3,
+    "id": "w7"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Para",
+    "start": 0.11,
+    "end": 0.29,
+    "id": "w0"
+  },
+  {
+    "text": "esos",
+    "start": 0.29,
+    "end": 0.58,
+    "id": "w1"
+  },
+  {
+    "text": "momentos",
+    "start": 0.58,
+    "end": 1.12,
+    "id": "w2"
+  },
+  {
+    "text": "existe",
+    "start": 1.18,
+    "end": 1.45,
+    "id": "w3"
+  },
+  {
+    "text": "PrestaClick.",
+    "start": 1.66,
+    "end": 2.69,
+    "id": "w4"
+  }
+]
