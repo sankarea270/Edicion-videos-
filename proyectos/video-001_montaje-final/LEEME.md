@@ -26,3 +26,12 @@
 - Mezcla `02_recursos/audio/mezcla_v002.py`: 85 efectos sin repetir; los nuevos (0:31,5–0:59) en el fotograma de cada
   corte, tarjeta, rótulo y la barra de WhatsApp (medidos por diferencia de fotogramas por zonas). Música Mixkit 33 en todo.
 - Check: 0 errores. Render `04_versiones/v002.mp4`: 62,5 s, −14,5 LUFS, pico −1,5 dBFS.
+
+## v003 (19-12-2026) — correcciones del usuario sobre v002
+- 0:07 sin redundancia: se quitó la tarjeta sobre el celular; desde 8,25 s la toma es una casa (Mixkit 34015, ilustrativa)
+  a pantalla completa con destello de cámara, y los rótulos del montaje rehechos encima.
+- 0:21 transición nueva: zoom a través de la pizarra con desenfoque de movimiento + aterrizaje con zoom que se asienta y luz suave.
+- 0:27 métricas rediseñadas: cabecera «Tu anuncio en Habita.pe» y tres tarjetas de cristal (vistas 12.4K, guardados 318,
+  mensajes 27) con cifra que sube, «▲ subiendo» y curva ascendente.
+- Efectos re-alineados con esas transiciones; voz +2,5 dB. Generador `construir_v003.py`, mezcla `mezcla_v003.py`.
+- Check: 0 errores. Render `04_versiones/v003.mp4`: 62,5 s, −13,7 LUFS, pico −1,6 dBFS.
