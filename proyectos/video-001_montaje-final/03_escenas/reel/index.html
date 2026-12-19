@@ -37,8 +37,9 @@
       #car { z-index: 3; pointer-events: none; }
       #silw { z-index: 5; transform-origin: 540px 700px; }
       #silw video { object-fit: cover; }
-      .ct { position: absolute; left: 0; top: 0; width: 300px; height: 420px; }
-      .ct .cin { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; opacity: 0;
+      #ring { position: absolute; left: 540px; top: 1000px; width: 0; height: 0; perspective: 9000px; z-index: 2; }
+      .ct { position: absolute; left: -220px; top: -190px; width: 440px; height: 380px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+      .ct .cin { position: absolute; inset: 0; border-radius: 30px; overflow: hidden; opacity: 0;
         box-shadow: 0 26px 50px rgba(0,0,0,.38), 0 6px 14px rgba(0,0,0,.22); }
       .ct img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
       .ct .sh { position: absolute; inset: 0; background: #06120b; opacity: 0; }
@@ -145,14 +146,14 @@
       </div>
       <!-- 0:21,3–0:27,2 · carrusel con las imágenes del usuario sin piscina ni lago + rótulos -->
       <div class="full" id="car" data-layout-allow-occlusion data-layout-allow-overlap>
-        <div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/entrada_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v6.jpg" alt=""><div class="sh"></div></div></div>
+        <div id="ring"><div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/entrada_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v9.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v9.jpg" alt=""><div class="sh"></div></div></div></div>
         <div class="full" id="silw"><video id="sil" class="clip full" data-start="21.26" data-duration="6.25" src="assets/video/t3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="9"></video></div>
-        <div class="rot sm" id="k1" style="top:1180px"><span class="w">en</span></div>
-        <div class="rot bg verde" id="k2" style="top:1242px"><span class="c">h</span><span class="c">a</span><span class="c">b</span><span class="c">i</span><span class="c">t</span><span class="c">a</span><span class="c">.</span><span class="c">p</span><span class="c">e</span></div>
-        <div class="rot sm" id="k3" style="top:1180px"><span class="w">creamos</span></div>
-        <div class="rot bg blanco" id="k4" style="top:1242px"><span class="c">v</span><span class="c">i</span><span class="c">d</span><span class="c">e</span><span class="c">o</span><span class="c">s</span></div>
-        <div class="rot sm" id="k5" style="top:1180px"><span class="w">lanzamos</span></div>
-        <div class="rot bg verde" id="k6" style="top:1242px"><span class="c">a</span><span class="c">n</span><span class="c">u</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">o</span><span class="c">s</span></div>
+        <div class="rot sm" id="k1" style="top:1300px"><span class="w">en</span></div>
+        <div class="rot bg verde" id="k2" style="top:1362px"><span class="c">h</span><span class="c">a</span><span class="c">b</span><span class="c">i</span><span class="c">t</span><span class="c">a</span><span class="c">.</span><span class="c">p</span><span class="c">e</span></div>
+        <div class="rot sm" id="k3" style="top:1300px"><span class="w">creamos</span></div>
+        <div class="rot bg blanco" id="k4" style="top:1362px"><span class="c">v</span><span class="c">i</span><span class="c">d</span><span class="c">e</span><span class="c">o</span><span class="c">s</span></div>
+        <div class="rot sm" id="k5" style="top:1300px"><span class="w">lanzamos</span></div>
+        <div class="rot bg verde" id="k6" style="top:1362px"><span class="c">a</span><span class="c">n</span><span class="c">u</span><span class="c">n</span><span class="c">c</span><span class="c">i</span><span class="c">o</span><span class="c">s</span></div>
       </div>
       <!-- 0:27.3–0:30.4 · métricas del anuncio -->
       <div class="full" id="met" data-layout-allow-occlusion data-layout-allow-overlap>
@@ -184,7 +185,7 @@
       <div class="full clip" id="cierre" data-start="59.0" data-duration="3.5" data-track-index="5">
         <img id="cierre-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario-v2.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
       </div>
-      <audio id="audio" class="clip" src="assets/audio/mezcla_v007.wav" data-start="0" data-duration="62.5" data-track-index="6" data-volume="1"></audio>
+      <audio id="audio" class="clip" src="assets/audio/mezcla_v009.wav" data-start="0" data-duration="62.5" data-track-index="6" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
@@ -217,17 +218,23 @@
       // 0:21,26 · toma limpia (tapa el carrusel con piscinas del montaje) + carrusel nuevo y rótulos al ritmo de la voz
       tl.set("#t3w", { opacity: 1 }, 21.26);
       tl.set("#t3w", { opacity: 0 }, 27.5);
-      // carrusel en cilindro (ref. 9): 7 tarjetas alrededor del presentador; delante (z 8) o detrás de su silueta (z 2);
-      // las laterales giran en 3D hacia fuera; velocidad constante (ease none) para un movimiento fluido
-      const CTS = Array.from(document.querySelectorAll("#car .ct")); const NC = CTS.length; const orb = { a: 0.45 };
+      // carrusel = cilindro 3D como la referencia 9: 7 caras pegadas (radio = ancho / (2·tan(π/7)) + holgura), solo se ven las caras
+      // delanteras (backface oculto); gira de izquierda a derecha a velocidad constante
+      const CTS = Array.from(document.querySelectorAll("#ring .ct")); const NC = CTS.length; const RAD = 462; const orb = { a: -0.9 };
       const PLACE = () => CTS.forEach((el, i) => {
-        const th = orb.a + i * 2 * Math.PI / NC, c = Math.cos(th), s = Math.sin(th), k = (1 + c) / 2;
-        gsap.set(el, { x: 390 + 430 * s, y: 640, scale: 0.62 + 0.38 * k, rotationY: 40 * s, transformPerspective: 1600,
-          zIndex: c > 0 ? 8 : 2 });
-        gsap.set(el.querySelector(".sh"), { opacity: 0.5 * (1 - k) }); });
+        const th = orb.a + i * 2 * Math.PI / NC;
+        el.style.transform = "rotateY(" + (th * 180 / Math.PI).toFixed(3) + "deg) translateZ(" + RAD + "px)";
+        el.querySelector(".sh").style.opacity = (0.28 * (1 - Math.max(0, Math.cos(th)))).toFixed(3); });
       PLACE();
-      tl.fromTo(orb, { a: 0.45 }, { a: 0.45 - 2 * Math.PI * 0.9, duration: 5.75, ease: "none", immediateRender: false, onUpdate: PLACE }, 21.4);
-      tl.fromTo("#car .cin", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out", stagger: 0.05, immediateRender: false }, 21.45);
+      tl.fromTo(orb, { a: -0.9 }, { a: -0.9 + 1.55 * Math.PI * 5.65 / 3.1, duration: 5.65, ease: "none", immediateRender: false, onUpdate: PLACE }, 21.4);
+      // entrada: pequeño y por detrás, a la derecha del presentador; viene al centro y crece; pasa delante de él a mitad de camino
+      tl.fromTo("#ring", { x: 250, y: -40, scale: 0.32 }, { x: 0, y: 0, scale: 1, duration: 0.95, ease: "power2.inOut", immediateRender: false }, 21.4);
+      tl.set("#ring", { zIndex: 2 }, 21.4);
+      tl.set("#ring", { zIndex: 8 }, 21.82);
+      tl.fromTo("#car .cin", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power1.out", stagger: 0.03, immediateRender: false }, 21.42);
+      // salida: se encoge hacia la derecha y se va por detrás de él
+      tl.to("#ring", { x: 260, y: -40, scale: 0.18, duration: 0.85, ease: "power2.in" }, 26.2);
+      tl.set("#ring", { zIndex: 2 }, 26.62);
       tl.fromTo("#silw", { scale: 1.22, filter: "blur(16px)" }, { scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out", immediateRender: false }, 21.28);
       const PAL = (sm, bg, a, b, fin) => {
         tl.fromTo(sm + " .w", { opacity: 0, y: 10, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out", immediateRender: false }, a);
@@ -236,7 +243,7 @@
       PAL("#k1", "#k2", 21.36, 21.45, 22.12);
       PAL("#k3", "#k4", 22.26, 22.91, 24.62);
       PAL("#k5", "#k6", 24.81, 25.48, 27.12);
-      tl.to("#car .cin", { opacity: 0, scale: 0.9, filter: "blur(6px)", duration: 0.22, ease: "power2.in", stagger: 0.015 }, 27.03);
+      tl.to("#car .cin", { opacity: 0, duration: 0.15, ease: "power1.in" }, 26.92);
       // 0:27.3 · métricas
       tl.fromTo("#met", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 27.3);
       tl.fromTo("#mcab", { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", immediateRender: false }, 27.3);

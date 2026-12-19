@@ -63,3 +63,9 @@
 - 0:31,5–0:34,4 «usamos IA» rehecho sobre la toma limpia T4 (`assets/video/t4_limpia.mp4`, silueta `t4_silueta.webm` con `02_recursos/imagenes/silueta_t4.py`): fondo en blanco y negro, presentador en color, contorno verde suave y estable (sin el destello fuerte), teléfono con el chat de Habby rehecho con el mismo texto del montaje y movimientos suaves.
 - Audio `mezcla_v007.py`: el mismo acento limpio (tittle_2) en cada número, sin glitch ni sonidos de error; pops suaves en los mensajes del chat.
 - Render `04_versiones/v007.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v007`.
+
+## v008 (19-12-2026)
+- Carrusel rehecho igual que la animación de la referencia 9 (1,8–4,4 s): cilindro 3D real de 7 tarjetas casi cuadradas sin borde; entra pequeño por detrás del presentador a la derecha, se acerca y crece, gira continuo de izquierda a derecha (~90°/s) y sale encogiéndose hacia la derecha por detrás. Rótulos k1–k6 bajados a 1300/1362. Mezcla `mezcla_v008.py` (+ swoosh de salida en 26,45 s).
+
+## v009 (19-12-2026)
+- Según la imagen de referencia del usuario («están rectas y sincronizadas»): casi sin perspectiva (perspective 9000: las laterales no se deforman en trapecio, bordes alineados), tarjetas 440×380 pegadas entre sí (radio 462 = heptágono), girando juntas. Render `04_versiones/v009.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v008`, `v009`.
