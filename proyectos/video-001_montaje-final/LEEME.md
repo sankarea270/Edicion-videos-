@@ -56,3 +56,10 @@
 - Carrusel 0:21–0:27 según la referencia 9 de Pinterest (`REFERENCIAS/pinterest/partes/video09`): 7 tarjetas (antes 8), más grandes (300×420), sin borde, esquinas redondeadas y sombra suave; giro en cilindro con perspectiva (las laterales giran en 3D), a velocidad constante y entrada suave.
 - Cierre: imagen enviada por el usuario (`assets/img/cierre-habita-usuario-v2.png`).
 - Archivos: `03_escenas/reel/construir_v006.py`, `02_recursos/audio/mezcla_v006.py`; render `04_versiones/v006.mp4` (62,5 s); check 0 errores; snapshots en `05_revision/snapshots/v006`.
+
+## v007 (19-12-2026)
+- Carrusel recto: todas las tarjetas a la misma altura (antes el anillo parecía inclinado), giro 3D más suave (40°).
+- «01 / 02 / 03» del montaje → «1 / 2 / 3» simétricos (logo + ERROR + número, mismo bloque centrado en los tres; 7,12 / 11,47 / 16,47 s). Los números originales se quitan del montaje con `02_recursos/imagenes/sin_numeros_v007.py` (inpainting del verde + desenfoque del plano como fondo de rótulo) → `assets/video/fuente_0-31.6_v007.mp4`.
+- 0:31,5–0:34,4 «usamos IA» rehecho sobre la toma limpia T4 (`assets/video/t4_limpia.mp4`, silueta `t4_silueta.webm` con `02_recursos/imagenes/silueta_t4.py`): fondo en blanco y negro, presentador en color, contorno verde suave y estable (sin el destello fuerte), teléfono con el chat de Habby rehecho con el mismo texto del montaje y movimientos suaves.
+- Audio `mezcla_v007.py`: el mismo acento limpio (tittle_2) en cada número, sin glitch ni sonidos de error; pops suaves en los mensajes del chat.
+- Render `04_versiones/v007.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v007`.
