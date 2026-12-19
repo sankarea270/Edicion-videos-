@@ -16,3 +16,13 @@
 - Termina tras «potenciales compradores» (0:31,5) con la imagen de cierre de Habita. Duración 35,0 s.
 - Música Mixkit «Motivating Mornings»; 52 efectos de «SFX 1» en el fotograma de cada animación, más altos.
 - Check: 0 errores. Render `04_versiones/v001.mp4`: −14,5 LUFS, pico −2,6 dBFS.
+
+## v002 (19-12-2026) — vídeo completo hasta 0:59
+- El usuario aclara que el vídeo no termina en 0:29: va completo hasta 0:59 con las mismas correcciones.
+- 0:00–0:31,5 igual que v001 (casa, marketing con pizarra, transición nueva, métricas).
+- 0:31,5–0:59 el montaje del usuario sin cambios (`assets/video/fuente_31.5-59.mp4`); en 0:59 entra la imagen de cierre de Habita (3,5 s).
+- Voz T1–T6 reconstruida y verificada contra el montaje (desfase 0 ms): `02_recursos/audio/voz_v002.py`
+  (T4 31,108 · T5 38,191 · T6 48,406).
+- Mezcla `02_recursos/audio/mezcla_v002.py`: 85 efectos sin repetir; los nuevos (0:31,5–0:59) en el fotograma de cada
+  corte, tarjeta, rótulo y la barra de WhatsApp (medidos por diferencia de fotogramas por zonas). Música Mixkit 33 en todo.
+- Check: 0 errores. Render `04_versiones/v002.mp4`: 62,5 s, −14,5 LUFS, pico −1,5 dBFS.
