@@ -1,0 +1,68 @@
+[
+  {
+    "text": "rápido,",
+    "start": 0.07,
+    "end": 0.57,
+    "id": "w0"
+  },
+  {
+    "text": "seguro",
+    "start": 0.67,
+    "end": 1.07,
+    "id": "w1"
+  },
+  {
+    "text": "y",
+    "start": 1.07,
+    "end": 1.1,
+    "id": "w2"
+  },
+  {
+    "text": "profesional.",
+    "start": 1.15,
+    "end": 2,
+    "id": "w3"
+  },
+  {
+    "text": "Necesitas",
+    "start": 2.07,
+    "end": 2.7,
+    "id": "w4"
+  },
+  {
+    "text": "dinero,",
+    "start": 2.7,
+    "end": 3.25,
+    "id": "w5"
+  },
+  {
+    "text": "te",
+    "start": 3.33,
+    "end": 3.38,
+    "id": "w6"
+  },
+  {
+    "text": "damos",
+    "start": 3.38,
+    "end": 3.58,
+    "id": "w7"
+  },
+  {
+    "text": "en",
+    "start": 3.65,
+    "end": 3.69,
+    "id": "w8"
+  },
+  {
+    "text": "un",
+    "start": 3.69,
+    "end": 3.78,
+    "id": "w9"
+  },
+  {
+    "text": "clic.",
+    "start": 3.78,
+    "end": 4.36,
+    "id": "w10"
+  }
+]

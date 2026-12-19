@@ -1,0 +1,415 @@
+[
+ {
+  "text": "Cusco,",
+  "start": 0.15,
+  "end": 0.65,
+  "seg": 1,
+  "local": 0.15
+ },
+ {
+  "text": "¿necesitas",
+  "start": 0.9,
+  "end": 1.22,
+  "seg": 1,
+  "local": 0.9
+ },
+ {
+  "text": "dinero",
+  "start": 1.27,
+  "end": 1.7,
+  "seg": 1,
+  "local": 1.27
+ },
+ {
+  "text": "rápido",
+  "start": 1.7,
+  "end": 2.19,
+  "seg": 1,
+  "local": 1.7
+ },
+ {
+  "text": "y",
+  "start": 2.25,
+  "end": 2.26,
+  "seg": 1,
+  "local": 2.25
+ },
+ {
+  "text": "tienes",
+  "start": 2.27,
+  "end": 2.58,
+  "seg": 1,
+  "local": 2.27
+ },
+ {
+  "text": "alguno",
+  "start": 2.61,
+  "end": 2.93,
+  "seg": 1,
+  "local": 2.61
+ },
+ {
+  "text": "de",
+  "start": 2.93,
+  "end": 3.04,
+  "seg": 1,
+  "local": 2.93
+ },
+ {
+  "text": "estos",
+  "start": 3.04,
+  "end": 3.27,
+  "seg": 1,
+  "local": 3.04
+ },
+ {
+  "text": "artículos?",
+  "start": 3.37,
+  "end": 4.05,
+  "seg": 1,
+  "local": 3.37
+ },
+ {
+  "text": "Ahora",
+  "start": 4.35,
+  "end": 4.52,
+  "seg": 2,
+  "local": 0.15
+ },
+ {
+  "text": "puedes",
+  "start": 4.52,
+  "end": 4.86,
+  "seg": 2,
+  "local": 0.32
+ },
+ {
+  "text": "utilizarlo",
+  "start": 4.89,
+  "end": 5.44,
+  "seg": 2,
+  "local": 0.69
+ },
+ {
+  "text": "como",
+  "start": 5.51,
+  "end": 5.72,
+  "seg": 2,
+  "local": 1.31
+ },
+ {
+  "text": "garantía",
+  "start": 5.72,
+  "end": 6.22,
+  "seg": 2,
+  "local": 1.52
+ },
+ {
+  "text": "para",
+  "start": 6.22,
+  "end": 6.41,
+  "seg": 2,
+  "local": 2.02
+ },
+ {
+  "text": "conseguir",
+  "start": 6.41,
+  "end": 6.86,
+  "seg": 2,
+  "local": 2.21
+ },
+ {
+  "text": "un",
+  "start": 6.86,
+  "end": 6.98,
+  "seg": 2,
+  "local": 2.66
+ },
+ {
+  "text": "préstamo",
+  "start": 6.98,
+  "end": 7.46,
+  "seg": 2,
+  "local": 2.78
+ },
+ {
+  "text": "con",
+  "start": 7.46,
+  "end": 7.66,
+  "seg": 2,
+  "local": 3.26
+ },
+ {
+  "text": "Prestaclick.",
+  "start": 7.66,
+  "end": 8.4,
+  "seg": 2,
+  "local": 3.46
+ },
+ {
+  "text": "y",
+  "start": 8.65,
+  "end": 8.68,
+  "seg": 3,
+  "local": 0.13
+ },
+ {
+  "text": "te",
+  "start": 8.68,
+  "end": 8.75,
+  "seg": 3,
+  "local": 0.16
+ },
+ {
+  "text": "prestamos",
+  "start": 8.75,
+  "end": 9.23,
+  "seg": 3,
+  "local": 0.23
+ },
+ {
+  "text": "hasta",
+  "start": 9.23,
+  "end": 9.47,
+  "seg": 3,
+  "local": 0.71
+ },
+ {
+  "text": "dos mil",
+  "start": 9.52,
+  "end": 10.3,
+  "seg": 3,
+  "local": 1.0
+ },
+ {
+  "text": "soles",
+  "start": 10.3,
+  "end": 10.54,
+  "seg": 3,
+  "local": 1.78
+ },
+ {
+  "text": "sin",
+  "start": 10.67,
+  "end": 10.75,
+  "seg": 3,
+  "local": 2.15
+ },
+ {
+  "text": "necesidad",
+  "start": 10.75,
+  "end": 11.2,
+  "seg": 3,
+  "local": 2.23
+ },
+ {
+  "text": "de",
+  "start": 11.2,
+  "end": 11.31,
+  "seg": 3,
+  "local": 2.68
+ },
+ {
+  "text": "vender",
+  "start": 11.31,
+  "end": 11.66,
+  "seg": 3,
+  "local": 2.79
+ },
+ {
+  "text": "tus",
+  "start": 11.66,
+  "end": 11.83,
+  "seg": 3,
+  "local": 3.14
+ },
+ {
+  "text": "artículos.",
+  "start": 11.83,
+  "end": 12.56,
+  "seg": 3,
+  "local": 3.31
+ },
+ {
+  "text": "Ya",
+  "start": 12.83,
+  "end": 12.91,
+  "seg": 4,
+  "local": 0.13
+ },
+ {
+  "text": "sea",
+  "start": 12.91,
+  "end": 13.15,
+  "seg": 4,
+  "local": 0.21
+ },
+ {
+  "text": "para",
+  "start": 13.15,
+  "end": 13.43,
+  "seg": 4,
+  "local": 0.45
+ },
+ {
+  "text": "pagar",
+  "start": 13.53,
+  "end": 13.85,
+  "seg": 4,
+  "local": 0.83
+ },
+ {
+  "text": "una",
+  "start": 13.85,
+  "end": 14.09,
+  "seg": 4,
+  "local": 1.15
+ },
+ {
+  "text": "cuota,",
+  "start": 14.09,
+  "end": 14.63,
+  "seg": 4,
+  "local": 1.39
+ },
+ {
+  "text": "resolver",
+  "start": 14.63,
+  "end": 15.12,
+  "seg": 4,
+  "local": 1.93
+ },
+ {
+  "text": "un",
+  "start": 15.12,
+  "end": 15.24,
+  "seg": 4,
+  "local": 2.42
+ },
+ {
+  "text": "imprevisto",
+  "start": 15.24,
+  "end": 15.71,
+  "seg": 4,
+  "local": 2.54
+ },
+ {
+  "text": "o",
+  "start": 15.75,
+  "end": 15.76,
+  "seg": 4,
+  "local": 3.05
+ },
+ {
+  "text": "simplemente",
+  "start": 15.8,
+  "end": 16.37,
+  "seg": 4,
+  "local": 3.1
+ },
+ {
+  "text": "porque",
+  "start": 16.43,
+  "end": 16.77,
+  "seg": 4,
+  "local": 3.73
+ },
+ {
+  "text": "necesitas",
+  "start": 16.77,
+  "end": 17.29,
+  "seg": 4,
+  "local": 4.07
+ },
+ {
+  "text": "dinero",
+  "start": 17.29,
+  "end": 17.67,
+  "seg": 4,
+  "local": 4.59
+ },
+ {
+  "text": "extra.",
+  "start": 17.67,
+  "end": 18.15,
+  "seg": 4,
+  "local": 4.97
+ },
+ {
+  "text": "Rápido,",
+  "start": 18.42,
+  "end": 18.92,
+  "seg": 5,
+  "local": 0.12
+ },
+ {
+  "text": "seguro",
+  "start": 19.02,
+  "end": 19.42,
+  "seg": 5,
+  "local": 0.72
+ },
+ {
+  "text": "y",
+  "start": 19.42,
+  "end": 19.45,
+  "seg": 5,
+  "local": 1.12
+ },
+ {
+  "text": "profesional.",
+  "start": 19.5,
+  "end": 20.35,
+  "seg": 5,
+  "local": 1.2
+ },
+ {
+  "text": "Necesitas",
+  "start": 20.42,
+  "end": 21.05,
+  "seg": 5,
+  "local": 2.12
+ },
+ {
+  "text": "dinero,",
+  "start": 21.05,
+  "end": 21.6,
+  "seg": 5,
+  "local": 2.75
+ },
+ {
+  "text": "te",
+  "start": 21.68,
+  "end": 21.73,
+  "seg": 5,
+  "local": 3.38
+ },
+ {
+  "text": "damos",
+  "start": 21.73,
+  "end": 21.93,
+  "seg": 5,
+  "local": 3.43
+ },
+ {
+  "text": "en",
+  "start": 22.0,
+  "end": 22.04,
+  "seg": 5,
+  "local": 3.7
+ },
+ {
+  "text": "un",
+  "start": 22.04,
+  "end": 22.13,
+  "seg": 5,
+  "local": 3.74
+ },
+ {
+  "text": "click.",
+  "start": 22.13,
+  "end": 22.71,
+  "seg": 5,
+  "local": 3.83
+ }
+]

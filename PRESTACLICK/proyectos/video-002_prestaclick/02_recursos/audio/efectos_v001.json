@@ -1,0 +1,252 @@
+[
+ {
+  "t": 0.0,
+  "tipo": "impact",
+  "archivo": "subbass_5_slow"
+ },
+ {
+  "t": 0.12,
+  "tipo": "pop",
+  "archivo": "bant_infographic_11"
+ },
+ {
+  "t": 0.8,
+  "tipo": "whoosh",
+  "archivo": "woosh_9"
+ },
+ {
+  "t": 0.88,
+  "tipo": "swoosh",
+  "archivo": "infographic_swoosh"
+ },
+ {
+  "t": 1.25,
+  "tipo": "impact",
+  "archivo": "wooshboom_3"
+ },
+ {
+  "t": 1.7,
+  "tipo": "click",
+  "archivo": "bant_clicks_1"
+ },
+ {
+  "t": 2.16,
+  "tipo": "whoosh",
+  "archivo": "woosh_8"
+ },
+ {
+  "t": 3.02,
+  "tipo": "type",
+  "archivo": "digital_text_1"
+ },
+ {
+  "t": 3.42,
+  "tipo": "pop",
+  "archivo": "bant_clicks_4"
+ },
+ {
+  "t": 3.52,
+  "tipo": "pop",
+  "archivo": "bant_clicks_6"
+ },
+ {
+  "t": 3.62,
+  "tipo": "pop",
+  "archivo": "bant_clicks_7"
+ },
+ {
+  "t": 3.72,
+  "tipo": "pop",
+  "archivo": "infographic_bubbles"
+ },
+ {
+  "t": 4.2,
+  "tipo": "whoosh",
+  "archivo": "negativist_camtrans_3"
+ },
+ {
+  "t": 4.87,
+  "tipo": "impact",
+  "archivo": "tittle_1"
+ },
+ {
+  "t": 5.72,
+  "tipo": "impact",
+  "archivo": "wooshboom_5"
+ },
+ {
+  "t": 5.82,
+  "tipo": "click",
+  "archivo": "shutter_12"
+ },
+ {
+  "t": 5.86,
+  "tipo": "pop",
+  "archivo": "infographic_plops"
+ },
+ {
+  "t": 6.2,
+  "tipo": "swoosh",
+  "archivo": "paula_air_swhish"
+ },
+ {
+  "t": 6.96,
+  "tipo": "impact",
+  "archivo": "wooshboom_8"
+ },
+ {
+  "t": 7.66,
+  "tipo": "riser",
+  "archivo": "glitchy_riser_1"
+ },
+ {
+  "t": 7.7,
+  "tipo": "light",
+  "archivo": "flash_light_3"
+ },
+ {
+  "t": 8.52,
+  "tipo": "whoosh",
+  "archivo": "quickwhoosh_1"
+ },
+ {
+  "t": 9.52,
+  "tipo": "type",
+  "archivo": "infographic_digital_text"
+ },
+ {
+  "t": 10.32,
+  "tipo": "accent",
+  "archivo": "flash_light_5"
+ },
+ {
+  "t": 10.62,
+  "tipo": "swoosh",
+  "archivo": "infographic_woosh"
+ },
+ {
+  "t": 11.29,
+  "tipo": "impact",
+  "archivo": "tittle_2"
+ },
+ {
+  "t": 11.57,
+  "tipo": "glitch",
+  "archivo": "dusty_glitch_3"
+ },
+ {
+  "t": 11.82,
+  "tipo": "pop",
+  "archivo": "infographic_pop"
+ },
+ {
+  "t": 12.7,
+  "tipo": "riser",
+  "archivo": "glitchy_riser_2"
+ },
+ {
+  "t": 12.72,
+  "tipo": "light",
+  "archivo": "flash_light_4"
+ },
+ {
+  "t": 12.83,
+  "tipo": "type",
+  "archivo": "typewriter_3"
+ },
+ {
+  "t": 13.5,
+  "tipo": "swoosh",
+  "archivo": "infographic_slide"
+ },
+ {
+  "t": 14.6,
+  "tipo": "swoosh",
+  "archivo": "swoosh_transition_3"
+ },
+ {
+  "t": 15.75,
+  "tipo": "whoosh",
+  "archivo": "woosh_3"
+ },
+ {
+  "t": 16.75,
+  "tipo": "impact",
+  "archivo": "subbass_7_space"
+ },
+ {
+  "t": 17.27,
+  "tipo": "swoosh",
+  "archivo": "infographic_shine"
+ },
+ {
+  "t": 17.67,
+  "tipo": "click",
+  "archivo": "mouse_click_3"
+ },
+ {
+  "t": 17.72,
+  "tipo": "accent",
+  "archivo": "idea_pop_ding_1"
+ },
+ {
+  "t": 18.3,
+  "tipo": "whoosh",
+  "archivo": "dusty_glitch_2"
+ },
+ {
+  "t": 18.42,
+  "tipo": "pop",
+  "archivo": "garna_pop_05"
+ },
+ {
+  "t": 19.02,
+  "tipo": "pop",
+  "archivo": "garna_pop_07"
+ },
+ {
+  "t": 19.5,
+  "tipo": "pop",
+  "archivo": "garna_pop_09"
+ },
+ {
+  "t": 20.25,
+  "tipo": "whoosh",
+  "archivo": "woosh_4"
+ },
+ {
+  "t": 21.03,
+  "tipo": "impact",
+  "archivo": "wooshboom_1"
+ },
+ {
+  "t": 21.68,
+  "tipo": "impact",
+  "archivo": "tittle_3"
+ },
+ {
+  "t": 21.98,
+  "tipo": "accent",
+  "archivo": "infographic_accept"
+ },
+ {
+  "t": 22.13,
+  "tipo": "click",
+  "archivo": "mouse_click_5"
+ },
+ {
+  "t": 22.18,
+  "tipo": "accent",
+  "archivo": "bant_beep_4"
+ },
+ {
+  "t": 22.85,
+  "tipo": "hit",
+  "archivo": "subbass_6_dark2"
+ },
+ {
+  "t": 22.95,
+  "tipo": "light",
+  "archivo": "flash_light_2"
+ }
+]

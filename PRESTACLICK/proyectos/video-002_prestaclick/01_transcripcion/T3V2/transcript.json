@@ -1,0 +1,68 @@
+[
+  {
+    "text": "Yte",
+    "start": 0.01,
+    "end": 0.21,
+    "id": "w0"
+  },
+  {
+    "text": "prestamos",
+    "start": 0.21,
+    "end": 0.86,
+    "id": "w1"
+  },
+  {
+    "text": "hasta",
+    "start": 0.91,
+    "end": 1.24,
+    "id": "w2"
+  },
+  {
+    "text": "2.000",
+    "start": 1.24,
+    "end": 2.35,
+    "id": "w3"
+  },
+  {
+    "text": "soles",
+    "start": 2.35,
+    "end": 2.64,
+    "id": "w4"
+  },
+  {
+    "text": "sin",
+    "start": 2.77,
+    "end": 2.97,
+    "id": "w5"
+  },
+  {
+    "text": "necesidad",
+    "start": 2.97,
+    "end": 3.57,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 3.57,
+    "end": 3.67,
+    "id": "w7"
+  },
+  {
+    "text": "vender",
+    "start": 3.75,
+    "end": 4.14,
+    "id": "w8"
+  },
+  {
+    "text": "tus",
+    "start": 4.14,
+    "end": 4.35,
+    "id": "w9"
+  },
+  {
+    "text": "artículos.",
+    "start": 4.35,
+    "end": 5,
+    "id": "w10"
+  }
+]

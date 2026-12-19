@@ -1,0 +1,74 @@
+[
+ {
+  "text": "y",
+  "start": 0.75,
+  "end": 0.78,
+  "id": "w0"
+ },
+ {
+  "text": "te",
+  "start": 0.78,
+  "end": 0.85,
+  "id": "w1"
+ },
+ {
+  "text": "prestamos",
+  "start": 0.85,
+  "end": 1.33,
+  "id": "w2"
+ },
+ {
+  "text": "hasta",
+  "start": 1.33,
+  "end": 1.57,
+  "id": "w3"
+ },
+ {
+  "text": "2.000",
+  "start": 1.62,
+  "end": 2.4,
+  "id": "w4"
+ },
+ {
+  "text": "soles",
+  "start": 2.4,
+  "end": 2.64,
+  "id": "w5"
+ },
+ {
+  "text": "sin",
+  "start": 2.77,
+  "end": 2.85,
+  "id": "w6"
+ },
+ {
+  "text": "necesidad",
+  "start": 2.85,
+  "end": 3.3,
+  "id": "w7"
+ },
+ {
+  "text": "de",
+  "start": 3.3,
+  "end": 3.41,
+  "id": "w8"
+ },
+ {
+  "text": "vender",
+  "start": 3.41,
+  "end": 3.76,
+  "id": "w9"
+ },
+ {
+  "text": "tus",
+  "start": 3.76,
+  "end": 3.93,
+  "id": "w10"
+ },
+ {
+  "text": "artículos.",
+  "start": 3.93,
+  "end": 4.66,
+  "id": "w11"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "text": "Ya",
+  "start": 0.68,
+  "end": 0.76,
+  "id": "w0"
+ },
+ {
+  "text": "sea",
+  "start": 0.76,
+  "end": 1.0,
+  "id": "w1"
+ },
+ {
+  "text": "para",
+  "start": 1.0,
+  "end": 1.28,
+  "id": "w2"
+ },
+ {
+  "text": "pagar",
+  "start": 1.38,
+  "end": 1.7,
+  "id": "w3"
+ },
+ {
+  "text": "una",
+  "start": 1.7,
+  "end": 1.94,
+  "id": "w4"
+ },
+ {
+  "text": "cuota,",
+  "start": 1.94,
+  "end": 2.48,
+  "id": "w5"
+ },
+ {
+  "text": "resolver",
+  "start": 2.48,
+  "end": 2.97,
+  "id": "w6"
+ },
+ {
+  "text": "un",
+  "start": 2.97,
+  "end": 3.09,
+  "id": "w7"
+ },
+ {
+  "text": "previsto",
+  "start": 3.09,
+  "end": 3.56,
+  "id": "w8"
+ },
+ {
+  "text": "o",
+  "start": 3.6,
+  "end": 3.61,
+  "id": "w9"
+ },
+ {
+  "text": "simplemente",
+  "start": 3.65,
+  "end": 4.22,
+  "id": "w10"
+ },
+ {
+  "text": "porque",
+  "start": 4.28,
+  "end": 4.62,
+  "id": "w11"
+ },
+ {
+  "text": "necesitas",
+  "start": 4.62,
+  "end": 5.14,
+  "id": "w12"
+ },
+ {
+  "text": "dinero",
+  "start": 5.14,
+  "end": 5.52,
+  "id": "w13"
+ },
+ {
+  "text": "extra.",
+  "start": 5.52,
+  "end": 6.0,
+  "id": "w14"
+ }
+]
