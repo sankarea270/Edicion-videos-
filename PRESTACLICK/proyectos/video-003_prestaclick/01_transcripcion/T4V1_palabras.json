@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Puedes",
+  "start": 0.75,
+  "end": 0.99,
+  "id": "w0"
+ },
+ {
+  "text": "recuperarlo",
+  "start": 1.0,
+  "end": 1.54,
+  "id": "w1"
+ },
+ {
+  "text": "cuando",
+  "start": 1.56,
+  "end": 1.85,
+  "id": "w2"
+ },
+ {
+  "text": "termines",
+  "start": 1.85,
+  "end": 2.25,
+  "id": "w3"
+ },
+ {
+  "text": "de",
+  "start": 2.25,
+  "end": 2.33,
+  "id": "w4"
+ },
+ {
+  "text": "pagar",
+  "start": 2.42,
+  "end": 2.6,
+  "id": "w5"
+ },
+ {
+  "text": "tu",
+  "start": 2.6,
+  "end": 2.7,
+  "id": "w6"
+ },
+ {
+  "text": "préstamo.",
+  "start": 2.7,
+  "end": 3.32,
+  "id": "w7"
+ }
+]

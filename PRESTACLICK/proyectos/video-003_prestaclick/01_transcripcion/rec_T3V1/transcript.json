@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Ylo",
+    "start": 0.09,
+    "end": 0.27,
+    "id": "w0"
+  },
+  {
+    "text": "mejor,",
+    "start": 0.27,
+    "end": 0.74,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 0.95,
+    "end": 1.02,
+    "id": "w2"
+  },
+  {
+    "text": "tienes",
+    "start": 1.02,
+    "end": 1.32,
+    "id": "w3"
+  },
+  {
+    "text": "que",
+    "start": 1.32,
+    "end": 1.37,
+    "id": "w4"
+  },
+  {
+    "text": "vender",
+    "start": 1.48,
+    "end": 1.75,
+    "id": "w5"
+  },
+  {
+    "text": "tu",
+    "start": 1.85,
+    "end": 1.87,
+    "id": "w6"
+  },
+  {
+    "text": "artículo.",
+    "start": 1.87,
+    "end": 2.44,
+    "id": "w7"
+  }
+]

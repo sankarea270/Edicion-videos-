@@ -1,0 +1,307 @@
+<template>
+  <style>
+    @font-face { font-family: "Rubik"; src: url("assets/fonts/Rubik-variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #021242; font-family: "Rubik", sans-serif; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    /* sombra superior azul noche para leer los titulares sobre el cielo (no llega a la cara) */
+    .sombra { position: absolute; left: 0; top: 0; width: 1080px; height: 640px; pointer-events: none;
+      background: linear-gradient(180deg, rgba(2,18,66,.62) 0%, rgba(2,18,66,.42) 45%, rgba(2,18,66,0) 100%); }
+    /* Ref 01: frase pequeña + palabra grande, centradas arriba */
+    .tt { position: absolute; left: 60px; width: 960px; text-align: center; color: #fff; z-index: 8; }
+    .tt .sm { display: block; font-weight: 500; font-size: 54px; line-height: 1.1; letter-spacing: -0.01em; opacity: 0; margin-bottom: 4px;
+      text-shadow: 0 2px 14px rgba(2,18,66,.75), 0 1px 3px rgba(2,18,66,.6); }
+    .tt .bg { display: block; font-weight: 800; line-height: .98; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(2,18,66,.6), 0 2px 6px rgba(2,18,66,.5); }
+    .tt .c { display: inline-block; opacity: 0; }
+    .tt.navy { color: #021242; } .tt.navy .sm, .tt.navy .bg { text-shadow: none; }
+    .tt.blue .bg { color: #002BE8; text-shadow: none; }
+    /* caja lima del logo («click»): palabra clave */
+    .chip { display: inline-block; position: relative; margin-top: 10px; padding: .04em .2em .08em; border-radius: .16em; transform: rotate(-2.5deg);
+      background: #DEF989; color: #021242; font-weight: 800; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; opacity: 0;
+      box-shadow: 0 14px 40px rgba(2,18,66,.35); }
+    .chip .c { display: inline-block; opacity: 0; }
+    /* Ref 02: baldosa «3D» azul con icono blanco */
+    .tile { position: absolute; width: 200px; height: 200px; border-radius: 46px; opacity: 0; z-index: 7;
+      background: linear-gradient(145deg, #3a63ff 0%, #002BE8 55%, #0020b0 100%);
+      box-shadow: inset 0 6px 0 rgba(255,255,255,.28), inset 0 -10px 0 rgba(0,10,60,.25), 0 26px 50px rgba(2,18,66,.38); }
+    .tile svg { position: absolute; left: 30px; top: 30px; width: 140px; height: 140px; overflow: visible; }
+    .tile svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .tile svg .lima { stroke: #DEF989; }
+    .tile.lima { background: linear-gradient(145deg, #f0ffbe 0%, #DEF989 55%, #b9d968 100%); }
+    .tile.lima svg * { stroke: #021242; }
+    /* cursor del isotipo con destellos */
+    .cursor { position: absolute; width: 130px; height: 130px; opacity: 0; z-index: 12; overflow: visible; }
+    .cursor .flecha { fill: #021242; stroke: #fff; stroke-width: 5; stroke-linejoin: round; }
+    .cursor .rayo { fill: none; stroke: #002BE8; stroke-width: 9; stroke-linecap: round; }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 40%, rgba(255,255,255,.95), rgba(222,249,137,.45) 50%, rgba(248,247,244,0) 85%); }
+    /* velo azul noche suave a la altura del ombligo, solo mientras hay rótulo ahí */
+    .sombrab { position: absolute; left: 0; top: 900px; width: 1080px; height: 620px; pointer-events: none; opacity: 0; z-index: 6;
+      background: radial-gradient(60% 50% at 50% 50%, rgba(2,18,66,.42) 0%, rgba(2,18,66,.22) 55%, rgba(2,18,66,0) 100%); }
+    .crema { position: absolute; inset: 0; background: #F8F7F4; overflow: hidden; }
+    .crema .marca { position: absolute; opacity: .55; }
+
+    .gw { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; pointer-events: none; }
+    .glass { position: relative; display: flex; align-items: center; gap: 18px; padding: 0 44px 0 22px; height: 112px; border-radius: 56px; opacity: 0; z-index: 9;
+      background: linear-gradient(135deg, rgba(255,255,255,.62), rgba(202,210,248,.34)); border: 2px solid rgba(255,255,255,.75);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 22px 50px rgba(2,18,66,.32), inset 0 2px 0 rgba(255,255,255,.8); color: #021242; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; white-space: nowrap; }
+    .glass .ic { width: 72px; height: 72px; border-radius: 50%; background: #002BE8; display: flex; align-items: center; justify-content: center; flex: none; }
+    .glass .ic svg { width: 46px; height: 46px; overflow: visible; }
+    .glass .ic svg * { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .glass .ic svg .lima { stroke: #DEF989; }
+    /* botón 3D brillante de la ref 03 («Secure», «Connected») con los colores de marca */
+    .b3 { position: absolute; width: 290px; height: 290px; border-radius: 74px; opacity: 0; z-index: 9;
+      background: linear-gradient(160deg, #ffffff 0%, #f3f5ff 55%, #CAD2F8 100%);
+      box-shadow: inset 0 -16px 0 rgba(2,18,66,.10), inset 0 10px 0 #fff, 0 34px 60px rgba(2,18,66,.38); overflow: hidden; }
+    .b3 svg { position: absolute; left: 85px; top: 42px; width: 120px; height: 120px; overflow: visible; }
+    .b3 svg * { fill: none; stroke: #002BE8; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .b3 svg .lima { stroke: #021242; }
+    .b3 .lb { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; color: #021242; font-weight: 800; font-size: 38px; letter-spacing: -0.02em; }
+    .b3 .brillo { position: absolute; top: -40px; left: -160px; width: 90px; height: 400px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); }
+    .b3.lima { background: linear-gradient(160deg, #f6ffd6 0%, #DEF989 60%, #c3e070 100%); }
+    /* teléfono 3D (ref 03) con la marca en pantalla */
+    .tel { position: absolute; width: 400px; height: 800px; border-radius: 66px; background: #021242; padding: 14px; opacity: 0; z-index: 9;
+      box-shadow: 0 40px 80px rgba(2,18,66,.5), inset 0 0 0 3px #2a3a78; }
+    .tel .pant { position: relative; width: 100%; height: 100%; border-radius: 54px; overflow: hidden;
+      background: linear-gradient(170deg, #F8F7F4 0%, #eef0fb 60%, #CAD2F8 100%); }
+    .tel .isla { position: absolute; left: 50%; top: 20px; width: 110px; height: 32px; margin-left: -55px; border-radius: 16px; background: #021242; z-index: 2; }
+    .tel .pant img.logo { position: absolute; left: 36px; top: 250px; width: 300px; }
+    .tel .pant img.iso { position: absolute; left: 60px; top: 420px; width: 260px; opacity: .22; }
+    /* escena gráfica azul de la ref 03 */
+    .azul { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(90% 60% at 50% 30%, #1a46ff 0%, #002BE8 35%, #0a1d8f 70%, #021242 100%); }
+    .azul .piso { position: absolute; left: -540px; top: 1100px; width: 2160px; height: 1400px; transform: perspective(900px) rotateX(64deg); transform-origin: 50% 0%;
+      background-image: linear-gradient(rgba(202,210,248,.28) 2px, transparent 2px), linear-gradient(90deg, rgba(202,210,248,.28) 2px, transparent 2px);
+      background-size: 120px 120px; }
+    .azul .muro { position: absolute; inset: 0; background-image: linear-gradient(rgba(202,210,248,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(202,210,248,.08) 1px, transparent 1px);
+      background-size: 90px 90px; }
+    .azul .orbe { position: absolute; border-radius: 50%; filter: blur(60px); }
+    .pill { position: absolute; left: 120px; width: 780px; height: 140px; border-radius: 70px; opacity: 0; display: flex; align-items: center; gap: 26px; padding-left: 26px;
+      background: linear-gradient(135deg, rgba(255,255,255,.26), rgba(255,255,255,.07)); border: 2px solid rgba(255,255,255,.45);
+      box-shadow: 0 24px 50px rgba(2,8,40,.35), inset 0 2px 0 rgba(255,255,255,.35); color: #fff; font-weight: 700; font-size: 50px; letter-spacing: -0.02em; }
+    .pill .ic { width: 92px; height: 92px; border-radius: 50%; background: #DEF989; display: flex; align-items: center; justify-content: center; flex: none; }
+    .pill .ic svg { width: 56px; height: 56px; overflow: visible; }
+    .pill .ic svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .pill.top { background: #DEF989; color: #021242; border-color: #f2ffc4; }
+    .pill.top .ic { background: #021242; } .pill.top .ic svg * { stroke: #DEF989; }
+
+    .ttx .sm2 { display: block; font-weight: 500; font-size: 54px; line-height: 1.1; opacity: 0; margin-top: 6px;
+      text-shadow: 0 2px 14px rgba(2,18,66,.75), 0 1px 3px rgba(2,18,66,.6); }
+    /* cinta lima con chincheta (Cusco) */
+    .cinta { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; }
+    .cinta .in { position: relative; display: flex; align-items: center; gap: 16px; height: 104px; padding: 0 46px 0 28px; background: #DEF989; color: #021242;
+      font-weight: 800; font-size: 60px; letter-spacing: -0.02em; border-radius: 18px; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(2,18,66,.35); }
+    .cinta svg { width: 64px; height: 64px; overflow: visible; }
+    .cinta svg * { fill: #002BE8; stroke: #021242; stroke-width: 5; }
+    .cinta svg circle { fill: #DEF989; }
+    /* calendario 3D */
+    .cal { position: absolute; left: 340px; width: 400px; height: 400px; z-index: 9; perspective: 1200px; opacity: 0; }
+    .cal .cuerpo { position: absolute; inset: 0; border-radius: 48px; background: linear-gradient(170deg, #fff, #eef1ff); box-shadow: 0 34px 70px rgba(2,18,66,.42); overflow: hidden; }
+    .cal .cab { position: absolute; left: 0; top: 0; width: 100%; height: 96px; background: linear-gradient(135deg, #2b55ff, #002BE8); }
+    .cal .aro { position: absolute; top: -18px; width: 26px; height: 60px; border-radius: 13px; background: #021242; z-index: 3; }
+    .cal .rej { position: absolute; left: 44px; top: 128px; width: 312px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .cal .rej i { display: block; height: 42px; border-radius: 10px; background: #CAD2F8; opacity: .8; }
+    .cal .rej i.hoy { background: #002BE8; opacity: 1; }
+    .cal .hoja { position: absolute; left: 0; top: 96px; width: 100%; height: 304px; background: #fff; transform-origin: 50% 0%; border-top: 3px solid #e4e8fb; z-index: 2; }
+    .cal svg.circ { position: absolute; left: 0; top: 0; width: 400px; height: 400px; overflow: visible; z-index: 4; }
+    /* barra de dinero que no se completa */
+    .barra { position: absolute; left: 140px; width: 800px; height: 150px; z-index: 9; opacity: 0; }
+    .barra .pista { position: absolute; left: 120px; top: 40px; width: 680px; height: 70px; border-radius: 35px; overflow: hidden;
+      background: rgba(255,255,255,.28); border: 3px solid rgba(255,255,255,.7); box-shadow: 0 18px 40px rgba(2,18,66,.35); backdrop-filter: blur(10px); }
+    .barra .lleno { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 35px; transform-origin: 0 50%;
+      background: linear-gradient(90deg, #c6ea5f, #DEF989); }
+    .barra .meta { position: absolute; right: 14px; top: 8px; width: 48px; height: 48px; border-radius: 50%; border: 5px dashed #021242; opacity: .55; }
+    .barra .ic { position: absolute; left: 0; top: 0; width: 150px; height: 150px; border-radius: 40px; background: linear-gradient(145deg, #3a63ff, #002BE8 55%, #0020b0);
+      box-shadow: inset 0 6px 0 rgba(255,255,255,.28), 0 20px 40px rgba(2,18,66,.38); }
+    .barra .ic svg { position: absolute; left: 25px; top: 25px; width: 100px; height: 100px; overflow: visible; }
+    .barra .ic svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; } .barra .ic svg .lima { stroke: #DEF989; }
+    /* marcador lima detrás de una palabra */
+    .marca-l { position: absolute; left: -.08em; right: -.08em; top: .52em; height: .42em; background: #DEF989; border-radius: .08em; z-index: -1; transform-origin: 0 50%; opacity: 0; }
+    .bgw { position: relative; display: inline-block; z-index: 0; }
+    /* tarjeta del logo */
+    .logo-c { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; }
+    .logo-c .in { opacity: 0; position: relative; padding: 34px 56px; border-radius: 40px; background: #fff; box-shadow: 0 26px 60px rgba(2,18,66,.4); overflow: hidden; }
+    .logo-c img { display: block; width: 520px; }
+    .logo-c .brillo { position: absolute; top: -60px; left: -160px; width: 90px; height: 360px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.95), rgba(255,255,255,0)); }
+    /* líneas de velocidad */
+    .vel { position: absolute; left: 0; width: 1080px; height: 220px; z-index: 7; pointer-events: none; }
+    .vel i { position: absolute; height: 8px; border-radius: 4px; background: linear-gradient(90deg, rgba(222,249,137,0), #DEF989); opacity: 0; }
+    /* odómetro */
+    .odo { display: inline-flex; align-items: flex-start; gap: 2px; height: 1em; line-height: 1; overflow: hidden; font-size: 170px; font-weight: 800; letter-spacing: -0.03em;
+      padding: .06em .22em .1em; border-radius: .16em; background: #DEF989; color: #021242; transform: rotate(-2.5deg); box-shadow: 0 14px 40px rgba(2,18,66,.35); box-sizing: content-box; opacity: 0; }
+    .odo .col { display: inline-block; height: 1em; overflow: hidden; }
+    .odo .col .tira { display: block; }
+    .odo .tira > span { display: block; height: 1em; }
+    .odo .fijo { display: inline-block; }
+    .moneda { position: absolute; width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fbffe8, #DEF989 55%, #a9cc4c);
+      box-shadow: 0 6px 14px rgba(2,18,66,.35); opacity: 0; z-index: 10; }
+    /* cinta transportadora de artículos */
+    .banda { position: absolute; left: 0; width: 1080px; height: 260px; overflow: hidden; z-index: 8; opacity: 0;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+    .banda .riel { position: absolute; left: 0; top: 30px; height: 200px; width: 3000px; }
+    .banda .tw { opacity: 1; }
+    .tw { position: absolute; opacity: 0; z-index: 7; }
+    .tile.obj { position: relative; left: 0; top: 0; opacity: 1; overflow: hidden; }
+    .tile.obj .brillo { position: absolute; top: -40px; left: -120px; width: 70px; height: 300px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.75), rgba(255,255,255,0)); }
+    /* sello de garantía */
+    .sello { position: absolute; left: 330px; width: 420px; height: 420px; z-index: 11; opacity: 0; }
+    .sello .disco { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #f4ffd0, #DEF989 60%, #b8d95f);
+      box-shadow: 0 30px 70px rgba(2,18,66,.5), inset 0 0 0 14px rgba(2,18,66,.08); }
+    .sello .aro2 { position: absolute; inset: 30px; border-radius: 50%; border: 6px dashed #021242; opacity: .7; }
+    .sello svg { position: absolute; left: 140px; top: 70px; width: 140px; height: 140px; overflow: visible; }
+    .sello svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; } .sello svg .lima { stroke: #002BE8; }
+    .sello .tx { position: absolute; left: 0; right: 0; top: 232px; text-align: center; color: #021242; font-weight: 800; font-size: 62px; letter-spacing: .02em; }
+    /* estrellas */
+    .estrella { position: absolute; width: 90px; height: 90px; opacity: 0; z-index: 9; overflow: visible; }
+    .estrella path { fill: #DEF989; }
+    /* etiqueta «se vende» */
+    .etq { position: absolute; left: 300px; width: 480px; height: 300px; z-index: 9; opacity: 0; overflow: visible; }
+    .etq .cuerda { fill: none; stroke: #fff; stroke-width: 6; }
+    .etq .tag { fill: #fff; filter: drop-shadow(0 20px 30px rgba(2,18,66,.4)); }
+    .etq .ojo { fill: #CAD2F8; }
+    .etq text { font-family: "Rubik", sans-serif; font-weight: 800; font-size: 74px; fill: #021242; letter-spacing: -0.02em; }
+    .etq .equis { fill: none; stroke: #002BE8; stroke-width: 24; stroke-linecap: round; }
+    /* anillo de pago */
+    .anillo { position: absolute; left: 290px; width: 500px; height: 500px; z-index: 9; opacity: 0; }
+    .anillo svg.r { position: absolute; inset: 0; width: 500px; height: 500px; transform: rotate(-90deg); overflow: visible; }
+    .anillo .pista { fill: rgba(2,18,66,.35); stroke: rgba(202,210,248,.55); stroke-width: 26; }
+    .anillo .arco { fill: none; stroke: #DEF989; stroke-width: 26; stroke-linecap: round; filter: drop-shadow(0 0 12px rgba(222,249,137,.6)); }
+    .anillo .ok { position: absolute; right: 18px; top: 18px; width: 120px; height: 120px; border-radius: 50%; background: #DEF989; box-shadow: 0 14px 30px rgba(2,18,66,.4); }
+    .anillo .ok svg { position: absolute; left: 22px; top: 22px; width: 76px; height: 76px; overflow: visible; }
+    .anillo .ok svg * { fill: none; stroke: #021242; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+    /* escena clara (tasación) */
+    .claro { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(170deg, #F8F7F4 0%, #eef0fb 55%, #CAD2F8 100%); }
+    .claro .puntos { position: absolute; inset: 0; background-image: radial-gradient(rgba(0,43,232,.16) 3px, transparent 3px); background-size: 54px 54px; }
+    .claro .mancha { position: absolute; border-radius: 50%; filter: blur(70px); }
+    .pedestal { position: absolute; left: 240px; width: 600px; height: 520px; z-index: 6; }
+    .pedestal .base { position: absolute; left: 60px; bottom: 0; width: 480px; height: 90px; border-radius: 50%; background: radial-gradient(50% 50% at 50% 40%, #fff, #CAD2F8); opacity: 0; box-shadow: 0 20px 40px rgba(2,18,66,.18); }
+    .pedestal .escan { position: absolute; left: 100px; width: 400px; height: 14px; border-radius: 7px; background: #002BE8; box-shadow: 0 0 30px 8px rgba(0,43,232,.45); opacity: 0; z-index: 3; }
+    .lupa { position: absolute; width: 300px; height: 300px; z-index: 8; opacity: 0; overflow: visible; }
+    .lupa .vidrio { fill: rgba(202,210,248,.35); stroke: #021242; stroke-width: 14; }
+    .lupa .mango { fill: none; stroke: #021242; stroke-width: 26; stroke-linecap: round; }
+    .lupa .refl { fill: none; stroke: #fff; stroke-width: 8; stroke-linecap: round; opacity: .9; }
+    .pldc { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; }
+    .pldc .in { display: flex; align-items: center; gap: 22px; height: 128px; padding: 0 50px 0 24px; border-radius: 64px; opacity: 0;
+      font-weight: 800; font-size: 60px; letter-spacing: -0.02em; box-shadow: 0 22px 50px rgba(2,18,66,.28); }
+    .pldc .ic { width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .pldc .ic svg { width: 52px; height: 52px; overflow: visible; }
+    .pldc .ic svg * { fill: none; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .pldc.l .in { background: #DEF989; color: #021242; } .pldc.l .ic { background: #021242; } .pldc.l .ic svg * { stroke: #DEF989; }
+    .pldc.n .in { background: #021242; color: #fff; } .pldc.n .ic { background: #DEF989; } .pldc.n .ic svg * { stroke: #021242; }
+    /* burbuja de chat */
+    .chat { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; }
+    .chat .in { position: relative; display: flex; align-items: center; gap: 24px; height: 150px; padding: 0 56px 0 26px; border-radius: 75px 75px 75px 18px; background: #fff;
+      box-shadow: 0 26px 60px rgba(2,18,66,.4); opacity: 0; }
+    .chat .ic { width: 100px; height: 100px; border-radius: 50%; background: #DEF989; display: flex; align-items: center; justify-content: center; flex: none; }
+    .chat .ic svg { width: 62px; height: 62px; overflow: visible; } .chat .ic svg * { fill: none; stroke: #021242; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .chat .ic svg .lima { stroke: #002BE8; }
+    .chat .num { color: #021242; font-weight: 800; font-size: 76px; letter-spacing: -0.01em; white-space: nowrap; }
+    .chat .dots { position: absolute; left: 150px; top: 58px; display: flex; gap: 14px; }
+    .chat .dots i { display: block; width: 26px; height: 26px; border-radius: 50%; background: #002BE8; }
+    .tt.navy .sm2 { color: #021242; text-shadow: none; }
+    .tt.navy.azulb .bg { color: #002BE8; }
+
+
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+
+    <div class="cam" id="s6-cam"><video id="s6-v" class="clip" data-start="0" data-duration="4.17" src="assets/video/seg06_T6V1.mp4" data-hf-media-start-basis="local" muted playsinline></video></div>
+    <div class="sombra"></div>
+    <div class="tt ttx " id="s6-a" style="top:170px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">escríbenos y</div><div class="bg" style="font-size:150px"><span class="bgw"><span class="c">d</span><span class="c">e</span><span class="c">s</span><span class="c">c</span><span class="c">u</span><span class="c">b</span><span class="c">r</span><span class="c">e</span></span></div></div>
+    <div class="tt ttx " id="s6-b" style="top:170px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">cuánto podemos</div><div class="bg" style="font-size:150px"><span class="bgw"><span class="c">p</span><span class="c">r</span><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">a</span><span class="c">r</span><span class="c">t</span><span class="c">e</span></span></div></div>
+    <div class="tt ttx " id="s6-c" style="top:150px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">somos</div></div>
+    <div class="logo-c" id="s6-logo" style="top:240px" data-layout-allow-overlap><div class="in"><img src="assets/img/logo-prestaclick_transparente.png" alt="Prestaclick"><div class="brillo"></div></div></div>
+    <div class="sombrab" id="s6-sb" style="top:1000px"></div>
+    <div class="chat" style="top:1200px" data-layout-allow-overlap><div class="in" id="s6-chat">
+      <div class="dots" id="s6-dots"><i></i><i></i><i></i></div>
+      <div class="ic" id="s6-ic"><svg viewBox="0 0 100 100"><path d="M50 12 C72 12 88 26 88 46 C88 66 72 80 50 80 C44 80 38 79 33 77 L14 86 L20 70 C14 63 12 55 12 46 C12 26 28 12 50 12 Z"/><path class="lima" d="M36 38 C36 52 48 62 62 62 L66 54 L58 50 L54 54 C48 52 44 48 42 42 L46 38 L42 30 Z"/></svg></div><div class="num" id="s6-num">917 661 758</div></div></div>
+    <div class="flash" id="s6-fl"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, y: 12, filter: "blur(5px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+      // Ref 01: las letras grandes saltan desde abajo, una a una
+      const BG = (tl, sel, t, st = 0.025) => tl.fromTo(sel + " .bg .c", { opacity: 0, y: 36, scale: 1.1, filter: "blur(6px)" },
+        { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "back.out(1.2)", stagger: st, immediateRender: false }, t);
+      // caja lima: se abre de izquierda a derecha y luego entran las letras
+      const CHIP = (tl, sel, t, st = 0.025) => {
+        tl.fromTo(sel + " .chip", { opacity: 0, scaleX: 0, rotate: -5, transformOrigin: "0% 50%" },
+          { opacity: 1, scaleX: 1, rotate: -2.5, duration: 0.32, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .chip .c", { opacity: 0, y: 18, filter: "blur(4px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.28, ease: "power3.out", stagger: st, immediateRender: false }, t + 0.1);
+        tl.fromTo(sel + " .chip", { scale: 1 }, { scale: 1.03, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.32); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, y: -18, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, t);
+      // baldosa: entra girando con rebote; el icono se dibuja
+      const TILE = (tl, sel, t, rot = -14) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: rot * 0.5, y: 24 }, { opacity: 1, scale: 1, rotate: rot / 4, y: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
+        tl.to(sel, { y: -8, duration: 1.4, ease: "sine.inOut" }, t + 0.5); };
+      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, filter: "blur(5px)", duration: 0.24, ease: "power2.in" }, t);
+      // cursor que llega y hace clic (destellos del isotipo)
+      const CLICK = (tl, sel, t, dx = 160, dy = 140) => {
+        tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
+        tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
+        tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.6, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(1.8)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+      const SBIN = (tl, sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      const SBOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, t);
+      // corte: zoom que se asienta con desenfoque y destello
+      const ENTER = (tl, cams, flash, o, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.06, filter: "blur(7px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.36, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.45 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+
+      // ref 03: píldora de cristal que se infla con rebote suave
+      const GLASS = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.6, y: 26, filter: "blur(8px)" }, { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04, immediateRender: false }, t + 0.1); };
+      // botón 3D: cae girando en 3D, se asienta y le pasa un brillo
+      const B3 = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, y: 90, rotationX: 55, scale: 0.7, transformPerspective: 900 }, { opacity: 1, y: 0, rotationX: 0, scale: 1, duration: 0.55, ease: "back.out(1.4)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 500, strokeDashoffset: 500 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
+        tl.fromTo(sel + " .brillo", { x: 0 }, { x: 560, duration: 0.6, ease: "power2.inOut", immediateRender: false }, t + 0.3);
+        tl.to(sel, { y: -10, duration: 1.2, ease: "sine.inOut" }, t + 0.55); };
+      // píldora de la lista azul: entra deslizando desde la derecha
+      const PILL = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .ic", { scale: 0, rotate: -90 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(1.8)", immediateRender: false }, t + 0.08);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04, immediateRender: false }, t + 0.15); };
+
+      // barrido lateral con desenfoque de movimiento (transición de este vídeo)
+      const WHIP = (tl, cams, flash, dir = 1) => {
+        tl.fromTo(cams, { x: 180 * dir, filter: "blur(14px)", scale: 1.06 }, { x: 0, filter: "blur(0px)", scale: 1.0, duration: 0.42, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.3 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0); };
+      const WHIPOUT = (tl, cams, t, dir = 1) => tl.to(cams, { x: -140 * dir, filter: "blur(12px)", duration: 0.2, ease: "power2.in" }, t);
+      const SM2 = (tl, sel, t) => tl.fromTo(sel + " .sm2", { opacity: 0, y: 12, filter: "blur(5px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+      // golpe de cámara
+      const SHAKE = (tl, sel, t) => tl.fromTo(sel, { x: 0, y: 0 }, { keyframes: [ { x: -14, y: 8, duration: 0.04 }, { x: 12, y: -6, duration: 0.04 }, { x: -8, y: 4, duration: 0.04 }, { x: 0, y: 0, duration: 0.06 } ], immediateRender: false }, t);
+
+      WHIP(tl, "#s6-cam", "#s6-fl", -1);
+      tl.to("#s6-cam", { scale: 1.05, duration: 3.72, ease: "none" }, 0.45);
+      SM(tl, "#s6-a", 0.13); BG(tl, "#s6-a", 0.71, 0.025);
+      // escríbenos: burbuja de chat con puntos de escritura y el contacto de la imagen de cierre
+      SBIN(tl, "#s6-sb", 0.1);
+      tl.fromTo("#s6-chat", { opacity: 0, scale: 0.4, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.6)", immediateRender: false }, 0.15);
+      tl.fromTo(["#s6-ic", "#s6-num"], { opacity: 0 }, { opacity: 0, duration: 0.01, immediateRender: true }, 0);
+      tl.fromTo("#s6-dots i", { y: 0 }, { keyframes: [{ y: -16, duration: 0.12 }, { y: 0, duration: 0.12 }], stagger: 0.08, repeat: 1, immediateRender: false }, 0.2);
+      tl.to("#s6-dots", { opacity: 0, duration: 0.12 }, 0.86);
+      tl.to("#s6-ic", { opacity: 1, duration: 0.01 }, 0.9);
+      tl.fromTo("#s6-ic", { scale: 0, rotate: -90 }, { scale: 1, rotate: 0, duration: 0.4, ease: "back.out(2)", immediateRender: false }, 0.9);
+      tl.to("#s6-num", { opacity: 1, duration: 0.01 }, 0.95);
+      tl.fromTo("#s6-num", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.45, ease: "power2.out", immediateRender: false }, 0.95);
+      OUT(tl, "#s6-a", 1.08);
+      SM(tl, "#s6-b", 1.13); BG(tl, "#s6-b", 1.85, 0.025);
+      OUT(tl, "#s6-b", 2.52);
+      // somos Prestaclick: el logo se revela con máscara y brillo
+      SM(tl, "#s6-c", 2.61);
+      tl.fromTo("#s6-logo .in", { opacity: 0, clipPath: "inset(0% 100% 0% 0% round 40px)" }, { opacity: 1, clipPath: "inset(0% 0% 0% 0% round 40px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 3.0);
+      tl.fromTo("#s6-logo .brillo", { x: 0 }, { x: 900, duration: 0.6, ease: "power2.inOut", immediateRender: false }, 3.35);
+      tl.to("#s6-fl", { opacity: 0.5, duration: 0.18, ease: "power2.in" }, 3.99);
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

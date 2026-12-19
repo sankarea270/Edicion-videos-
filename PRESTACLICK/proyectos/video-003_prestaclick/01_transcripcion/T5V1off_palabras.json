@@ -1,0 +1,110 @@
+[
+ {
+  "text": "Ysi",
+  "start": 0.5,
+  "end": 0.61,
+  "id": "w0"
+ },
+ {
+  "text": "quieres",
+  "start": 0.61,
+  "end": 1.01,
+  "id": "w1"
+ },
+ {
+  "text": "saber",
+  "start": 1.01,
+  "end": 1.29,
+  "id": "w2"
+ },
+ {
+  "text": "cuánto",
+  "start": 1.29,
+  "end": 1.62,
+  "id": "w3"
+ },
+ {
+  "text": "dinero",
+  "start": 1.62,
+  "end": 1.96,
+  "id": "w4"
+ },
+ {
+  "text": "podemos",
+  "start": 1.96,
+  "end": 2.36,
+  "id": "w5"
+ },
+ {
+  "text": "prestarte",
+  "start": 2.36,
+  "end": 2.9,
+  "id": "w6"
+ },
+ {
+  "text": "por",
+  "start": 3.03,
+  "end": 3.09,
+  "id": "w7"
+ },
+ {
+  "text": "tu",
+  "start": 3.09,
+  "end": 3.13,
+  "id": "w8"
+ },
+ {
+  "text": "artículo,",
+  "start": 3.21,
+  "end": 4.01,
+  "id": "w9"
+ },
+ {
+  "text": "te",
+  "start": 4.01,
+  "end": 4.13,
+  "id": "w10"
+ },
+ {
+  "text": "ofrecemos",
+  "start": 4.13,
+  "end": 4.68,
+  "id": "w11"
+ },
+ {
+  "text": "una",
+  "start": 4.68,
+  "end": 4.86,
+  "id": "w12"
+ },
+ {
+  "text": "tasación",
+  "start": 4.86,
+  "end": 5.35,
+  "id": "w13"
+ },
+ {
+  "text": "rápida",
+  "start": 5.35,
+  "end": 5.7,
+  "id": "w14"
+ },
+ {
+  "text": "y",
+  "start": 5.7,
+  "end": 5.78,
+  "id": "w15"
+ },
+ {
+  "text": "sin",
+  "start": 5.78,
+  "end": 5.88,
+  "id": "w16"
+ },
+ {
+  "text": "compromiso.",
+  "start": 5.99,
+  "end": 6.77,
+  "id": "w17"
+ }
+]

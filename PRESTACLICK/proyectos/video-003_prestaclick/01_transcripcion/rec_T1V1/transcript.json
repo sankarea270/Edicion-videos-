@@ -1,0 +1,122 @@
+[
+  {
+    "text": "Cusco,",
+    "start": 0.06,
+    "end": 0.41,
+    "id": "w0"
+  },
+  {
+    "text": "si",
+    "start": 0.41,
+    "end": 0.54,
+    "id": "w1"
+  },
+  {
+    "text": "acercas",
+    "start": 0.54,
+    "end": 0.97,
+    "id": "w2"
+  },
+  {
+    "text": "la",
+    "start": 0.97,
+    "end": 1.09,
+    "id": "w3"
+  },
+  {
+    "text": "fecha",
+    "start": 1.09,
+    "end": 1.4,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 1.4,
+    "end": 1.52,
+    "id": "w5"
+  },
+  {
+    "text": "tu",
+    "start": 1.52,
+    "end": 1.64,
+    "id": "w6"
+  },
+  {
+    "text": "pago",
+    "start": 1.64,
+    "end": 2,
+    "id": "w7"
+  },
+  {
+    "text": "de",
+    "start": 2,
+    "end": 2.16,
+    "id": "w8"
+  },
+  {
+    "text": "tu",
+    "start": 2.16,
+    "end": 2.25,
+    "id": "w9"
+  },
+  {
+    "text": "crédito",
+    "start": 2.35,
+    "end": 2.84,
+    "id": "w10"
+  },
+  {
+    "text": "y",
+    "start": 2.84,
+    "end": 2.93,
+    "id": "w11"
+  },
+  {
+    "text": "no",
+    "start": 2.93,
+    "end": 3.03,
+    "id": "w12"
+  },
+  {
+    "text": "tienes",
+    "start": 3.03,
+    "end": 3.33,
+    "id": "w13"
+  },
+  {
+    "text": "el",
+    "start": 3.39,
+    "end": 3.44,
+    "id": "w14"
+  },
+  {
+    "text": "dinero",
+    "start": 3.44,
+    "end": 3.72,
+    "id": "w15"
+  },
+  {
+    "text": "completo,",
+    "start": 3.8,
+    "end": 4.49,
+    "id": "w16"
+  },
+  {
+    "text": "esto",
+    "start": 4.49,
+    "end": 4.7,
+    "id": "w17"
+  },
+  {
+    "text": "te",
+    "start": 4.7,
+    "end": 4.82,
+    "id": "w18"
+  },
+  {
+    "text": "interesa.",
+    "start": 4.82,
+    "end": 5.44,
+    "id": "w19"
+  }
+]
