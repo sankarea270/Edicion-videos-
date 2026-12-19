@@ -69,3 +69,6 @@
 
 ## v009 (19-12-2026)
 - Según la imagen de referencia del usuario («están rectas y sincronizadas»): casi sin perspectiva (perspective 9000: las laterales no se deforman en trapecio, bordes alineados), tarjetas 440×380 pegadas entre sí (radio 462 = heptágono), girando juntas. Render `04_versiones/v009.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v008`, `v009`.
+
+## v010 (19-12-2026)
+- Tarjetas del carrusel verticales con la proporción del reel (9:16, 300×533) y separadas entre sí (radio 400, hueco ≈ 85 px); mismo cilindro recto y sincronizado. Imágenes `assets/img/carrusel/*_v10.jpg`. Render `04_versiones/v010.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v010`.
