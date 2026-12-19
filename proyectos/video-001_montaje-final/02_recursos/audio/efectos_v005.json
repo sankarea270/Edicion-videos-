@@ -1,0 +1,427 @@
+[
+ {
+  "t": 0.05,
+  "tipo": "riser",
+  "archivo": "usuario:Riser_1"
+ },
+ {
+  "t": 0.25,
+  "tipo": "impact",
+  "archivo": "subbass_2_hybrid"
+ },
+ {
+  "t": 1.0,
+  "tipo": "pop",
+  "archivo": "garna_pop_02"
+ },
+ {
+  "t": 3.3,
+  "tipo": "click",
+  "archivo": "usuario:mouse_click_1"
+ },
+ {
+  "t": 4.37,
+  "tipo": "whoosh",
+  "archivo": "woosh_9"
+ },
+ {
+  "t": 5.6,
+  "tipo": "swoosh",
+  "archivo": "paula_air_cut"
+ },
+ {
+  "t": 6.0,
+  "tipo": "impact",
+  "archivo": "wooshboom_4"
+ },
+ {
+  "t": 7.0,
+  "tipo": "whoosh",
+  "archivo": "negativist_camtrans_3"
+ },
+ {
+  "t": 7.5,
+  "tipo": "glitch",
+  "archivo": "dusty_glitch_2"
+ },
+ {
+  "t": 7.6,
+  "tipo": "error",
+  "archivo": "ui_error_01"
+ },
+ {
+  "t": 8.25,
+  "tipo": "swoosh",
+  "archivo": "infographic_swish"
+ },
+ {
+  "t": 8.25,
+  "tipo": "shutter",
+  "archivo": "usuario:shutter_6"
+ },
+ {
+  "t": 10.68,
+  "tipo": "pop",
+  "archivo": "garna_pop_10"
+ },
+ {
+  "t": 11.25,
+  "tipo": "whoosh",
+  "archivo": "woosh_5"
+ },
+ {
+  "t": 11.43,
+  "tipo": "sweep",
+  "archivo": "swoosh_transition_3"
+ },
+ {
+  "t": 11.9,
+  "tipo": "glitch",
+  "archivo": "dusty_glitch_3"
+ },
+ {
+  "t": 12.6,
+  "tipo": "pop",
+  "archivo": "garna_pop_06"
+ },
+ {
+  "t": 14.0,
+  "tipo": "click",
+  "archivo": "bant_clicks_3"
+ },
+ {
+  "t": 14.6,
+  "tipo": "whoosh",
+  "archivo": "woosh_7"
+ },
+ {
+  "t": 15.7,
+  "tipo": "pop",
+  "archivo": "garna_pop_03"
+ },
+ {
+  "t": 16.43,
+  "tipo": "sweep",
+  "archivo": "swoosh_transition_5"
+ },
+ {
+  "t": 16.75,
+  "tipo": "glitch",
+  "archivo": "dusty_glitch_1"
+ },
+ {
+  "t": 16.85,
+  "tipo": "error",
+  "archivo": "ui_error_04"
+ },
+ {
+  "t": 17.5,
+  "tipo": "whoosh",
+  "archivo": "quickwhoosh_1"
+ },
+ {
+  "t": 17.75,
+  "tipo": "click",
+  "archivo": "bant_clicks_5"
+ },
+ {
+  "t": 19.15,
+  "tipo": "impact",
+  "archivo": "tittle_4"
+ },
+ {
+  "t": 19.6,
+  "tipo": "swoosh",
+  "archivo": "infographic_slide"
+ },
+ {
+  "t": 20.25,
+  "tipo": "click",
+  "archivo": "bant_clicks_6"
+ },
+ {
+  "t": 20.42,
+  "tipo": "pop",
+  "archivo": "garna_pop_07"
+ },
+ {
+  "t": 21.28,
+  "tipo": "whoosh",
+  "archivo": "woosh_2"
+ },
+ {
+  "t": 21.3,
+  "tipo": "impact",
+  "archivo": "subbass_5_slow"
+ },
+ {
+  "t": 21.26,
+  "tipo": "light",
+  "archivo": "flash_light_2"
+ },
+ {
+  "t": 21.47,
+  "tipo": "accent",
+  "archivo": "infographic_shine"
+ },
+ {
+  "t": 21.52,
+  "tipo": "pop",
+  "archivo": "garna_pop_05"
+ },
+ {
+  "t": 22.28,
+  "tipo": "click",
+  "archivo": "usuario:mouse_click_3"
+ },
+ {
+  "t": 22.94,
+  "tipo": "pop",
+  "archivo": "infographic_pop"
+ },
+ {
+  "t": 24.83,
+  "tipo": "click",
+  "archivo": "usuario:bant_clicks_4"
+ },
+ {
+  "t": 25.51,
+  "tipo": "pop",
+  "archivo": "garna_pop_01"
+ },
+ {
+  "t": 27.3,
+  "tipo": "whoosh",
+  "archivo": "swoosh_transition_1"
+ },
+ {
+  "t": 27.3,
+  "tipo": "impact",
+  "archivo": "tittle_3"
+ },
+ {
+  "t": 27.5,
+  "tipo": "pop",
+  "archivo": "bant_infographic_3"
+ },
+ {
+  "t": 27.9,
+  "tipo": "pop",
+  "archivo": "bant_infographic_7"
+ },
+ {
+  "t": 28.3,
+  "tipo": "pop",
+  "archivo": "bant_infographic_11"
+ },
+ {
+  "t": 27.7,
+  "tipo": "type",
+  "archivo": "infographic_digital_pops"
+ },
+ {
+  "t": 29.25,
+  "tipo": "msg",
+  "archivo": "idea_pop_ding_1"
+ },
+ {
+  "t": 29.4,
+  "tipo": "msg",
+  "archivo": "idea_pop_ding_2"
+ },
+ {
+  "t": 29.55,
+  "tipo": "msg",
+  "archivo": "idea_pop_ding_3"
+ },
+ {
+  "t": 30.24,
+  "tipo": "whoosh",
+  "archivo": "woosh_3"
+ },
+ {
+  "t": 30.5,
+  "tipo": "pop",
+  "archivo": "infographic_bubbles"
+ },
+ {
+  "t": 31.53,
+  "tipo": "sweep",
+  "archivo": "swoosh_transition_4"
+ },
+ {
+  "t": 32.4,
+  "tipo": "swoosh",
+  "archivo": "infographic_swoosh"
+ },
+ {
+  "t": 32.65,
+  "tipo": "impact",
+  "archivo": "tittle_1"
+ },
+ {
+  "t": 34.47,
+  "tipo": "whoosh",
+  "archivo": "woosh_4"
+ },
+ {
+  "t": 34.7,
+  "tipo": "pop",
+  "archivo": "infographic_plops"
+ },
+ {
+  "t": 35.35,
+  "tipo": "pop",
+  "archivo": "garna_pop_08"
+ },
+ {
+  "t": 36.3,
+  "tipo": "pop",
+  "archivo": "garna_pop_09"
+ },
+ {
+  "t": 36.85,
+  "tipo": "pop",
+  "archivo": "bant_infographic_6"
+ },
+ {
+  "t": 37.63,
+  "tipo": "whoosh",
+  "archivo": "woosh_8"
+ },
+ {
+  "t": 37.93,
+  "tipo": "sweep",
+  "archivo": "paula_air_swhish"
+ },
+ {
+  "t": 38.57,
+  "tipo": "click",
+  "archivo": "bant_clicks_1"
+ },
+ {
+  "t": 38.97,
+  "tipo": "impact",
+  "archivo": "wooshboom_1"
+ },
+ {
+  "t": 40.43,
+  "tipo": "whoosh",
+  "archivo": "woosh_1"
+ },
+ {
+  "t": 40.6,
+  "tipo": "click",
+  "archivo": "usuario:mouse_click_2"
+ },
+ {
+  "t": 41.0,
+  "tipo": "pop",
+  "archivo": "infographic_pops"
+ },
+ {
+  "t": 41.2,
+  "tipo": "impact",
+  "archivo": "tittle_2"
+ },
+ {
+  "t": 42.8,
+  "tipo": "click",
+  "archivo": "bant_clicks_2"
+ },
+ {
+  "t": 44.13,
+  "tipo": "impact",
+  "archivo": "subbass_4_dark"
+ },
+ {
+  "t": 45.95,
+  "tipo": "pop",
+  "archivo": "infographic_accept"
+ },
+ {
+  "t": 46.43,
+  "tipo": "pop",
+  "archivo": "infographic_access"
+ },
+ {
+  "t": 47.8,
+  "tipo": "impact",
+  "archivo": "wooshboom_2"
+ },
+ {
+  "t": 48.33,
+  "tipo": "click",
+  "archivo": "bant_clicks_7"
+ },
+ {
+  "t": 49.57,
+  "tipo": "swoosh",
+  "archivo": "infographic_woosh"
+ },
+ {
+  "t": 50.8,
+  "tipo": "click",
+  "archivo": "usuario:mouse_click_5"
+ },
+ {
+  "t": 51.47,
+  "tipo": "whoosh",
+  "archivo": "wooshboom_3"
+ },
+ {
+  "t": 51.95,
+  "tipo": "impact",
+  "archivo": "subbass_7_space"
+ },
+ {
+  "t": 52.47,
+  "tipo": "swoosh",
+  "archivo": "infographic_swooshes"
+ },
+ {
+  "t": 52.63,
+  "tipo": "pop",
+  "archivo": "bant_beep_1"
+ },
+ {
+  "t": 53.13,
+  "tipo": "type",
+  "archivo": "usuario:typewriter_3"
+ },
+ {
+  "t": 55.2,
+  "tipo": "msg",
+  "archivo": "bant_beep_4"
+ },
+ {
+  "t": 55.5,
+  "tipo": "whoosh",
+  "archivo": "wooshboom_5"
+ },
+ {
+  "t": 55.83,
+  "tipo": "accent",
+  "archivo": "infographic_hitech"
+ },
+ {
+  "t": 56.2,
+  "tipo": "light",
+  "archivo": "flash_light_1"
+ },
+ {
+  "t": 59.0,
+  "tipo": "hit",
+  "archivo": "subbass_6_dark2"
+ },
+ {
+  "t": 59.0,
+  "tipo": "whoosh",
+  "archivo": "wooshboom_8"
+ },
+ {
+  "t": 59.1,
+  "tipo": "light",
+  "archivo": "flash_light_5"
+ }
+]

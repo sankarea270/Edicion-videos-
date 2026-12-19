@@ -42,3 +42,11 @@
   piscina ni lago (lotes, camino, casa, entrada; `02_recursos/imagenes/`), más los rótulos «en habita.pe», «creamos videos»,
   «lanzamos anuncios», ahora sincronizados con la voz. Efectos de esos rótulos re-sincronizados (`mezcla_v004.py`).
 - Check: 0 errores. Render `04_versiones/v004.mp4`.
+
+## v005 (19-12-2026)
+- 0:08 sin piscina ni lago: interior de una casa latina sencilla (Mixkit 8733, opción elegida por el usuario; en Mixkit no hay
+  fachadas de casas sudamericanas normales). A lo ancho sobre fondo desenfocado de la misma toma.
+- Carrusel en órbita alrededor del presentador: las tarjetas pasan por delante y por detrás de él (silueta recortada con
+  rembg u2net_human_seg, `02_recursos/imagenes/silueta_t3.py` → `assets/video/t3_silueta.webm`), solo cambian de escala
+  (sin deformarse), más dinámico y con borde verde.
+- Check: 0 errores. Render `04_versiones/v005.mp4`: 62,5 s, −13,7 LUFS, pico −1,0 dBFS.
