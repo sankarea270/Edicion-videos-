@@ -20,7 +20,7 @@ Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el
 Carpeta `PRESTACLICK/` separada de Habita: `CLAUDE.md` propio, `MARCA/` (logos, paleta #021242 #002BE8 #DEF989 #CAD2F8 #F8F7F4,
 tipografía Rubik, imagen de cierre que va al final de cada vídeo), `REFERENCIAS/ref01` y `ref02`, `brutos/`, `proyectos/`, `entregas/`.
 Vídeo 1 (`PRESTACLICK/proyectos/video-001_prestaclick/`): **v007 en revisión** (sin subtítulos, rótulos secundarios a la altura del ombligo). Historial en su `NOTAS.md`.
-Vídeo 2 (`PRESTACLICK/proyectos/video-002_prestaclick/`): **v001 en revisión** (estilo del vídeo 1 + ref 03: píldoras de cristal, botones 3D, escena azul con rejilla; música Mixkit 130; 50 efectos). Notas en su `NOTAS.md`.
+Vídeo 2 (`PRESTACLICK/proyectos/video-002_prestaclick/`): **v002 en revisión** (v002: texto abajo e iconos arriba en «estos artículos») (estilo del vídeo 1 + ref 03: píldoras de cristal, botones 3D, escena azul con rejilla; música Mixkit 130; 50 efectos). Notas en su `NOTAS.md`.
 
 ## Espacio High Academy (cliente nuevo, 18-12-2026)
 Carpeta `HIGH-ACADEMY/` separada: `CLAUDE.md` propio, `MARCA/` (logo transparente y con disco blanco, paleta medida del logo,

@@ -87,7 +87,11 @@
     .pill.top { background: #DEF989; color: #021242; border-color: #f2ffc4; }
     .pill.top .ic { background: #021242; } .pill.top .ic svg * { stroke: #DEF989; }
 
-    #s1-l2 { top: 395px; }
+    #s1-l2 { top: 1435px; }
+    .tw { position: absolute; opacity: 0; z-index: 7; }
+    .tile.obj { position: relative; left: 0; top: 0; opacity: 1; overflow: hidden; }
+    .tile.obj .brillo { position: absolute; top: -40px; left: -120px; width: 70px; height: 300px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.75), rgba(255,255,255,0)); }
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
 
@@ -95,13 +99,37 @@
     <div class="sombra"></div>
     <div class="gw" style="top:250px" data-layout-allow-overlap><div class="glass" id="s1-loc" data-layout-allow-overlap><div class="ic"><svg viewBox="0 0 100 100"><path d="M50 92 C50 92 20 60 20 38 C20 20 34 8 50 8 C66 8 80 20 80 38 C80 60 50 92 50 92 Z"/><circle class="lima" cx="50" cy="38" r="11"/></svg></div>Cusco</div></div>
     <div class="tt " id="s1-a" style="top:175px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">¿necesitas</div><div class="bg" style="font-size:140px"><span class="c">d</span><span class="c">i</span><span class="c">n</span><span class="c">e</span><span class="c">r</span><span class="c">o</span></div><div class="chip" style="font-size:112px"><span class="c">r</span><span class="c">á</span><span class="c">p</span><span class="c">i</span><span class="c">d</span><span class="c">o</span></div></div>
-    <div class="tt " id="s1-b" style="top:170px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">¿tienes alguno de</div><div class="bg" style="font-size:150px"><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">o</span><span class="c">s</span></div></div>
+    <div class="tt " id="s1-b" style="top:1210px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">¿tienes alguno de</div><div class="bg" style="font-size:150px"><span class="c">e</span><span class="c">s</span><span class="c">t</span><span class="c">o</span><span class="c">s</span></div></div>
     <div class="tt" id="s1-l2" data-layout-allow-overlap><div class="bg" style="font-size:118px"><span class="c">a</span><span class="c">r</span><span class="c">t</span><span class="c">í</span><span class="c">c</span><span class="c">u</span><span class="c">l</span><span class="c">o</span><span class="c">s</span><span class="c">?</span></div></div>
-    <div class="sombrab" id="s1-sb" style="top:1000px"></div>
-    <div class="tile " id="s1-t1" style="left:60px;top:1080px;width:190px;height:190px;border-radius:44px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:28px;top:28px;width:133px;height:133px"><rect x="28" y="8" width="44" height="84" rx="10"/><path d="M42 18 L58 18"/><circle class="lima" cx="50" cy="78" r="5"/></svg></div>
-    <div class="tile lima" id="s1-t2" style="left:830px;top:1080px;width:190px;height:190px;border-radius:44px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:28px;top:28px;width:133px;height:133px"><rect x="18" y="20" width="64" height="44" rx="6"/><path d="M8 78 L92 78 L84 66 L16 66 Z"/><path class="lima" d="M30 52 L44 38 L54 46 L70 32"/></svg></div>
-    <div class="tile lima" id="s1-t3" style="left:60px;top:1320px;width:190px;height:190px;border-radius:44px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:28px;top:28px;width:133px;height:133px"><path d="M16 62 L16 52 C16 30 32 16 50 16 C68 16 84 30 84 52 L84 62"/><rect x="10" y="56" width="18" height="30" rx="7"/><rect x="72" y="56" width="18" height="30" rx="7"/><path class="lima" d="M40 46 L46 46 M54 46 L60 46"/></svg></div>
-    <div class="tile " id="s1-t4" style="left:830px;top:1320px;width:190px;height:190px;border-radius:44px" data-layout-allow-overlap><svg viewBox="0 0 100 100" style="left:28px;top:28px;width:133px;height:133px"><rect x="10" y="30" width="80" height="56" rx="10"/><path d="M34 30 L40 18 L60 18 L66 30"/><circle class="lima" cx="50" cy="58" r="15"/></svg></div>
+    <div class="sombrab" id="s1-sb" style="top:1080px"></div>
+    <div class="tw" id="s1-t1" style="left:60px;top:380px;width:190px;height:190px" data-layout-allow-overlap><div class="tile obj " style="width:190px;height:190px;border-radius:44px"><svg viewBox="0 0 100 100" style="left:25px;top:25px;width:141px;height:141px"><defs>
+<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
+<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
+<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
+<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
+</defs><rect x="27" y="5" width="46" height="90" rx="11" style="fill:url(#gCuer)"/><rect x="31" y="11" width="38" height="76" rx="7" style="fill:url(#gPant)"/><rect x="43" y="14" width="14" height="4" rx="2" style="fill:#021242"/><rect x="36" y="26" width="12" height="12" rx="3" style="fill:#DEF989"/><rect x="52" y="26" width="12" height="12" rx="3" style="fill:#CAD2F8"/><rect x="36" y="42" width="12" height="12" rx="3" style="fill:#CAD2F8"/><rect x="52" y="42" width="12" height="12" rx="3" style="fill:#DEF989"/><rect x="36" y="64" width="28" height="14" rx="7" style="fill:#DEF989"/><path d="M33 13 L50 13 L33 50 Z" style="fill:#fff;opacity:.16"/></svg><div class="brillo"></div></div></div>
+    <div class="tw" id="s1-t2" style="left:290px;top:190px;width:190px;height:190px" data-layout-allow-overlap><div class="tile obj lima" style="width:190px;height:190px;border-radius:44px"><svg viewBox="0 0 100 100" style="left:25px;top:25px;width:141px;height:141px"><defs>
+<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
+<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
+<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
+<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
+</defs><rect x="16" y="14" width="68" height="48" rx="6" style="fill:url(#gNavy)"/><rect x="20" y="18" width="60" height="40" rx="3" style="fill:url(#gPant)"/><path d="M27 48 L39 36 L49 43 L63 27 L72 31" style="fill:none;stroke:#DEF989;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"/><circle cx="63" cy="27" r="3.4" style="fill:#fff"/><path d="M6 66 L94 66 L88 78 Q87 80 84 80 L16 80 Q13 80 12 78 Z" style="fill:url(#gBase)"/><rect x="40" y="66" width="20" height="4" rx="2" style="fill:#021242;opacity:.45"/><path d="M22 20 L44 20 L22 46 Z" style="fill:#fff;opacity:.14"/></svg><div class="brillo"></div></div></div>
+    <div class="tw" id="s1-t3" style="left:600px;top:190px;width:190px;height:190px" data-layout-allow-overlap><div class="tile obj lima" style="width:190px;height:190px;border-radius:44px"><svg viewBox="0 0 100 100" style="left:25px;top:25px;width:141px;height:141px"><defs>
+<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
+<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
+<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
+<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
+</defs><path d="M17 60 L17 50 C17 28 32 13 50 13 C68 13 83 28 83 50 L83 60" style="fill:none;stroke:url(#gNavy);stroke-width:8;stroke-linecap:round"/><rect x="7" y="52" width="24" height="38" rx="11" style="fill:url(#gNavy)"/><rect x="69" y="52" width="24" height="38" rx="11" style="fill:url(#gNavy)"/><rect x="22" y="56" width="10" height="30" rx="5" style="fill:#002BE8"/><rect x="68" y="56" width="10" height="30" rx="5" style="fill:#002BE8"/><rect x="11" y="58" width="5" height="16" rx="2.5" style="fill:#fff;opacity:.35"/><rect x="73" y="58" width="5" height="16" rx="2.5" style="fill:#fff;opacity:.35"/></svg><div class="brillo"></div></div></div>
+    <div class="tw" id="s1-t4" style="left:830px;top:380px;width:190px;height:190px" data-layout-allow-overlap><div class="tile obj " style="width:190px;height:190px;border-radius:44px"><svg viewBox="0 0 100 100" style="left:25px;top:25px;width:141px;height:141px"><defs>
+<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
+<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
+<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
+<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
+</defs><path d="M36 28 L41 18 Q42 16 45 16 L57 16 Q60 16 61 18 L66 28 Z" style="fill:url(#gBase)"/><rect x="8" y="26" width="84" height="60" rx="12" style="fill:url(#gCuer)"/><rect x="8" y="44" width="84" height="26" style="fill:#CAD2F8;opacity:.6"/><circle cx="50" cy="57" r="22" style="fill:url(#gNavy)"/><circle cx="50" cy="57" r="16" style="fill:url(#gLente)"/><circle cx="44" cy="51" r="4.5" style="fill:#fff;opacity:.85"/><circle cx="56" cy="63" r="2" style="fill:#fff;opacity:.5"/><rect x="72" y="32" width="12" height="7" rx="3" style="fill:#DEF989"/><circle cx="19" cy="36" r="4" style="fill:#002BE8"/></svg><div class="brillo"></div></div></div>
     <div class="flash" id="s1-fl"></div>
   </div>
   <script>
@@ -160,13 +188,15 @@
       tl.to("#s1-loc", { opacity: 0, y: -30, scale: 0.9, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, 0.8);
       SM(tl, "#s1-a", 0.88); BG(tl, "#s1-a", 1.25); CHIP(tl, "#s1-a", 1.68, 0.03);
       OUT(tl, "#s1-a", 2.16);
+      SBIN(tl, "#s1-sb", 2.2);
       SM(tl, "#s1-b", 2.25); BG(tl, "#s1-b", 3.02, 0.03);
       tl.fromTo("#s1-l2 .c", { opacity: 0, y: 40, scale: 1.1, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.34, ease: "back.out(1.3)", stagger: 0.02, immediateRender: false }, 3.35);
-      // los artículos salen en abanico desde detrás de ella (ref 03) y se colocan en espejo a los lados
-      SBIN(tl, "#s1-sb", 3.3);
-      [["#s1-t1", 3.37, 380, 0, -14], ["#s1-t2", 3.47, -380, 0, 14], ["#s1-t3", 3.57, 380, -240, -14], ["#s1-t4", 3.67, -380, -240, 14]].forEach(([s, t, dx, dy, rt]) => {
-        tl.fromTo(s, { opacity: 0, x: dx, y: dy, scale: 0.3, rotate: rt * 3 }, { opacity: 1, x: 0, y: 0, scale: 1, rotate: rt / 4, duration: 0.5, ease: "back.out(1.3)", immediateRender: false }, t);
-        tl.fromTo(s + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04, immediateRender: false }, t + 0.12); });
+      // v002: los artículos salen desde detrás de su cabeza en abanico y quedan en arco arriba, en espejo;
+      // cada uno gira en 3D al caer, lo cruza un brillo y luego flota con su propio vaivén
+      [["#s1-t1", 3.37, 420, 280, -10, -1], ["#s1-t2", 3.47, 190, 400, 8, 1], ["#s1-t3", 3.57, -120, 400, -8, -1], ["#s1-t4", 3.67, -350, 280, 10, 1]].forEach(([s, t, dx, dy, rt, k]) => {
+        tl.fromTo(s, { opacity: 0, x: dx, y: dy, scale: 0.25, rotate: rt * 3, rotationY: 70 * k }, { opacity: 1, x: 0, y: 0, scale: 1, rotate: rt / 3, rotationY: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, t);
+        tl.fromTo(s + " .brillo", { x: 0 }, { x: 420, duration: 0.36, ease: "power2.inOut", immediateRender: false }, t + 0.15);
+        tl.fromTo(s + " .tile", { y: 0, rotate: 0 }, { y: -14, rotate: 4 * k, duration: 4.2 - t - 0.2, ease: "sine.inOut", immediateRender: false }, t + 0.2); });
       tl.to("#s1-fl", { opacity: 0.5, duration: 0.2, ease: "power2.in" }, 4.0);
       window.__timelines["s1"] = tl;
     })();
