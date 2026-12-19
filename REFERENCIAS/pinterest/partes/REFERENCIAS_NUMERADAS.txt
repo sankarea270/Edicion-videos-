@@ -3,3 +3,4 @@ Referencias de Pinterest numeradas (carpeta partes/):
   video06            -> referencia 6: https://es.pinterest.com/pin/1100004277771101481/
   video07            -> referencia 7: https://es.pinterest.com/pin/1147010598889098412/
   video08            -> referencia 8: https://es.pinterest.com/pin/1117103882595976942/
+  video09            -> referencia 9: https://es.pinterest.com/pin/673640056812135904/ (carrusel, vídeo 1 Habita)

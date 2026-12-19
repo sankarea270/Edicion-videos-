@@ -50,3 +50,9 @@
   rembg u2net_human_seg, `02_recursos/imagenes/silueta_t3.py` → `assets/video/t3_silueta.webm`), solo cambian de escala
   (sin deformarse), más dinámico y con borde verde.
 - Check: 0 errores. Render `04_versiones/v005.mp4`: 62,5 s, −13,7 LUFS, pico −1,0 dBFS.
+
+## v006 (19-12-2026)
+- «tres errores» (5,6–6,2 s): se quitan el corte de aire (paula_air_cut) y el golpe (wooshboom_4), que sonaban raros; ahora un whoosh corto y limpio en el reencuadre (quickwhoosh_1, 5,6 s) y un acento de título (tittle_3) cuando aparece «errores» (6,22 s).
+- Carrusel 0:21–0:27 según la referencia 9 de Pinterest (`REFERENCIAS/pinterest/partes/video09`): 7 tarjetas (antes 8), más grandes (300×420), sin borde, esquinas redondeadas y sombra suave; giro en cilindro con perspectiva (las laterales giran en 3D), a velocidad constante y entrada suave.
+- Cierre: imagen enviada por el usuario (`assets/img/cierre-habita-usuario-v2.png`).
+- Archivos: `03_escenas/reel/construir_v006.py`, `02_recursos/audio/mezcla_v006.py`; render `04_versiones/v006.mp4` (62,5 s); check 0 errores; snapshots en `05_revision/snapshots/v006`.

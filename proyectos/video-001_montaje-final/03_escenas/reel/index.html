@@ -37,9 +37,9 @@
       #car { z-index: 3; pointer-events: none; }
       #silw { z-index: 5; transform-origin: 540px 700px; }
       #silw video { object-fit: cover; }
-      .ct { position: absolute; left: 0; top: 0; width: 270px; height: 378px; }
-      .ct .cin { position: absolute; inset: 0; border-radius: 24px; overflow: hidden; opacity: 0;
-        border: 5px solid #23a74f; box-shadow: 0 0 28px rgba(35,167,79,.55), 0 18px 40px rgba(0,0,0,.35); }
+      .ct { position: absolute; left: 0; top: 0; width: 300px; height: 420px; }
+      .ct .cin { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; opacity: 0;
+        box-shadow: 0 26px 50px rgba(0,0,0,.38), 0 6px 14px rgba(0,0,0,.22); }
       .ct img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
       .ct .sh { position: absolute; inset: 0; background: #06120b; opacity: 0; }
       #car .rot { z-index: 10; }
@@ -103,7 +103,7 @@
       </div>
       <!-- 0:21,3–0:27,2 · carrusel con las imágenes del usuario sin piscina ni lago + rótulos -->
       <div class="full" id="car" data-layout-allow-occlusion data-layout-allow-overlap>
-        <div class="ct"><div class="cin"><img src="assets/img/carrusel/casa.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/entrada.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/casa.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/entrada.jpg" alt=""><div class="sh"></div></div></div>
+        <div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/entrada_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/casa_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/lotes_v6.jpg" alt=""><div class="sh"></div></div></div><div class="ct"><div class="cin"><img src="assets/img/carrusel/camino_v6.jpg" alt=""><div class="sh"></div></div></div>
         <div class="full" id="silw"><video id="sil" class="clip full" data-start="21.26" data-duration="6.25" src="assets/video/t3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-track-index="9"></video></div>
         <div class="rot sm" id="k1" style="top:1180px"><span class="w">en</span></div>
         <div class="rot bg verde" id="k2" style="top:1242px"><span class="c">h</span><span class="c">a</span><span class="c">b</span><span class="c">i</span><span class="c">t</span><span class="c">a</span><span class="c">.</span><span class="c">p</span><span class="c">e</span></div>
@@ -126,9 +126,9 @@
       <div class="full" id="flash"></div>
       <!-- 0:59 · cierre: imagen de Habita (la de todos los vídeos) -->
       <div class="full clip" id="cierre" data-start="59.0" data-duration="3.5" data-track-index="5">
-        <img id="cierre-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
+        <img id="cierre-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario-v2.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
       </div>
-      <audio id="audio" class="clip" src="assets/audio/mezcla_v005.wav" data-start="0" data-duration="62.5" data-track-index="6" data-volume="1"></audio>
+      <audio id="audio" class="clip" src="assets/audio/mezcla_v006.wav" data-start="0" data-duration="62.5" data-track-index="6" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
@@ -161,15 +161,17 @@
       // 0:21,26 · toma limpia (tapa el carrusel con piscinas del montaje) + carrusel nuevo y rótulos al ritmo de la voz
       tl.set("#t3w", { opacity: 1 }, 21.26);
       tl.set("#t3w", { opacity: 0 }, 27.5);
-      // carrusel en órbita: 8 tarjetas en un anillo alrededor del presentador; delante (z 8) o detrás de su silueta (z 2)
-      const CTS = Array.from(document.querySelectorAll("#car .ct")); const NC = CTS.length; const orb = { a: 0.35 };
+      // carrusel en cilindro (ref. 9): 7 tarjetas alrededor del presentador; delante (z 8) o detrás de su silueta (z 2);
+      // las laterales giran en 3D hacia fuera; velocidad constante (ease none) para un movimiento fluido
+      const CTS = Array.from(document.querySelectorAll("#car .ct")); const NC = CTS.length; const orb = { a: 0.45 };
       const PLACE = () => CTS.forEach((el, i) => {
-        const th = orb.a + i * 2 * Math.PI / NC, c = Math.cos(th), k = (1 + c) / 2;
-        gsap.set(el, { x: 405 + 440 * Math.sin(th), y: 600 + 170 * k, scale: 0.56 + 0.44 * k, zIndex: c > 0 ? 8 : 2 });
-        gsap.set(el.querySelector(".sh"), { opacity: 0.45 * (1 - k) }); });
+        const th = orb.a + i * 2 * Math.PI / NC, c = Math.cos(th), s = Math.sin(th), k = (1 + c) / 2;
+        gsap.set(el, { x: 390 + 430 * s, y: 585 + 150 * k, scale: 0.6 + 0.4 * k, rotationY: 52 * s, transformPerspective: 1400,
+          zIndex: c > 0 ? 8 : 2 });
+        gsap.set(el.querySelector(".sh"), { opacity: 0.5 * (1 - k) }); });
       PLACE();
-      tl.fromTo(orb, { a: 0.35 }, { a: 0.35 - 2 * Math.PI * 0.85, duration: 5.75, ease: "power1.inOut", immediateRender: false, onUpdate: PLACE }, 21.4);
-      tl.fromTo("#car .cin", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.7)", stagger: 0.05, immediateRender: false }, 21.45);
+      tl.fromTo(orb, { a: 0.45 }, { a: 0.45 - 2 * Math.PI * 0.9, duration: 5.75, ease: "none", immediateRender: false, onUpdate: PLACE }, 21.4);
+      tl.fromTo("#car .cin", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out", stagger: 0.05, immediateRender: false }, 21.45);
       tl.fromTo("#silw", { scale: 1.22, filter: "blur(16px)" }, { scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out", immediateRender: false }, 21.28);
       const PAL = (sm, bg, a, b, fin) => {
         tl.fromTo(sm + " .w", { opacity: 0, y: 10, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out", immediateRender: false }, a);
@@ -178,7 +180,7 @@
       PAL("#k1", "#k2", 21.36, 21.45, 22.12);
       PAL("#k3", "#k4", 22.26, 22.91, 24.62);
       PAL("#k5", "#k6", 24.81, 25.48, 27.12);
-      tl.to("#car .cin", { opacity: 0, scale: 0.8, filter: "blur(8px)", duration: 0.2, ease: "power2.in", stagger: 0.02 }, 27.05);
+      tl.to("#car .cin", { opacity: 0, scale: 0.9, filter: "blur(6px)", duration: 0.22, ease: "power2.in", stagger: 0.015 }, 27.03);
       // 0:27.3 · métricas
       tl.fromTo("#met", { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, 27.3);
       tl.fromTo("#mcab", { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", immediateRender: false }, 27.3);
