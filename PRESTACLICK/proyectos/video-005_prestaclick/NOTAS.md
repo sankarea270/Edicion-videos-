@@ -1,0 +1,78 @@
+# Prestaclick · vídeo 5 — «¿Necesitas un poco de dinero extra?»
+
+**Brutos:** `PRESTACLICK/brutos/video-005/`, subidos por el usuario el 20-12-2026 (solo lectura, no se suben a GitHub).
+- Tomas de cámara: T1V5, T2V5, T3V5, T5V5 y T6V5 (2160×3840, 30 fps).
+- T4V5_off es voz en off (árboles y plaza grabados con el móvil). Solo se usa su audio.
+
+**Transcripción:** Whisper medium y Parakeet v3, en español (`01_transcripcion/`).
+- Los tiempos de las palabras clave se comprobaron con la energía de la voz:
+  - banda 200–3500 Hz para vocales;
+  - banda 3–12 kHz para las consonantes finales.
+- Correcciones evidentes: gaso → gasto, Ylo → Y lo, PrestaClick → Prestaclick, cuanto → cuánto, o → ¿o, liquidez. → liquidez?
+- Whisper junta «tú,¿necesitas» y «pendiente,¿necesitas»; se separan en el silencio que mide la energía.
+
+**Guion montado:**
+> ¡Oye, tú! ¿Necesitas un poco de dinero extra? Tal vez tienes un gasto pendiente, ¿necesitas hacer una compra?
+> ¿O simplemente necesitas liquidez? Porque sabemos que tu tiempo vale, te ofrecemos una atención rápida, personalizada
+> y sin complicaciones innecesarias. Y lo mejor es que puedes cotizar tu artículo desde tu celular sin compromiso.
+> Somos Prestaclick, escríbenos y conoce cuánto podemos prestarte.
+
+**Montaje:** `montar_edl.py` genera `edl.json`. Son 23,80 s de voz + 3,5 s de cierre = 27,30 s.
+
+| Segmento | Toma | Recorte (s) |
+|---|---|---|
+| 1 | T1 | 0,54–3,36 |
+| 2 | T2 | 0,58–3,70 |
+| 3 | T3 | 0,50–2,50 |
+| 4 | T4 off | 0,24–6,94 |
+| 5 | T5 | 0,44–5,44 |
+| 6 | T6 | 0,78–4,54 + 0,40 s congelado |
+
+- Cada toma sigue 0,2–0,3 s en silencio tras la última palabra, para que el último titular se lea antes de la transición.
+- T6 acaba a 4,55 s (no hay más grabación). Su último fotograma se congela 0,40 s para que «prestarte» se lea antes del zoom del isotipo.
+  Esa cola queda casi toda bajo el isotipo.
+
+## v001 (20-12-2026) — en revisión
+- **Pedido:** «Bien ahora pasemos a otro vídeo el trabajo como siempre ya sabes», es decir, el mismo trabajo que en los vídeos 1–4.
+- **Estilo de marca igual que en los vídeos 1–4:**
+  - Rubik y la paleta #021242 #002BE8 #DEF989 #CAD2F8 #F8F7F4.
+  - Titulares arriba: frase pequeña + palabra grande, con la caja lima.
+  - Lo secundario a la altura del ombligo, con velo azul noche.
+  - Isotipo, logo e imagen de cierre del cliente.
+  - Sin subtítulos básicos. Sin cifras: solo lo que dice la voz y el número de la imagen de cierre (917 661 758).
+- **Animaciones nuevas:**
+  - S1: recuadro de enfoque y punch-in de cámara en «¡oye, tú!»; billetera de la que sale el billete («dinero»);
+    «+» y monedas en «extra?».
+  - S2: post-it que se pega con la etiqueta «PENDIENTE» («gasto»); carrito que entra rodando y recibe bolsa y caja («compra?»).
+  - S3: esfera de cristal que se llena de líquido lima y salpica en «liquidez?».
+  - S4: escena gráfica crema con cuadrícula de puntos y orbes, sobre la voz en off.
+    - Cronómetro cuya aguja recorre la esfera en «tiempo» y caja «vale».
+    - Timbre de recepción que cae y suena en «atención».
+    - Pegatinas «Rápida» y «Personalizada».
+    - Pila de trámites que el viento se lleva («sin complicaciones innecesarias») y check lima.
+  - S5:
+    - Confeti en «mejor».
+    - Balanza que duda en «cotizar», recibe el artículo y se equilibra con un check.
+    - Celular con señal.
+    - Cadena que se rompe en «compromiso».
+  - S6:
+    - Botón con el isotipo que se abre en el logo («somos Prestaclick»).
+    - Avión de papel con estela en «escríbenos» y píldora con el número de la imagen de cierre.
+    - Deslizador con el isotipo que llega al final en «prestarte».
+    - El isotipo despega del deslizador y llena la pantalla de azul.
+- **Transiciones nuevas:**
+  - persiana horizontal y persiana vertical;
+  - whip pan con estelas de velocidad;
+  - cuadrícula crema, lavanda y lima;
+  - giro 3D de tarjeta;
+  - iris azul que descubre la imagen de cierre.
+- **Audio** (`02_recursos/audio/mezcla_v001.py`):
+  - Voz limpia (`voz.py`: paso alto, reducción de ruido leve, −16 LUFS) y +1,5 dB.
+  - Música pro Mixkit 33 «Motivating Mornings», nueva respecto de los vídeos 1–4 (`02_recursos/audio/musica/FUENTES.md`).
+  - 46 efectos Mixkit nuevos, ninguno usado antes ni repetido (`02_recursos/audio/sfx_v5/FUENTES.md`).
+- **Check:** 0 errores. Avisos aceptados, los mismos de los vídeos aprobados:
+  - titulares en la zona alta;
+  - «complicaciones» cerca del borde derecho de YouTube Shorts;
+  - «prestarte» dura 1,03 s, menos de los 2 s que pide el check, pero la imagen de cierre lo remata.
+- **Render** `04_versiones/v001.mp4`: 1080×1920, 30 fps, 27,30 s, −14,2 LUFS, pico −3,1 dBFS.
+  Fotogramas de control en `05_revision/render_v001.jpg`.

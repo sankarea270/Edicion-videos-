@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Oye",
+  "start": 0.52,
+  "end": 0.71,
+  "id": "w0"
+ },
+ {
+  "text": "tú,¿necesitas",
+  "start": 0.71,
+  "end": 1.63,
+  "id": "w1"
+ },
+ {
+  "text": "un",
+  "start": 1.63,
+  "end": 1.76,
+  "id": "w2"
+ },
+ {
+  "text": "poco",
+  "start": 1.76,
+  "end": 2.03,
+  "id": "w3"
+ },
+ {
+  "text": "de",
+  "start": 2.03,
+  "end": 2.16,
+  "id": "w4"
+ },
+ {
+  "text": "dinero",
+  "start": 2.16,
+  "end": 2.56,
+  "id": "w5"
+ },
+ {
+  "text": "extra?",
+  "start": 2.56,
+  "end": 3.06,
+  "id": "w6"
+ }
+]

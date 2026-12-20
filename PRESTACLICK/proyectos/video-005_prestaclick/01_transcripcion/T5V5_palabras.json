@@ -1,0 +1,80 @@
+[
+ {
+  "text": "Ylo",
+  "start": 0.44,
+  "end": 0.63,
+  "id": "w0"
+ },
+ {
+  "text": "mejor",
+  "start": 0.63,
+  "end": 0.97,
+  "id": "w1"
+ },
+ {
+  "text": "es",
+  "start": 0.97,
+  "end": 1.1,
+  "id": "w2"
+ },
+ {
+  "text": "que",
+  "start": 1.1,
+  "end": 1.3,
+  "id": "w3"
+ },
+ {
+  "text": "puedes",
+  "start": 1.3,
+  "end": 1.68,
+  "id": "w4"
+ },
+ {
+  "text": "cotizar",
+  "start": 1.76,
+  "end": 2.13,
+  "id": "w5"
+ },
+ {
+  "text": "tu",
+  "start": 2.24,
+  "end": 2.31,
+  "id": "w6"
+ },
+ {
+  "text": "artículo",
+  "start": 2.31,
+  "end": 2.85,
+  "id": "w7"
+ },
+ {
+  "text": "desde",
+  "start": 3.05,
+  "end": 3.36,
+  "id": "w8"
+ },
+ {
+  "text": "tu",
+  "start": 3.48,
+  "end": 3.58,
+  "id": "w9"
+ },
+ {
+  "text": "celular",
+  "start": 3.58,
+  "end": 4.19,
+  "id": "w10"
+ },
+ {
+  "text": "sin",
+  "start": 4.24,
+  "end": 4.47,
+  "id": "w11"
+ },
+ {
+  "text": "compromiso.",
+  "start": 4.47,
+  "end": 5.24,
+  "id": "w12"
+ }
+]

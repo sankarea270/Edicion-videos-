@@ -1,0 +1,352 @@
+<template>
+  <style>
+    @font-face { font-family: "Rubik"; src: url("assets/fonts/Rubik-variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #021242; font-family: "Rubik", sans-serif; }
+    .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    /* sombra superior azul noche para leer los titulares sobre el cielo (no llega a la cara) */
+    .sombra { position: absolute; left: 0; top: 0; width: 1080px; height: 640px; pointer-events: none;
+      background: linear-gradient(180deg, rgba(2,18,66,.62) 0%, rgba(2,18,66,.42) 45%, rgba(2,18,66,0) 100%); }
+    /* Ref 01: frase pequeña + palabra grande, centradas arriba */
+    .tt { position: absolute; left: 60px; width: 960px; text-align: center; color: #fff; z-index: 8; }
+    .tt .sm { display: block; font-weight: 500; font-size: 54px; line-height: 1.1; letter-spacing: -0.01em; opacity: 0; margin-bottom: 4px;
+      text-shadow: 0 2px 14px rgba(2,18,66,.75), 0 1px 3px rgba(2,18,66,.6); }
+    .tt .bg { display: block; font-weight: 800; line-height: .98; letter-spacing: -0.035em; white-space: nowrap;
+      text-shadow: 0 6px 30px rgba(2,18,66,.6), 0 2px 6px rgba(2,18,66,.5); }
+    .tt .c { display: inline-block; opacity: 0; }
+    .tt.navy { color: #021242; } .tt.navy .sm, .tt.navy .bg { text-shadow: none; }
+    .tt.blue .bg { color: #002BE8; text-shadow: none; }
+    /* caja lima del logo («click»): palabra clave */
+    .chip { display: inline-block; position: relative; margin-top: 10px; padding: .04em .2em .08em; border-radius: .16em; transform: rotate(-2.5deg);
+      background: #DEF989; color: #021242; font-weight: 800; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; opacity: 0;
+      box-shadow: 0 14px 40px rgba(2,18,66,.35); }
+    .chip .c { display: inline-block; opacity: 0; }
+    /* Ref 02: baldosa «3D» azul con icono blanco */
+    .tile { position: absolute; width: 200px; height: 200px; border-radius: 46px; opacity: 0; z-index: 7;
+      background: linear-gradient(145deg, #3a63ff 0%, #002BE8 55%, #0020b0 100%);
+      box-shadow: inset 0 6px 0 rgba(255,255,255,.28), inset 0 -10px 0 rgba(0,10,60,.25), 0 26px 50px rgba(2,18,66,.38); }
+    .tile svg { position: absolute; left: 30px; top: 30px; width: 140px; height: 140px; overflow: visible; }
+    .tile svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .tile svg .lima { stroke: #DEF989; }
+    .tile.lima { background: linear-gradient(145deg, #f0ffbe 0%, #DEF989 55%, #b9d968 100%); }
+    .tile.lima svg * { stroke: #021242; }
+    /* cursor del isotipo con destellos */
+    .cursor { position: absolute; width: 130px; height: 130px; opacity: 0; z-index: 12; overflow: visible; }
+    .cursor .flecha { fill: #021242; stroke: #fff; stroke-width: 5; stroke-linejoin: round; }
+    .cursor .rayo { fill: none; stroke: #002BE8; stroke-width: 9; stroke-linecap: round; }
+    .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
+      background: radial-gradient(70% 55% at 50% 40%, rgba(255,255,255,.95), rgba(222,249,137,.45) 50%, rgba(248,247,244,0) 85%); }
+    /* velo azul noche suave a la altura del ombligo, solo mientras hay rótulo ahí */
+    .sombrab { position: absolute; left: 0; top: 900px; width: 1080px; height: 620px; pointer-events: none; opacity: 0; z-index: 6;
+      background: radial-gradient(60% 50% at 50% 50%, rgba(2,18,66,.42) 0%, rgba(2,18,66,.22) 55%, rgba(2,18,66,0) 100%); }
+    .crema { position: absolute; inset: 0; background: #F8F7F4; overflow: hidden; }
+    .crema .marca { position: absolute; opacity: .55; }
+
+    .gw { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 9; pointer-events: none; }
+    .glass { position: relative; display: flex; align-items: center; gap: 18px; padding: 0 44px 0 22px; height: 112px; border-radius: 56px; opacity: 0; z-index: 9;
+      background: linear-gradient(135deg, rgba(255,255,255,.62), rgba(202,210,248,.34)); border: 2px solid rgba(255,255,255,.75);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 22px 50px rgba(2,18,66,.32), inset 0 2px 0 rgba(255,255,255,.8); color: #021242; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; white-space: nowrap; }
+    .glass .ic { width: 72px; height: 72px; border-radius: 50%; background: #002BE8; display: flex; align-items: center; justify-content: center; flex: none; }
+    .glass .ic svg { width: 46px; height: 46px; overflow: visible; }
+    .glass .ic svg * { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .glass .ic svg .lima { stroke: #DEF989; }
+    /* botón 3D brillante de la ref 03 («Secure», «Connected») con los colores de marca */
+    .b3 { position: absolute; width: 290px; height: 290px; border-radius: 74px; opacity: 0; z-index: 9;
+      background: linear-gradient(160deg, #ffffff 0%, #f3f5ff 55%, #CAD2F8 100%);
+      box-shadow: inset 0 -16px 0 rgba(2,18,66,.10), inset 0 10px 0 #fff, 0 34px 60px rgba(2,18,66,.38); overflow: hidden; }
+    .b3 svg { position: absolute; left: 85px; top: 42px; width: 120px; height: 120px; overflow: visible; }
+    .b3 svg * { fill: none; stroke: #002BE8; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .b3 svg .lima { stroke: #021242; }
+    .b3 .lb { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; color: #021242; font-weight: 800; font-size: 38px; letter-spacing: -0.02em; }
+    .b3 .brillo { position: absolute; top: -40px; left: -160px; width: 90px; height: 400px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); }
+    .b3.lima { background: linear-gradient(160deg, #f6ffd6 0%, #DEF989 60%, #c3e070 100%); }
+    /* teléfono 3D (ref 03) con la marca en pantalla */
+    .tel { position: absolute; width: 400px; height: 800px; border-radius: 66px; background: #021242; padding: 14px; opacity: 0; z-index: 9;
+      box-shadow: 0 40px 80px rgba(2,18,66,.5), inset 0 0 0 3px #2a3a78; }
+    .tel .pant { position: relative; width: 100%; height: 100%; border-radius: 54px; overflow: hidden;
+      background: linear-gradient(170deg, #F8F7F4 0%, #eef0fb 60%, #CAD2F8 100%); }
+    .tel .isla { position: absolute; left: 50%; top: 20px; width: 110px; height: 32px; margin-left: -55px; border-radius: 16px; background: #021242; z-index: 2; }
+    .tel .pant img.logo { position: absolute; left: 36px; top: 250px; width: 300px; }
+    .tel .pant img.iso { position: absolute; left: 60px; top: 420px; width: 260px; opacity: .22; }
+    /* escena gráfica azul de la ref 03 */
+    .azul { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(90% 60% at 50% 30%, #1a46ff 0%, #002BE8 35%, #0a1d8f 70%, #021242 100%); }
+    .azul .piso { position: absolute; left: -540px; top: 1100px; width: 2160px; height: 1400px; transform: perspective(900px) rotateX(64deg); transform-origin: 50% 0%;
+      background-image: linear-gradient(rgba(202,210,248,.28) 2px, transparent 2px), linear-gradient(90deg, rgba(202,210,248,.28) 2px, transparent 2px);
+      background-size: 120px 120px; }
+    .azul .muro { position: absolute; inset: 0; background-image: linear-gradient(rgba(202,210,248,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(202,210,248,.08) 1px, transparent 1px);
+      background-size: 90px 90px; }
+    .azul .orbe { position: absolute; border-radius: 50%; filter: blur(60px); }
+    .pill { position: absolute; left: 120px; width: 780px; height: 140px; border-radius: 70px; opacity: 0; display: flex; align-items: center; gap: 26px; padding-left: 26px;
+      background: linear-gradient(135deg, rgba(255,255,255,.26), rgba(255,255,255,.07)); border: 2px solid rgba(255,255,255,.45);
+      box-shadow: 0 24px 50px rgba(2,8,40,.35), inset 0 2px 0 rgba(255,255,255,.35); color: #fff; font-weight: 700; font-size: 50px; letter-spacing: -0.02em; }
+    .pill .ic { width: 92px; height: 92px; border-radius: 50%; background: #DEF989; display: flex; align-items: center; justify-content: center; flex: none; }
+    .pill .ic svg { width: 56px; height: 56px; overflow: visible; }
+    .pill .ic svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    .pill.top { background: #DEF989; color: #021242; border-color: #f2ffc4; }
+    .pill.top .ic { background: #021242; } .pill.top .ic svg * { stroke: #DEF989; }
+
+    .ttx .sm2 { display: block; font-weight: 500; font-size: 54px; line-height: 1.1; opacity: 0; margin-top: 6px;
+      text-shadow: 0 2px 14px rgba(2,18,66,.75), 0 1px 3px rgba(2,18,66,.6); }
+    .tt.navy .sm2 { text-shadow: none; }
+    .bgw { position: relative; display: inline-block; z-index: 0; }
+    .tw { position: absolute; opacity: 0; z-index: 7; }
+    .tile.obj { position: relative; left: 0; top: 0; opacity: 1; overflow: hidden; }
+    .tile.obj .brillo { position: absolute; top: -40px; left: -120px; width: 70px; height: 300px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.75), rgba(255,255,255,0)); }
+    .mov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* transición 1 · persiana: barras azul y azul noche con filo lima */
+    .pers { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
+    .pers i { position: absolute; display: block; }
+    .pers i:nth-child(odd) { background: #002BE8; } .pers i:nth-child(even) { background: #021242; }
+    .pers.h i { left: 0; width: 1080px; height: 241px; } .pers.h.fuera i { left: 1100px; }
+    .pers.h i::before { content: ""; position: absolute; left: 0; top: 0; width: 16px; height: 100%; background: #DEF989; }
+    .pers.v i { top: 0; width: 136px; height: 1920px; } .pers.v.fuera i { top: -1940px; }
+    .pers.v i::before { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 16px; background: #DEF989; }
+    /* transición 2 · barrido rápido (whip pan) con estelas */
+    .vel { position: absolute; inset: 0; z-index: 41; pointer-events: none; opacity: 0; }
+    .vel i { position: absolute; display: block; border-radius: 4px; background: linear-gradient(90deg, rgba(202,210,248,0), rgba(255,255,255,.85), rgba(202,210,248,0)); }
+    /* transición 3 · cuadrícula de baldosas crema */
+    .cuad { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
+    .cuad b { position: absolute; display: block; width: 182px; height: 182px; }
+    .cuad.fuera b { transform: scale(0); }
+    /* transición 5 · zoom a través del isotipo */
+    .isoz { position: absolute; left: 390px; top: 827px; width: 300px; z-index: 42; opacity: 0; pointer-events: none; }
+    .azulz { position: absolute; inset: 0; z-index: 41; background: #002BE8; opacity: 0; pointer-events: none; }
+    /* S1 · retícula de enfoque */
+    .enfoque { position: absolute; z-index: 9; opacity: 0; }
+    .enfoque i { position: absolute; width: 84px; height: 84px; border: 0 solid #DEF989; filter: drop-shadow(0 3px 8px rgba(2,18,66,.55)); }
+    .enfoque i.a { left: 0; top: 0; border-left-width: 12px; border-top-width: 12px; border-top-left-radius: 28px; }
+    .enfoque i.b { right: 0; top: 0; border-right-width: 12px; border-top-width: 12px; border-top-right-radius: 28px; }
+    .enfoque i.c { left: 0; bottom: 0; border-left-width: 12px; border-bottom-width: 12px; border-bottom-left-radius: 28px; }
+    .enfoque i.d { right: 0; bottom: 0; border-right-width: 12px; border-bottom-width: 12px; border-bottom-right-radius: 28px; }
+    /* S1 · billetera */
+    .billetera { position: absolute; width: 440px; height: 300px; z-index: 9; opacity: 0; }
+    .billetera .tras { position: absolute; left: 0; top: 40px; width: 440px; height: 260px; border-radius: 38px; z-index: 1;
+      background: linear-gradient(160deg, #22357a, #021242); box-shadow: 0 30px 60px rgba(2,18,66,.45); }
+    .billetera .bil { position: absolute; left: 50px; top: 66px; width: 340px; height: 170px; border-radius: 16px; overflow: hidden; z-index: 3;
+      box-shadow: 0 -6px 18px rgba(2,18,66,.25); }
+    .billetera .bil svg { width: 340px; height: 170px; display: block; }
+    .billetera .frente { position: absolute; left: 0; top: 150px; width: 440px; height: 150px; border-radius: 10px 10px 38px 38px; z-index: 4;
+      background: linear-gradient(160deg, #3a63ff, #002BE8 60%, #0020b0); box-shadow: inset 0 6px 0 rgba(255,255,255,.22), 0 -8px 20px rgba(2,18,66,.25); }
+    .billetera .frente::after { content: ""; position: absolute; inset: 16px; border: 4px dashed rgba(202,210,248,.55); border-radius: 6px 6px 26px 26px; }
+    .billetera .broche { position: absolute; right: 44px; top: 190px; width: 70px; height: 70px; border-radius: 50%; z-index: 5;
+      background: radial-gradient(circle at 35% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 6px 12px rgba(2,18,66,.4); }
+    .billetera .moneda { position: absolute; left: 186px; top: 150px; width: 68px; height: 68px; border-radius: 50%; z-index: 2; opacity: 0;
+      background: radial-gradient(circle at 35% 30%, #fbffe6, #DEF989 55%, #a9cc4c); box-shadow: inset 0 0 0 7px rgba(2,18,66,.18), 0 8px 14px rgba(2,18,66,.35); }
+    .billetera .mas { position: absolute; right: -34px; top: -10px; width: 124px; height: 124px; border-radius: 50%; z-index: 6; opacity: 0;
+      background: #DEF989; color: #021242; font-weight: 900; font-size: 104px; line-height: 116px; text-align: center;
+      box-shadow: 0 0 0 9px #021242, 0 18px 34px rgba(2,18,66,.45); }
+    /* S2 · nota adhesiva «pendiente» */
+    .postit { position: absolute; width: 380px; height: 380px; z-index: 9; opacity: 0; }
+    .postit .hoja { position: absolute; inset: 0; padding: 78px 44px 0; border-radius: 6px 6px 44px 6px;
+      background: linear-gradient(170deg, #f1ffc0 0%, #DEF989 70%, #cbe878 100%); box-shadow: 0 26px 46px rgba(2,18,66,.42); }
+    .postit .hoja .ln { display: block; height: 18px; border-radius: 9px; background: rgba(2,18,66,.24); margin-bottom: 28px; }
+    .postit .pin { position: absolute; left: 160px; top: -26px; width: 60px; height: 60px; border-radius: 50%; z-index: 2;
+      background: radial-gradient(circle at 35% 30%, #5b7bff, #002BE8 60%, #0a1f8f); box-shadow: 0 8px 14px rgba(2,18,66,.45); }
+    .postit .tag { position: absolute; left: 26px; bottom: 44px; height: 84px; padding: 0 26px 0 22px; border-radius: 42px; z-index: 2; opacity: 0;
+      background: #021242; color: #fff; font-weight: 800; font-size: 34px; letter-spacing: .05em; display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+    .postit .tag .pts { display: flex; gap: 7px; }
+    .postit .tag .pts i { display: block; width: 12px; height: 12px; border-radius: 50%; background: #DEF989; }
+    /* S2 · carrito de compras */
+    .carro { position: absolute; width: 480px; height: 360px; z-index: 9; opacity: 0; }
+    .carro svg.c { position: absolute; left: 0; top: 0; width: 480px; height: 360px; z-index: 2; overflow: visible; }
+    .carro .tile { z-index: 1; }
+    /* S3 · esfera de liquidez */
+    .esfera { position: absolute; width: 420px; height: 420px; border-radius: 50%; overflow: hidden; z-index: 9; opacity: 0;
+      background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.5), rgba(202,210,248,.28) 45%, rgba(2,18,66,.42) 100%);
+      box-shadow: inset 0 0 0 10px rgba(255,255,255,.8), inset 0 -30px 60px rgba(2,18,66,.25), 0 30px 70px rgba(2,18,66,.45); }
+    .esfera .liq { position: absolute; left: -420px; top: 0; width: 1260px; height: 620px; transform: translateY(430px); }
+    .esfera .liq svg { position: absolute; left: 0; top: 0; width: 1260px; height: 620px; }
+    .esfera .bur { position: absolute; border-radius: 50%; border: 4px solid rgba(255,255,255,.85); opacity: 0; z-index: 2; }
+    .esfera .gloss { position: absolute; left: 70px; top: 46px; width: 150px; height: 84px; border-radius: 50%; transform: rotate(-28deg); z-index: 3;
+      background: radial-gradient(closest-side, rgba(255,255,255,.85), rgba(255,255,255,0)); }
+    .gota { position: absolute; width: 34px; height: 46px; border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; background: #DEF989; opacity: 0; z-index: 10;
+      box-shadow: 0 0 12px rgba(222,249,137,.7); }
+    .anillo { position: absolute; width: 420px; height: 420px; border-radius: 50%; border: 8px solid #DEF989; opacity: 0; z-index: 8; }
+    /* S4 · fondo claro corporativo */
+    .claro { position: absolute; inset: 0; overflow: hidden; background: #F8F7F4; }
+    .claro .puntos { position: absolute; inset: 0; background-image: radial-gradient(rgba(2,18,66,.13) 2px, transparent 2.6px); background-size: 44px 44px; }
+    .claro .orbe { position: absolute; border-radius: 50%; filter: blur(90px); }
+    .claro .isoG { position: absolute; opacity: .06; }
+    .claro .franja { position: absolute; left: -200px; width: 1480px; height: 2px; background: rgba(0,43,232,.12); transform: rotate(-14deg); }
+    /* S4 · cronómetro */
+    .crono { position: absolute; width: 480px; height: 560px; z-index: 9; opacity: 0; }
+    .crono .boton { position: absolute; left: 196px; top: 0; width: 88px; height: 58px; border-radius: 18px; z-index: 1;
+      background: linear-gradient(180deg, #DEF989, #b9d968); box-shadow: inset 0 -6px 0 rgba(2,18,66,.25), 0 6px 12px rgba(2,18,66,.3); }
+    .crono .cuello { position: absolute; left: 218px; top: 44px; width: 44px; height: 54px; border-radius: 10px; background: #021242; }
+    .crono .caja { position: absolute; left: 0; top: 80px; width: 480px; height: 480px; border-radius: 50%;
+      background: radial-gradient(circle at 38% 32%, #fff, #eef1ff 60%, #c9d1f6);
+      box-shadow: inset 0 0 0 20px #021242, inset 0 0 0 28px #22357a, 0 36px 70px rgba(2,18,66,.32); }
+    .crono .caja svg { position: absolute; inset: 0; width: 480px; height: 480px; overflow: visible; }
+    .crono svg.rafaga { position: absolute; left: -110px; top: -30px; width: 700px; height: 700px; overflow: visible; z-index: 0; }
+    .crono svg.rafaga line { stroke-width: 14; stroke-linecap: round; }
+    /* S4 · timbre de recepción */
+    .timbre { position: absolute; width: 460px; height: 420px; z-index: 9; opacity: 0; }
+    .timbre svg { position: absolute; inset: 0; width: 460px; height: 420px; overflow: visible; }
+    .timbre .ding path { fill: none; stroke: #002BE8; stroke-width: 12; stroke-linecap: round; }
+    .pega { position: absolute; height: 120px; padding: 0 44px 0 16px; border-radius: 60px; z-index: 10; opacity: 0;
+      background: #021242; color: #fff; font-weight: 800; font-size: 54px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 22px; white-space: nowrap;
+      box-shadow: 0 22px 40px rgba(2,18,66,.32), inset 0 3px 0 rgba(255,255,255,.14); }
+    .pega .ic { width: 88px; height: 88px; border-radius: 50%; background: #DEF989; flex: none; display: flex; align-items: center; justify-content: center; }
+    .pega .ic svg { width: 52px; height: 52px; overflow: visible; }
+    .pega .ic svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    /* S4 · pila de trámites que sale volando */
+    .papeles { position: absolute; width: 420px; height: 540px; z-index: 9; }
+    .papeles .hj { position: absolute; left: 20px; top: 30px; width: 380px; height: 480px; border-radius: 18px; opacity: 0; overflow: hidden;
+      background: #fff; box-shadow: 0 18px 36px rgba(2,18,66,.22), inset 0 0 0 2px rgba(202,210,248,.8); padding: 70px 40px 0; }
+    .papeles .hj::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 36px; background: #002BE8; opacity: .9; }
+    .papeles .hj i { display: block; height: 16px; border-radius: 8px; background: #CAD2F8; margin-bottom: 24px; }
+    .papeles .hj .firma { position: absolute; right: 40px; bottom: 44px; width: 150px; height: 70px; border-radius: 12px; border: 4px dashed #CAD2F8; }
+    .papeles .clip { position: absolute; left: 270px; top: 14px; width: 40px; height: 90px; border-radius: 20px; border: 8px solid #DEF989;
+      box-shadow: 0 4px 8px rgba(2,18,66,.25); }
+    svg.viento { position: absolute; left: 0; top: 920px; width: 1080px; height: 640px; z-index: 11; overflow: visible; }
+    svg.viento path { fill: none; stroke: #002BE8; stroke-width: 10; stroke-linecap: round; opacity: .55; }
+    .okc { position: absolute; width: 300px; height: 300px; border-radius: 50%; z-index: 10; opacity: 0;
+      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 12px #021242, 0 30px 60px rgba(2,18,66,.3); }
+    .okc svg { position: absolute; left: 60px; top: 60px; width: 180px; height: 180px; overflow: visible; }
+    .okc svg path { fill: none; stroke: #021242; stroke-width: 24; stroke-linecap: round; stroke-linejoin: round; }
+    .oka { position: absolute; width: 300px; height: 300px; border-radius: 50%; border: 8px solid #002BE8; opacity: 0; z-index: 9; }
+    /* S5 · confeti */
+    .conf { position: absolute; width: 18px; height: 32px; border-radius: 4px; opacity: 0; z-index: 9; }
+    /* S5 · balanza */
+    .balanza { position: absolute; width: 560px; height: 460px; z-index: 9; opacity: 0; }
+    .balanza svg { position: absolute; inset: 0; width: 560px; height: 460px; overflow: visible; }
+    .okb { position: absolute; width: 96px; height: 96px; border-radius: 50%; background: #DEF989; z-index: 10; opacity: 0;
+      box-shadow: 0 0 0 7px #021242, 0 12px 24px rgba(2,18,66,.4); }
+    .okb svg { position: absolute; left: 20px; top: 20px; width: 56px; height: 56px; overflow: visible; }
+    .okb svg path { fill: none; stroke: #021242; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+    /* S5 · señal del celular */
+    svg.senal { position: absolute; width: 400px; height: 200px; z-index: 9; overflow: visible; }
+    svg.senal path { fill: none; stroke: #DEF989; stroke-width: 16; stroke-linecap: round; filter: drop-shadow(0 3px 8px rgba(2,18,66,.55)); }
+    /* S5 · cadena que se rompe */
+    svg.cadena { position: absolute; width: 560px; height: 220px; z-index: 9; opacity: 0; overflow: visible; filter: drop-shadow(0 18px 26px rgba(2,18,66,.45)); }
+    .chispa { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #DEF989; opacity: 0; z-index: 10; box-shadow: 0 0 12px rgba(222,249,137,.9); }
+    /* S6 · botón del logo que se expande */
+    .blw { position: absolute; left: 160px; width: 760px; height: 200px; z-index: 9; opacity: 0; filter: drop-shadow(0 26px 34px rgba(2,18,66,.42)); }
+    .bl { position: absolute; inset: 0; border-radius: 100px; overflow: hidden; background: #fff; clip-path: inset(0 280px 0 280px round 100px); }
+    .bl .iso { position: absolute; left: 320px; top: 47px; width: 120px; height: 106px; background: url("assets/img/isotipo-prestaclick_transparente.png") center / contain no-repeat; }
+    .bl .logo { position: absolute; left: 70px; top: 33px; width: 620px; opacity: 0; }
+    .bl .brillo { position: absolute; top: -60px; left: -160px; width: 90px; height: 360px; transform: rotate(22deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.95), rgba(255,255,255,0)); }
+    /* S6 · avión de papel con estela y número de contacto (el de la imagen de cierre) */
+    svg.estela { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 9; overflow: visible; pointer-events: none; }
+    .avion { position: absolute; left: 0; top: 0; width: 150px; height: 96px; margin: -48px 0 0 -75px; z-index: 11; opacity: 0; overflow: visible;
+      filter: drop-shadow(0 10px 14px rgba(2,18,66,.45)); }
+    .num { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; z-index: 10; }
+    .num .in { display: flex; align-items: center; gap: 24px; height: 132px; padding: 0 48px 0 20px; border-radius: 66px; opacity: 0;
+      background: #DEF989; color: #021242; font-weight: 800; font-size: 68px; letter-spacing: .01em; white-space: nowrap;
+      box-shadow: 0 0 0 6px #021242, 0 26px 50px rgba(2,18,66,.45); }
+    .num .ic { width: 96px; height: 96px; border-radius: 50%; background: #021242; flex: none; display: flex; align-items: center; justify-content: center; }
+    .num .ic svg { width: 60px; height: 60px; overflow: visible; }
+    .num .ic svg * { fill: none; stroke: #fff; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .num .ic svg .lima { stroke: #DEF989; }
+    /* S6 · deslizador («cuánto podemos prestarte»), sin cifras */
+    .desliz { position: absolute; width: 760px; height: 150px; z-index: 9; opacity: 0; }
+    .desliz .pista { position: absolute; left: 30px; top: 56px; width: 700px; height: 38px; border-radius: 19px; overflow: hidden;
+      background: rgba(202,210,248,.75); box-shadow: inset 0 3px 6px rgba(2,18,66,.25), 0 14px 30px rgba(2,18,66,.35); }
+    .desliz .lleno { position: absolute; inset: 0; border-radius: 19px; background: linear-gradient(90deg, #b9dd5a, #DEF989); transform-origin: 0 50%; transform: scaleX(0); }
+    .desliz .mk { position: absolute; top: 112px; width: 6px; height: 26px; border-radius: 3px; background: rgba(255,255,255,.85); box-shadow: 0 2px 4px rgba(2,18,66,.4); }
+    .desliz .perilla { position: absolute; left: -36px; top: 0; width: 150px; height: 150px; border-radius: 50%; z-index: 2;
+      background: radial-gradient(circle at 38% 32%, #fff, #eef1ff 70%, #CAD2F8); box-shadow: 0 0 0 8px #021242, 0 18px 34px rgba(2,18,66,.45); }
+    .desliz .perilla i { position: absolute; left: 33px; top: 38px; width: 84px; height: 75px; background: url("assets/img/isotipo-prestaclick_transparente.png") center / contain no-repeat; }
+    .rip { position: absolute; width: 150px; height: 150px; border-radius: 50%; border: 8px solid #DEF989; opacity: 0; z-index: 12; }
+
+    #root { background: #F8F7F4; }
+    #s7-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s7-az { opacity: 1; clip-path: circle(80% at 50% 50%); }
+    #s7-iso { opacity: 1; transform: scale(1.4); }
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+
+    <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-prestaclick.png" alt="¡Te prestamos en un click! Obtén efectivo dejando tus artículos en garantía · Contáctanos 917 661 758 · Prestaclick">
+    <div class="azulz" id="s7-az"></div>
+    <img class="isoz" id="s7-iso" src="assets/img/isotipo-prestaclick_transparente.png" alt="">
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const SM = (tl, sel, t) => tl.fromTo(sel + " .sm", { opacity: 0, y: 12, filter: "blur(5px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+      // Ref 01: las letras grandes saltan desde abajo, una a una
+      const BG = (tl, sel, t, st = 0.025) => tl.fromTo(sel + " .bg .c", { opacity: 0, y: 36, scale: 1.1, filter: "blur(6px)" },
+        { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "back.out(1.2)", stagger: st, immediateRender: false }, t);
+      // caja lima: se abre de izquierda a derecha y luego entran las letras
+      const CHIP = (tl, sel, t, st = 0.025) => {
+        tl.fromTo(sel + " .chip", { opacity: 0, scaleX: 0, rotate: -5, transformOrigin: "0% 50%" },
+          { opacity: 1, scaleX: 1, rotate: -2.5, duration: 0.32, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .chip .c", { opacity: 0, y: 18, filter: "blur(4px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.28, ease: "power3.out", stagger: st, immediateRender: false }, t + 0.1);
+        tl.fromTo(sel + " .chip", { scale: 1 }, { scale: 1.03, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.32); };
+      const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, y: -18, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, t);
+      // baldosa: entra girando con rebote; el icono se dibuja
+      const TILE = (tl, sel, t, rot = -14) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.6, rotate: rot * 0.5, y: 24 }, { opacity: 1, scale: 1, rotate: rot / 4, y: 0, duration: 0.5, ease: "back.out(1.4)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
+        tl.to(sel, { y: -8, duration: 1.4, ease: "sine.inOut" }, t + 0.5); };
+      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, filter: "blur(5px)", duration: 0.24, ease: "power2.in" }, t);
+      // cursor que llega y hace clic (destellos del isotipo)
+      const CLICK = (tl, sel, t, dx = 160, dy = 140) => {
+        tl.fromTo(sel, { opacity: 0, x: dx, y: dy }, { opacity: 1, x: 0, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, t - 0.38);
+        tl.to(sel + " .flecha", { scale: 0.82, transformOrigin: "20% 20%", duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, t);
+        tl.fromTo(sel + " .rayo", { opacity: 0, scale: 0.6, transformOrigin: "0% 100%" }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(1.8)", stagger: 0.04, immediateRender: false }, t + 0.04); };
+      const SBIN = (tl, sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      const SBOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, t);
+      // corte: zoom que se asienta con desenfoque y destello
+      const ENTER = (tl, cams, flash, o, s0) => {
+        tl.fromTo(cams, { scale: s0 + 0.06, filter: "blur(7px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.36, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(flash, { opacity: 0.45 }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0); };
+
+      // ref 03: píldora de cristal que se infla con rebote suave
+      const GLASS = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.6, y: 26, filter: "blur(8px)" }, { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04, immediateRender: false }, t + 0.1); };
+      // botón 3D: cae girando en 3D, se asienta y le pasa un brillo
+      const B3 = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, y: 90, rotationX: 55, scale: 0.7, transformPerspective: 900 }, { opacity: 1, y: 0, rotationX: 0, scale: 1, duration: 0.55, ease: "back.out(1.4)", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 500, strokeDashoffset: 500 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.12);
+        tl.fromTo(sel + " .brillo", { x: 0 }, { x: 560, duration: 0.6, ease: "power2.inOut", immediateRender: false }, t + 0.3);
+        tl.to(sel, { y: -10, duration: 1.2, ease: "sine.inOut" }, t + 0.55); };
+      // píldora de la lista azul: entra deslizando desde la derecha
+      const PILL = (tl, sel, t) => {
+        tl.fromTo(sel, { opacity: 0, x: 160, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " .ic", { scale: 0, rotate: -90 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(1.8)", immediateRender: false }, t + 0.08);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04, immediateRender: false }, t + 0.15); };
+
+      const SM2 = (tl, sel, t) => tl.fromTo(sel + " .sm2", { opacity: 0, y: 12, filter: "blur(5px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "power3.out", immediateRender: false }, t);
+      const SHAKE = (tl, sel, t) => tl.fromTo(sel, { x: 0 }, { keyframes: [ { x: -12, duration: 0.04 }, { x: 10, duration: 0.04 }, { x: -6, duration: 0.04 }, { x: 0, duration: 0.05 } ], immediateRender: false }, t);
+      const HIDE = (tl, sel, len) => tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: len, duration: 0.01, immediateRender: true }, 0);
+      const DRAW = (tl, sel, len, t, d = 0.4, st = 0) => tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: d, ease: "power2.out", stagger: st, immediateRender: false }, t);
+      // persiana horizontal (entran desde la derecha, de abajo arriba; salen por la izquierda)
+      const PH_OUT = (tl, sel, t) => tl.fromTo(sel + " i", { x: 0 }, { x: -1100, duration: 0.22, ease: "power3.in", stagger: { each: 0.016, from: "end" }, immediateRender: false }, t);
+      const PH_IN = (tl, sel) => tl.fromTo(sel + " i", { x: 0 }, { x: -1100, duration: 0.34, ease: "power3.out", stagger: { each: 0.016, from: "end" }, immediateRender: false }, 0);
+      // persiana vertical (columnas que bajan, del borde al centro)
+      const PV_OUT = (tl, sel, t) => tl.fromTo(sel + " i", { y: 0 }, { y: 1940, duration: 0.22, ease: "power3.in", stagger: { each: 0.018, from: "edges" }, immediateRender: false }, t);
+      const PV_IN = (tl, sel) => tl.fromTo(sel + " i", { y: 0 }, { y: 1940, duration: 0.36, ease: "power3.out", stagger: { each: 0.018, from: "edges" }, immediateRender: false }, 0);
+      // barrido rápido (whip pan)
+      const WH_OUT = (tl, mov, vel, t) => {
+        tl.to(mov, { x: -760, filter: "blur(22px)", duration: 0.22, ease: "power2.in" }, t);
+        tl.fromTo(vel, { opacity: 0, x: 200 }, { opacity: 1, x: -260, duration: 0.22, ease: "power2.in", immediateRender: false }, t); };
+      const WH_IN = (tl, mov, vel) => {
+        tl.fromTo(mov, { x: 760, filter: "blur(22px)" }, { x: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0);
+        tl.fromTo(vel, { opacity: 1, x: 260 }, { opacity: 0, x: -120, duration: 0.3, ease: "power2.out", immediateRender: false }, 0); };
+      // cuadrícula: cubre de abajo arriba, descubre de arriba abajo
+      const CU_OUT = (tl, sel, t) => tl.fromTo(sel + " b", { scale: 0, rotate: 45 }, { scale: 1, rotate: 0, duration: 0.2, ease: "power2.out", stagger: { grid: [11, 6], from: "end", axis: "y", amount: 0.2 }, immediateRender: false }, t);
+      const CU_IN = (tl, sel) => tl.fromTo(sel + " b", { scale: 1, rotate: 0 }, { scale: 0, rotate: -45, duration: 0.24, ease: "power2.in", stagger: { grid: [11, 6], from: "start", axis: "y", amount: 0.24 }, immediateRender: false }, 0);
+      // giro 3D de tarjeta
+      const FL_OUT = (tl, mov, t) => tl.to(mov, { rotationY: 88, scale: 0.86, transformPerspective: 1600, transformOrigin: "50% 50%", duration: 0.3, ease: "power2.in" }, t);
+      const FL_IN = (tl, mov) => tl.fromTo(mov, { rotationY: -88, scale: 0.86, transformPerspective: 1600, transformOrigin: "50% 50%" }, { rotationY: 0, scale: 1, duration: 0.5, ease: "expo.out", immediateRender: false }, 0);
+      const FLASH = (tl, sel, o = 0.35) => tl.fromTo(sel, { opacity: o }, { opacity: 0, duration: 0.32, ease: "power2.out", immediateRender: false }, 0);
+      // pegatina que se estampa
+      const PEGA = (tl, sel, t, r) => tl.fromTo(sel, { opacity: 0, scale: 1.8, rotate: r * 4 }, { opacity: 1, scale: 1, rotate: r, duration: 0.2, ease: "power3.in", immediateRender: false }, t);
+
+      // el azul del isotipo se cierra en un iris y descubre la imagen de cierre
+      tl.fromTo("#s7-az", { clipPath: "circle(80% at 50% 50%)" }, { clipPath: "circle(0% at 50% 50%)", duration: 0.55, ease: "power3.inOut", immediateRender: false }, 0);
+      tl.fromTo("#s7-iso", { opacity: 1, scale: 1.4, rotate: 0 }, { opacity: 0, scale: 0, rotate: 40, duration: 0.5, ease: "power3.inOut", immediateRender: false }, 0.06);
+      tl.fromTo("#s7-img", { scale: 1.1 }, { scale: 1.0, duration: 0.7, ease: "expo.out", immediateRender: false }, 0);
+      tl.to("#s7-img", { scale: 1.03, duration: 2.8, ease: "none" }, 0.7);
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

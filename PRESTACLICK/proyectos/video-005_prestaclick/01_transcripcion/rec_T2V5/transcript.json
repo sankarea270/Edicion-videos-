@@ -1,0 +1,56 @@
+[
+  {
+    "text": "Tal",
+    "start": 0.1,
+    "end": 0.15,
+    "id": "w0"
+  },
+  {
+    "text": "vez",
+    "start": 0.15,
+    "end": 0.3,
+    "id": "w1"
+  },
+  {
+    "text": "tienes",
+    "start": 0.3,
+    "end": 0.61,
+    "id": "w2"
+  },
+  {
+    "text": "un",
+    "start": 0.61,
+    "end": 0.71,
+    "id": "w3"
+  },
+  {
+    "text": "gaso",
+    "start": 0.71,
+    "end": 0.91,
+    "id": "w4"
+  },
+  {
+    "text": "pendiente,¿necesitas",
+    "start": 0.91,
+    "end": 2.05,
+    "id": "w5"
+  },
+  {
+    "text": "hacer",
+    "start": 2.05,
+    "end": 2.32,
+    "id": "w6"
+  },
+  {
+    "text": "una",
+    "start": 2.32,
+    "end": 2.48,
+    "id": "w7"
+  },
+  {
+    "text": "compra?",
+    "start": 2.48,
+    "end": 2.86,
+    "id": "w8"
+  }
+]

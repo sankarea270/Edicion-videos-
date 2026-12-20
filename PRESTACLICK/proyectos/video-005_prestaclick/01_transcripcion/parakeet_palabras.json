@@ -1,0 +1,304 @@
+{
+ "T1V5": [
+  {
+   "text": "Oye",
+   "start": 0,
+   "end": 0.23
+  },
+  {
+   "text": "tú,¿necesitas",
+   "start": 0.24,
+   "end": 1.12
+  },
+  {
+   "text": "un",
+   "start": 1.39,
+   "end": 1.52
+  },
+  {
+   "text": "poco",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "text": "de",
+   "start": 1.84,
+   "end": 2
+  },
+  {
+   "text": "dinero",
+   "start": 2,
+   "end": 2.49
+  },
+  {
+   "text": "extra?",
+   "start": 2.49,
+   "end": 3.06
+  }
+ ],
+ "T2V5": [
+  {
+   "text": "Tal",
+   "start": 0.01,
+   "end": 0.22
+  },
+  {
+   "text": "vez",
+   "start": 0.22,
+   "end": 0.44
+  },
+  {
+   "text": "tienes",
+   "start": 0.65,
+   "end": 0.86
+  },
+  {
+   "text": "un",
+   "start": 0.93,
+   "end": 1.02
+  },
+  {
+   "text": "gaso",
+   "start": 1.02,
+   "end": 1.31
+  },
+  {
+   "text": "pendiente,¿necesitas",
+   "start": 1.31,
+   "end": 2.6
+  },
+  {
+   "text": "hacer",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "text": "una",
+   "start": 2.86,
+   "end": 2.92
+  },
+  {
+   "text": "compra?",
+   "start": 3.02,
+   "end": 3.42
+  }
+ ],
+ "T3V5": [
+  {
+   "text": "¿O",
+   "start": 0.01,
+   "end": 0.14
+  },
+  {
+   "text": "simplemente",
+   "start": 0.21,
+   "end": 0.96
+  },
+  {
+   "text": "necesitas",
+   "start": 0.96,
+   "end": 1.59
+  },
+  {
+   "text": "liquidez?",
+   "start": 1.63,
+   "end": 2.4
+  }
+ ],
+ "T4V5off": [
+  {
+   "text": "Porque",
+   "start": 0.01,
+   "end": 0.42
+  },
+  {
+   "text": "sabemos",
+   "start": 0.42,
+   "end": 0.91
+  },
+  {
+   "text": "que",
+   "start": 0.91,
+   "end": 1.12
+  },
+  {
+   "text": "tu",
+   "start": 1.12,
+   "end": 1.26
+  },
+  {
+   "text": "tiempo",
+   "start": 1.26,
+   "end": 1.68
+  },
+  {
+   "text": "vale,",
+   "start": 1.68,
+   "end": 2.11
+  },
+  {
+   "text": "te",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "text": "ofrecemos",
+   "start": 2.24,
+   "end": 2.83
+  },
+  {
+   "text": "una",
+   "start": 2.83,
+   "end": 3.01
+  },
+  {
+   "text": "atención",
+   "start": 3.05,
+   "end": 3.53
+  },
+  {
+   "text": "rápida,",
+   "start": 3.53,
+   "end": 3.99
+  },
+  {
+   "text": "personalizada",
+   "start": 4.04,
+   "end": 4.8
+  },
+  {
+   "text": "y",
+   "start": 4.8,
+   "end": 4.82
+  },
+  {
+   "text": "sin",
+   "start": 4.91,
+   "end": 5.12
+  },
+  {
+   "text": "complicaciones",
+   "start": 5.12,
+   "end": 5.8
+  },
+  {
+   "text": "innecesarias.",
+   "start": 5.83,
+   "end": 6.84
+  }
+ ],
+ "T5V5": [
+  {
+   "text": "Ylo",
+   "start": 0.01,
+   "end": 0.24
+  },
+  {
+   "text": "mejor",
+   "start": 0.24,
+   "end": 0.65
+  },
+  {
+   "text": "es",
+   "start": 0.65,
+   "end": 0.81
+  },
+  {
+   "text": "que",
+   "start": 0.81,
+   "end": 1.06
+  },
+  {
+   "text": "puedes",
+   "start": 1.06,
+   "end": 1.55
+  },
+  {
+   "text": "cotizar",
+   "start": 1.55,
+   "end": 2.13
+  },
+  {
+   "text": "tu",
+   "start": 2.13,
+   "end": 2.29
+  },
+  {
+   "text": "artículo",
+   "start": 2.29,
+   "end": 2.85
+  },
+  {
+   "text": "desde",
+   "start": 3.05,
+   "end": 3.35
+  },
+  {
+   "text": "tu",
+   "start": 3.48,
+   "end": 3.59
+  },
+  {
+   "text": "celular",
+   "start": 3.63,
+   "end": 4.25
+  },
+  {
+   "text": "sin",
+   "start": 4.25,
+   "end": 4.43
+  },
+  {
+   "text": "compromiso.",
+   "start": 4.43,
+   "end": 5
+  }
+ ],
+ "T6V5": [
+  {
+   "text": "Somos",
+   "start": 0,
+   "end": 0.61
+  },
+  {
+   "text": "Presta",
+   "start": 0.63,
+   "end": 1.35
+  },
+  {
+   "text": "Click.",
+   "start": 1.35,
+   "end": 2.11
+  },
+  {
+   "text": "Escríbenos",
+   "start": 2.11,
+   "end": 2.48
+  },
+  {
+   "text": "y",
+   "start": 2.48,
+   "end": 2.55
+  },
+  {
+   "text": "conoce",
+   "start": 2.55,
+   "end": 3
+  },
+  {
+   "text": "cuánto",
+   "start": 3,
+   "end": 3.22
+  },
+  {
+   "text": "podemos",
+   "start": 3.26,
+   "end": 3.56
+  },
+  {
+   "text": "prestarte.",
+   "start": 3.56,
+   "end": 4.2
+  }
+ ]
+}
