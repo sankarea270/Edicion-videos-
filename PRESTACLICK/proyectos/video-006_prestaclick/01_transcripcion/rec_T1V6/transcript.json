@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Un",
+    "start": 0.13,
+    "end": 0.13,
+    "id": "w0"
+  },
+  {
+    "text": "préstamo",
+    "start": 0.13,
+    "end": 0.66,
+    "id": "w1"
+  },
+  {
+    "text": "no",
+    "start": 0.66,
+    "end": 0.74,
+    "id": "w2"
+  },
+  {
+    "text": "solo",
+    "start": 0.83,
+    "end": 1.06,
+    "id": "w3"
+  },
+  {
+    "text": "debe",
+    "start": 1.06,
+    "end": 1.33,
+    "id": "w4"
+  },
+  {
+    "text": "ser",
+    "start": 1.33,
+    "end": 1.53,
+    "id": "w5"
+  },
+  {
+    "text": "rápido,",
+    "start": 1.53,
+    "end": 2.08,
+    "id": "w6"
+  },
+  {
+    "text": "también",
+    "start": 2.08,
+    "end": 2.39,
+    "id": "w7"
+  },
+  {
+    "text": "tiene",
+    "start": 2.39,
+    "end": 2.61,
+    "id": "w8"
+  },
+  {
+    "text": "que",
+    "start": 2.61,
+    "end": 2.73,
+    "id": "w9"
+  },
+  {
+    "text": "darte",
+    "start": 2.78,
+    "end": 2.88,
+    "id": "w10"
+  },
+  {
+    "text": "tranquilidad.",
+    "start": 2.97,
+    "end": 3.5,
+    "id": "w11"
+  }
+]

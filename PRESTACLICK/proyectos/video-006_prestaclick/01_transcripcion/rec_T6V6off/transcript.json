@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Nosotros",
+    "start": 0.11,
+    "end": 0.43,
+    "id": "w0"
+  },
+  {
+    "text": "mantenemos",
+    "start": 0.43,
+    "end": 0.95,
+    "id": "w1"
+  },
+  {
+    "text": "tus",
+    "start": 1.02,
+    "end": 1.14,
+    "id": "w2"
+  },
+  {
+    "text": "artículos",
+    "start": 1.14,
+    "end": 1.63,
+    "id": "w3"
+  },
+  {
+    "text": "protegidos",
+    "start": 1.63,
+    "end": 2.17,
+    "id": "w4"
+  },
+  {
+    "text": "y",
+    "start": 2.17,
+    "end": 2.3,
+    "id": "w5"
+  },
+  {
+    "text": "bien",
+    "start": 2.3,
+    "end": 2.54,
+    "id": "w6"
+  },
+  {
+    "text": "cuidados,",
+    "start": 2.54,
+    "end": 3.14,
+    "id": "w7"
+  },
+  {
+    "text": "en",
+    "start": 3.16,
+    "end": 3.26,
+    "id": "w8"
+  },
+  {
+    "text": "un",
+    "start": 3.26,
+    "end": 3.37,
+    "id": "w9"
+  },
+  {
+    "text": "ambiente",
+    "start": 3.37,
+    "end": 3.84,
+    "id": "w10"
+  },
+  {
+    "text": "de",
+    "start": 3.84,
+    "end": 3.95,
+    "id": "w11"
+  },
+  {
+    "text": "custodia",
+    "start": 3.95,
+    "end": 4.41,
+    "id": "w12"
+  },
+  {
+    "text": "seguro.",
+    "start": 4.41,
+    "end": 4.93,
+    "id": "w13"
+  }
+]

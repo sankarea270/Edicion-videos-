@@ -1,0 +1,32 @@
+{
+ "T1V6": {
+  "voz_inicio": 0.56,
+  "desfase": 0.46,
+  "dur": 4.551
+ },
+ "T2V6off": {
+  "voz_inicio": 0.34,
+  "desfase": 0.24,
+  "dur": 6.025
+ },
+ "T3V6": {
+  "voz_inicio": 0.0,
+  "desfase": 0.0,
+  "dur": 3.553
+ },
+ "T4V6": {
+  "voz_inicio": 0.32,
+  "desfase": 0.22,
+  "dur": 4.04
+ },
+ "T6V6off": {
+  "voz_inicio": 0.36,
+  "desfase": 0.26,
+  "dur": 5.535
+ },
+ "T7V6": {
+  "voz_inicio": 0.4,
+  "desfase": 0.3,
+  "dur": 4.04
+ }
+}

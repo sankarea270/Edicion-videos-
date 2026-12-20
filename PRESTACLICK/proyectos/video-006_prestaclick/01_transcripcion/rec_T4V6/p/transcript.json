@@ -1,0 +1,62 @@
+[
+  {
+    "text": "y",
+    "start": 0.01,
+    "end": 0.03,
+    "id": "w0"
+  },
+  {
+    "text": "también",
+    "start": 0.14,
+    "end": 0.46,
+    "id": "w1"
+  },
+  {
+    "text": "recibe",
+    "start": 0.46,
+    "end": 0.8,
+    "id": "w2"
+  },
+  {
+    "text": "recordatorios",
+    "start": 0.8,
+    "end": 1.58,
+    "id": "w3"
+  },
+  {
+    "text": "y",
+    "start": 1.64,
+    "end": 1.68,
+    "id": "w4"
+  },
+  {
+    "text": "consulta",
+    "start": 1.68,
+    "end": 2.11,
+    "id": "w5"
+  },
+  {
+    "text": "fotografías",
+    "start": 2.11,
+    "end": 2.72,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 2.72,
+    "end": 2.78,
+    "id": "w7"
+  },
+  {
+    "text": "tus",
+    "start": 2.9,
+    "end": 2.98,
+    "id": "w8"
+  },
+  {
+    "text": "artículos.",
+    "start": 3,
+    "end": 3.76,
+    "id": "w9"
+  }
+]

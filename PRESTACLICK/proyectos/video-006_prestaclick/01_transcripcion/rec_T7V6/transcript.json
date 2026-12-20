@@ -1,0 +1,56 @@
+[
+  {
+    "text": "más",
+    "start": 0.12,
+    "end": 0.21,
+    "id": "w0"
+  },
+  {
+    "text": "seguridad",
+    "start": 0.21,
+    "end": 0.84,
+    "id": "w1"
+  },
+  {
+    "text": "y",
+    "start": 0.84,
+    "end": 0.88,
+    "id": "w2"
+  },
+  {
+    "text": "más",
+    "start": 0.91,
+    "end": 1.12,
+    "id": "w3"
+  },
+  {
+    "text": "confianza.",
+    "start": 1.12,
+    "end": 1.84,
+    "id": "w4"
+  },
+  {
+    "text": "Así",
+    "start": 1.84,
+    "end": 1.93,
+    "id": "w5"
+  },
+  {
+    "text": "es,",
+    "start": 1.93,
+    "end": 2.07,
+    "id": "w6"
+  },
+  {
+    "text": "presta",
+    "start": 2.26,
+    "end": 2.65,
+    "id": "w7"
+  },
+  {
+    "text": "clic.",
+    "start": 2.65,
+    "end": 3,
+    "id": "w8"
+  }
+]
