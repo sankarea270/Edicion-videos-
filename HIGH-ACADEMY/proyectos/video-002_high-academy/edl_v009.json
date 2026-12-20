@@ -1,0 +1,73 @@
+{
+ "segmentos": [
+  {
+   "seg": 1,
+   "toma": "T1V2_1",
+   "clip": "m01_T1V2_1",
+   "entrada": 0.0,
+   "salida": 6.38,
+   "inicio": 0.0,
+   "duracion": 6.38
+  },
+  {
+   "seg": 2,
+   "toma": "MEME",
+   "clip": "m02_MEMEpayasada_v009",
+   "entrada": 0.16,
+   "salida": 2.06,
+   "inicio": 6.38,
+   "duracion": 1.9,
+   "fuente": "02_recursos/memes/pinterest_policia-payasada.mp4",
+   "imagen_desde": 5.85,
+   "tamano": [
+    1080,
+    1296
+   ]
+  },
+  {
+   "seg": 3,
+   "toma": "T2V2_1",
+   "clip": "m03_T2V2_1",
+   "entrada": 0.0,
+   "salida": 6.83,
+   "inicio": 8.28,
+   "duracion": 6.83
+  },
+  {
+   "seg": 4,
+   "toma": "MEME",
+   "clip": "m04_MEMEpeter_v009",
+   "entrada": 2.92,
+   "salida": 5.598,
+   "inicio": 15.11,
+   "duracion": 2.678,
+   "fuente": "02_recursos/memes/pinterest_afhs_senor-peter.mp4",
+   "imagen_desde": 5.45,
+   "tamano": [
+    1080,
+    908
+   ]
+  },
+  {
+   "seg": 5,
+   "toma": "T3V2_1",
+   "clip": "m05_T3V2_1",
+   "entrada": 0.0,
+   "salida": 4.2,
+   "inicio": 17.788,
+   "duracion": 4.2
+  }
+ ],
+ "fin_voz": 21.988,
+ "base": "edl_v008.json",
+ "desplazamientos_v009": [
+  {
+   "segmento": 2,
+   "segundos": -0.511
+  },
+  {
+   "segmento": 4,
+   "segundos": 1.022
+  }
+ ]
+}

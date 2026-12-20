@@ -19,3 +19,8 @@ spring metal hit (2302), funny cartoon tones (2892). Pulso y tonalidad: `ritmo.p
 ## v007 · voces de los memes sin música
 - Modelo de separación de voces: «Kim_Vocal_2.onnx» de Ultimate Vocal Remover (https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models).
   No se sube al repositorio (66 MB); `separar_voz.py` lo usa con onnxruntime. Solo procesa el audio de los clips del usuario.
+
+## v009 · memes peruanos nuevos
+- Voces de los memes nuevos (Pinterest, ver `../memes/FUENTES.md`) sin música: `separar_voz.py` (mismo modelo Kim_Vocal_2).
+- Se usa por fin «clown horn at circus» (Mixkit 715, ya descargado en v001), solo su primer toque (0,3 s), al terminar «¿…una payasada?».
+- Mismo tema y mismos efectos que v008, corridos en pulsos enteros (mezcla_v009.py). En «¡a bailar!» vuelve la música del reel con un tambor de mano (562).

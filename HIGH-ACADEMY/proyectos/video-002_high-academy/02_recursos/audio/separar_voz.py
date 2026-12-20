@@ -6,7 +6,8 @@ all_public_uvr_models), ejecutado con onnxruntime: STFT n_fft 7680, salto 1024, 
 Para cada meme se separa un tramo con 1 s de margen a cada lado (más contexto) y luego se recorta el tramo exacto del montaje.
 Salida: 02_recursos/audio/<clip>_voz.wav (mono, 48 kHz). No modifica los clips ni los audios anteriores.
 Uso (desde video-002_high-academy): python3 02_recursos/audio/separar_voz.py [ruta_al_modelo.onnx] [edl, por defecto edl_v005.json]
-v008: python3 02_recursos/audio/separar_voz.py <modelo> edl_v008.json (memes con la frase completa)."""
+v008: python3 02_recursos/audio/separar_voz.py <modelo> edl_v008.json (memes con la frase completa).
+v009: python3 02_recursos/audio/separar_voz.py <modelo> edl_v009.json (memes de Pinterest: cada segmento trae su «fuente»)."""
 import json, subprocess, sys, pathlib
 import numpy as np
 import librosa
@@ -24,8 +25,8 @@ MARGEN = 1.0
 ses = ort.InferenceSession(MODELO, providers=["CPUExecutionProvider"])
 
 
-def leer(ini, dur):
-    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(ini), "-i", str(SRC), "-t", str(dur), "-vn", "-ac", "2", "-ar", str(SR),
+def leer(ini, dur, src=SRC):
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(ini), "-i", str(src), "-t", str(dur), "-vn", "-ac", "2", "-ar", str(SR),
                         "-f", "f32le", "-"], capture_output=True, check=True)
     return np.frombuffer(r.stdout, np.float32).reshape(-1, 2).T.astype(np.float64)
 
@@ -58,7 +59,7 @@ for s in edl["segmentos"]:
     if not s["toma"].startswith("MEME"):
         continue
     a, d = s["entrada"], s["duracion"]
-    ini = max(0.0, a - MARGEN); mix = leer(ini, d + 2 * MARGEN)
+    ini = max(0.0, a - MARGEN); mix = leer(ini, d + 2 * MARGEN, s.get("fuente", SRC))
     v = voces(mix)
     k0 = int(round((a - ini) * SR)); v = v[:, k0:k0 + int(round(d * SR))]; m = mix[:, k0:k0 + int(round(d * SR))]
     rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)

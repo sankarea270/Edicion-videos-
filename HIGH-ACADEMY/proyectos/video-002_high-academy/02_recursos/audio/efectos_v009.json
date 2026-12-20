@@ -1,0 +1,157 @@
+{
+ "efectos": [
+  {
+   "t": 0.0,
+   "archivo": "mixkit/short_transition_sweep.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 1.227,
+   "archivo": "mixkit/hand_tribal_drum.mp3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 1.483,
+   "archivo": "mixkit/tribal_dry_drum.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 2.27,
+   "archivo": "mixkit/dry_pop.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 3.271,
+   "archivo": "mixkit/drum_bass_hit.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 5.23,
+   "archivo": "mixkit/toy_drums_bell.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 6.18,
+   "archivo": "mixkit/fast_small_sweep.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 7.96,
+   "archivo": "mixkit/clown_horn.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 8.08,
+   "archivo": "mixkit/short_transition_sweep.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 10.004,
+   "archivo": "mixkit/tribal_ritual_drums.mp3",
+   "ajuste_db": -5
+  },
+  {
+   "t": 11.827,
+   "archivo": "mixkit/hand_tribal_drum.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 14.137,
+   "archivo": "mixkit/correct_answer_reward.mp3",
+   "ajuste_db": -5
+  },
+  {
+   "t": 14.648,
+   "archivo": "mixkit/message_pop.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 14.91,
+   "archivo": "mixkit/fast_small_sweep.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 16.994,
+   "archivo": "mixkit/hand_tribal_drum.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 17.588,
+   "archivo": "mixkit/short_transition_sweep.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 17.76,
+   "archivo": "mixkit/drum_bass_hit.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 20.605,
+   "archivo": "mixkit/bad_joke_drums.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 21.788,
+   "archivo": "mixkit/short_transition_sweep.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 22.008,
+   "archivo": "mixkit/revealing_bonus.mp3",
+   "ajuste_db": -2
+  }
+ ],
+ "afinacion": [
+  {
+   "archivo": "hand_tribal_drum",
+   "nota": "D♯2",
+   "semitonos": -1.49
+  },
+  {
+   "archivo": "tribal_dry_drum",
+   "nota": "F♯3",
+   "semitonos": -0.89
+  },
+  {
+   "archivo": "drum_bass_hit",
+   "nota": "D♯2",
+   "semitonos": -1.49
+  },
+  {
+   "archivo": "toy_drums_bell",
+   "nota": "G6",
+   "semitonos": 0.41
+  },
+  {
+   "archivo": "fast_small_sweep",
+   "nota": "G2",
+   "semitonos": 0.41
+  },
+  {
+   "archivo": "clown_horn",
+   "nota": "A5",
+   "semitonos": -0.09
+  },
+  {
+   "archivo": "tribal_ritual_drums",
+   "nota": "D3",
+   "semitonos": 0.41
+  },
+  {
+   "archivo": "correct_answer_reward",
+   "nota": "C3",
+   "semitonos": 0.01
+  },
+  {
+   "archivo": "bad_joke_drums",
+   "nota": "D♯2",
+   "semitonos": -1.49
+  },
+  {
+   "archivo": "revealing_bonus",
+   "nota": "E4",
+   "semitonos": 0.01
+  }
+ ],
+ "musica_desde_s": 1.025
+}
