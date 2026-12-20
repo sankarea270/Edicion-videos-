@@ -75,3 +75,5 @@
   - «así es,» dura 1,27 s, menos de los 2 s que pide el check, pero la imagen de cierre lo remata.
 - **Corrección durante la revisión:** los zooms de cámara se hacían desde el centro, porque el origen solo estaba en los valores
   iniciales de GSAP. Ahora `comp6()` lo repite en los finales y el titular «pagar» ya no toca el pelo.
+- **Render** `04_versiones/v001.mp4`: 1080×1920, 30 fps, 27,97 s, −14,0 LUFS, pico −3,2 dBFS.
+  Fotogramas de control en `05_revision/render_v001.jpg`.
