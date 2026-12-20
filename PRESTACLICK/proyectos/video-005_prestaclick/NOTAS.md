@@ -32,7 +32,8 @@
 - T6 acaba a 4,55 s (no hay más grabación). Su último fotograma se congela 0,40 s para que «prestarte» se lea antes del zoom del isotipo.
   Esa cola queda casi toda bajo el isotipo.
 
-## v001 (20-12-2026) — en revisión
+## v001 (20-12-2026) — APROBADA
+- Aprobada por el usuario el 20-12-2026 → `PRESTACLICK/entregas/prestaclick_video-005_v001.mp4`.
 - **Pedido:** «Bien ahora pasemos a otro vídeo el trabajo como siempre ya sabes», es decir, el mismo trabajo que en los vídeos 1–4.
 - **Estilo de marca igual que en los vídeos 1–4:**
   - Rubik y la paleta #021242 #002BE8 #DEF989 #CAD2F8 #F8F7F4.

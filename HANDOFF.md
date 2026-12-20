@@ -23,7 +23,7 @@ Vídeo 1 (`PRESTACLICK/proyectos/video-001_prestaclick/`): **v007 en revisión**
 Vídeo 2 (`PRESTACLICK/proyectos/video-002_prestaclick/`): **v002 APROBADO** → `PRESTACLICK/entregas/prestaclick_video-002_v002.mp4`. Notas en su `NOTAS.md`.
 Vídeo 3 (`PRESTACLICK/proyectos/video-003_prestaclick/`): **v001 en revisión** (mismo estilo de marca, animaciones y efectos nuevos sintetizados, música Mixkit 140). Notas en su `NOTAS.md`.
 Vídeo 4 (`PRESTACLICK/proyectos/video-004_prestaclick/`, «¿Tienes una cuota por pagar?»): **v001 en revisión** (mismo estilo de marca, animaciones y transiciones nuevas, música pro Mixkit 726 y 39 efectos Mixkit que no se habían usado). Notas en su `NOTAS.md`. Pedido del cliente: efectos de sonido distintos en cada vídeo.
-Vídeo 5 (`PRESTACLICK/proyectos/video-005_prestaclick/`, «¿Necesitas un poco de dinero extra?»): **v001 en revisión** (mismo estilo de marca, animaciones y transiciones nuevas, música pro Mixkit 33 y 46 efectos Mixkit que no se habían usado en los vídeos 1–4). Notas en su `NOTAS.md`.
+Vídeo 5 (`PRESTACLICK/proyectos/video-005_prestaclick/`, «¿Necesitas un poco de dinero extra?»): **v001 APROBADO** (20-12-2026) → `PRESTACLICK/entregas/prestaclick_video-005_v001.mp4`. Música Mixkit 33 y 46 efectos Mixkit que no se habían usado en los vídeos 1–4. Notas en su `NOTAS.md`.
 
 ## Espacio High Academy (cliente nuevo, 18-12-2026)
 Carpeta `HIGH-ACADEMY/` separada: `CLAUDE.md` propio, `MARCA/` (logo transparente y con disco blanco, paleta medida del logo,
