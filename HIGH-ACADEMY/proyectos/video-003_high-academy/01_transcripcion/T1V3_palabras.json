@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Yo",
+    "start": 0,
+    "end": 0.25,
+    "id": "w0"
+  },
+  {
+    "text": "Miguel",
+    "start": 0.62,
+    "end": 0.99,
+    "id": "w1"
+  },
+  {
+    "text": "Ugarte,",
+    "start": 0.99,
+    "end": 1.99,
+    "id": "w2"
+  },
+  {
+    "text": "el",
+    "start": 2.11,
+    "end": 2.12,
+    "id": "w3"
+  },
+  {
+    "text": "zorro",
+    "start": 2.12,
+    "end": 2.41,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 2.41,
+    "end": 2.53,
+    "id": "w5"
+  },
+  {
+    "text": "física,",
+    "start": 2.53,
+    "end": 2.95,
+    "id": "w6"
+  },
+  {
+    "text": "te",
+    "start": 3.01,
+    "end": 3.1,
+    "id": "w7"
+  },
+  {
+    "text": "doy",
+    "start": 3.1,
+    "end": 3.28,
+    "id": "w8"
+  },
+  {
+    "text": "3",
+    "start": 3.28,
+    "end": 3.52,
+    "id": "w9"
+  },
+  {
+    "text": "ventajas",
+    "start": 3.52,
+    "end": 4.16,
+    "id": "w10"
+  },
+  {
+    "text": "para",
+    "start": 4.17,
+    "end": 4.38,
+    "id": "w11"
+  },
+  {
+    "text": "matricularte",
+    "start": 4.38,
+    "end": 5,
+    "id": "w12"
+  },
+  {
+    "text": "en",
+    "start": 5,
+    "end": 5.16,
+    "id": "w13"
+  },
+  {
+    "text": "High",
+    "start": 5.16,
+    "end": 5.4,
+    "id": "w14"
+  },
+  {
+    "text": "Academy.",
+    "start": 5.4,
+    "end": 5.99,
+    "id": "w15"
+  }
+]

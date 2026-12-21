@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,620"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 620
+			},
+			"text": " Yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,620",
+				"to": "00:00:00,900"
+			},
+			"offsets": {
+				"from": 620,
+				"to": 900
+			},
+			"text": " Miguel"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,900",
+				"to": "00:00:01,610"
+			},
+			"offsets": {
+				"from": 900,
+				"to": 1610
+			},
+			"text": " Ugarte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,610",
+				"to": "00:00:01,840"
+			},
+			"offsets": {
+				"from": 1610,
+				"to": 1840
+			},
+			"text": " el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,840",
+				"to": "00:00:02,250"
+			},
+			"offsets": {
+				"from": 1840,
+				"to": 2250
+			},
+			"text": " zorro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,250",
+				"to": "00:00:02,430"
+			},
+			"offsets": {
+				"from": 2250,
+				"to": 2430
+			},
+			"text": " de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,430",
+				"to": "00:00:03,120"
+			},
+			"offsets": {
+				"from": 2430,
+				"to": 3120
+			},
+			"text": " física,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,120",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 3120,
+				"to": 3240
+			},
+			"text": " te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,240",
+				"to": "00:00:03,450"
+			},
+			"offsets": {
+				"from": 3240,
+				"to": 3450
+			},
+			"text": " doy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,450",
+				"to": "00:00:03,660"
+			},
+			"offsets": {
+				"from": 3450,
+				"to": 3660
+			},
+			"text": " tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 4160
+			},
+			"text": " ventajas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,160",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 4160,
+				"to": 4400
+			},
+			"text": " para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:05,110"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 5110
+			},
+			"text": " matricularte"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,110",
+				"to": "00:00:05,200"
+			},
+			"offsets": {
+				"from": 5110,
+				"to": 5200
+			},
+			"text": " en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,200",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 5200,
+				"to": 5560
+			},
+			"text": " High"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 6000
+			},
+			"text": " Academy."
+		}
+	]
+}

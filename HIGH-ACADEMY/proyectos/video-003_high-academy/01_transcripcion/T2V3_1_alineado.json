@@ -1,0 +1,48 @@
+{
+ "voz": [
+  1.06,
+  4.32
+ ],
+ "palabras": [
+  {
+   "text": "Número",
+   "start": 1.06,
+   "end": 1.44
+  },
+  {
+   "text": "1.",
+   "start": 1.44,
+   "end": 1.82
+  },
+  {
+   "text": "Profesores",
+   "start": 1.96,
+   "end": 2.46
+  },
+  {
+   "text": "top",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "text": "con",
+   "start": 2.96,
+   "end": 3.08
+  },
+  {
+   "text": "alto",
+   "start": 3.08,
+   "end": 3.3
+  },
+  {
+   "text": "nivel",
+   "start": 3.38,
+   "end": 3.76
+  },
+  {
+   "text": "académico.",
+   "start": 3.88,
+   "end": 4.32
+  }
+ ]
+}

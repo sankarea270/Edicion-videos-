@@ -1,0 +1,163 @@
+{
+ "efectos": [
+  {
+   "t": 1.39,
+   "archivo": "sfx_v001/golpe.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 1.87,
+   "archivo": "sfx_v001/campana.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 3.01,
+   "archivo": "sfx_v001/golpe.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 3.06,
+   "archivo": "sfx_v001/marimba_2.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 3.23,
+   "archivo": "sfx_v001/punch.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 4.07,
+   "archivo": "sfx_v001/marimba_1.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 4.91,
+   "archivo": "sfx_v001/arpegio.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 5.39,
+   "archivo": "sfx_v001/barrido_a.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 5.69,
+   "archivo": "sfx_v001/muelle.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 6.95,
+   "archivo": "sfx_v001/barrido_b.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 7.48,
+   "archivo": "sfx_v001/marimba_2.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 7.86,
+   "archivo": "sfx_v001/golpe.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 8.45,
+   "archivo": "sfx_v001/aire.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 8.73,
+   "archivo": "sfx_v001/campana.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 9.06,
+   "archivo": "sfx_v001/punch.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 9.6,
+   "archivo": "sfx_v001/marimba_1.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 10.72,
+   "archivo": "sfx_v001/barrido_a.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 11.1,
+   "archivo": "sfx_v001/marimba_2.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 12.1,
+   "archivo": "sfx_v001/golpe.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 12.56,
+   "archivo": "sfx_v001/marimba_1.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 12.96,
+   "archivo": "sfx_v001/marimba_2.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 13.21,
+   "archivo": "sfx_v001/subida.wav",
+   "ajuste_db": -8
+  },
+  {
+   "t": 13.54,
+   "archivo": "sfx_v001/punch.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 13.74,
+   "archivo": "sfx_v001/campana.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 13.84,
+   "archivo": "sfx_v001/barrido_b.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 14.16,
+   "archivo": "sfx_v001/caida.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 14.21,
+   "archivo": "sfx_v001/arpegio.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 15.06,
+   "archivo": "sfx_v001/aire.wav",
+   "ajuste_db": -8
+  },
+  {
+   "t": 15.61,
+   "archivo": "sfx_v001/punch.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 15.76,
+   "archivo": "sfx_v001/destello.wav",
+   "ajuste_db": -9
+  },
+  {
+   "t": 18.76,
+   "archivo": "sfx_v001/destello.wav",
+   "ajuste_db": -10
+  }
+ ],
+ "musica": "02_recursos/audio/musica_usuario/twisterium-summer-fever-644053.mp3",
+ "musica_desde_s": 0.0,
+ "salto_en_cierre_s": 44.936,
+ "fin_voz": 14.16
+}

@@ -1,0 +1,88 @@
+{
+ "voz": [
+  0.62,
+  6.04
+ ],
+ "palabras": [
+  {
+   "text": "Yo,",
+   "start": 0.62,
+   "end": 0.72
+  },
+  {
+   "text": "Miguel",
+   "start": 0.72,
+   "end": 0.98
+  },
+  {
+   "text": "Ugarte,",
+   "start": 0.98,
+   "end": 1.64
+  },
+  {
+   "text": "el",
+   "start": 1.66,
+   "end": 1.8
+  },
+  {
+   "text": "zorro",
+   "start": 1.84,
+   "end": 2.04
+  },
+  {
+   "text": "de",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "text": "física,",
+   "start": 2.22,
+   "end": 2.98
+  },
+  {
+   "text": "te",
+   "start": 3.02,
+   "end": 3.14
+  },
+  {
+   "text": "doy",
+   "start": 3.14,
+   "end": 3.3
+  },
+  {
+   "text": "tres",
+   "start": 3.46,
+   "end": 3.64
+  },
+  {
+   "text": "ventajas",
+   "start": 3.66,
+   "end": 4.18
+  },
+  {
+   "text": "para",
+   "start": 4.2,
+   "end": 4.42
+  },
+  {
+   "text": "matricularte",
+   "start": 4.42,
+   "end": 5.02
+  },
+  {
+   "text": "en",
+   "start": 5.02,
+   "end": 5.34
+  },
+  {
+   "text": "High",
+   "start": 5.36,
+   "end": 5.56
+  },
+  {
+   "text": "Academy.",
+   "start": 5.62,
+   "end": 6.04
+  }
+ ]
+}

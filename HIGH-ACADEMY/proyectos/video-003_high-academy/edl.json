@@ -1,0 +1,47 @@
+{
+ "segmentos": [
+  {
+   "seg": 1,
+   "toma": "T1V3",
+   "clip": "m01_T1V3",
+   "entrada": 0.45,
+   "salida": 6.14,
+   "inicio": 0.0,
+   "duracion": 5.69
+  },
+  {
+   "seg": 2,
+   "toma": "MEME",
+   "clip": "m02_MEMEcuriosidad",
+   "fuente": "02_recursos/memes/pinterest_pataclaun_curiosidad.mp4",
+   "entrada": 3.02,
+   "salida": 4.66,
+   "inicio": 5.69,
+   "duracion": 1.64,
+   "tamano": [
+    1080,
+    810
+   ],
+   "frase": "¡La curiosidad me está matando!"
+  },
+  {
+   "seg": 3,
+   "toma": "T2V3_1",
+   "clip": "m03_T2V3_1",
+   "entrada": 0.91,
+   "salida": 4.5,
+   "inicio": 7.33,
+   "duracion": 3.59
+  },
+  {
+   "seg": 4,
+   "toma": "T3V3",
+   "clip": "m04_T3V3",
+   "entrada": 0.5,
+   "salida": 3.74,
+   "inicio": 10.92,
+   "duracion": 3.24
+  }
+ ],
+ "fin_voz": 14.16
+}

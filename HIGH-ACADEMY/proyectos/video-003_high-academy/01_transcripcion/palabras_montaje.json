@@ -1,0 +1,182 @@
+[
+ {
+  "toma": "T1V3",
+  "text": "Yo,",
+  "start": 0.17,
+  "end": 0.27
+ },
+ {
+  "toma": "T1V3",
+  "text": "Miguel",
+  "start": 0.27,
+  "end": 0.53
+ },
+ {
+  "toma": "T1V3",
+  "text": "Ugarte,",
+  "start": 0.53,
+  "end": 1.19
+ },
+ {
+  "toma": "T1V3",
+  "text": "el",
+  "start": 1.21,
+  "end": 1.35
+ },
+ {
+  "toma": "T1V3",
+  "text": "zorro",
+  "start": 1.39,
+  "end": 1.59
+ },
+ {
+  "toma": "T1V3",
+  "text": "de",
+  "start": 1.65,
+  "end": 1.77
+ },
+ {
+  "toma": "T1V3",
+  "text": "física,",
+  "start": 1.77,
+  "end": 2.53
+ },
+ {
+  "toma": "T1V3",
+  "text": "te",
+  "start": 2.57,
+  "end": 2.69
+ },
+ {
+  "toma": "T1V3",
+  "text": "doy",
+  "start": 2.69,
+  "end": 2.85
+ },
+ {
+  "toma": "T1V3",
+  "text": "tres",
+  "start": 3.01,
+  "end": 3.19
+ },
+ {
+  "toma": "T1V3",
+  "text": "ventajas",
+  "start": 3.21,
+  "end": 3.73
+ },
+ {
+  "toma": "T1V3",
+  "text": "para",
+  "start": 3.75,
+  "end": 3.97
+ },
+ {
+  "toma": "T1V3",
+  "text": "matricularte",
+  "start": 3.97,
+  "end": 4.57
+ },
+ {
+  "toma": "T1V3",
+  "text": "en",
+  "start": 4.57,
+  "end": 4.89
+ },
+ {
+  "toma": "T1V3",
+  "text": "High",
+  "start": 4.91,
+  "end": 5.11
+ },
+ {
+  "toma": "T1V3",
+  "text": "Academy.",
+  "start": 5.17,
+  "end": 5.59
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "Número",
+  "start": 7.48,
+  "end": 7.86
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "1.",
+  "start": 7.86,
+  "end": 8.24
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "Profesores",
+  "start": 8.38,
+  "end": 8.88
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "top",
+  "start": 9.06,
+  "end": 9.22
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "con",
+  "start": 9.38,
+  "end": 9.5
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "alto",
+  "start": 9.5,
+  "end": 9.72
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "nivel",
+  "start": 9.8,
+  "end": 10.18
+ },
+ {
+  "toma": "T2V3_1",
+  "text": "académico.",
+  "start": 10.3,
+  "end": 10.74
+ },
+ {
+  "toma": "T3V3",
+  "text": "Número",
+  "start": 11.1,
+  "end": 11.72
+ },
+ {
+  "toma": "T3V3",
+  "text": "2,",
+  "start": 12.1,
+  "end": 12.5
+ },
+ {
+  "toma": "T3V3",
+  "text": "fichas",
+  "start": 12.56,
+  "end": 12.9
+ },
+ {
+  "toma": "T3V3",
+  "text": "y",
+  "start": 12.9,
+  "end": 12.96
+ },
+ {
+  "toma": "T3V3",
+  "text": "boletines",
+  "start": 12.96,
+  "end": 13.52
+ },
+ {
+  "toma": "T3V3",
+  "text": "actualizados.",
+  "start": 13.54,
+  "end": 14.04
+ }
+]

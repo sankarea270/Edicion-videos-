@@ -1,0 +1,146 @@
+[
+  {
+    "text": "Yo,",
+    "start": 0.01,
+    "end": 0.44,
+    "id": "w0"
+  },
+  {
+    "text": "Miguel",
+    "start": 0.63,
+    "end": 1.1,
+    "id": "w1"
+  },
+  {
+    "text": "Ugarte,",
+    "start": 1.1,
+    "end": 2,
+    "id": "w2"
+  },
+  {
+    "text": "el",
+    "start": 2,
+    "end": 2.12,
+    "id": "w3"
+  },
+  {
+    "text": "zorro",
+    "start": 2.12,
+    "end": 2.41,
+    "id": "w4"
+  },
+  {
+    "text": "de",
+    "start": 2.41,
+    "end": 2.53,
+    "id": "w5"
+  },
+  {
+    "text": "física",
+    "start": 2.53,
+    "end": 2.9,
+    "id": "w6"
+  },
+  {
+    "text": "te",
+    "start": 2.9,
+    "end": 3.05,
+    "id": "w7"
+  },
+  {
+    "text": "doy",
+    "start": 3.05,
+    "end": 3.28,
+    "id": "w8"
+  },
+  {
+    "text": "tres",
+    "start": 3.28,
+    "end": 3.58,
+    "id": "w9"
+  },
+  {
+    "text": "ventajas",
+    "start": 3.58,
+    "end": 4.17,
+    "id": "w10"
+  },
+  {
+    "text": "para",
+    "start": 4.17,
+    "end": 4.38,
+    "id": "w11"
+  },
+  {
+    "text": "matricularte",
+    "start": 4.38,
+    "end": 5,
+    "id": "w12"
+  },
+  {
+    "text": "en",
+    "start": 5,
+    "end": 5.16,
+    "id": "w13"
+  },
+  {
+    "text": "High",
+    "start": 5.16,
+    "end": 5.57,
+    "id": "w14"
+  },
+  {
+    "text": "Academy.",
+    "start": 5.6,
+    "end": 6,
+    "id": "w15"
+  },
+  {
+    "text": "Número",
+    "start": 7,
+    "end": 7.32,
+    "id": "w16"
+  },
+  {
+    "text": "1.",
+    "start": 7.63,
+    "end": 8.24,
+    "id": "w17"
+  },
+  {
+    "text": "Profesores",
+    "start": 8.24,
+    "end": 9.02,
+    "id": "w18"
+  },
+  {
+    "text": "top",
+    "start": 9.12,
+    "end": 9.28,
+    "id": "w19"
+  },
+  {
+    "text": "con",
+    "start": 9.28,
+    "end": 9.52,
+    "id": "w20"
+  },
+  {
+    "text": "alto",
+    "start": 9.52,
+    "end": 9.84,
+    "id": "w21"
+  },
+  {
+    "text": "nivel",
+    "start": 9.84,
+    "end": 10.24,
+    "id": "w22"
+  },
+  {
+    "text": "académico.",
+    "start": 10.24,
+    "end": 11,
+    "id": "w23"
+  }
+]
