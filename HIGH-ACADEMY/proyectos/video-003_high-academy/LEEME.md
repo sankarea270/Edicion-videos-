@@ -10,7 +10,7 @@ logo, estrella de 8 puntas, logo y cierre de la marca), como manda `HIGH-ACADEMY
 | `00_fuente/` | Copias 1080×1920 de T1V3, T2V3, T2V3_1, T3V3 y T4V3 (Lanczos, 30 fps, CRF 14, sin tocar el color; no se suben a git) |
 | `01_transcripcion/` | Parakeet (`*_palabras.json`), Whisper medium (`whisper/`), alineado por energía (`alinear_palabras.py` → `*_alineado.json`) y `palabras_montaje.json` |
 | `02_recursos/` | meme (`memes/FUENTES.md`), audio (`audio/FUENTES.md`: voz, música del usuario, efectos sintetizados, mezcla), siluetas |
-| `03_escenas/reel/` | Proyecto HyperFrames: `construir_v002.py` genera las composiciones (`construir_v001.py`, la v001); `seguir_fichas.py` sigue los folletos |
+| `03_escenas/reel/` | Proyecto HyperFrames: `construir_v003.py` genera las composiciones (`construir_v001.py` y `construir_v002.py`, las anteriores); `seguir_fichas.py` sigue los folletos |
 | `04_versiones/` | Renders vNNN (no se suben a git) |
 | `05_revision/` | Notas de control de calidad |
 
@@ -27,5 +27,6 @@ Orden de las tomas (`montar_edl.py` → `edl.json`):
 7. Cierre del cliente de 8 s, con acercamiento y logo animado (el aprobado en el vídeo 2 v014+).
 
 Versiones: v001 (ventajas 1 y 2; la 3 aún no estaba grabada) · v002 (ventaja 3, espacios ordenados, entradas animadas
-de los títulos grandes, música más alta; notas en `05_revision/NOTAS_v002.md`).
+de los títulos grandes, música más alta; notas en `05_revision/NOTAS_v002.md`) · v003 (números en rombo con cifras que
+suben, como la referencia «Numbers Moving Up», y movimiento moderno sin rebotes en textos e iconos; notas en `05_revision/NOTAS_v003.md`).
 Datos: solo lo que dice la voz y la imagen de cierre (Ciclo Verano 2027, grupos A, B, C y D, inicio 04 de enero, 963 846 115).

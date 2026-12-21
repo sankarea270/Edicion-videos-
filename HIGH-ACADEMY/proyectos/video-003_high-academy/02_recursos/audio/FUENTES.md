@@ -28,3 +28,11 @@
   efectos de terceros.
 - Mezcla: `mezcla_v002.py`. Los instantes de los efectos están en `../../03_escenas/reel/momentos_v002.json` y el registro
   en `efectos_v002.json`.
+
+## v003
+
+- Voz, música y niveles: los de la v002.
+- Efectos: los mismos archivos (`sfx_v001`, `sfx_v002`), reajustados a las animaciones nuevas de `construir_v003.py`
+  (60 efectos). Ya no se usan el golpe seco de las medallas ni el rodillo del contador.
+- Mezcla: `mezcla_v003.py`. Los instantes de los efectos están en `../../03_escenas/reel/momentos_v003.json` y el
+  registro en `efectos_v003.json`.

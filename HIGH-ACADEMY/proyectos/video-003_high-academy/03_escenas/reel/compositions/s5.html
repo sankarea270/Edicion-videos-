@@ -32,28 +32,37 @@
     /* etiqueta amarilla de la marca, texto negro */
     .chip { position: relative; flex: none; padding: 8px 30px 14px; border-radius: 20px; background: #F9D14E; color: #111; font-weight: 800;
       font-size: 66px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; opacity: 0;
-      box-shadow: 0 6px 0 rgba(0,0,0,.12), 0 16px 36px rgba(0,0,0,.28); }
-    /* medalla de número: disco con el color de la marca, cifra blanca, órbita punteada y 8 rayos con los colores del logo */
-    .med { position: relative; flex: none; width: 300px; height: 300px; margin: 0 -18px; opacity: 0; isolation: isolate; }
-    .med .dis { position: absolute; left: 30px; top: 30px; width: 240px; height: 240px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; font-size: 190px; line-height: 1;
-      box-shadow: inset 0 8px 0 rgba(255,255,255,.28), inset 0 -12px 0 rgba(0,0,0,.22), 0 0 0 10px #fff, 0 24px 50px rgba(0,0,0,.35); }
-    .med .dis span { display: block; transform: translateY(8px); text-shadow: 0 6px 18px rgba(0,0,0,.3); }
-    .med svg.o { position: absolute; inset: 0; width: 300px; height: 300px; overflow: visible; }
-    .med .orb { fill: none; stroke: #fff; stroke-width: 7; stroke-dasharray: 3 21; stroke-linecap: round; filter: drop-shadow(0 2px 3px rgba(0,0,0,.45)); }
-    .rayos { position: absolute; overflow: visible; opacity: 0; pointer-events: none; }
-    .rayos line { stroke-width: 18; stroke-linecap: round; }
-    .med .rayos { left: -140px; top: -140px; width: 580px; height: 580px; }   /* primero en el DOM: queda detrás del disco */
-    /* baldosa 3D con icono de línea (en línea con el subtítulo) */
-    .tile { position: relative; flex: none; width: 150px; height: 150px; border-radius: 38px; opacity: 0;
-      box-shadow: inset 0 5px 0 rgba(255,255,255,.30), inset 0 -8px 0 rgba(0,0,0,.20), 0 20px 40px rgba(0,0,0,.35); }
-    .tile svg { position: absolute; left: 22px; top: 22px; width: 106px; height: 106px; overflow: visible; }
+      box-shadow: inset 0 3px 0 rgba(255,255,255,.55), inset 0 -5px 10px rgba(0,0,0,.08), 0 14px 32px rgba(0,0,0,.24); }
+    /* v003 · insignia de número en ROMBO (referencia «Numbers Moving Up – Smooth»): cara con el color de la marca (degradado suave,
+       brillo arriba, filo blanco interior), marco fino que se dibuja alrededor, onda al llegar la cifra y ventana con bordes
+       difuminados por la que la cifra blanca sube. El giro de 45° está fijo en la cara y el marco: GSAP solo mueve el contenedor. */
+    .rombo { position: relative; flex: none; opacity: 0; isolation: isolate; }
+    .rombo .rb-in { position: absolute; inset: 0; }
+    .rombo svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .rombo .rb-l { fill: none; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 100 100; stroke-dashoffset: 100; }
+    .rombo .rb-onda { opacity: 0; }
+    .rombo .rb-onda rect { fill: none; stroke-width: 5; }
+    .rombo .rb-cara { position: absolute; transform: rotate(45deg); }
+    .rombo .rb-cara::after { content: ""; position: absolute; inset: 13px; border-radius: inherit; border: 3px solid rgba(255,255,255,.38); }
+    .rombo .rb-win { position: absolute; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 17%, #000 83%, transparent 100%);
+      mask-image: linear-gradient(180deg, transparent 0%, #000 17%, #000 83%, transparent 100%); }
+    .rombo .rb-col { position: absolute; left: 0; top: 0; width: 100%; }
+    .rombo .rb-col i { display: block; font-style: normal; font-weight: 900; text-align: center; color: #fff; letter-spacing: -0.04em;
+      text-shadow: 0 4px 14px rgba(0,0,0,.22); }
+    /* icono: botón 3D de cristal (referencia ref03 de Prestaclick, con los colores de High Academy): degradado de la marca,
+       brillo superior, filo de luz y sombra del mismo color; el icono de línea blanco se dibuja al entrar */
+    .tile { position: relative; flex: none; width: 150px; height: 150px; border-radius: 40px; opacity: 0;
+      box-shadow: inset 0 0 0 2px rgba(255,255,255,.28), inset 0 -10px 18px rgba(0,0,0,.16), 0 22px 44px var(--sombra, rgba(0,0,0,.35)); }
+    .tile::before { content: ""; position: absolute; left: 12px; right: 12px; top: 9px; height: 56px; border-radius: 30px 30px 50% 50% / 30px 30px 26px 26px;
+      background: linear-gradient(180deg, rgba(255,255,255,.46), rgba(255,255,255,0)); }
+    .tile svg { position: absolute; left: 22px; top: 22px; width: 106px; height: 106px; overflow: visible; filter: drop-shadow(0 3px 4px rgba(0,0,0,.22)); }
     .tile svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-    .tile.azul { background: linear-gradient(145deg, #5a8fd6 0%, #1D5BA6 55%, #133f76 100%); }
-    .tile.verde { background: linear-gradient(145deg, #45c98a 0%, #029C53 55%, #01683a 100%); }
-    .tile.vino { background: linear-gradient(145deg, #b2548b 0%, #822459 55%, #56163b 100%); }
-    .tile.naranja { background: linear-gradient(145deg, #ffa064 0%, #F57021 55%, #b94c0f 100%); }
-    .tile.rojo { background: linear-gradient(145deg, #ff6a70 0%, #E51D27 55%, #9c1018 100%); }
+    .tile.azul { background: linear-gradient(160deg, #6a9de0 0%, #1D5BA6 52%, #133f76 100%); --sombra: rgba(19,63,118,.45); }
+    .tile.verde { background: linear-gradient(160deg, #52d495 0%, #029C53 52%, #01683a 100%); --sombra: rgba(1,104,58,.42); }
+    .tile.vino { background: linear-gradient(160deg, #be629a 0%, #822459 52%, #56163b 100%); --sombra: rgba(86,22,59,.42); }
+    .tile.naranja { background: linear-gradient(160deg, #ffad78 0%, #F57021 52%, #b94c0f 100%); --sombra: rgba(185,76,15,.42); }
+    .tile.rojo { background: linear-gradient(160deg, #ff7a80 0%, #E51D27 52%, #9c1018 100%); --sombra: rgba(156,16,24,.42); }
     /* confeti de estrellas de 8 puntas */
     .conf { position: absolute; width: 56px; height: 56px; opacity: 0; z-index: 3; overflow: visible; }
     /* transiciones */
@@ -61,12 +70,7 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
 
-    #s5-35 { position: relative; flex: none; display: flex; opacity: 0; filter: drop-shadow(0 10px 0 rgba(0,0,0,.10)) drop-shadow(0 18px 34px rgba(0,0,0,.28)); }
-    #s5-35 .win { position: relative; width: 140px; height: 220px; overflow: hidden; }
-    #s5-35 .col { position: absolute; left: 0; top: 0; width: 140px; }
-    #s5-35 .col i { display: block; height: 220px; font-style: normal; font-weight: 900; font-size: 220px; line-height: 220px; text-align: center;
-      color: #01683A; letter-spacing: -0.04em; }   /* verde de la marca, tono oscuro de las baldosas (contraste) */
-    #s5-ray { position: absolute; left: 350px; top: -40px; width: 580px; height: 580px; z-index: 17; }
+    #s5-35 .rb-col i { letter-spacing: -0.05em; }
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
 
@@ -74,11 +78,8 @@
     <div class="hh" id="s5-hh">
       <div class="cam" id="s5-cam"><video id="s5-v" class="clip" data-start="0" data-duration="6.48" src="assets/video/m05_T4V3.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     </div>
-    <svg class="rayos" id="s5-ray" viewBox="0 0 540 540" style="" data-layout-allow-overlap data-layout-allow-occlusion><line x1="408.6" y1="327.4" x2="501.0" y2="365.7" stroke="#1D5BA6"/><line x1="327.4" y1="408.6" x2="365.7" y2="501.0" stroke="#029C53"/><line x1="212.6" y1="408.6" x2="174.3" y2="501.0" stroke="#E51D27"/><line x1="131.4" y1="327.4" x2="39.0" y2="365.7" stroke="#F9D14E"/><line x1="131.4" y1="212.6" x2="39.0" y2="174.3" stroke="#610074"/><line x1="212.6" y1="131.4" x2="174.3" y2="39.0" stroke="#9AC63F"/><line x1="327.4" y1="131.4" x2="365.7" y2="39.0" stroke="#F57021"/><line x1="408.6" y1="212.6" x2="501.0" y2="174.3" stroke="#8F331E"/></svg>
-    <div class="hdr"><div class="chip" id="s5-ch" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">n</span><span class="c">ú</span><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">o</span></div><div class="med" id="s5-m3" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion><svg class="rayos" viewBox="0 0 580 580" style="" data-layout-allow-overlap data-layout-allow-occlusion><line x1="451.7" y1="357.0" x2="539.4" y2="393.3" stroke="#1D5BA6"/><line x1="357.0" y1="451.7" x2="393.3" y2="539.4" stroke="#029C53"/><line x1="223.0" y1="451.7" x2="186.7" y2="539.4" stroke="#E51D27"/><line x1="128.3" y1="357.0" x2="40.6" y2="393.3" stroke="#F9D14E"/><line x1="128.3" y1="223.0" x2="40.6" y2="186.7" stroke="#610074"/><line x1="223.0" y1="128.3" x2="186.7" y2="40.6" stroke="#9AC63F"/><line x1="357.0" y1="128.3" x2="393.3" y2="40.6" stroke="#F57021"/><line x1="451.7" y1="223.0" x2="539.4" y2="186.7" stroke="#8F331E"/></svg><div class="dis" style="background:radial-gradient(circle at 35% 28%, rgba(255,255,255,.35), rgba(255,255,255,0) 45%), #029C53"><span>3</span></div><svg class="o" viewBox="0 0 300 300"><circle class="orb" cx="150" cy="150" r="146"/></svg></div></div>
-    <div class="hdr" style="gap:22px;top:120px;height:260px"><div class="chip" id="s5-solo" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">s</span><span class="c">o</span><span class="c">l</span><span class="c">o</span></div><div id="s5-35" role="img" aria-label="35" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-overflow>
-      <div class="win" aria-hidden="true" data-layout-ignore><div class="col" id="s5-d1"><i>0</i><i>1</i><i>2</i><i>3</i></div></div>
-      <div class="win" aria-hidden="true" data-layout-ignore><div class="col" id="s5-d2"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div></div></div></div>
+    <div class="hdr"><div class="chip" id="s5-ch" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">n</span><span class="c">ú</span><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">o</span></div><div class="rombo" id="s5-n" style="width:300px;height:300px" role="img" aria-label="3" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion data-layout-allow-overflow><div class="rb-in"><svg class="rb-onda" viewBox="0 0 300 300"><rect x="56.0" y="56.0" width="188" height="188" rx="45" transform="rotate(45 150.0 150.0)" stroke="#E51D27" /></svg><svg viewBox="0 0 300 300"><rect x="39.0" y="39.0" width="222" height="222" rx="53" transform="rotate(45 150.0 150.0)" stroke="#E51D27" class="rb-l" pathLength="100"/></svg><div class="rb-cara" style="left:56.0px;top:56.0px;width:188px;height:188px;border-radius:45px;background:radial-gradient(70% 70% at 20% 20%, rgba(255,255,255,.34), rgba(255,255,255,0) 62%), linear-gradient(135deg, #ff6a70 0%, #E51D27 50%, #a3121b 100%);box-shadow:inset 6px 6px 0 rgba(255,255,255,.20), inset -8px -8px 0 rgba(0,0,0,.14), 20px 20px 44px rgba(0,0,0,.30)"></div><div class="rb-win" aria-hidden="true" data-layout-ignore style="left:50.0px;top:56.0px;width:200px;height:188px"><div class="rb-col"><i style="height:188px;line-height:188px;font-size:168px">2</i><i style="height:188px;line-height:188px;font-size:168px">3</i></div></div></div></div></div>
+    <div class="hdr" style="gap:18px;top:120px;height:260px"><div class="chip" id="s5-solo" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">s</span><span class="c">o</span><span class="c">l</span><span class="c">o</span></div><div class="rombo" id="s5-35" style="width:320px;height:320px" role="img" aria-label="35" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion data-layout-allow-overflow><div class="rb-in"><svg class="rb-onda" viewBox="0 0 320 320"><rect x="55.0" y="55.0" width="210" height="210" rx="50" transform="rotate(45 160.0 160.0)" stroke="#029C53" /></svg><svg viewBox="0 0 320 320"><rect x="38.0" y="38.0" width="244" height="244" rx="59" transform="rotate(45 160.0 160.0)" stroke="#029C53" class="rb-l" pathLength="100"/></svg><div class="rb-cara" style="left:55.0px;top:55.0px;width:210px;height:210px;border-radius:50px;background:radial-gradient(70% 70% at 20% 20%, rgba(255,255,255,.34), rgba(255,255,255,0) 62%), linear-gradient(135deg, #3ccd88 0%, #029C53 50%, #016b3c 100%);box-shadow:inset 6px 6px 0 rgba(255,255,255,.20), inset -8px -8px 0 rgba(0,0,0,.14), 20px 20px 44px rgba(0,0,0,.30)"></div><div class="rb-win" aria-hidden="true" data-layout-ignore style="left:35.0px;top:88.5px;width:250px;height:143px"><div class="rb-col"><i style="height:143px;line-height:143px;font-size:128px">0</i><i style="height:143px;line-height:143px;font-size:128px">5</i><i style="height:143px;line-height:143px;font-size:128px">10</i><i style="height:143px;line-height:143px;font-size:128px">15</i><i style="height:143px;line-height:143px;font-size:128px">20</i><i style="height:143px;line-height:143px;font-size:128px">25</i><i style="height:143px;line-height:143px;font-size:128px">30</i><i style="height:143px;line-height:143px;font-size:128px">35</i></div></div></div></div></div>
     <svg class="conf" id="s5-k0" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#1D5BA6"/></svg>
     <svg class="conf" id="s5-k1" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#029C53"/></svg>
     <svg class="conf" id="s5-k2" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#E51D27"/></svg>
@@ -105,67 +106,78 @@
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      // golpe de zoom sobre la cara, con temblor
+      // v003 · un solo sistema de movimiento, tomado de las referencias (ref03/ref04 de High Academy, ref03 de Prestaclick):
+      // entradas con frenado exponencial y desenfoque de movimiento, cambios con power3.inOut, salidas con power2.in y flotación
+      // con sine. Sin rebotes, sin temblores y sin giros lineales.
+      // acercamiento suave de cámara sobre la cara (en la v002, golpe con temblor)
       const PUNCH = (tl, cams, origin, a, s0, s1, d) => {
         tl.set(cams, { transformOrigin: origin }, a);
-        tl.to(cams, { scale: s1, duration: 0.12, ease: "expo.out" }, a);
-        tl.to(cams, { x: "+=12", yoyo: true, repeat: 5, duration: 0.04, ease: "none" }, a + 0.12);
-        tl.to(cams, { scale: s0, x: 0, duration: 0.3, ease: "power3.inOut" }, a + d); };
-      // etiqueta amarilla: la caja se abre de izquierda a derecha y entran las letras
+        tl.to(cams, { scale: s1, duration: 0.42, ease: "power3.out" }, a);
+        tl.to(cams, { scale: s0, duration: 0.55, ease: "power2.inOut" }, a + d); };
+      // etiqueta amarilla: la caja se abre de izquierda a derecha sin sacudida; las letras suben desenfocadas y se asientan
       const CHIP = (tl, sel, a, b) => {
-        tl.set(sel, { transformOrigin: "0% 50%" }, 0);
-        tl.fromTo(sel, { opacity: 0, scaleX: 0, rotate: -7 }, { opacity: 1, scaleX: 1, rotate: -3, duration: 0.3, ease: "expo.out", immediateRender: false }, a);
-        tl.fromTo(sel + " .c", { opacity: 0, y: 20, filter: "blur(5px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.26, ease: "power3.out", stagger: 0.025, immediateRender: false }, a + 0.08);
-        tl.to(sel, { opacity: 0, y: -16, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
-      // medalla de número: entra girando con rebote; la órbita gira; 8 rayos con los colores del logo
-      const MED = (tl, sel, a, b) => {
-        tl.fromTo(sel, { opacity: 0, scale: 0.2, rotation: -200 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, a);
-        tl.fromTo(sel + " .orb", { rotation: 0, svgOrigin: "150 150" }, { rotation: 140, svgOrigin: "150 150", duration: b - a, ease: "none", immediateRender: false }, a);
-        tl.fromTo(sel + " .rayos", { opacity: 1, scale: 0.35, rotation: -10 }, { opacity: 0, scale: 1.25, rotation: 12, duration: 0.6, ease: "power2.out", immediateRender: false }, a + 0.08);
-        tl.to(sel, { opacity: 0, scale: 0.7, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, b - 0.22); };
-      // baldosa 3D: entra girando con rebote, el icono se dibuja y flota
+        tl.set(sel, { transformOrigin: "0% 50%", rotate: -3 }, 0);
+        tl.fromTo(sel, { opacity: 0, scaleX: 0, filter: "blur(6px)" }, { opacity: 1, scaleX: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: 24, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "expo.out", stagger: 0.03, immediateRender: false }, a + 0.06);
+        tl.to(sel, { opacity: 0, y: -16, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, b - 0.22); };
+      // ROMBO de número: se despliega de cuadrado a rombo (−45° → 0°) con desenfoque, su marco se dibuja y flota suave
+      const ROMBO = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.5, rotation: -45, filter: "blur(14px)" }, { opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out", immediateRender: false }, a);
+        tl.fromTo(sel + " .rb-l", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.9, ease: "power3.inOut", immediateRender: false }, a + 0.12);
+        tl.fromTo(sel + " .rb-in", { y: 0 }, { y: -8, duration: Math.max(0.3, (b - a - 1.05) / 2), ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, a + 0.8);
+        tl.to(sel, { opacity: 0, scale: 0.82, filter: "blur(10px)", duration: 0.25, ease: "power2.in" }, b - 0.25); };
+      // la cifra SUBE dentro de la ventana («numbers moving up»): n pasos de alto H; desenfoque de movimiento mientras corre,
+      // llega nítida, el rombo respira y suelta una onda suave
+      const SUBE_NUM = (tl, sel, a, n, H, dur, ease) => {
+        tl.fromTo(sel + " .rb-col", { y: 0 }, { y: -n * H, duration: dur, ease: ease, immediateRender: false }, a);
+        tl.fromTo(sel + " .rb-col", { filter: "blur(0px)" }, { filter: "blur(5px)", duration: dur * 0.28, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, a);
+        tl.fromTo(sel + " .rb-onda", { opacity: 0.85, scale: 1 }, { opacity: 0, scale: 1.4, duration: 0.8, ease: "power2.out", immediateRender: false }, a + dur * 0.45);
+        tl.fromTo(sel + " .rb-in", { scale: 1 }, { scale: 1.06, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, a + dur * 0.4); };
+      // icono: botón 3D de cristal que llega inclinado en 3D y desenfocado, se endereza, dibuja su icono y flota
       const TILE = (tl, sel, t, rot = -12) => {
-        tl.fromTo(sel, { opacity: 0, scale: 0.4, rotate: rot }, { opacity: 1, scale: 1, rotate: rot / 4, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, t);
-        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.1);
-        tl.fromTo(sel + " svg", { y: 0 }, { y: -6, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t + 0.5); };
-      const VELO = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out", immediateRender: false }, a);
+        tl.fromTo(sel, { opacity: 0, y: 46, scale: 0.72, rotationX: 50, rotationY: rot * 2, transformPerspective: 700, filter: "blur(10px)" },
+                  { opacity: 1, y: 0, scale: 1, rotationX: 0, rotationY: 0, transformPerspective: 700, filter: "blur(0px)", duration: 0.75, ease: "expo.out", immediateRender: false }, t);
+        tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06, immediateRender: false }, t + 0.12);
+        tl.fromTo(sel, { rotationY: 0, transformPerspective: 700 }, { rotationY: rot > 0 ? -10 : 10, transformPerspective: 700, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t + 0.75); };
+      const VELO = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, a);
         tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, b - 0.25); };
       // ---- entradas de los títulos grandes
-      // ZORRO: las letras caen desde arriba, girando, y rebotan una a una; salen subiendo en cascada
+      // ZORRO: las letras caen con desenfoque de movimiento y frenan suave (en la v002 rebotaban); salen subiendo
       const DROP = (tl, sel, a, b) => {
+        tl.set(sel + " .c", { opacity: 0 }, 0);
         tl.set(sel, { opacity: 1 }, a);
-        tl.fromTo(sel + " .c", { y: -620, rotation: (i) => (i % 2 ? 18 : -18), scaleY: 1.3 }, { y: 0, rotation: 0, scaleY: 1, duration: 0.6, ease: "bounce.out", stagger: 0.06, immediateRender: false }, a);
-        tl.fromTo(sel, { scale: 1 }, { scale: 1.04, duration: Math.max(0.2, b - a - 1.2), ease: "sine.inOut", immediateRender: false }, a + 0.88);
-        tl.to(sel + " .c", { y: -70, opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.025 }, b - 0.3); };
-      // VENTAJAS: una barra amarilla barre de izquierda a derecha, revela las letras y se recoge hacia la derecha
+        tl.fromTo(sel + " .c", { opacity: 0, y: -200, scaleY: 1.35, filter: "blur(14px)" }, { opacity: 1, y: 0, scaleY: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out", stagger: 0.045, immediateRender: false }, a);
+        tl.fromTo(sel, { scale: 1 }, { scale: 1.04, duration: Math.max(0.2, b - a - 1.0), ease: "sine.inOut", immediateRender: false }, a + 0.7);
+        tl.to(sel + " .c", { y: -60, opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.02 }, b - 0.3); };
+      // VENTAJAS: una barra amarilla barre, revela las letras y se recoge (curvas suaves)
       const BARRA = (tl, sel, a, b) => {
         tl.set(sel + " .barra", { scaleX: 0, transformOrigin: "0% 50%" }, 0);
         tl.set(sel, { opacity: 1 }, a);
-        tl.fromTo(sel + " .barra", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, transformOrigin: "0% 50%", duration: 0.2, ease: "power3.in", immediateRender: false }, a);
-        tl.fromTo(sel + " .c", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.24, ease: "power3.out", stagger: 0.018, immediateRender: false }, a + 0.17);
-        tl.fromTo(sel + " .barra", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, transformOrigin: "100% 50%", duration: 0.26, ease: "power3.out", immediateRender: false }, a + 0.2);
-        tl.to(sel, { opacity: 0, y: -18, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
-      // TOP: cae enorme y desenfocado, golpea y suelta dos ecos de contorno
+        tl.fromTo(sel + " .barra", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, transformOrigin: "0% 50%", duration: 0.3, ease: "power3.inOut", immediateRender: false }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: 30, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.02, immediateRender: false }, a + 0.22);
+        tl.fromTo(sel + " .barra", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, transformOrigin: "100% 50%", duration: 0.38, ease: "power3.inOut", immediateRender: false }, a + 0.3);
+        tl.to(sel, { opacity: 0, y: -18, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, b - 0.22); };
+      // TOP: llega grande y desenfocado y se asienta; dos ecos de contorno se abren despacio
       const SLAM = (tl, sel, a, b) => {
-        tl.fromTo(sel, { opacity: 0, scale: 3.2, filter: "blur(18px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.in", immediateRender: false }, a);
-        tl.fromTo(sel + " .eco", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.6, duration: 0.5, ease: "power2.out", stagger: 0.09, immediateRender: false }, a + 0.24);
-        tl.fromTo(sel, { scale: 1 }, { scale: 1.05, duration: Math.max(0.3, b - a - 0.75), ease: "sine.inOut", immediateRender: false }, a + 0.45);
-        tl.to(sel, { opacity: 0, scale: 0.85, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
-      // GRUPOS: las letras suben con rebote; REDUCIDOS: llegan separadas y se juntan (se «reducen»)
-      const SUBE = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, y: 70, rotation: 10 }, { opacity: 1, y: 0, rotation: 0, duration: 0.36, ease: "back.out(2)", stagger: 0.035, immediateRender: false }, a);
-      const JUNTA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, x: (i, el, arr) => (i - (arr.length - 1) / 2) * 75 }, { opacity: 1, x: 0, duration: 0.55, ease: "expo.out", immediateRender: false }, a);
-      // sello: la palabra se estampa (grande → tamaño real) y tiembla
+        tl.fromTo(sel, { opacity: 0, scale: 1.9, filter: "blur(20px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.55, ease: "expo.out", immediateRender: false }, a);
+        tl.fromTo(sel + " .eco", { opacity: 0.7, scale: 1 }, { opacity: 0, scale: 1.45, duration: 0.9, ease: "power2.out", stagger: 0.12, immediateRender: false }, a + 0.12);
+        tl.fromTo(sel, { scale: 1 }, { scale: 1.05, duration: Math.max(0.3, b - a - 0.8), ease: "sine.inOut", immediateRender: false }, a + 0.55);
+        tl.to(sel, { opacity: 0, scale: 0.9, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, b - 0.22); };
+      // GRUPOS: las letras suben desenfocadas; REDUCIDOS: llegan separadas y se juntan (se «reducen»)
+      const SUBE = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, y: 60, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "expo.out", stagger: 0.035, immediateRender: false }, a);
+      const JUNTA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, x: (i, el, arr) => (i - (arr.length - 1) / 2) * 75, filter: "blur(8px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.65, ease: "expo.out", immediateRender: false }, a);
+      // palabra que se asienta al ritmo de la voz (¡NO / LO / OLVIDES!): llega grande y desenfocada y frena, sin sacudida
       const SELLO = (tl, sel, a, rot = -3) => {
-        tl.fromTo(sel, { opacity: 0, scale: 2.6, rotation: rot - 10 }, { opacity: 1, scale: 1, rotation: rot, duration: 0.16, ease: "power3.in", immediateRender: false }, a);
-        tl.fromTo(sel, { x: 0 }, { x: 7, duration: 0.03, ease: "none", yoyo: true, repeat: 3, immediateRender: false }, a + 0.16); };
-      // EXCLUSIVA: las letras giran en 3D una a una
-      const GIRA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, rotationX: -95, transformPerspective: 600, y: 24 }, { opacity: 1, rotationX: 0, transformPerspective: 600, y: 0, duration: 0.42, ease: "back.out(1.8)", stagger: 0.03, immediateRender: false }, a);
+        tl.fromTo(sel, { opacity: 0, scale: 1.7, rotation: rot - 6, filter: "blur(12px)" }, { opacity: 1, scale: 1, rotation: rot, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, a); };
+      // EXCLUSIVA: las letras giran en 3D una a una y frenan suave
+      const GIRA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, rotationX: -90, transformPerspective: 600, y: 30, filter: "blur(6px)" }, { opacity: 1, rotationX: 0, transformPerspective: 600, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power4.out", stagger: 0.035, immediateRender: false }, a);
 
       // barrido vertical de entrada (viene de la ventaja 2)
       tl.fromTo("#s5-w", { y: 300, scale: 1.12, filter: "blur(24px)" }, { y: 0, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out", immediateRender: false }, 0);
-      tl.fromTo(["#s5-cam"], { scale: 1.0 }, { scale: 1.05, duration: 2.44, ease: "none", immediateRender: false }, 0);
+      tl.fromTo(["#s5-cam"], { scale: 1.0 }, { scale: 1.05, duration: 2.44, ease: "sine.inOut", immediateRender: false }, 0);
       CHIP(tl, "#s5-ch", 0.12, 2.0);
-      MED(tl, "#s5-m3", 0.56, 2.0);
+      ROMBO(tl, "#s5-n", 0.12, 2.0);
+      SUBE_NUM(tl, "#s5-n", 0.52, 1, 188, 0.6, "expo.out");
       VELO(tl, "#s5-velo", 0.94, 6.48);
       // GRUPOS REDUCIDOS (titular de la ventaja, en la franja del subtítulo)
       tl.set("#s5-g", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.94);
@@ -173,29 +185,27 @@
       SUBE(tl, "#s5-g1", 0.94);
       JUNTA(tl, "#s5-g2", 1.26);
       tl.to("#s5-g", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, 2.8);
-      // solo 35: etiqueta y contador de rodillo 00 → 35
+      // solo 35: etiqueta y rombo verde con una sola tira 0 · 5 · 10 … 35 que sube y frena
       CHIP(tl, "#s5-solo", 2.08, 4.56);
-      tl.fromTo("#s5-35", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)", immediateRender: false }, 2.34);
-      tl.fromTo("#s5-d1", { y: 0 }, { y: -660, duration: 0.6, ease: "power3.out", immediateRender: false }, 2.44);
-      tl.fromTo("#s5-d2", { y: 0 }, { y: -3300, duration: 0.6, ease: "power3.out", immediateRender: false }, 2.44);
-      tl.fromTo("#s5-35", { scale: 1 }, { scale: 1.14, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 3.04);
-      tl.fromTo("#s5-ray", { opacity: 1, scale: 0.4, rotation: -10 }, { opacity: 0, scale: 1.3, rotation: 12, duration: 0.6, ease: "power2.out", immediateRender: false }, 3.06);
-      tl.to("#s5-35", { opacity: 0, y: -20, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 4.36);
-      PUNCH(tl, ["#s5-cam"], "540px 620px", 3.04, 1.05, 1.12, 0.4);
+      ROMBO(tl, "#s5-35", 2.06, 4.56);
+      SUBE_NUM(tl, "#s5-35", 2.06, 7, 143, 0.7, "power3.out");
+      PUNCH(tl, ["#s5-cam"], "540px 620px", 2.74, 1.05, 1.1, 0.45);
       tl.set("#s5-b", { opacity: 1, y: 0, filter: "blur(0px)" }, 2.92);
-      tl.fromTo("#s5-b .w0", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 2.92);
-      tl.fromTo("#s5-b .w1", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 3.9);
-      tl.fromTo("#s5-b .w2", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.14);
-      tl.to("#s5-b", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.1, ease: "power2.in" }, 4.48);
+      tl.fromTo("#s5-b .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 2.92);
+      tl.fromTo("#s5-b .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 3.9);
+      tl.fromTo("#s5-b .w2", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.14);
+      tl.fromTo("#s5-b .txt", { scale: 1 }, { scale: 1.025, duration: 1.5, ease: "sine.out", immediateRender: false }, 2.92);
+      tl.to("#s5-b", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 4.42);
       // y un ambiente motivador: cohete y confeti de estrellas
       tl.set("#s5-c", { opacity: 1, y: 0, filter: "blur(0px)" }, 4.58);
-      tl.fromTo("#s5-c .w0", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.58);
-      tl.fromTo("#s5-c .w1", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.66);
-      tl.fromTo("#s5-c .w2", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.78);
-      tl.fromTo("#s5-c .w3", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 5.28);
-      tl.to("#s5-c", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.1, ease: "power2.in" }, 6.38);
+      tl.fromTo("#s5-c .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.58);
+      tl.fromTo("#s5-c .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.66);
+      tl.fromTo("#s5-c .w2", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.78);
+      tl.fromTo("#s5-c .w3", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 5.28);
+      tl.fromTo("#s5-c .txt", { scale: 1 }, { scale: 1.025, duration: 1.74, ease: "sine.out", immediateRender: false }, 4.58);
+      tl.to("#s5-c", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 6.32);
       TILE(tl, "#s5-t2", 4.58, 12);
-      tl.fromTo("#s5-t2 svg", { x: 0 }, { x: 2, duration: 0.05, ease: "none", yoyo: true, repeat: 9, immediateRender: false }, 5.28);
+      tl.fromTo("#s5-t2 svg", { y: 0 }, { y: -12, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 5.28);
       tl.fromTo("#s5-k0", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 276, y: 41, scale: 0.55, rotation: 180, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.330);
       tl.to("#s5-k0", { y: 131, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.050);
       tl.fromTo("#s5-k1", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -361, y: 196, scale: 0.78, rotation: 220, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.342);

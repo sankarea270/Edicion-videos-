@@ -1,0 +1,306 @@
+{
+ "efectos": [
+  {
+   "t": 1.21,
+   "efecto": "marimba_2",
+   "ajuste_db": -6
+  },
+  {
+   "t": 1.36,
+   "efecto": "aire",
+   "ajuste_db": -8
+  },
+  {
+   "t": 1.51,
+   "efecto": "golpe",
+   "ajuste_db": -3
+  },
+  {
+   "t": 1.75,
+   "efecto": "campana",
+   "ajuste_db": -5
+  },
+  {
+   "t": 2.54,
+   "efecto": "subida",
+   "ajuste_db": -10
+  },
+  {
+   "t": 2.55,
+   "efecto": "aire",
+   "ajuste_db": -9
+  },
+  {
+   "t": 3.06,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 3.21,
+   "efecto": "aire",
+   "ajuste_db": -7
+  },
+  {
+   "t": 3.23,
+   "efecto": "punch",
+   "ajuste_db": -3
+  },
+  {
+   "t": 3.85,
+   "efecto": "marimba_1",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.91,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 5.39,
+   "efecto": "barrido_a",
+   "ajuste_db": -1
+  },
+  {
+   "t": 5.69,
+   "efecto": "muelle",
+   "ajuste_db": -2
+  },
+  {
+   "t": 6.95,
+   "efecto": "barrido_b",
+   "ajuste_db": -2
+  },
+  {
+   "t": 7.48,
+   "efecto": "aire",
+   "ajuste_db": -9
+  },
+  {
+   "t": 7.86,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 8.06,
+   "efecto": "destello",
+   "ajuste_db": -11
+  },
+  {
+   "t": 8.45,
+   "efecto": "aire",
+   "ajuste_db": -6
+  },
+  {
+   "t": 8.53,
+   "efecto": "campana",
+   "ajuste_db": -5
+  },
+  {
+   "t": 9.06,
+   "efecto": "aire",
+   "ajuste_db": -9
+  },
+  {
+   "t": 9.11,
+   "efecto": "punch",
+   "ajuste_db": -3
+  },
+  {
+   "t": 9.48,
+   "efecto": "marimba_1",
+   "ajuste_db": -5
+  },
+  {
+   "t": 10.72,
+   "efecto": "barrido_a",
+   "ajuste_db": -1
+  },
+  {
+   "t": 11.1,
+   "efecto": "aire",
+   "ajuste_db": -9
+  },
+  {
+   "t": 12.1,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 12.3,
+   "efecto": "destello",
+   "ajuste_db": -11
+  },
+  {
+   "t": 12.56,
+   "efecto": "marimba_1",
+   "ajuste_db": -6
+  },
+  {
+   "t": 12.96,
+   "efecto": "marimba_2",
+   "ajuste_db": -6
+  },
+  {
+   "t": 13.54,
+   "efecto": "punch",
+   "ajuste_db": -4
+  },
+  {
+   "t": 13.74,
+   "efecto": "campana",
+   "ajuste_db": -5
+  },
+  {
+   "t": 13.94,
+   "efecto": "barrido_b",
+   "ajuste_db": -1
+  },
+  {
+   "t": 14.28,
+   "efecto": "aire",
+   "ajuste_db": -9
+  },
+  {
+   "t": 14.72,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 14.92,
+   "efecto": "destello",
+   "ajuste_db": -11
+  },
+  {
+   "t": 15.1,
+   "efecto": "marimba_1",
+   "ajuste_db": -5
+  },
+  {
+   "t": 15.42,
+   "efecto": "barrido_b",
+   "ajuste_db": -8
+  },
+  {
+   "t": 16.14,
+   "efecto": "subida",
+   "ajuste_db": -9
+  },
+  {
+   "t": 16.24,
+   "efecto": "marimba_2",
+   "ajuste_db": -7
+  },
+  {
+   "t": 16.76,
+   "efecto": "marimba_1",
+   "ajuste_db": -4
+  },
+  {
+   "t": 16.9,
+   "efecto": "punch",
+   "ajuste_db": -5
+  },
+  {
+   "t": 18.79,
+   "efecto": "campana",
+   "ajuste_db": -5
+  },
+  {
+   "t": 19.49,
+   "efecto": "destello",
+   "ajuste_db": -5
+  },
+  {
+   "t": 20.59,
+   "efecto": "punch",
+   "ajuste_db": -3
+  },
+  {
+   "t": 20.64,
+   "efecto": "punch",
+   "ajuste_db": -4
+  },
+  {
+   "t": 20.74,
+   "efecto": "sello",
+   "ajuste_db": -4
+  },
+  {
+   "t": 20.86,
+   "efecto": "sello",
+   "ajuste_db": -6
+  },
+  {
+   "t": 20.98,
+   "efecto": "sello",
+   "ajuste_db": -3
+  },
+  {
+   "t": 23.16,
+   "efecto": "plop",
+   "ajuste_db": -4
+  },
+  {
+   "t": 23.21,
+   "efecto": "marimba_1",
+   "ajuste_db": -7
+  },
+  {
+   "t": 23.44,
+   "efecto": "destello",
+   "ajuste_db": -6
+  },
+  {
+   "t": 24.3,
+   "efecto": "marimba_2",
+   "ajuste_db": -6
+  },
+  {
+   "t": 24.51,
+   "efecto": "subida",
+   "ajuste_db": -8
+  },
+  {
+   "t": 24.54,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 25.14,
+   "efecto": "barrido_b",
+   "ajuste_db": -2
+  },
+  {
+   "t": 25.46,
+   "efecto": "caida",
+   "ajuste_db": -2
+  },
+  {
+   "t": 25.51,
+   "efecto": "arpegio",
+   "ajuste_db": -5
+  },
+  {
+   "t": 26.36,
+   "efecto": "aire",
+   "ajuste_db": -8
+  },
+  {
+   "t": 26.91,
+   "efecto": "punch",
+   "ajuste_db": -4
+  },
+  {
+   "t": 27.06,
+   "efecto": "destello",
+   "ajuste_db": -9
+  },
+  {
+   "t": 30.06,
+   "efecto": "destello",
+   "ajuste_db": -10
+  }
+ ],
+ "fin_voz": 25.46,
+ "total": 33.46
+}
