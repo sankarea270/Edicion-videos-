@@ -16,3 +16,15 @@ Ylo → Y lo, Ysi → Y si, Suscríbenos → Escríbenos. Revisión de tono: no 
   burbuja de chat con puntos de escritura y el 917 661 758 (de la imagen de cierre); logo final. Transiciones: barridos laterales.
 - Audio: voz +1,5 dB; música Mixkit 140; 43 efectos, banco nuevo sintetizado para cada animación (ver `02_recursos/audio/sfx_v3/FUENTES.md`).
 - Render `04_versiones/v001.mp4`: 1080×1920, 31,93 s, −13,8 LUFS, pico −3,1 dBFS. Check: 0 errores.
+
+## v002 (21-12-2026) — en revisión
+- Correcciones del cliente: «Seg 0:12 – cambiar el ícono de audífonos por una consola; cambiar la música de fondo por la
+  subida; subir más y mejorar el volumen de la voz»; entrega en máxima resolución.
+- Cinta transportadora: los audífonos pasan a ser el mando de consola del vídeo 2 v003 (mismo formato con volumen); mientras
+  corre, sus botones se encienden en secuencia, los sticks se mueven y la barra de luz late (`construir_v002.py`).
+- Música «Dance Upbeat Pop» de Kulakovka (archivo del usuario, `02_recursos/audio/musica/usuario_kulakovka-dance-upbeat-pop-611603.mp3`),
+  desde 16,02 s (golpe de entrada del ritmo completo, 117 BPM).
+- Voz (`mezcla_v002.py`): EQ (250 Hz −2 dB, 3,5 kHz +2,5 dB, agudos +1,5 dB), compresión suave 2,5:1, +4 dB (antes +1,5);
+  música 1 dB más baja mientras habla. Tramo hablado −11,8 LUFS (antes −13,5).
+- check: 0 errores. Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~27,5 Mbps, 31,93 s,
+  −12,1 LUFS, pico −2,6 dBFS.

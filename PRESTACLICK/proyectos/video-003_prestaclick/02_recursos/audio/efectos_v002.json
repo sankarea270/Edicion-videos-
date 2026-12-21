@@ -1,0 +1,217 @@
+[
+ {
+  "t": 0.1,
+  "tipo": "on",
+  "archivo": "cinta_rasgar"
+ },
+ {
+  "t": 0.3,
+  "tipo": "on",
+  "archivo": "chincheta"
+ },
+ {
+  "t": 1.2,
+  "tipo": "on",
+  "archivo": "tarjeta_golpe"
+ },
+ {
+  "t": 1.45,
+  "tipo": "on",
+  "archivo": "hoja_1"
+ },
+ {
+  "t": 1.69,
+  "tipo": "on",
+  "archivo": "hoja_2"
+ },
+ {
+  "t": 2.4,
+  "tipo": "on",
+  "archivo": "rotulador"
+ },
+ {
+  "t": 3.2,
+  "tipo": "on",
+  "archivo": "barra_sube"
+ },
+ {
+  "t": 3.92,
+  "tipo": "on",
+  "archivo": "atasco"
+ },
+ {
+  "t": 3.95,
+  "tipo": "on",
+  "archivo": "lib:ui_error_01"
+ },
+ {
+  "t": 4.48,
+  "tipo": "pk",
+  "archivo": "barrido_2"
+ },
+ {
+  "t": 4.87,
+  "tipo": "on",
+  "archivo": "golpe_zoom"
+ },
+ {
+  "t": 5.08,
+  "tipo": "on",
+  "archivo": "marcador"
+ },
+ {
+  "t": 5.52,
+  "tipo": "pk",
+  "archivo": "barrido_1"
+ },
+ {
+  "t": 5.8,
+  "tipo": "on",
+  "archivo": "destello"
+ },
+ {
+  "t": 7.95,
+  "tipo": "on",
+  "archivo": "zip"
+ },
+ {
+  "t": 8.91,
+  "tipo": "on",
+  "archivo": "odometro"
+ },
+ {
+  "t": 9.82,
+  "tipo": "pk",
+  "archivo": "mixkit:1993"
+ },
+ {
+  "t": 10.35,
+  "tipo": "on",
+  "archivo": "banda"
+ },
+ {
+  "t": 11.83,
+  "tipo": "pk",
+  "archivo": "lib:Riser_1"
+ },
+ {
+  "t": 12.07,
+  "tipo": "on",
+  "archivo": "sello"
+ },
+ {
+  "t": 12.85,
+  "tipo": "pk",
+  "archivo": "barrido_3"
+ },
+ {
+  "t": 13.32,
+  "tipo": "on",
+  "archivo": "estrellas"
+ },
+ {
+  "t": 13.87,
+  "tipo": "on",
+  "archivo": "balanceo"
+ },
+ {
+  "t": 14.43,
+  "tipo": "on",
+  "archivo": "tachon_1"
+ },
+ {
+  "t": 14.59,
+  "tipo": "on",
+  "archivo": "tachon_2"
+ },
+ {
+  "t": 14.87,
+  "tipo": "on",
+  "archivo": "caida"
+ },
+ {
+  "t": 15.42,
+  "tipo": "pk",
+  "archivo": "barrido_4"
+ },
+ {
+  "t": 15.79,
+  "tipo": "on",
+  "archivo": "sube"
+ },
+ {
+  "t": 16.35,
+  "tipo": "on",
+  "archivo": "anillo"
+ },
+ {
+  "t": 17.49,
+  "tipo": "on",
+  "archivo": "check"
+ },
+ {
+  "t": 17.94,
+  "tipo": "on",
+  "archivo": "apertura"
+ },
+ {
+  "t": 20.56,
+  "tipo": "on",
+  "archivo": "lib:wooshboom_4"
+ },
+ {
+  "t": 20.64,
+  "tipo": "on",
+  "archivo": "mixkit:2003"
+ },
+ {
+  "t": 21.64,
+  "tipo": "on",
+  "archivo": "lupa"
+ },
+ {
+  "t": 22.4,
+  "tipo": "on",
+  "archivo": "escaneo"
+ },
+ {
+  "t": 22.89,
+  "tipo": "on",
+  "archivo": "pulsa_1"
+ },
+ {
+  "t": 23.32,
+  "tipo": "on",
+  "archivo": "pulsa_2"
+ },
+ {
+  "t": 24.22,
+  "tipo": "pk",
+  "archivo": "barrido_1"
+ },
+ {
+  "t": 24.44,
+  "tipo": "on",
+  "archivo": "escribiendo"
+ },
+ {
+  "t": 25.12,
+  "tipo": "on",
+  "archivo": "burbuja"
+ },
+ {
+  "t": 25.19,
+  "tipo": "on",
+  "archivo": "teclas"
+ },
+ {
+  "t": 27.24,
+  "tipo": "on",
+  "archivo": "destello"
+ },
+ {
+  "t": 28.41,
+  "tipo": "on",
+  "archivo": "cierre"
+ }
+]
