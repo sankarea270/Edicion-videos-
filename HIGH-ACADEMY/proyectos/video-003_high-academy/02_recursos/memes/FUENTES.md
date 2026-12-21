@@ -17,3 +17,17 @@ sus voces (sin música de fondo).
   - Va justo después de «te doy tres ventajas para matricularte en High Academy» (la curiosidad por conocerlas).
 - Descartados: otros candidatos de Pinterest con groserías, con texto sobreimpreso que no se podía recortar o con burlas a
   personas particulares.
+
+## v005
+
+`usuario_luisito_ahora-si-viene-lo-chido.mp4` es el archivo que envió el usuario el 22-12-2026.
+
+- Origen: vídeo de TikTok de @helenjennifersamara (1024×576, 5,6 s).
+- Contenido: Luisito Comunica en un tren dice «¡Ahora sí viene lo chido!».
+  - Transcripción con whisper medium en español: 0,03–1,56 s.
+- Se usa de 0,00 a 1,55 s.
+  - La imagen de Luisito llega hasta 1,517 s; después se repite su último cuadro.
+  - Así no se cuelan la toma de la ventana del tren ni la cortinilla de TikTok.
+- Recorte 768×576 desde x = 200, ampliado a 1080×810. Deja fuera la marca de TikTok.
+- Voz: `../audio/m08_MEMEchido_voz.wav`. Ruido de fondo a −30 dB, sin música.
+- Va después de «y un ambiente motivador», como pidió el cliente.
