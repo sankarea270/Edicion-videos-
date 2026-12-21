@@ -4,1308 +4,6124 @@
   "archivo": "escenas/escena_001.mp4",
   "inicio": 0.0,
   "fin": 2.169,
-  "dur": 2.169
+  "dur": 2.169,
+  "texto": "¡Cielos!¡Qué macizo!¿Qué",
+  "palabras": [
+   {
+    "text": "¡Cielos!¡Qué",
+    "start": 0.08,
+    "end": 1.37
+   },
+   {
+    "text": "macizo!¿Qué",
+    "start": 1.37,
+    "end": 2.69
+   }
+  ]
  },
  {
   "n": 2,
   "archivo": "escenas/escena_002.mp4",
   "inicio": 2.169,
   "fin": 5.906,
-  "dur": 3.737
+  "dur": 3.737,
+  "texto": "mamada?¡Es el mejor nombre de la vida!¡Qué",
+  "palabras": [
+   {
+    "text": "mamada?¡Es",
+    "start": 2.69,
+    "end": 4.24
+   },
+   {
+    "text": "el",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "mejor",
+    "start": 4.32,
+    "end": 4.52
+   },
+   {
+    "text": "nombre",
+    "start": 4.52,
+    "end": 4.99
+   },
+   {
+    "text": "de",
+    "start": 4.99,
+    "end": 5.15
+   },
+   {
+    "text": "la",
+    "start": 5.15,
+    "end": 5.26
+   },
+   {
+    "text": "vida!¡Qué",
+    "start": 5.35,
+    "end": 6.4
+   }
+  ]
  },
  {
   "n": 3,
   "archivo": "escenas/escena_003.mp4",
   "inicio": 5.906,
   "fin": 8.308,
-  "dur": 2.402
+  "dur": 2.402,
+  "texto": "buen servicio!¿Eso",
+  "palabras": [
+   {
+    "text": "buen",
+    "start": 6.49,
+    "end": 6.89
+   },
+   {
+    "text": "servicio!¿Eso",
+    "start": 6.89,
+    "end": 9.4
+   }
+  ]
  },
  {
   "n": 4,
   "archivo": "escenas/escena_004.mp4",
   "inicio": 8.308,
   "fin": 10.31,
-  "dur": 2.002
+  "dur": 2.002,
+  "texto": "está bien?",
+  "palabras": [
+   {
+    "text": "está",
+    "start": 9.4,
+    "end": 9.49
+   },
+   {
+    "text": "bien?",
+    "start": 9.49,
+    "end": 10.28
+   }
+  ]
  },
  {
   "n": 5,
   "archivo": "escenas/escena_005.mp4",
   "inicio": 10.31,
   "fin": 13.814,
-  "dur": 3.504
+  "dur": 3.504,
+  "texto": "Adiós, paquero.¡El",
+  "palabras": [
+   {
+    "text": "Adiós,",
+    "start": 10.62,
+    "end": 11.4
+   },
+   {
+    "text": "paquero.¡El",
+    "start": 11.4,
+    "end": 14.1
+   }
+  ]
  },
  {
   "n": 6,
   "archivo": "escenas/escena_006.mp4",
   "inicio": 13.814,
   "fin": 14.982,
-  "dur": 1.168
+  "dur": 1.168,
+  "texto": "macho! En",
+  "palabras": [
+   {
+    "text": "macho!",
+    "start": 14.1,
+    "end": 14.98
+   },
+   {
+    "text": "En",
+    "start": 14.98,
+    "end": 15.27
+   }
+  ]
  },
  {
   "n": 7,
   "archivo": "escenas/escena_007.mp4",
   "inicio": 14.982,
   "fin": 19.419,
-  "dur": 4.438
+  "dur": 4.438,
+  "texto": "En ese momento, Zell sintió el verdadero terror.",
+  "palabras": [
+   {
+    "text": "En",
+    "start": 14.98,
+    "end": 15.27
+   },
+   {
+    "text": "ese",
+    "start": 15.27,
+    "end": 15.55
+   },
+   {
+    "text": "momento,",
+    "start": 15.55,
+    "end": 16.57
+   },
+   {
+    "text": "Zell",
+    "start": 16.57,
+    "end": 16.98
+   },
+   {
+    "text": "sintió",
+    "start": 16.98,
+    "end": 17.61
+   },
+   {
+    "text": "el",
+    "start": 17.61,
+    "end": 17.84
+   },
+   {
+    "text": "verdadero",
+    "start": 17.84,
+    "end": 18.76
+   },
+   {
+    "text": "terror.",
+    "start": 18.76,
+    "end": 19.44
+   }
+  ]
  },
  {
   "n": 8,
   "archivo": "escenas/escena_008.mp4",
   "inicio": 19.419,
   "fin": 20.954,
-  "dur": 1.535
+  "dur": 1.535,
+  "texto": "Es bellísimo.¡Eso",
+  "palabras": [
+   {
+    "text": "Es",
+    "start": 19.44,
+    "end": 19.88
+   },
+   {
+    "text": "bellísimo.¡Eso",
+    "start": 19.88,
+    "end": 21.24
+   }
+  ]
  },
  {
   "n": 9,
   "archivo": "escenas/escena_009.mp4",
   "inicio": 20.954,
   "fin": 23.056,
-  "dur": 2.102
+  "dur": 2.102,
+  "texto": "no me lo esperaba!",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 21.32,
+    "end": 21.4
+   },
+   {
+    "text": "me",
+    "start": 21.4,
+    "end": 21.62
+   },
+   {
+    "text": "lo",
+    "start": 21.62,
+    "end": 21.84
+   },
+   {
+    "text": "esperaba!",
+    "start": 21.84,
+    "end": 23.1
+   }
+  ]
  },
  {
   "n": 10,
   "archivo": "escenas/escena_010.mp4",
   "inicio": 23.056,
   "fin": 24.658,
-  "dur": 1.602
+  "dur": 1.602,
+  "texto": "Algo anda mal.",
+  "palabras": [
+   {
+    "text": "Algo",
+    "start": 23.4,
+    "end": 23.54
+   },
+   {
+    "text": "anda",
+    "start": 23.54,
+    "end": 23.99
+   },
+   {
+    "text": "mal.",
+    "start": 23.99,
+    "end": 24.7
+   }
+  ]
  },
  {
   "n": 11,
   "archivo": "escenas/escena_011.mp4",
   "inicio": 24.658,
   "fin": 25.926,
-  "dur": 1.268
+  "dur": 1.268,
+  "texto": "Bien pensado, Woody.¡Al",
+  "palabras": [
+   {
+    "text": "Bien",
+    "start": 24.7,
+    "end": 24.98
+   },
+   {
+    "text": "pensado,",
+    "start": 24.98,
+    "end": 25.44
+   },
+   {
+    "text": "Woody.¡Al",
+    "start": 25.44,
+    "end": 26.2
+   }
+  ]
  },
  {
   "n": 12,
   "archivo": "escenas/escena_012.mp4",
   "inicio": 25.926,
   "fin": 28.095,
-  "dur": 2.169
+  "dur": 2.169,
+  "texto": "fin te atrapé, esponja!",
+  "palabras": [
+   {
+    "text": "fin",
+    "start": 26.28,
+    "end": 26.43
+   },
+   {
+    "text": "te",
+    "start": 26.43,
+    "end": 26.59
+   },
+   {
+    "text": "atrapé,",
+    "start": 26.59,
+    "end": 27.23
+   },
+   {
+    "text": "esponja!",
+    "start": 27.31,
+    "end": 28.14
+   }
+  ]
  },
  {
   "n": 13,
   "archivo": "escenas/escena_013.mp4",
   "inicio": 28.095,
   "fin": 29.73,
-  "dur": 1.635
+  "dur": 1.635,
+  "texto": "Así, muerde el cebo.¡Bam!¡Corre,",
+  "palabras": [
+   {
+    "text": "Así,",
+    "start": 28.28,
+    "end": 28.52
+   },
+   {
+    "text": "muerde",
+    "start": 28.54,
+    "end": 28.96
+   },
+   {
+    "text": "el",
+    "start": 28.99,
+    "end": 29.15
+   },
+   {
+    "text": "cebo.¡Bam!¡Corre,",
+    "start": 29.15,
+    "end": 31.84
+   }
+  ]
  },
  {
   "n": 14,
   "archivo": "escenas/escena_014.mp4",
   "inicio": 29.73,
   "fin": 31.431,
-  "dur": 1.702
+  "dur": 1.702,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 15,
   "archivo": "escenas/escena_015.mp4",
   "inicio": 31.431,
   "fin": 33.967,
-  "dur": 2.536
+  "dur": 2.536,
+  "texto": "perra!¡Corre!¡Demonios,",
+  "palabras": [
+   {
+    "text": "perra!¡Corre!¡Demonios,",
+    "start": 31.92,
+    "end": 34.83
+   }
+  ]
  },
  {
   "n": 16,
   "archivo": "escenas/escena_016.mp4",
   "inicio": 33.967,
   "fin": 37.538,
-  "dur": 3.57
+  "dur": 3.57,
+  "texto": "Gump!¡Eres realmente un genio!¡Dime",
+  "palabras": [
+   {
+    "text": "Gump!¡Eres",
+    "start": 34.83,
+    "end": 35.84
+   },
+   {
+    "text": "realmente",
+    "start": 35.93,
+    "end": 36.58
+   },
+   {
+    "text": "un",
+    "start": 36.58,
+    "end": 36.74
+   },
+   {
+    "text": "genio!¡Dime",
+    "start": 36.74,
+    "end": 37.95
+   }
+  ]
  },
  {
   "n": 17,
   "archivo": "escenas/escena_017.mp4",
   "inicio": 37.538,
   "fin": 40.607,
-  "dur": 3.07
+  "dur": 3.07,
+  "texto": "tu secreto, Timmy Turner!¡Insacto!¿Dónde",
+  "palabras": [
+   {
+    "text": "tu",
+    "start": 37.96,
+    "end": 38.16
+   },
+   {
+    "text": "secreto,",
+    "start": 38.16,
+    "end": 39.11
+   },
+   {
+    "text": "Timmy",
+    "start": 39.11,
+    "end": 39.64
+   },
+   {
+    "text": "Turner!¡Insacto!¿Dónde",
+    "start": 39.64,
+    "end": 42.44
+   }
+  ]
  },
  {
   "n": 18,
   "archivo": "escenas/escena_018.mp4",
   "inicio": 40.607,
   "fin": 42.142,
-  "dur": 1.535
+  "dur": 1.535,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 19,
   "archivo": "escenas/escena_019.mp4",
   "inicio": 42.142,
   "fin": 47.914,
-  "dur": 5.772
+  "dur": 5.772,
+  "texto": "está tu honor, basura?¿Eres una completa vergüenza?¡No te mereces el respeto de...¡Eres",
+  "palabras": [
+   {
+    "text": "está",
+    "start": 42.52,
+    "end": 42.74
+   },
+   {
+    "text": "tu",
+    "start": 42.76,
+    "end": 42.9
+   },
+   {
+    "text": "honor,",
+    "start": 42.9,
+    "end": 43.47
+   },
+   {
+    "text": "basura?¿Eres",
+    "start": 43.55,
+    "end": 44.55
+   },
+   {
+    "text": "una",
+    "start": 44.56,
+    "end": 44.74
+   },
+   {
+    "text": "completa",
+    "start": 44.74,
+    "end": 45.2
+   },
+   {
+    "text": "vergüenza?¡No",
+    "start": 45.35,
+    "end": 46.2
+   },
+   {
+    "text": "te",
+    "start": 46.2,
+    "end": 46.31
+   },
+   {
+    "text": "mereces",
+    "start": 46.31,
+    "end": 46.71
+   },
+   {
+    "text": "el",
+    "start": 46.71,
+    "end": 46.81
+   },
+   {
+    "text": "respeto",
+    "start": 46.81,
+    "end": 47.22
+   },
+   {
+    "text": "de...¡Eres",
+    "start": 47.22,
+    "end": 48.46
+   }
+  ]
  },
  {
   "n": 20,
   "archivo": "escenas/escena_020.mp4",
   "inicio": 47.914,
   "fin": 50.951,
-  "dur": 3.036
+  "dur": 3.036,
+  "texto": "un grandísimo estúpido!¡El",
+  "palabras": [
+   {
+    "text": "un",
+    "start": 48.46,
+    "end": 48.67
+   },
+   {
+    "text": "grandísimo",
+    "start": 48.67,
+    "end": 49.73
+   },
+   {
+    "text": "estúpido!¡El",
+    "start": 49.73,
+    "end": 51.16
+   }
+  ]
  },
  {
   "n": 21,
   "archivo": "escenas/escena_021.mp4",
   "inicio": 50.951,
   "fin": 53.153,
-  "dur": 2.202
+  "dur": 2.202,
+  "texto": "único monstruo aquí eres tú!",
+  "palabras": [
+   {
+    "text": "único",
+    "start": 51.23,
+    "end": 51.53
+   },
+   {
+    "text": "monstruo",
+    "start": 51.53,
+    "end": 52.12
+   },
+   {
+    "text": "aquí",
+    "start": 52.25,
+    "end": 52.42
+   },
+   {
+    "text": "eres",
+    "start": 52.42,
+    "end": 52.72
+   },
+   {
+    "text": "tú!",
+    "start": 52.72,
+    "end": 53.14
+   }
+  ]
  },
  {
   "n": 22,
   "archivo": "escenas/escena_022.mp4",
   "inicio": 53.153,
   "fin": 55.322,
-  "dur": 2.169
+  "dur": 2.169,
+  "texto": "Esa es una excelente pregunta.",
+  "palabras": [
+   {
+    "text": "Esa",
+    "start": 53.34,
+    "end": 53.36
+   },
+   {
+    "text": "es",
+    "start": 53.42,
+    "end": 53.51
+   },
+   {
+    "text": "una",
+    "start": 53.51,
+    "end": 53.73
+   },
+   {
+    "text": "excelente",
+    "start": 53.73,
+    "end": 54.37
+   },
+   {
+    "text": "pregunta.",
+    "start": 54.45,
+    "end": 55.24
+   }
+  ]
  },
  {
   "n": 23,
   "archivo": "escenas/escena_023.mp4",
   "inicio": 55.322,
   "fin": 56.823,
-  "dur": 1.502
+  "dur": 1.502,
+  "texto": "Ese es un verdadero hombre.¡Ese",
+  "palabras": [
+   {
+    "text": "Ese",
+    "start": 55.34,
+    "end": 55.43
+   },
+   {
+    "text": "es",
+    "start": 55.43,
+    "end": 55.56
+   },
+   {
+    "text": "un",
+    "start": 55.56,
+    "end": 55.69
+   },
+   {
+    "text": "verdadero",
+    "start": 55.69,
+    "end": 56.29
+   },
+   {
+    "text": "hombre.¡Ese",
+    "start": 56.45,
+    "end": 57.52
+   }
+  ]
  },
  {
   "n": 24,
   "archivo": "escenas/escena_024.mp4",
   "inicio": 56.823,
   "fin": 61.261,
-  "dur": 4.438
+  "dur": 4.438,
+  "texto": "soy yo!¡Bob Esponja Pantalones Valiente! Eso",
+  "palabras": [
+   {
+    "text": "soy",
+    "start": 57.52,
+    "end": 57.97
+   },
+   {
+    "text": "yo!¡Bob",
+    "start": 57.97,
+    "end": 59.32
+   },
+   {
+    "text": "Esponja",
+    "start": 59.32,
+    "end": 59.8
+   },
+   {
+    "text": "Pantalones",
+    "start": 59.81,
+    "end": 60.51
+   },
+   {
+    "text": "Valiente!",
+    "start": 60.51,
+    "end": 61.24
+   },
+   {
+    "text": "Eso",
+    "start": 61.24,
+    "end": 61.78
+   }
+  ]
  },
  {
   "n": 25,
   "archivo": "escenas/escena_025.mp4",
   "inicio": 61.261,
   "fin": 64.998,
-  "dur": 3.737
+  "dur": 3.737,
+  "texto": "Eso tuvo que doler. Esos",
+  "palabras": [
+   {
+    "text": "Eso",
+    "start": 61.24,
+    "end": 61.78
+   },
+   {
+    "text": "tuvo",
+    "start": 61.78,
+    "end": 62.32
+   },
+   {
+    "text": "que",
+    "start": 62.32,
+    "end": 62.54
+   },
+   {
+    "text": "doler.",
+    "start": 62.56,
+    "end": 63.54
+   },
+   {
+    "text": "Esos",
+    "start": 63.54,
+    "end": 65.04
+   }
+  ]
  },
  {
   "n": 26,
   "archivo": "escenas/escena_026.mp4",
   "inicio": 64.998,
   "fin": 67.034,
-  "dur": 2.035
+  "dur": 2.035,
+  "texto": "bastardos me mintieron.¡Esta",
+  "palabras": [
+   {
+    "text": "bastardos",
+    "start": 65.04,
+    "end": 65.19
+   },
+   {
+    "text": "me",
+    "start": 65.19,
+    "end": 65.45
+   },
+   {
+    "text": "mintieron.¡Esta",
+    "start": 65.45,
+    "end": 67.44
+   }
+  ]
  },
  {
   "n": 27,
   "archivo": "escenas/escena_027.mp4",
   "inicio": 67.034,
   "fin": 68.669,
-  "dur": 1.635
+  "dur": 1.635,
+  "texto": "cosa es real, hijo! Este",
+  "palabras": [
+   {
+    "text": "cosa",
+    "start": 67.52,
+    "end": 67.61
+   },
+   {
+    "text": "es",
+    "start": 67.61,
+    "end": 67.74
+   },
+   {
+    "text": "real,",
+    "start": 67.76,
+    "end": 68.13
+   },
+   {
+    "text": "hijo!",
+    "start": 68.13,
+    "end": 68.64
+   },
+   {
+    "text": "Este",
+    "start": 68.64,
+    "end": 69.02
+   }
+  ]
  },
  {
   "n": 28,
   "archivo": "escenas/escena_028.mp4",
   "inicio": 68.669,
   "fin": 70.637,
-  "dur": 1.969
+  "dur": 1.969,
+  "texto": "Este será el fin de Wakanda.¡Esto",
+  "palabras": [
+   {
+    "text": "Este",
+    "start": 68.64,
+    "end": 69.02
+   },
+   {
+    "text": "será",
+    "start": 69.02,
+    "end": 69.28
+   },
+   {
+    "text": "el",
+    "start": 69.28,
+    "end": 69.44
+   },
+   {
+    "text": "fin",
+    "start": 69.44,
+    "end": 69.68
+   },
+   {
+    "text": "de",
+    "start": 69.68,
+    "end": 69.84
+   },
+   {
+    "text": "Wakanda.¡Esto",
+    "start": 69.84,
+    "end": 70.95
+   }
+  ]
  },
  {
   "n": 29,
   "archivo": "escenas/escena_029.mp4",
   "inicio": 70.637,
   "fin": 72.372,
-  "dur": 1.735
+  "dur": 1.735,
+  "texto": "se atraía a las chicas!¡Esto",
+  "palabras": [
+   {
+    "text": "se",
+    "start": 70.95,
+    "end": 71.08
+   },
+   {
+    "text": "atraía",
+    "start": 71.08,
+    "end": 71.47
+   },
+   {
+    "text": "a",
+    "start": 71.47,
+    "end": 71.53
+   },
+   {
+    "text": "las",
+    "start": 71.53,
+    "end": 71.72
+   },
+   {
+    "text": "chicas!¡Esto",
+    "start": 71.72,
+    "end": 72.7
+   }
+  ]
  },
  {
   "n": 30,
   "archivo": "escenas/escena_030.mp4",
   "inicio": 72.372,
   "fin": 75.175,
-  "dur": 2.803
+  "dur": 2.803,
+  "texto": "ya no es divertido!¡Es dice!¡Estoy",
+  "palabras": [
+   {
+    "text": "ya",
+    "start": 72.7,
+    "end": 72.84
+   },
+   {
+    "text": "no",
+    "start": 72.86,
+    "end": 72.98
+   },
+   {
+    "text": "es",
+    "start": 72.98,
+    "end": 73.12
+   },
+   {
+    "text": "divertido!¡Es",
+    "start": 73.12,
+    "end": 74.33
+   },
+   {
+    "text": "dice!¡Estoy",
+    "start": 74.33,
+    "end": 75.58
+   }
+  ]
  },
  {
   "n": 31,
   "archivo": "escenas/escena_031.mp4",
   "inicio": 75.175,
   "fin": 77.21,
-  "dur": 2.035
+  "dur": 2.035,
+  "texto": "feliz y enojado!¡Extremo!",
+  "palabras": [
+   {
+    "text": "feliz",
+    "start": 75.58,
+    "end": 76.02
+   },
+   {
+    "text": "y",
+    "start": 76.03,
+    "end": 76.12
+   },
+   {
+    "text": "enojado!¡Extremo!",
+    "start": 76.12,
+    "end": 78.84
+   }
+  ]
  },
  {
   "n": 32,
   "archivo": "escenas/escena_032.mp4",
   "inicio": 77.21,
   "fin": 78.845,
-  "dur": 1.635
+  "dur": 1.635,
+  "texto": "Es...",
+  "palabras": [
+   {
+    "text": "Es...",
+    "start": 78.84,
+    "end": 79.713
+   }
+  ]
  },
  {
   "n": 33,
   "archivo": "escenas/escena_033.mp4",
   "inicio": 78.845,
   "fin": 85.719,
-  "dur": 6.874
+  "dur": 6.874,
+  "texto": "Es... Actúas en forma extraña últimamente. Haces otro",
+  "palabras": [
+   {
+    "text": "Es...",
+    "start": 78.84,
+    "end": 79.713
+   },
+   {
+    "text": "Actúas",
+    "start": 79.713,
+    "end": 80.585
+   },
+   {
+    "text": "en",
+    "start": 80.585,
+    "end": 81.458
+   },
+   {
+    "text": "forma",
+    "start": 81.458,
+    "end": 82.33
+   },
+   {
+    "text": "extraña",
+    "start": 82.33,
+    "end": 83.05
+   },
+   {
+    "text": "últimamente.",
+    "start": 83.05,
+    "end": 85.04
+   },
+   {
+    "text": "Haces",
+    "start": 85.04,
+    "end": 85.48
+   },
+   {
+    "text": "otro",
+    "start": 85.48,
+    "end": 85.92
+   }
+  ]
  },
  {
   "n": 34,
   "archivo": "escenas/escena_034.mp4",
   "inicio": 85.719,
   "fin": 88.789,
-  "dur": 3.07
+  "dur": 3.07,
+  "texto": "chiste como ese y te vas de aquí.¡Nos",
+  "palabras": [
+   {
+    "text": "chiste",
+    "start": 85.92,
+    "end": 86.51
+   },
+   {
+    "text": "como",
+    "start": 86.51,
+    "end": 86.8
+   },
+   {
+    "text": "ese",
+    "start": 86.95,
+    "end": 87.2
+   },
+   {
+    "text": "y",
+    "start": 87.2,
+    "end": 87.3
+   },
+   {
+    "text": "te",
+    "start": 87.3,
+    "end": 87.5
+   },
+   {
+    "text": "vas",
+    "start": 87.5,
+    "end": 87.8
+   },
+   {
+    "text": "de",
+    "start": 87.8,
+    "end": 88
+   },
+   {
+    "text": "aquí.¡Nos",
+    "start": 88,
+    "end": 89.18
+   }
+  ]
  },
  {
   "n": 35,
   "archivo": "escenas/escena_035.mp4",
   "inicio": 88.789,
   "fin": 90.691,
-  "dur": 1.902
+  "dur": 1.902,
+  "texto": "vamos a entender muy bien!¡Oblígame,",
+  "palabras": [
+   {
+    "text": "vamos",
+    "start": 89.18,
+    "end": 89.5
+   },
+   {
+    "text": "a",
+    "start": 89.5,
+    "end": 89.56
+   },
+   {
+    "text": "entender",
+    "start": 89.56,
+    "end": 90.07
+   },
+   {
+    "text": "muy",
+    "start": 90.07,
+    "end": 90.26
+   },
+   {
+    "text": "bien!¡Oblígame,",
+    "start": 90.26,
+    "end": 91.45
+   }
+  ]
  },
  {
   "n": 36,
   "archivo": "escenas/escena_036.mp4",
   "inicio": 90.691,
   "fin": 91.959,
-  "dur": 1.268
+  "dur": 1.268,
+  "texto": "perro!",
+  "palabras": [
+   {
+    "text": "perro!",
+    "start": 91.45,
+    "end": 92.04
+   }
+  ]
  },
  {
   "n": 37,
   "archivo": "escenas/escena_037.mp4",
   "inicio": 91.959,
   "fin": 93.894,
-  "dur": 1.935
+  "dur": 1.935,
+  "texto": "Oye, tranquilo, viejo.",
+  "palabras": [
+   {
+    "text": "Oye,",
+    "start": 92.11,
+    "end": 92.39
+   },
+   {
+    "text": "tranquilo,",
+    "start": 92.39,
+    "end": 93.2
+   },
+   {
+    "text": "viejo.",
+    "start": 93.2,
+    "end": 93.84
+   }
+  ]
  },
  {
   "n": 38,
   "archivo": "escenas/escena_038.mp4",
   "inicio": 93.894,
   "fin": 98.165,
-  "dur": 4.271
+  "dur": 4.271,
+  "texto": "Ven, calamardo. Te has superado a ti mismo.¡Manif",
+  "palabras": [
+   {
+    "text": "Ven,",
+    "start": 94.24,
+    "end": 94.39
+   },
+   {
+    "text": "calamardo.",
+    "start": 94.39,
+    "end": 95.73
+   },
+   {
+    "text": "Te",
+    "start": 95.82,
+    "end": 95.94
+   },
+   {
+    "text": "has",
+    "start": 95.94,
+    "end": 96.25
+   },
+   {
+    "text": "superado",
+    "start": 96.25,
+    "end": 97.08
+   },
+   {
+    "text": "a",
+    "start": 97.08,
+    "end": 97.18
+   },
+   {
+    "text": "ti",
+    "start": 97.18,
+    "end": 97.38
+   },
+   {
+    "text": "mismo.¡Manif",
+    "start": 97.38,
+    "end": 99.02
+   }
+  ]
  },
  {
   "n": 39,
   "archivo": "escenas/escena_039.mp4",
   "inicio": 98.165,
   "fin": 100.133,
-  "dur": 1.968
+  "dur": 1.968,
+  "texto": "yeah!¡No!¡Fuera!¡Impulso",
+  "palabras": [
+   {
+    "text": "yeah!¡No!¡Fuera!¡Impulso",
+    "start": 99.02,
+    "end": 103.86
+   }
+  ]
  },
  {
   "n": 40,
   "archivo": "escenas/escena_040.mp4",
   "inicio": 100.133,
   "fin": 104.571,
-  "dur": 4.438
+  "dur": 4.438,
+  "texto": "de idiote!¡No",
+  "palabras": [
+   {
+    "text": "de",
+    "start": 103.86,
+    "end": 103.99
+   },
+   {
+    "text": "idiote!¡No",
+    "start": 103.99,
+    "end": 105.04
+   }
+  ]
  },
  {
   "n": 41,
   "archivo": "escenas/escena_041.mp4",
   "inicio": 104.571,
   "fin": 106.807,
-  "dur": 2.236
+  "dur": 2.236,
+  "texto": "iré otra vez a la cárcel! Yo",
+  "palabras": [
+   {
+    "text": "iré",
+    "start": 105.04,
+    "end": 105.08
+   },
+   {
+    "text": "otra",
+    "start": 105.12,
+    "end": 105.38
+   },
+   {
+    "text": "vez",
+    "start": 105.38,
+    "end": 105.6
+   },
+   {
+    "text": "a",
+    "start": 105.6,
+    "end": 105.67
+   },
+   {
+    "text": "la",
+    "start": 105.67,
+    "end": 105.8
+   },
+   {
+    "text": "cárcel!",
+    "start": 105.81,
+    "end": 106.53
+   },
+   {
+    "text": "Yo",
+    "start": 106.53,
+    "end": 106.975
+   }
+  ]
  },
  {
   "n": 42,
   "archivo": "escenas/escena_042.mp4",
   "inicio": 106.807,
   "fin": 108.976,
-  "dur": 2.169
+  "dur": 2.169,
+  "texto": "lo sé. Tú dime.",
+  "palabras": [
+   {
+    "text": "lo",
+    "start": 106.975,
+    "end": 107.42
+   },
+   {
+    "text": "sé.",
+    "start": 107.42,
+    "end": 108.24
+   },
+   {
+    "text": "Tú",
+    "start": 108.24,
+    "end": 108.36
+   },
+   {
+    "text": "dime.",
+    "start": 108.45,
+    "end": 109.04
+   }
+  ]
  },
  {
   "n": 43,
   "archivo": "escenas/escena_043.mp4",
   "inicio": 108.976,
   "fin": 112.646,
-  "dur": 3.67
+  "dur": 3.67,
+  "texto": "Eh, no me padeigo. No me parece que este chico sea muy listo.¡No",
+  "palabras": [
+   {
+    "text": "Eh,",
+    "start": 109.04,
+    "end": 109.263
+   },
+   {
+    "text": "no",
+    "start": 109.263,
+    "end": 109.487
+   },
+   {
+    "text": "me",
+    "start": 109.487,
+    "end": 109.71
+   },
+   {
+    "text": "padeigo.",
+    "start": 109.71,
+    "end": 110.4
+   },
+   {
+    "text": "No",
+    "start": 110.43,
+    "end": 110.56
+   },
+   {
+    "text": "me",
+    "start": 110.56,
+    "end": 110.67
+   },
+   {
+    "text": "parece",
+    "start": 110.75,
+    "end": 111.04
+   },
+   {
+    "text": "que",
+    "start": 111.04,
+    "end": 111.22
+   },
+   {
+    "text": "este",
+    "start": 111.22,
+    "end": 111.46
+   },
+   {
+    "text": "chico",
+    "start": 111.46,
+    "end": 111.76
+   },
+   {
+    "text": "sea",
+    "start": 111.76,
+    "end": 111.84
+   },
+   {
+    "text": "muy",
+    "start": 111.93,
+    "end": 112.12
+   },
+   {
+    "text": "listo.¡No",
+    "start": 112.3,
+    "end": 113.34
+   }
+  ]
  },
  {
   "n": 44,
   "archivo": "escenas/escena_044.mp4",
   "inicio": 112.646,
   "fin": 118.685,
-  "dur": 6.039
+  "dur": 6.039,
+  "texto": "me quiero ir!¡No me quiero ir, señor!¡Por favor!¡Me quiero ir!¡No me quiero ir!¡No me quiero ir!",
+  "palabras": [
+   {
+    "text": "me",
+    "start": 113.34,
+    "end": 113.42
+   },
+   {
+    "text": "quiero",
+    "start": 113.42,
+    "end": 113.65
+   },
+   {
+    "text": "ir!¡No",
+    "start": 113.66,
+    "end": 114.27
+   },
+   {
+    "text": "me",
+    "start": 114.27,
+    "end": 114.35
+   },
+   {
+    "text": "quiero",
+    "start": 114.45,
+    "end": 114.64
+   },
+   {
+    "text": "ir,",
+    "start": 114.64,
+    "end": 114.82
+   },
+   {
+    "text": "señor!¡Por",
+    "start": 114.82,
+    "end": 115.46
+   },
+   {
+    "text": "favor!¡Me",
+    "start": 115.46,
+    "end": 116.24
+   },
+   {
+    "text": "quiero",
+    "start": 116.32,
+    "end": 116.46
+   },
+   {
+    "text": "ir!¡No",
+    "start": 116.46,
+    "end": 116.92
+   },
+   {
+    "text": "me",
+    "start": 116.92,
+    "end": 117.03
+   },
+   {
+    "text": "quiero",
+    "start": 117.04,
+    "end": 117.39
+   },
+   {
+    "text": "ir!¡No",
+    "start": 117.39,
+    "end": 117.92
+   },
+   {
+    "text": "me",
+    "start": 117.92,
+    "end": 118.04
+   },
+   {
+    "text": "quiero",
+    "start": 118.04,
+    "end": 118.4
+   },
+   {
+    "text": "ir!",
+    "start": 118.4,
+    "end": 118.74
+   }
+  ]
  },
  {
   "n": 45,
   "archivo": "escenas/escena_045.mp4",
   "inicio": 118.685,
   "fin": 121.855,
-  "dur": 3.17
+  "dur": 3.17,
+  "texto": "No puedo argumentar nada ante esa lógica.¿No",
+  "palabras": [
+   {
+    "text": "No",
+    "start": 118.74,
+    "end": 119.135
+   },
+   {
+    "text": "puedo",
+    "start": 119.135,
+    "end": 119.53
+   },
+   {
+    "text": "argumentar",
+    "start": 119.53,
+    "end": 120.13
+   },
+   {
+    "text": "nada",
+    "start": 120.13,
+    "end": 120.44
+   },
+   {
+    "text": "ante",
+    "start": 120.55,
+    "end": 120.79
+   },
+   {
+    "text": "esa",
+    "start": 120.79,
+    "end": 121.04
+   },
+   {
+    "text": "lógica.¿No",
+    "start": 121.04,
+    "end": 122.03
+   }
+  ]
  },
  {
   "n": 46,
   "archivo": "escenas/escena_046.mp4",
   "inicio": 121.855,
   "fin": 125.592,
-  "dur": 3.737
+  "dur": 3.737,
+  "texto": "tienen el presentimiento de que algo muy malo va a pasar?¡Por",
+  "palabras": [
+   {
+    "text": "tienen",
+    "start": 122.03,
+    "end": 122.44
+   },
+   {
+    "text": "el",
+    "start": 122.44,
+    "end": 122.57
+   },
+   {
+    "text": "presentimiento",
+    "start": 122.57,
+    "end": 123.53
+   },
+   {
+    "text": "de",
+    "start": 123.53,
+    "end": 123.66
+   },
+   {
+    "text": "que",
+    "start": 123.66,
+    "end": 123.86
+   },
+   {
+    "text": "algo",
+    "start": 123.86,
+    "end": 124.04
+   },
+   {
+    "text": "muy",
+    "start": 124.13,
+    "end": 124.33
+   },
+   {
+    "text": "malo",
+    "start": 124.5,
+    "end": 124.59
+   },
+   {
+    "text": "va",
+    "start": 124.59,
+    "end": 124.71
+   },
+   {
+    "text": "a",
+    "start": 124.71,
+    "end": 124.77
+   },
+   {
+    "text": "pasar?¡Por",
+    "start": 124.77,
+    "end": 125.77
+   }
+  ]
  },
  {
   "n": 47,
   "archivo": "escenas/escena_047.mp4",
   "inicio": 125.592,
   "fin": 128.729,
-  "dur": 3.137
+  "dur": 3.137,
+  "texto": "un demonio!¡Lo que faltaba!¿Qué",
+  "palabras": [
+   {
+    "text": "un",
+    "start": 125.77,
+    "end": 125.93
+   },
+   {
+    "text": "demonio!¡Lo",
+    "start": 125.93,
+    "end": 127
+   },
+   {
+    "text": "que",
+    "start": 127,
+    "end": 127.25
+   },
+   {
+    "text": "faltaba!¿Qué",
+    "start": 127.25,
+    "end": 128.94
+   }
+  ]
  },
  {
   "n": 48,
   "archivo": "escenas/escena_048.mp4",
   "inicio": 128.729,
   "fin": 131.431,
-  "dur": 2.702
+  "dur": 2.702,
+  "texto": "haría esta ciudad sin ti, Bob Esponja?¿Qué",
+  "palabras": [
+   {
+    "text": "haría",
+    "start": 128.94,
+    "end": 129.02
+   },
+   {
+    "text": "esta",
+    "start": 129.02,
+    "end": 129.21
+   },
+   {
+    "text": "ciudad",
+    "start": 129.21,
+    "end": 129.7
+   },
+   {
+    "text": "sin",
+    "start": 129.7,
+    "end": 129.95
+   },
+   {
+    "text": "ti,",
+    "start": 130.05,
+    "end": 130.28
+   },
+   {
+    "text": "Bob",
+    "start": 130.28,
+    "end": 130.53
+   },
+   {
+    "text": "Esponja?¿Qué",
+    "start": 130.53,
+    "end": 131.74
+   }
+  ]
  },
  {
   "n": 49,
   "archivo": "escenas/escena_049.mp4",
   "inicio": 131.431,
   "fin": 132.899,
-  "dur": 1.468
+  "dur": 1.468,
+  "texto": "jugada fue esa?",
+  "palabras": [
+   {
+    "text": "jugada",
+    "start": 131.76,
+    "end": 132.19
+   },
+   {
+    "text": "fue",
+    "start": 132.19,
+    "end": 132.42
+   },
+   {
+    "text": "esa?",
+    "start": 132.55,
+    "end": 132.93
+   }
+  ]
  },
  {
   "n": 50,
   "archivo": "escenas/escena_050.mp4",
   "inicio": 132.899,
   "fin": 136.069,
-  "dur": 3.17
+  "dur": 3.17,
+  "texto": "Simpson, usted es diabólico.¡Qué ofertón!",
+  "palabras": [
+   {
+    "text": "Simpson,",
+    "start": 133.33,
+    "end": 133.8
+   },
+   {
+    "text": "usted",
+    "start": 133.8,
+    "end": 134.2
+   },
+   {
+    "text": "es",
+    "start": 134.35,
+    "end": 134.47
+   },
+   {
+    "text": "diabólico.¡Qué",
+    "start": 134.47,
+    "end": 135.96
+   },
+   {
+    "text": "ofertón!",
+    "start": 135.98,
+    "end": 136.84
+   }
+  ]
  },
  {
   "n": 51,
   "archivo": "escenas/escena_051.mp4",
   "inicio": 136.069,
   "fin": 137.07,
-  "dur": 1.001
+  "dur": 1.001,
+  "texto": "ofertón!",
+  "palabras": [
+   {
+    "text": "ofertón!",
+    "start": 135.98,
+    "end": 136.84
+   }
+  ]
  },
  {
   "n": 52,
   "archivo": "escenas/escena_052.mp4",
   "inicio": 137.07,
   "fin": 140.273,
-  "dur": 3.203
+  "dur": 3.203,
+  "texto": "Hombre, a veces soy una cosa pero bárbara.¿Qué",
+  "palabras": [
+   {
+    "text": "Hombre,",
+    "start": 137.14,
+    "end": 137.53
+   },
+   {
+    "text": "a",
+    "start": 137.53,
+    "end": 137.62
+   },
+   {
+    "text": "veces",
+    "start": 137.62,
+    "end": 138.06
+   },
+   {
+    "text": "soy",
+    "start": 138.06,
+    "end": 138.32
+   },
+   {
+    "text": "una",
+    "start": 138.32,
+    "end": 138.58
+   },
+   {
+    "text": "cosa",
+    "start": 138.58,
+    "end": 138.93
+   },
+   {
+    "text": "pero",
+    "start": 138.93,
+    "end": 139.28
+   },
+   {
+    "text": "bárbara.¿Qué",
+    "start": 139.28,
+    "end": 141.84
+   }
+  ]
  },
  {
   "n": 53,
   "archivo": "escenas/escena_053.mp4",
   "inicio": 140.273,
   "fin": 143.31,
-  "dur": 3.037
+  "dur": 3.037,
+  "texto": "rayos es eso?¿Qué?¿Estás",
+  "palabras": [
+   {
+    "text": "rayos",
+    "start": 141.84,
+    "end": 141.92
+   },
+   {
+    "text": "es",
+    "start": 141.92,
+    "end": 142.15
+   },
+   {
+    "text": "eso?¿Qué?¿Estás",
+    "start": 142.16,
+    "end": 144.09
+   }
+  ]
  },
  {
   "n": 54,
   "archivo": "escenas/escena_054.mp4",
   "inicio": 143.31,
   "fin": 145.445,
-  "dur": 2.135
+  "dur": 2.135,
+  "texto": "retándome?¡Ya",
+  "palabras": [
+   {
+    "text": "retándome?¡Ya",
+    "start": 144.09,
+    "end": 145.74
+   }
+  ]
  },
  {
   "n": 55,
   "archivo": "escenas/escena_055.mp4",
   "inicio": 145.445,
   "fin": 147.714,
-  "dur": 2.269
+  "dur": 2.269,
+  "texto": "basta, Freezer!¡Sustos",
+  "palabras": [
+   {
+    "text": "basta,",
+    "start": 145.82,
+    "end": 146.32
+   },
+   {
+    "text": "Freezer!¡Sustos",
+    "start": 146.32,
+    "end": 148.45
+   }
+  ]
  },
  {
   "n": 56,
   "archivo": "escenas/escena_056.mp4",
   "inicio": 147.714,
   "fin": 149.916,
-  "dur": 2.202
+  "dur": 2.202,
+  "texto": "que dan gusto!¿Quieres",
+  "palabras": [
+   {
+    "text": "que",
+    "start": 148.45,
+    "end": 148.74
+   },
+   {
+    "text": "dan",
+    "start": 148.85,
+    "end": 149.07
+   },
+   {
+    "text": "gusto!¿Quieres",
+    "start": 149.07,
+    "end": 150.3
+   }
+  ]
  },
  {
   "n": 57,
   "archivo": "escenas/escena_057.mp4",
   "inicio": 149.916,
   "fin": 151.351,
-  "dur": 1.435
+  "dur": 1.435,
+  "texto": "que explota el universo?¡Ya",
+  "palabras": [
+   {
+    "text": "que",
+    "start": 150.3,
+    "end": 150.44
+   },
+   {
+    "text": "explota",
+    "start": 150.44,
+    "end": 150.76
+   },
+   {
+    "text": "el",
+    "start": 150.76,
+    "end": 150.86
+   },
+   {
+    "text": "universo?¡Ya",
+    "start": 150.86,
+    "end": 151.75
+   }
+  ]
  },
  {
   "n": 58,
   "archivo": "escenas/escena_058.mp4",
   "inicio": 151.351,
   "fin": 153.587,
-  "dur": 2.236
+  "dur": 2.236,
+  "texto": "nos exhibiste!¿Quieres",
+  "palabras": [
+   {
+    "text": "nos",
+    "start": 151.76,
+    "end": 152.06
+   },
+   {
+    "text": "exhibiste!¿Quieres",
+    "start": 152.06,
+    "end": 153.83
+   }
+  ]
  },
  {
   "n": 59,
   "archivo": "escenas/escena_059.mp4",
   "inicio": 153.587,
   "fin": 154.855,
-  "dur": 1.268
+  "dur": 1.268,
+  "texto": "que me ponga rudo?¿Bien?",
+  "palabras": [
+   {
+    "text": "que",
+    "start": 153.83,
+    "end": 154.02
+   },
+   {
+    "text": "me",
+    "start": 154.02,
+    "end": 154.14
+   },
+   {
+    "text": "ponga",
+    "start": 154.14,
+    "end": 154.45
+   },
+   {
+    "text": "rudo?¿Bien?",
+    "start": 154.45,
+    "end": 155.54
+   }
+  ]
  },
  {
   "n": 60,
   "archivo": "escenas/escena_060.mp4",
   "inicio": 154.855,
   "fin": 159.126,
-  "dur": 4.271
+  "dur": 4.271,
+  "texto": "Yo te creo. Pero mi metralleta no.",
+  "palabras": [
+   {
+    "text": "Yo",
+    "start": 155.54,
+    "end": 155.84
+   },
+   {
+    "text": "te",
+    "start": 155.84,
+    "end": 156.14
+   },
+   {
+    "text": "creo.",
+    "start": 156.14,
+    "end": 156.74
+   },
+   {
+    "text": "Pero",
+    "start": 156.74,
+    "end": 157.13
+   },
+   {
+    "text": "mi",
+    "start": 157.13,
+    "end": 157.52
+   },
+   {
+    "text": "metralleta",
+    "start": 157.52,
+    "end": 158.39
+   },
+   {
+    "text": "no.",
+    "start": 158.39,
+    "end": 158.93
+   }
+  ]
  },
  {
   "n": 61,
   "archivo": "escenas/escena_061.mp4",
   "inicio": 159.126,
   "fin": 161.294,
-  "dur": 2.168
+  "dur": 2.168,
+  "texto": "Señor, qué suerte tienen algunos.",
+  "palabras": [
+   {
+    "text": "Señor,",
+    "start": 159.22,
+    "end": 159.45
+   },
+   {
+    "text": "qué",
+    "start": 159.46,
+    "end": 159.67
+   },
+   {
+    "text": "suerte",
+    "start": 159.67,
+    "end": 160.1
+   },
+   {
+    "text": "tienen",
+    "start": 160.25,
+    "end": 160.56
+   },
+   {
+    "text": "algunos.",
+    "start": 160.56,
+    "end": 161.34
+   }
+  ]
  },
  {
   "n": 62,
   "archivo": "escenas/escena_062.mp4",
   "inicio": 161.294,
   "fin": 163.13,
-  "dur": 1.836
+  "dur": 1.836,
+  "texto": "Yo te conozco.",
+  "palabras": [
+   {
+    "text": "Yo",
+    "start": 161.34,
+    "end": 161.62
+   },
+   {
+    "text": "te",
+    "start": 161.62,
+    "end": 161.82
+   },
+   {
+    "text": "conozco.",
+    "start": 161.82,
+    "end": 163.03
+   }
+  ]
  },
  {
   "n": 63,
   "archivo": "escenas/escena_063.mp4",
   "inicio": 163.13,
   "fin": 165.432,
-  "dur": 2.302
+  "dur": 2.302,
+  "texto": "Tienes mi respeto, Stark. Tú",
+  "palabras": [
+   {
+    "text": "Tienes",
+    "start": 163.44,
+    "end": 163.55
+   },
+   {
+    "text": "mi",
+    "start": 163.55,
+    "end": 163.72
+   },
+   {
+    "text": "respeto,",
+    "start": 163.72,
+    "end": 164.47
+   },
+   {
+    "text": "Stark.",
+    "start": 164.55,
+    "end": 165.24
+   },
+   {
+    "text": "Tú",
+    "start": 165.24,
+    "end": 165.68
+   }
+  ]
  },
  {
   "n": 64,
   "archivo": "escenas/escena_064.mp4",
   "inicio": 165.432,
   "fin": 168.568,
-  "dur": 3.136
+  "dur": 3.136,
+  "texto": "no has visto nada. Ese",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 165.68,
+    "end": 166.12
+   },
+   {
+    "text": "has",
+    "start": 166.12,
+    "end": 166.4
+   },
+   {
+    "text": "visto",
+    "start": 166.4,
+    "end": 167.24
+   },
+   {
+    "text": "nada.",
+    "start": 167.24,
+    "end": 168.24
+   },
+   {
+    "text": "Ese",
+    "start": 168.24,
+    "end": 168.937
+   }
+  ]
  },
  {
   "n": 65,
   "archivo": "escenas/escena_065.mp4",
   "inicio": 168.568,
   "fin": 175.275,
-  "dur": 6.707
+  "dur": 6.707,
+  "texto": "día algo cambió dentro de Lotso. Algo se quebró.",
+  "palabras": [
+   {
+    "text": "día",
+    "start": 168.937,
+    "end": 169.633
+   },
+   {
+    "text": "algo",
+    "start": 169.633,
+    "end": 170.33
+   },
+   {
+    "text": "cambió",
+    "start": 170.33,
+    "end": 170.81
+   },
+   {
+    "text": "dentro",
+    "start": 170.81,
+    "end": 171.7
+   },
+   {
+    "text": "de",
+    "start": 171.7,
+    "end": 172
+   },
+   {
+    "text": "Lotso.",
+    "start": 172,
+    "end": 173.24
+   },
+   {
+    "text": "Algo",
+    "start": 173.74,
+    "end": 173.76
+   },
+   {
+    "text": "se",
+    "start": 173.82,
+    "end": 174.02
+   },
+   {
+    "text": "quebró.",
+    "start": 174.02,
+    "end": 175.23
+   }
+  ]
  },
  {
   "n": 66,
   "archivo": "escenas/escena_066.mp4",
   "inicio": 175.275,
   "fin": 179.246,
-  "dur": 3.971
+  "dur": 3.971,
+  "texto": "Este es un cuadrado ordinario.",
+  "palabras": [
+   {
+    "text": "Este",
+    "start": 177.22,
+    "end": 177.46
+   },
+   {
+    "text": "es",
+    "start": 177.46,
+    "end": 177.62
+   },
+   {
+    "text": "un",
+    "start": 177.62,
+    "end": 177.78
+   },
+   {
+    "text": "cuadrado",
+    "start": 177.78,
+    "end": 178.42
+   },
+   {
+    "text": "ordinario.",
+    "start": 178.42,
+    "end": 179.34
+   }
+  ]
  },
  {
   "n": 67,
   "archivo": "escenas/escena_067.mp4",
   "inicio": 179.246,
   "fin": 181.314,
-  "dur": 2.068
+  "dur": 2.068,
+  "texto": "Oye, oye, despacio, cerebrito.¡Odio",
+  "palabras": [
+   {
+    "text": "Oye,",
+    "start": 179.49,
+    "end": 179.71
+   },
+   {
+    "text": "oye,",
+    "start": 179.71,
+    "end": 179.98
+   },
+   {
+    "text": "despacio,",
+    "start": 179.98,
+    "end": 180.53
+   },
+   {
+    "text": "cerebrito.¡Odio",
+    "start": 180.55,
+    "end": 181.75
+   }
+  ]
  },
  {
   "n": 68,
   "archivo": "escenas/escena_068.mp4",
   "inicio": 181.314,
   "fin": 184.851,
-  "dur": 3.537
+  "dur": 3.537,
+  "texto": "ser pobre!¡Lo odio!¡Lo odio!¡Los",
+  "palabras": [
+   {
+    "text": "ser",
+    "start": 181.75,
+    "end": 182.05
+   },
+   {
+    "text": "pobre!¡Lo",
+    "start": 182.06,
+    "end": 183.23
+   },
+   {
+    "text": "odio!¡Lo",
+    "start": 183.23,
+    "end": 184.18
+   },
+   {
+    "text": "odio!¡Los",
+    "start": 184.19,
+    "end": 185.32
+   }
+  ]
  },
  {
   "n": 69,
   "archivo": "escenas/escena_069.mp4",
   "inicio": 184.851,
   "fin": 187.054,
-  "dur": 2.203
+  "dur": 2.203,
+  "texto": "van que galas!¿Quién?¿Yo?",
+  "palabras": [
+   {
+    "text": "van",
+    "start": 185.32,
+    "end": 185.68
+   },
+   {
+    "text": "que",
+    "start": 185.68,
+    "end": 186.04
+   },
+   {
+    "text": "galas!¿Quién?¿Yo?",
+    "start": 186.04,
+    "end": 187.99
+   }
+  ]
  },
  {
   "n": 70,
   "archivo": "escenas/escena_070.mp4",
   "inicio": 187.054,
   "fin": 188.188,
-  "dur": 1.134
+  "dur": 1.134,
+  "texto": "Usted",
+  "palabras": [
+   {
+    "text": "Usted",
+    "start": 187.99,
+    "end": 188.72
+   }
+  ]
  },
  {
   "n": 71,
   "archivo": "escenas/escena_071.mp4",
   "inicio": 188.188,
   "fin": 191.191,
-  "dur": 3.003
+  "dur": 3.003,
+  "texto": "no aprende,¿verdad?¿Valió",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 188.72,
+    "end": 188.74
+   },
+   {
+    "text": "aprende,¿verdad?¿Valió",
+    "start": 188.74,
+    "end": 191.44
+   }
+  ]
  },
  {
   "n": 72,
   "archivo": "escenas/escena_072.mp4",
   "inicio": 191.191,
   "fin": 195.062,
-  "dur": 3.871
+  "dur": 3.871,
+  "texto": "la pena? Ha valido cada maldito segundo.¿Verdad",
+  "palabras": [
+   {
+    "text": "la",
+    "start": 191.44,
+    "end": 191.53
+   },
+   {
+    "text": "pena?",
+    "start": 191.53,
+    "end": 192.41
+   },
+   {
+    "text": "Ha",
+    "start": 192.41,
+    "end": 192.94
+   },
+   {
+    "text": "valido",
+    "start": 192.94,
+    "end": 193.13
+   },
+   {
+    "text": "cada",
+    "start": 193.13,
+    "end": 193.48
+   },
+   {
+    "text": "maldito",
+    "start": 193.48,
+    "end": 194.08
+   },
+   {
+    "text": "segundo.¿Verdad",
+    "start": 194.08,
+    "end": 195.46
+   }
+  ]
  },
  {
   "n": 73,
   "archivo": "escenas/escena_073.mp4",
   "inicio": 195.062,
   "fin": 196.263,
-  "dur": 1.201
+  "dur": 1.201,
+  "texto": "que te engañó?",
+  "palabras": [
+   {
+    "text": "que",
+    "start": 195.52,
+    "end": 195.64
+   },
+   {
+    "text": "te",
+    "start": 195.64,
+    "end": 195.76
+   },
+   {
+    "text": "engañó?",
+    "start": 195.76,
+    "end": 196.34
+   }
+  ]
  },
  {
   "n": 74,
   "archivo": "escenas/escena_074.mp4",
   "inicio": 196.263,
   "fin": 199.933,
-  "dur": 3.67
+  "dur": 3.67,
+  "texto": "Ah, veremos qué sucede. Estoy un poco nervioso.¡Vienen",
+  "palabras": [
+   {
+    "text": "Ah,",
+    "start": 196.42,
+    "end": 196.66
+   },
+   {
+    "text": "veremos",
+    "start": 196.66,
+    "end": 197.23
+   },
+   {
+    "text": "qué",
+    "start": 197.23,
+    "end": 197.47
+   },
+   {
+    "text": "sucede.",
+    "start": 197.47,
+    "end": 198.24
+   },
+   {
+    "text": "Estoy",
+    "start": 198.32,
+    "end": 198.51
+   },
+   {
+    "text": "un",
+    "start": 198.51,
+    "end": 198.61
+   },
+   {
+    "text": "poco",
+    "start": 198.61,
+    "end": 198.82
+   },
+   {
+    "text": "nervioso.¡Vienen",
+    "start": 198.82,
+    "end": 200.07
+   }
+  ]
  },
  {
   "n": 75,
   "archivo": "escenas/escena_075.mp4",
   "inicio": 199.933,
   "fin": 201.568,
-  "dur": 1.635
+  "dur": 1.635,
+  "texto": "del futuro, eh!",
+  "palabras": [
+   {
+    "text": "del",
+    "start": 200.07,
+    "end": 200.34
+   },
+   {
+    "text": "futuro,",
+    "start": 200.34,
+    "end": 201.06
+   },
+   {
+    "text": "eh!",
+    "start": 201.06,
+    "end": 201.54
+   }
+  ]
  },
  {
   "n": 76,
   "archivo": "escenas/escena_076.mp4",
   "inicio": 201.568,
   "fin": 204.471,
-  "dur": 2.903
+  "dur": 2.903,
+  "texto": "Todos se murieron.¡Fin!¡Ya",
+  "palabras": [
+   {
+    "text": "Todos",
+    "start": 201.63,
+    "end": 201.98
+   },
+   {
+    "text": "se",
+    "start": 201.98,
+    "end": 202.15
+   },
+   {
+    "text": "murieron.¡Fin!¡Ya",
+    "start": 202.15,
+    "end": 205.45
+   }
+  ]
  },
  {
   "n": 77,
   "archivo": "escenas/escena_077.mp4",
   "inicio": 204.471,
   "fin": 207.474,
-  "dur": 3.003
+  "dur": 3.003,
+  "texto": "no puedo seguir viendo eso!",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 205.45,
+    "end": 205.6
+   },
+   {
+    "text": "puedo",
+    "start": 205.6,
+    "end": 205.97
+   },
+   {
+    "text": "seguir",
+    "start": 205.97,
+    "end": 206.41
+   },
+   {
+    "text": "viendo",
+    "start": 206.41,
+    "end": 206.85
+   },
+   {
+    "text": "eso!",
+    "start": 206.85,
+    "end": 207.34
+   }
+  ]
  },
  {
   "n": 78,
   "archivo": "escenas/escena_078.mp4",
   "inicio": 207.474,
   "fin": 210.544,
-  "dur": 3.07
+  "dur": 3.07,
+  "texto": "Oh, por Dios. Mate a Potter. Ah,",
+  "palabras": [
+   {
+    "text": "Oh,",
+    "start": 207.64,
+    "end": 207.76
+   },
+   {
+    "text": "por",
+    "start": 207.76,
+    "end": 208.08
+   },
+   {
+    "text": "Dios.",
+    "start": 208.08,
+    "end": 208.84
+   },
+   {
+    "text": "Mate",
+    "start": 208.84,
+    "end": 209.32
+   },
+   {
+    "text": "a",
+    "start": 209.32,
+    "end": 209.4
+   },
+   {
+    "text": "Potter.",
+    "start": 209.4,
+    "end": 210.44
+   },
+   {
+    "text": "Ah,",
+    "start": 210.44,
+    "end": 210.92
+   }
+  ]
  },
  {
   "n": 79,
   "archivo": "escenas/escena_079.mp4",
   "inicio": 210.544,
   "fin": 212.979,
-  "dur": 2.435
+  "dur": 2.435,
+  "texto": "caray. Eso sí me interesa. Lo",
+  "palabras": [
+   {
+    "text": "caray.",
+    "start": 210.92,
+    "end": 211.54
+   },
+   {
+    "text": "Eso",
+    "start": 211.54,
+    "end": 211.73
+   },
+   {
+    "text": "sí",
+    "start": 211.73,
+    "end": 211.92
+   },
+   {
+    "text": "me",
+    "start": 211.92,
+    "end": 212.07
+   },
+   {
+    "text": "interesa.",
+    "start": 212.07,
+    "end": 212.79
+   },
+   {
+    "text": "Lo",
+    "start": 212.79,
+    "end": 213.22
+   }
+  ]
  },
  {
   "n": 80,
   "archivo": "escenas/escena_080.mp4",
   "inicio": 212.979,
   "fin": 219.553,
-  "dur": 6.574
+  "dur": 6.574,
+  "texto": "logró, señor.¿Lo logré? No me tiras que deje de ser hombre.¡Eres",
+  "palabras": [
+   {
+    "text": "logró,",
+    "start": 213.22,
+    "end": 213.76
+   },
+   {
+    "text": "señor.¿Lo",
+    "start": 213.76,
+    "end": 214.94
+   },
+   {
+    "text": "logré?",
+    "start": 215.02,
+    "end": 215.73
+   },
+   {
+    "text": "No",
+    "start": 215.73,
+    "end": 216.15
+   },
+   {
+    "text": "me",
+    "start": 216.15,
+    "end": 216.57
+   },
+   {
+    "text": "tiras",
+    "start": 216.57,
+    "end": 216.99
+   },
+   {
+    "text": "que",
+    "start": 216.99,
+    "end": 217.41
+   },
+   {
+    "text": "deje",
+    "start": 217.41,
+    "end": 217.64
+   },
+   {
+    "text": "de",
+    "start": 217.66,
+    "end": 217.88
+   },
+   {
+    "text": "ser",
+    "start": 217.88,
+    "end": 218.24
+   },
+   {
+    "text": "hombre.¡Eres",
+    "start": 218.24,
+    "end": 220.04
+   }
+  ]
  },
  {
   "n": 81,
   "archivo": "escenas/escena_081.mp4",
   "inicio": 219.553,
   "fin": 221.655,
-  "dur": 2.102
+  "dur": 2.102,
+  "texto": "un monstruo! Esto",
+  "palabras": [
+   {
+    "text": "un",
+    "start": 220.12,
+    "end": 220.21
+   },
+   {
+    "text": "monstruo!",
+    "start": 220.22,
+    "end": 221.64
+   },
+   {
+    "text": "Esto",
+    "start": 221.64,
+    "end": 222.08
+   }
+  ]
  },
  {
   "n": 82,
   "archivo": "escenas/escena_082.mp4",
   "inicio": 221.655,
   "fin": 224.991,
-  "dur": 3.336
+  "dur": 3.336,
+  "texto": "Esto no era parte del trato.¡Acércate,",
+  "palabras": [
+   {
+    "text": "Esto",
+    "start": 221.64,
+    "end": 222.08
+   },
+   {
+    "text": "no",
+    "start": 222.08,
+    "end": 222.52
+   },
+   {
+    "text": "era",
+    "start": 222.52,
+    "end": 222.6
+   },
+   {
+    "text": "parte",
+    "start": 222.6,
+    "end": 223.13
+   },
+   {
+    "text": "del",
+    "start": 223.13,
+    "end": 223.44
+   },
+   {
+    "text": "trato.¡Acércate,",
+    "start": 223.55,
+    "end": 225.55
+   }
+  ]
  },
  {
   "n": 83,
   "archivo": "escenas/escena_083.mp4",
   "inicio": 224.991,
   "fin": 227.427,
-  "dur": 2.436
+  "dur": 2.436,
+  "texto": "viejo!¡Acércate!¡Ay,",
+  "palabras": [
+   {
+    "text": "viejo!¡Acércate!¡Ay,",
+    "start": 225.55,
+    "end": 227.66
+   }
+  ]
  },
  {
   "n": 84,
   "archivo": "escenas/escena_084.mp4",
   "inicio": 227.427,
   "fin": 229.029,
-  "dur": 1.602
+  "dur": 1.602,
+  "texto": "qué miedo!¡Yo me voy!",
+  "palabras": [
+   {
+    "text": "qué",
+    "start": 227.72,
+    "end": 227.86
+   },
+   {
+    "text": "miedo!¡Yo",
+    "start": 227.86,
+    "end": 228.59
+   },
+   {
+    "text": "me",
+    "start": 228.59,
+    "end": 228.67
+   },
+   {
+    "text": "voy!",
+    "start": 228.75,
+    "end": 229.04
+   }
+  ]
  },
  {
   "n": 85,
   "archivo": "escenas/escena_085.mp4",
   "inicio": 229.029,
   "fin": 232.365,
-  "dur": 3.336
+  "dur": 3.336,
+  "texto": "Sí, como si esas cosas pasaran. A",
+  "palabras": [
+   {
+    "text": "Sí,",
+    "start": 229.04,
+    "end": 229.58
+   },
+   {
+    "text": "como",
+    "start": 229.58,
+    "end": 230.12
+   },
+   {
+    "text": "si",
+    "start": 230.12,
+    "end": 230.14
+   },
+   {
+    "text": "esas",
+    "start": 230.14,
+    "end": 230.58
+   },
+   {
+    "text": "cosas",
+    "start": 230.58,
+    "end": 230.99
+   },
+   {
+    "text": "pasaran.",
+    "start": 231.15,
+    "end": 232.24
+   },
+   {
+    "text": "A",
+    "start": 232.24,
+    "end": 232.38
+   }
+  ]
  },
  {
   "n": 86,
   "archivo": "escenas/escena_086.mp4",
   "inicio": 232.365,
   "fin": 233.7,
-  "dur": 1.335
+  "dur": 1.335,
+  "texto": "eso se le llama estrategia.",
+  "palabras": [
+   {
+    "text": "eso",
+    "start": 232.38,
+    "end": 232.52
+   },
+   {
+    "text": "se",
+    "start": 232.52,
+    "end": 232.57
+   },
+   {
+    "text": "le",
+    "start": 232.57,
+    "end": 232.68
+   },
+   {
+    "text": "llama",
+    "start": 232.68,
+    "end": 232.96
+   },
+   {
+    "text": "estrategia.",
+    "start": 232.96,
+    "end": 233.74
+   }
+  ]
  },
  {
   "n": 87,
   "archivo": "escenas/escena_087.mp4",
   "inicio": 233.7,
   "fin": 235.802,
-  "dur": 2.102
+  "dur": 2.102,
+  "texto": "Podría ser el fin del hombre araña.¿Coincidencia?",
+  "palabras": [
+   {
+    "text": "Podría",
+    "start": 233.82,
+    "end": 234.12
+   },
+   {
+    "text": "ser",
+    "start": 234.12,
+    "end": 234.31
+   },
+   {
+    "text": "el",
+    "start": 234.31,
+    "end": 234.43
+   },
+   {
+    "text": "fin",
+    "start": 234.43,
+    "end": 234.62
+   },
+   {
+    "text": "del",
+    "start": 234.62,
+    "end": 234.76
+   },
+   {
+    "text": "hombre",
+    "start": 234.85,
+    "end": 235.19
+   },
+   {
+    "text": "araña.¿Coincidencia?",
+    "start": 235.19,
+    "end": 236.73
+   }
+  ]
  },
  {
   "n": 88,
   "archivo": "escenas/escena_088.mp4",
   "inicio": 235.802,
   "fin": 239.74,
-  "dur": 3.938
+  "dur": 3.938,
+  "texto": "No lo creo.¿Por",
+  "palabras": [
+   {
+    "text": "No",
+    "start": 236.85,
+    "end": 236.92
+   },
+   {
+    "text": "lo",
+    "start": 236.92,
+    "end": 237.1
+   },
+   {
+    "text": "creo.¿Por",
+    "start": 237.1,
+    "end": 240.24
+   }
+  ]
  },
  {
   "n": 89,
   "archivo": "escenas/escena_089.mp4",
   "inicio": 239.74,
   "fin": 246.546,
-  "dur": 6.806
+  "dur": 6.806,
+  "texto": "qué?¿Por qué?¿Por qué?¡Apágalo,",
+  "palabras": [
+   {
+    "text": "qué?¿Por",
+    "start": 240.32,
+    "end": 242.13
+   },
+   {
+    "text": "qué?¿Por",
+    "start": 242.13,
+    "end": 244.37
+   },
+   {
+    "text": "qué?¡Apágalo,",
+    "start": 244.45,
+    "end": 247.38
+   }
+  ]
  },
  {
   "n": 90,
   "archivo": "escenas/escena_090.mp4",
   "inicio": 246.546,
   "fin": 249.583,
-  "dur": 3.037
+  "dur": 3.037,
+  "texto": "Otto!¡Apágalo! A",
+  "palabras": [
+   {
+    "text": "Otto!¡Apágalo!",
+    "start": 247.38,
+    "end": 249.39
+   },
+   {
+    "text": "A",
+    "start": 249.39,
+    "end": 251.797
+   }
+  ]
  },
  {
   "n": 91,
   "archivo": "escenas/escena_091.mp4",
   "inicio": 249.583,
   "fin": 260.527,
-  "dur": 10.944
+  "dur": 10.944,
+  "texto": "ver, a ver,¿qué pasó?",
+  "palabras": [
+   {
+    "text": "ver,",
+    "start": 251.797,
+    "end": 254.205
+   },
+   {
+    "text": "a",
+    "start": 254.205,
+    "end": 256.612
+   },
+   {
+    "text": "ver,¿qué",
+    "start": 256.612,
+    "end": 259.02
+   },
+   {
+    "text": "pasó?",
+    "start": 259.02,
+    "end": 260.54
+   }
+  ]
  },
  {
   "n": 92,
   "archivo": "escenas/escena_092.mp4",
   "inicio": 260.527,
   "fin": 268.635,
-  "dur": 8.108
+  "dur": 8.108,
+  "texto": "Está bien hecha. Pues hermosa.",
+  "palabras": [
+   {
+    "text": "Está",
+    "start": 260.54,
+    "end": 262.39
+   },
+   {
+    "text": "bien",
+    "start": 262.39,
+    "end": 264.24
+   },
+   {
+    "text": "hecha.",
+    "start": 264.24,
+    "end": 265.54
+   },
+   {
+    "text": "Pues",
+    "start": 265.54,
+    "end": 267.54
+   },
+   {
+    "text": "hermosa.",
+    "start": 267.54,
+    "end": 268.74
+   }
+  ]
  },
  {
   "n": 93,
   "archivo": "escenas/escena_093.mp4",
   "inicio": 268.635,
   "fin": 271.772,
-  "dur": 3.137
+  "dur": 3.137,
+  "texto": "Deberías llamarte Bob Elegante.¿Dónde",
+  "palabras": [
+   {
+    "text": "Deberías",
+    "start": 269.14,
+    "end": 269.52
+   },
+   {
+    "text": "llamarte",
+    "start": 269.52,
+    "end": 270.31
+   },
+   {
+    "text": "Bob",
+    "start": 270.31,
+    "end": 270.61
+   },
+   {
+    "text": "Elegante.¿Dónde",
+    "start": 270.61,
+    "end": 278.34
+   }
+  ]
  },
  {
   "n": 94,
   "archivo": "escenas/escena_094.mp4",
   "inicio": 271.772,
   "fin": 280.747,
-  "dur": 8.975
+  "dur": 8.975,
+  "texto": "está una cámara cuando se necesita?¡Eres",
+  "palabras": [
+   {
+    "text": "está",
+    "start": 278.34,
+    "end": 278.358
+   },
+   {
+    "text": "una",
+    "start": 278.358,
+    "end": 278.376
+   },
+   {
+    "text": "cámara",
+    "start": 278.376,
+    "end": 278.394
+   },
+   {
+    "text": "cuando",
+    "start": 278.394,
+    "end": 278.412
+   },
+   {
+    "text": "se",
+    "start": 278.412,
+    "end": 278.43
+   },
+   {
+    "text": "necesita?¡Eres",
+    "start": 278.43,
+    "end": 280.84
+   }
+  ]
  },
  {
   "n": 95,
   "archivo": "escenas/escena_095.mp4",
   "inicio": 280.747,
   "fin": 282.082,
-  "dur": 1.335
+  "dur": 1.335,
+  "texto": "un monstruo!¡Es",
+  "palabras": [
+   {
+    "text": "un",
+    "start": 280.84,
+    "end": 280.93
+   },
+   {
+    "text": "monstruo!¡Es",
+    "start": 280.93,
+    "end": 282.94
+   }
+  ]
  },
  {
   "n": 96,
   "archivo": "escenas/escena_096.mp4",
   "inicio": 282.082,
   "fin": 283.683,
-  "dur": 1.601
+  "dur": 1.601,
+  "texto": "una trampa!",
+  "palabras": [
+   {
+    "text": "una",
+    "start": 282.94,
+    "end": 282.98
+   },
+   {
+    "text": "trampa!",
+    "start": 282.98,
+    "end": 283.73
+   }
+  ]
  },
  {
   "n": 97,
   "archivo": "escenas/escena_097.mp4",
   "inicio": 283.683,
   "fin": 285.619,
-  "dur": 1.936
+  "dur": 1.936,
+  "texto": "Esa cosa ni sentimientos tiene. Eso",
+  "palabras": [
+   {
+    "text": "Esa",
+    "start": 283.82,
+    "end": 283.92
+   },
+   {
+    "text": "cosa",
+    "start": 283.92,
+    "end": 284.16
+   },
+   {
+    "text": "ni",
+    "start": 284.16,
+    "end": 284.28
+   },
+   {
+    "text": "sentimientos",
+    "start": 284.28,
+    "end": 285.01
+   },
+   {
+    "text": "tiene.",
+    "start": 285.01,
+    "end": 285.54
+   },
+   {
+    "text": "Eso",
+    "start": 285.54,
+    "end": 285.82
+   }
+  ]
  },
  {
   "n": 98,
   "archivo": "escenas/escena_098.mp4",
   "inicio": 285.619,
   "fin": 287.32,
-  "dur": 1.701
+  "dur": 1.701,
+  "texto": "Eso es parte de crecer, Timmy.",
+  "palabras": [
+   {
+    "text": "Eso",
+    "start": 285.54,
+    "end": 285.82
+   },
+   {
+    "text": "es",
+    "start": 285.82,
+    "end": 285.85
+   },
+   {
+    "text": "parte",
+    "start": 285.85,
+    "end": 286.17
+   },
+   {
+    "text": "de",
+    "start": 286.17,
+    "end": 286.29
+   },
+   {
+    "text": "crecer,",
+    "start": 286.29,
+    "end": 286.77
+   },
+   {
+    "text": "Timmy.",
+    "start": 286.85,
+    "end": 287.34
+   }
+  ]
  },
  {
   "n": 99,
   "archivo": "escenas/escena_099.mp4",
   "inicio": 287.32,
   "fin": 290.023,
-  "dur": 2.703
+  "dur": 2.703,
+  "texto": "Eso sí es de gánsters, de gánsters. Adoro",
+  "palabras": [
+   {
+    "text": "Eso",
+    "start": 287.42,
+    "end": 287.58
+   },
+   {
+    "text": "sí",
+    "start": 287.58,
+    "end": 287.74
+   },
+   {
+    "text": "es",
+    "start": 287.74,
+    "end": 287.9
+   },
+   {
+    "text": "de",
+    "start": 287.9,
+    "end": 288.06
+   },
+   {
+    "text": "gánsters,",
+    "start": 288.06,
+    "end": 288.85
+   },
+   {
+    "text": "de",
+    "start": 288.87,
+    "end": 289.02
+   },
+   {
+    "text": "gánsters.",
+    "start": 289.02,
+    "end": 289.94
+   },
+   {
+    "text": "Adoro",
+    "start": 289.94,
+    "end": 290.585
+   }
+  ]
  },
  {
   "n": 100,
   "archivo": "escenas/escena_100.mp4",
   "inicio": 290.023,
   "fin": 293.093,
-  "dur": 3.07
+  "dur": 3.07,
+  "texto": "Adoro los finales felices.",
+  "palabras": [
+   {
+    "text": "Adoro",
+    "start": 289.94,
+    "end": 290.585
+   },
+   {
+    "text": "los",
+    "start": 290.585,
+    "end": 291.23
+   },
+   {
+    "text": "finales",
+    "start": 291.23,
+    "end": 291.78
+   },
+   {
+    "text": "felices.",
+    "start": 291.78,
+    "end": 293.04
+   }
+  ]
  },
  {
   "n": 101,
   "archivo": "escenas/escena_101.mp4",
   "inicio": 293.093,
   "fin": 294.327,
-  "dur": 1.234
+  "dur": 1.234,
+  "texto": "Maravillosa jugada.",
+  "palabras": [
+   {
+    "text": "Maravillosa",
+    "start": 293.32,
+    "end": 293.93
+   },
+   {
+    "text": "jugada.",
+    "start": 293.93,
+    "end": 294.54
+   }
+  ]
  },
  {
   "n": 102,
   "archivo": "escenas/escena_102.mp4",
   "inicio": 294.327,
   "fin": 296.396,
-  "dur": 2.069
+  "dur": 2.069,
+  "texto": "Mira ese potencial.¡Mes",
+  "palabras": [
+   {
+    "text": "Mira",
+    "start": 294.54,
+    "end": 295.12
+   },
+   {
+    "text": "ese",
+    "start": 295.12,
+    "end": 295.27
+   },
+   {
+    "text": "potencial.¡Mes",
+    "start": 295.27,
+    "end": 297.07
+   }
+  ]
  },
  {
   "n": 103,
   "archivo": "escenas/escena_103.mp4",
   "inicio": 296.396,
   "fin": 299.633,
-  "dur": 3.237
+  "dur": 3.237,
+  "texto": "ojos!¡Mes ojos!¡Muchísimas",
+  "palabras": [
+   {
+    "text": "ojos!¡Mes",
+    "start": 297.07,
+    "end": 298.57
+   },
+   {
+    "text": "ojos!¡Muchísimas",
+    "start": 298.57,
+    "end": 302.24
+   }
+  ]
  },
  {
   "n": 104,
   "archivo": "escenas/escena_104.mp4",
   "inicio": 299.633,
   "fin": 302.269,
-  "dur": 2.636
+  "dur": 2.636,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 105,
   "archivo": "escenas/escena_105.mp4",
   "inicio": 302.269,
   "fin": 306.039,
-  "dur": 3.77
+  "dur": 3.77,
+  "texto": "gracias! Doy clases los jueves. No cobro mucho.¡Qué",
+  "palabras": [
+   {
+    "text": "gracias!",
+    "start": 302.33,
+    "end": 303.54
+   },
+   {
+    "text": "Doy",
+    "start": 303.62,
+    "end": 303.71
+   },
+   {
+    "text": "clases",
+    "start": 303.71,
+    "end": 304.04
+   },
+   {
+    "text": "los",
+    "start": 304.04,
+    "end": 304.21
+   },
+   {
+    "text": "jueves.",
+    "start": 304.21,
+    "end": 304.74
+   },
+   {
+    "text": "No",
+    "start": 304.82,
+    "end": 304.88
+   },
+   {
+    "text": "cobro",
+    "start": 304.88,
+    "end": 305.23
+   },
+   {
+    "text": "mucho.¡Qué",
+    "start": 305.23,
+    "end": 308.84
+   }
+  ]
  },
  {
   "n": 106,
   "archivo": "escenas/escena_106.mp4",
   "inicio": 306.039,
   "fin": 307.507,
-  "dur": 1.468
+  "dur": 1.468,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 107,
   "archivo": "escenas/escena_107.mp4",
   "inicio": 307.507,
   "fin": 310.944,
-  "dur": 3.437
+  "dur": 3.437,
+  "texto": "bruto focalicero!",
+  "palabras": [
+   {
+    "text": "bruto",
+    "start": 308.84,
+    "end": 308.92
+   },
+   {
+    "text": "focalicero!",
+    "start": 308.92,
+    "end": 310.84
+   }
+  ]
  },
  {
   "n": 108,
   "archivo": "escenas/escena_108.mp4",
   "inicio": 310.944,
   "fin": 312.212,
-  "dur": 1.268
+  "dur": 1.268,
+  "texto": "Hiciste lo correcto, Bob.",
+  "palabras": [
+   {
+    "text": "Hiciste",
+    "start": 311.14,
+    "end": 311.24
+   },
+   {
+    "text": "lo",
+    "start": 311.24,
+    "end": 311.36
+   },
+   {
+    "text": "correcto,",
+    "start": 311.36,
+    "end": 311.92
+   },
+   {
+    "text": "Bob.",
+    "start": 311.93,
+    "end": 312.34
+   }
+  ]
  },
  {
   "n": 109,
   "archivo": "escenas/escena_109.mp4",
   "inicio": 312.212,
   "fin": 315.782,
-  "dur": 3.57
+  "dur": 3.57,
+  "texto": "Hoy perdí más de lo que te",
+  "palabras": [
+   {
+    "text": "Hoy",
+    "start": 312.34,
+    "end": 312.91
+   },
+   {
+    "text": "perdí",
+    "start": 312.91,
+    "end": 313.48
+   },
+   {
+    "text": "más",
+    "start": 313.48,
+    "end": 314.05
+   },
+   {
+    "text": "de",
+    "start": 314.05,
+    "end": 314.62
+   },
+   {
+    "text": "lo",
+    "start": 314.62,
+    "end": 315.19
+   },
+   {
+    "text": "que",
+    "start": 315.19,
+    "end": 315.76
+   },
+   {
+    "text": "te",
+    "start": 315.76,
+    "end": 316.33
+   }
+  ]
  },
  {
   "n": 110,
   "archivo": "escenas/escena_110.mp4",
   "inicio": 315.782,
   "fin": 323.29,
-  "dur": 7.508
+  "dur": 7.508,
+  "texto": "te puedes imaginar. Pero no es tiempo de lamentos.¡Más",
+  "palabras": [
+   {
+    "text": "te",
+    "start": 315.76,
+    "end": 316.33
+   },
+   {
+    "text": "puedes",
+    "start": 316.33,
+    "end": 317.13
+   },
+   {
+    "text": "imaginar.",
+    "start": 317.13,
+    "end": 318.64
+   },
+   {
+    "text": "Pero",
+    "start": 318.64,
+    "end": 319.136
+   },
+   {
+    "text": "no",
+    "start": 319.136,
+    "end": 319.632
+   },
+   {
+    "text": "es",
+    "start": 319.632,
+    "end": 320.128
+   },
+   {
+    "text": "tiempo",
+    "start": 320.128,
+    "end": 320.624
+   },
+   {
+    "text": "de",
+    "start": 320.624,
+    "end": 321.12
+   },
+   {
+    "text": "lamentos.¡Más",
+    "start": 321.12,
+    "end": 323.46
+   }
+  ]
  },
  {
   "n": 111,
   "archivo": "escenas/escena_111.mp4",
   "inicio": 323.29,
   "fin": 333.066,
-  "dur": 9.776
+  "dur": 9.776,
+  "texto": "de lo que te puedes imaginar! Es superior",
+  "palabras": [
+   {
+    "text": "de",
+    "start": 323.46,
+    "end": 323.58
+   },
+   {
+    "text": "lo",
+    "start": 323.58,
+    "end": 323.7
+   },
+   {
+    "text": "que",
+    "start": 323.7,
+    "end": 323.88
+   },
+   {
+    "text": "te",
+    "start": 323.88,
+    "end": 324
+   },
+   {
+    "text": "puedes",
+    "start": 324,
+    "end": 324.19
+   },
+   {
+    "text": "imaginar!",
+    "start": 324.35,
+    "end": 325.04
+   },
+   {
+    "text": "Es",
+    "start": 325.04,
+    "end": 329.823
+   },
+   {
+    "text": "superior",
+    "start": 329.823,
+    "end": 334.607
+   }
+  ]
  },
  {
   "n": 112,
   "archivo": "escenas/escena_112.mp4",
   "inicio": 333.066,
   "fin": 337.337,
-  "dur": 4.271
+  "dur": 4.271,
+  "texto": "a",
+  "palabras": [
+   {
+    "text": "a",
+    "start": 334.607,
+    "end": 339.39
+   }
+  ]
  },
  {
   "n": 113,
   "archivo": "escenas/escena_113.mp4",
   "inicio": 337.337,
   "fin": 340.006,
-  "dur": 2.669
+  "dur": 2.669,
+  "texto": "la",
+  "palabras": [
+   {
+    "text": "la",
+    "start": 339.39,
+    "end": 344.173
+   }
+  ]
  },
  {
   "n": 114,
   "archivo": "escenas/escena_114.mp4",
   "inicio": 340.006,
   "fin": 343.109,
-  "dur": 3.103
+  "dur": 3.103,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 115,
   "archivo": "escenas/escena_115.mp4",
   "inicio": 343.109,
   "fin": 349.85,
-  "dur": 6.741
+  "dur": 6.741,
+  "texto": "de los",
+  "palabras": [
+   {
+    "text": "de",
+    "start": 344.173,
+    "end": 348.957
+   },
+   {
+    "text": "los",
+    "start": 348.957,
+    "end": 353.74
+   }
+  ]
  },
  {
   "n": 116,
   "archivo": "escenas/escena_116.mp4",
   "inicio": 349.85,
   "fin": 352.786,
-  "dur": 2.936
+  "dur": 2.936,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 117,
   "archivo": "escenas/escena_117.mp4",
   "inicio": 352.786,
   "fin": 356.122,
-  "dur": 3.336
+  "dur": 3.336,
+  "texto": "demás.",
+  "palabras": [
+   {
+    "text": "demás.",
+    "start": 353.74,
+    "end": 355.94
+   }
+  ]
  },
  {
   "n": 118,
   "archivo": "escenas/escena_118.mp4",
   "inicio": 356.122,
   "fin": 357.791,
-  "dur": 1.669
+  "dur": 1.669,
+  "texto": "Miren el tamaño de esos huevos.",
+  "palabras": [
+   {
+    "text": "Miren",
+    "start": 356.2,
+    "end": 356.44
+   },
+   {
+    "text": "el",
+    "start": 356.46,
+    "end": 356.56
+   },
+   {
+    "text": "tamaño",
+    "start": 356.56,
+    "end": 356.9
+   },
+   {
+    "text": "de",
+    "start": 356.91,
+    "end": 357.04
+   },
+   {
+    "text": "esos",
+    "start": 357.04,
+    "end": 357.28
+   },
+   {
+    "text": "huevos.",
+    "start": 357.28,
+    "end": 357.84
+   }
+  ]
  },
  {
   "n": 119,
   "archivo": "escenas/escena_119.mp4",
   "inicio": 357.791,
   "fin": 360.861,
-  "dur": 3.07
+  "dur": 3.07,
+  "texto": "Miren eso, bailar es la nueva técnica de Pikachu. No",
+  "palabras": [
+   {
+    "text": "Miren",
+    "start": 357.9,
+    "end": 358.16
+   },
+   {
+    "text": "eso,",
+    "start": 358.18,
+    "end": 358.5
+   },
+   {
+    "text": "bailar",
+    "start": 358.5,
+    "end": 358.87
+   },
+   {
+    "text": "es",
+    "start": 358.95,
+    "end": 359.03
+   },
+   {
+    "text": "la",
+    "start": 359.03,
+    "end": 359.16
+   },
+   {
+    "text": "nueva",
+    "start": 359.16,
+    "end": 359.5
+   },
+   {
+    "text": "técnica",
+    "start": 359.5,
+    "end": 359.97
+   },
+   {
+    "text": "de",
+    "start": 359.97,
+    "end": 360.04
+   },
+   {
+    "text": "Pikachu.",
+    "start": 360.49,
+    "end": 360.84
+   },
+   {
+    "text": "No",
+    "start": 360.84,
+    "end": 361.23
+   }
+  ]
  },
  {
   "n": 120,
   "archivo": "escenas/escena_120.mp4",
   "inicio": 360.861,
   "fin": 363.43,
-  "dur": 2.569
+  "dur": 2.569,
+  "texto": "No seas tan crédulo, McFly.¿Pa'",
+  "palabras": [
+   {
+    "text": "No",
+    "start": 360.84,
+    "end": 361.23
+   },
+   {
+    "text": "seas",
+    "start": 361.23,
+    "end": 361.62
+   },
+   {
+    "text": "tan",
+    "start": 361.62,
+    "end": 361.74
+   },
+   {
+    "text": "crédulo,",
+    "start": 361.74,
+    "end": 362.49
+   },
+   {
+    "text": "McFly.¿Pa'",
+    "start": 362.65,
+    "end": 363.84
+   }
+  ]
  },
  {
   "n": 121,
   "archivo": "escenas/escena_121.mp4",
   "inicio": 363.43,
   "fin": 365.432,
-  "dur": 2.002
+  "dur": 2.002,
+  "texto": "qué te digo que no sigues?",
+  "palabras": [
+   {
+    "text": "qué",
+    "start": 363.92,
+    "end": 363.94
+   },
+   {
+    "text": "te",
+    "start": 363.94,
+    "end": 364.08
+   },
+   {
+    "text": "digo",
+    "start": 364.08,
+    "end": 364.37
+   },
+   {
+    "text": "que",
+    "start": 364.37,
+    "end": 364.59
+   },
+   {
+    "text": "no",
+    "start": 364.59,
+    "end": 364.73
+   },
+   {
+    "text": "sigues?",
+    "start": 364.73,
+    "end": 365.44
+   }
+  ]
  },
  {
   "n": 122,
   "archivo": "escenas/escena_122.mp4",
   "inicio": 365.432,
   "fin": 367.667,
-  "dur": 2.235
+  "dur": 2.235,
+  "texto": "Peter Parker.¡Porque",
+  "palabras": [
+   {
+    "text": "Peter",
+    "start": 365.44,
+    "end": 365.74
+   },
+   {
+    "text": "Parker.¡Porque",
+    "start": 365.74,
+    "end": 368.27
+   }
+  ]
  },
  {
   "n": 123,
   "archivo": "escenas/escena_123.mp4",
   "inicio": 367.667,
   "fin": 370.403,
-  "dur": 2.736
+  "dur": 2.736,
+  "texto": "no puedo hacer nada bien!¡Que",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 368.27,
+    "end": 368.45
+   },
+   {
+    "text": "puedo",
+    "start": 368.46,
+    "end": 368.9
+   },
+   {
+    "text": "hacer",
+    "start": 368.95,
+    "end": 369.37
+   },
+   {
+    "text": "nada",
+    "start": 369.37,
+    "end": 369.74
+   },
+   {
+    "text": "bien!¡Que",
+    "start": 369.74,
+    "end": 371.05
+   }
+  ]
  },
  {
   "n": 124,
   "archivo": "escenas/escena_124.mp4",
   "inicio": 370.403,
   "fin": 373.206,
-  "dur": 2.803
+  "dur": 2.803,
+  "texto": "arda, Troya! Sí, bueno,¿quién",
+  "palabras": [
+   {
+    "text": "arda,",
+    "start": 371.05,
+    "end": 371.98
+   },
+   {
+    "text": "Troya!",
+    "start": 371.98,
+    "end": 373.04
+   },
+   {
+    "text": "Sí,",
+    "start": 373.04,
+    "end": 373.14
+   },
+   {
+    "text": "bueno,¿quién",
+    "start": 373.14,
+    "end": 373.24
+   }
+  ]
  },
  {
   "n": 125,
   "archivo": "escenas/escena_125.mp4",
   "inicio": 373.206,
   "fin": 374.541,
-  "dur": 1.335
+  "dur": 1.335,
+  "texto": "bueno,¿quién tiene hambre?¡Qué",
+  "palabras": [
+   {
+    "text": "bueno,¿quién",
+    "start": 373.14,
+    "end": 373.24
+   },
+   {
+    "text": "tiene",
+    "start": 373.24,
+    "end": 373.34
+   },
+   {
+    "text": "hambre?¡Qué",
+    "start": 373.34,
+    "end": 376.2
+   }
+  ]
  },
  {
   "n": 126,
   "archivo": "escenas/escena_126.mp4",
   "inicio": 374.541,
   "fin": 375.976,
-  "dur": 1.435
+  "dur": 1.435,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 127,
   "archivo": "escenas/escena_127.mp4",
   "inicio": 375.976,
   "fin": 377.01,
-  "dur": 1.034
+  "dur": 1.034,
+  "texto": "buena onda!¡Qué",
+  "palabras": [
+   {
+    "text": "buena",
+    "start": 376.23,
+    "end": 376.54
+   },
+   {
+    "text": "onda!¡Qué",
+    "start": 376.54,
+    "end": 377.25
+   }
+  ]
  },
  {
   "n": 128,
   "archivo": "escenas/escena_128.mp4",
   "inicio": 377.01,
   "fin": 378.311,
-  "dur": 1.301
+  "dur": 1.301,
+  "texto": "habilidad, señor!",
+  "palabras": [
+   {
+    "text": "habilidad,",
+    "start": 377.25,
+    "end": 377.85
+   },
+   {
+    "text": "señor!",
+    "start": 377.86,
+    "end": 378.34
+   }
+  ]
  },
  {
   "n": 129,
   "archivo": "escenas/escena_129.mp4",
   "inicio": 378.311,
   "fin": 384.885,
-  "dur": 6.574
+  "dur": 6.574,
+  "texto": "Sí, veniste. Es bonito,¿verdad?",
+  "palabras": [
+   {
+    "text": "Sí,",
+    "start": 378.34,
+    "end": 379.02
+   },
+   {
+    "text": "veniste.",
+    "start": 379.02,
+    "end": 379.84
+   },
+   {
+    "text": "Es",
+    "start": 382.62,
+    "end": 382.66
+   },
+   {
+    "text": "bonito,¿verdad?",
+    "start": 382.66,
+    "end": 383.74
+   }
+  ]
  },
  {
   "n": 130,
   "archivo": "escenas/escena_130.mp4",
   "inicio": 384.885,
   "fin": 387.988,
-  "dur": 3.103
+  "dur": 3.103,
+  "texto": "Perfectamente equilibrado, como todo debe estar.¿Ya",
+  "palabras": [
+   {
+    "text": "Perfectamente",
+    "start": 384.94,
+    "end": 385.13
+   },
+   {
+    "text": "equilibrado,",
+    "start": 385.13,
+    "end": 386.49
+   },
+   {
+    "text": "como",
+    "start": 386.49,
+    "end": 386.79
+   },
+   {
+    "text": "todo",
+    "start": 386.79,
+    "end": 387.09
+   },
+   {
+    "text": "debe",
+    "start": 387.09,
+    "end": 387.14
+   },
+   {
+    "text": "estar.¿Ya",
+    "start": 387.6,
+    "end": 388.38
+   }
+  ]
  },
  {
   "n": 131,
   "archivo": "escenas/escena_131.mp4",
   "inicio": 387.988,
   "fin": 392.659,
-  "dur": 4.671
+  "dur": 4.671,
+  "texto": "ves, BB? Esa sí es una oferta. Se te va el tren, araña. Se",
+  "palabras": [
+   {
+    "text": "ves,",
+    "start": 388.38,
+    "end": 388.95
+   },
+   {
+    "text": "BB?",
+    "start": 388.95,
+    "end": 389.53
+   },
+   {
+    "text": "Esa",
+    "start": 389.62,
+    "end": 389.75
+   },
+   {
+    "text": "sí",
+    "start": 389.75,
+    "end": 389.89
+   },
+   {
+    "text": "es",
+    "start": 389.89,
+    "end": 390.03
+   },
+   {
+    "text": "una",
+    "start": 390.03,
+    "end": 390.25
+   },
+   {
+    "text": "oferta.",
+    "start": 390.25,
+    "end": 390.94
+   },
+   {
+    "text": "Se",
+    "start": 390.94,
+    "end": 391.13
+   },
+   {
+    "text": "te",
+    "start": 391.13,
+    "end": 391.32
+   },
+   {
+    "text": "va",
+    "start": 391.32,
+    "end": 391.39
+   },
+   {
+    "text": "el",
+    "start": 391.39,
+    "end": 391.54
+   },
+   {
+    "text": "tren,",
+    "start": 391.56,
+    "end": 391.99
+   },
+   {
+    "text": "araña.",
+    "start": 391.99,
+    "end": 392.64
+   },
+   {
+    "text": "Se",
+    "start": 392.64,
+    "end": 392.803
+   }
+  ]
  },
  {
   "n": 132,
   "archivo": "escenas/escena_132.mp4",
   "inicio": 392.659,
   "fin": 394.794,
-  "dur": 2.135
+  "dur": 2.135,
+  "texto": "Se va a poner interesante. Yo",
+  "palabras": [
+   {
+    "text": "Se",
+    "start": 392.64,
+    "end": 392.803
+   },
+   {
+    "text": "va",
+    "start": 392.803,
+    "end": 392.967
+   },
+   {
+    "text": "a",
+    "start": 392.967,
+    "end": 393.13
+   },
+   {
+    "text": "poner",
+    "start": 393.13,
+    "end": 393.49
+   },
+   {
+    "text": "interesante.",
+    "start": 393.49,
+    "end": 394.74
+   },
+   {
+    "text": "Yo",
+    "start": 394.74,
+    "end": 395.12
+   }
+  ]
  },
  {
   "n": 133,
   "archivo": "escenas/escena_133.mp4",
   "inicio": 394.794,
   "fin": 397.53,
-  "dur": 2.736
+  "dur": 2.736,
+  "texto": "Yo creo mis propias opciones. Debiste",
+  "palabras": [
+   {
+    "text": "Yo",
+    "start": 394.74,
+    "end": 395.12
+   },
+   {
+    "text": "creo",
+    "start": 395.12,
+    "end": 395.26
+   },
+   {
+    "text": "mis",
+    "start": 395.26,
+    "end": 395.52
+   },
+   {
+    "text": "propias",
+    "start": 395.52,
+    "end": 395.99
+   },
+   {
+    "text": "opciones.",
+    "start": 396.15,
+    "end": 397.14
+   },
+   {
+    "text": "Debiste",
+    "start": 397.14,
+    "end": 398.72
+   }
+  ]
  },
  {
   "n": 134,
   "archivo": "escenas/escena_134.mp4",
   "inicio": 397.53,
   "fin": 404.771,
-  "dur": 7.241
+  "dur": 7.241,
+  "texto": "apuntar a la cabeza.¿Alguien,",
+  "palabras": [
+   {
+    "text": "apuntar",
+    "start": 398.72,
+    "end": 399.59
+   },
+   {
+    "text": "a",
+    "start": 399.59,
+    "end": 399.76
+   },
+   {
+    "text": "la",
+    "start": 399.76,
+    "end": 400.11
+   },
+   {
+    "text": "cabeza.¿Alguien,",
+    "start": 400.11,
+    "end": 404.84
+   }
+  ]
  },
  {
   "n": 135,
   "archivo": "escenas/escena_135.mp4",
   "inicio": 404.771,
   "fin": 409.109,
-  "dur": 4.338
+  "dur": 4.338,
+  "texto": "por favor, quiere pensar en los niños? Bien,",
+  "palabras": [
+   {
+    "text": "por",
+    "start": 404.84,
+    "end": 404.84
+   },
+   {
+    "text": "favor,",
+    "start": 404.84,
+    "end": 404.95
+   },
+   {
+    "text": "quiere",
+    "start": 404.95,
+    "end": 405.87
+   },
+   {
+    "text": "pensar",
+    "start": 405.95,
+    "end": 406.89
+   },
+   {
+    "text": "en",
+    "start": 406.89,
+    "end": 407.04
+   },
+   {
+    "text": "los",
+    "start": 407.49,
+    "end": 407.69
+   },
+   {
+    "text": "niños?",
+    "start": 407.69,
+    "end": 408.84
+   },
+   {
+    "text": "Bien,",
+    "start": 408.84,
+    "end": 409.82
+   }
+  ]
  },
  {
   "n": 136,
   "archivo": "escenas/escena_136.mp4",
   "inicio": 409.109,
   "fin": 415.749,
-  "dur": 6.64
+  "dur": 6.64,
+  "texto": "ya cumplí mi misión aquí.¿De qué misión está hablando? A usted no hizo nada. Ah,",
+  "palabras": [
+   {
+    "text": "ya",
+    "start": 409.82,
+    "end": 409.85
+   },
+   {
+    "text": "cumplí",
+    "start": 409.85,
+    "end": 410.46
+   },
+   {
+    "text": "mi",
+    "start": 410.46,
+    "end": 410.66
+   },
+   {
+    "text": "misión",
+    "start": 410.66,
+    "end": 411.25
+   },
+   {
+    "text": "aquí.¿De",
+    "start": 411.27,
+    "end": 412.2
+   },
+   {
+    "text": "qué",
+    "start": 412.2,
+    "end": 412.36
+   },
+   {
+    "text": "misión",
+    "start": 412.38,
+    "end": 412.71
+   },
+   {
+    "text": "está",
+    "start": 412.71,
+    "end": 412.94
+   },
+   {
+    "text": "hablando?",
+    "start": 412.94,
+    "end": 413.64
+   },
+   {
+    "text": "A",
+    "start": 413.72,
+    "end": 413.73
+   },
+   {
+    "text": "usted",
+    "start": 413.73,
+    "end": 414.17
+   },
+   {
+    "text": "no",
+    "start": 414.17,
+    "end": 414.34
+   },
+   {
+    "text": "hizo",
+    "start": 414.34,
+    "end": 414.67
+   },
+   {
+    "text": "nada.",
+    "start": 414.75,
+    "end": 415.34
+   },
+   {
+    "text": "Ah,",
+    "start": 415.34,
+    "end": 416.72
+   }
+  ]
  },
  {
   "n": 137,
   "archivo": "escenas/escena_137.mp4",
   "inicio": 415.749,
   "fin": 420.82,
-  "dur": 5.071
+  "dur": 5.071,
+  "texto": "no. Nos vamos a entender",
+  "palabras": [
+   {
+    "text": "no.",
+    "start": 416.72,
+    "end": 417.54
+   },
+   {
+    "text": "Nos",
+    "start": 417.54,
+    "end": 418.435
+   },
+   {
+    "text": "vamos",
+    "start": 418.435,
+    "end": 419.33
+   },
+   {
+    "text": "a",
+    "start": 419.33,
+    "end": 420.225
+   },
+   {
+    "text": "entender",
+    "start": 420.225,
+    "end": 421.12
+   }
+  ]
  },
  {
   "n": 138,
   "archivo": "escenas/escena_138.mp4",
   "inicio": 420.82,
   "fin": 422.722,
-  "dur": 1.902
+  "dur": 1.902,
+  "texto": "muy bien.",
+  "palabras": [
+   {
+    "text": "muy",
+    "start": 421.12,
+    "end": 421.36
+   },
+   {
+    "text": "bien.",
+    "start": 421.36,
+    "end": 422.74
+   }
+  ]
  },
  {
   "n": 139,
   "archivo": "escenas/escena_139.mp4",
   "inicio": 422.722,
   "fin": 426.993,
-  "dur": 4.271
+  "dur": 4.271,
+  "texto": "Ven, calamardo. Te has superado a ti mismo. Esta",
+  "palabras": [
+   {
+    "text": "Ven,",
+    "start": 423.14,
+    "end": 423.29
+   },
+   {
+    "text": "calamardo.",
+    "start": 423.29,
+    "end": 424.63
+   },
+   {
+    "text": "Te",
+    "start": 424.72,
+    "end": 424.84
+   },
+   {
+    "text": "has",
+    "start": 424.84,
+    "end": 425.14
+   },
+   {
+    "text": "superado",
+    "start": 425.14,
+    "end": 425.92
+   },
+   {
+    "text": "a",
+    "start": 425.92,
+    "end": 426.02
+   },
+   {
+    "text": "ti",
+    "start": 426.02,
+    "end": 426.22
+   },
+   {
+    "text": "mismo.",
+    "start": 426.22,
+    "end": 426.84
+   },
+   {
+    "text": "Esta",
+    "start": 426.84,
+    "end": 427.73
+   }
+  ]
  },
  {
   "n": 140,
   "archivo": "escenas/escena_140.mp4",
   "inicio": 426.993,
   "fin": 429.863,
-  "dur": 2.87
+  "dur": 2.87,
+  "texto": "información vale millones.¡Fue",
+  "palabras": [
+   {
+    "text": "información",
+    "start": 427.73,
+    "end": 428.28
+   },
+   {
+    "text": "vale",
+    "start": 428.28,
+    "end": 428.6
+   },
+   {
+    "text": "millones.¡Fue",
+    "start": 428.75,
+    "end": 430.54
+   }
+  ]
  },
  {
   "n": 141,
   "archivo": "escenas/escena_141.mp4",
   "inicio": 429.863,
   "fin": 434.134,
-  "dur": 4.271
+  "dur": 4.271,
+  "texto": "horrible, fue horrible! Con",
+  "palabras": [
+   {
+    "text": "horrible,",
+    "start": 430.63,
+    "end": 431.42
+   },
+   {
+    "text": "fue",
+    "start": 431.42,
+    "end": 431.82
+   },
+   {
+    "text": "horrible!",
+    "start": 431.82,
+    "end": 433.34
+   },
+   {
+    "text": "Con",
+    "start": 433.34,
+    "end": 435.34
+   }
+  ]
  },
  {
   "n": 142,
   "archivo": "escenas/escena_142.mp4",
   "inicio": 434.134,
   "fin": 437.637,
-  "dur": 3.503
+  "dur": 3.503,
+  "texto": "entrenamiento puede ser un X-Men.",
+  "palabras": [
+   {
+    "text": "entrenamiento",
+    "start": 435.34,
+    "end": 435.35
+   },
+   {
+    "text": "puede",
+    "start": 435.43,
+    "end": 435.98
+   },
+   {
+    "text": "ser",
+    "start": 435.98,
+    "end": 436.31
+   },
+   {
+    "text": "un",
+    "start": 436.45,
+    "end": 436.61
+   },
+   {
+    "text": "X-Men.",
+    "start": 436.61,
+    "end": 437.54
+   }
+  ]
  },
  {
   "n": 143,
   "archivo": "escenas/escena_143.mp4",
   "inicio": 437.637,
   "fin": 439.506,
-  "dur": 1.869
+  "dur": 1.869,
+  "texto": "Disculpen,",
+  "palabras": [
+   {
+    "text": "Disculpen,",
+    "start": 438.84,
+    "end": 439.54
+   }
+  ]
  },
  {
   "n": 144,
   "archivo": "escenas/escena_144.mp4",
   "inicio": 439.506,
   "fin": 442.242,
-  "dur": 2.736
+  "dur": 2.736,
+  "texto": "con permiso. A romparse a un anciano. Buen",
+  "palabras": [
+   {
+    "text": "con",
+    "start": 439.54,
+    "end": 439.8
+   },
+   {
+    "text": "permiso.",
+    "start": 439.95,
+    "end": 440.74
+   },
+   {
+    "text": "A",
+    "start": 440.74,
+    "end": 440.82
+   },
+   {
+    "text": "romparse",
+    "start": 440.82,
+    "end": 441.3
+   },
+   {
+    "text": "a",
+    "start": 441.3,
+    "end": 441.36
+   },
+   {
+    "text": "un",
+    "start": 441.36,
+    "end": 441.48
+   },
+   {
+    "text": "anciano.",
+    "start": 441.48,
+    "end": 442.14
+   },
+   {
+    "text": "Buen",
+    "start": 442.14,
+    "end": 442.73
+   }
+  ]
  },
  {
   "n": 145,
   "archivo": "escenas/escena_145.mp4",
   "inicio": 442.242,
   "fin": 444.277,
-  "dur": 2.035
+  "dur": 2.035,
+  "texto": "intento, baboso.",
+  "palabras": [
+   {
+    "text": "intento,",
+    "start": 442.73,
+    "end": 443.4
+   },
+   {
+    "text": "baboso.",
+    "start": 443.41,
+    "end": 444.34
+   }
+  ]
  },
  {
   "n": 146,
   "archivo": "escenas/escena_146.mp4",
   "inicio": 444.277,
   "fin": 449.883,
-  "dur": 5.606
+  "dur": 5.606,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 147,
   "archivo": "escenas/escena_147.mp4",
   "inicio": 449.883,
   "fin": 456.289,
-  "dur": 6.406
+  "dur": 6.406,
+  "texto": "Claro, el rico piensa que con una monedita puede comprar al pobre.",
+  "palabras": [
+   {
+    "text": "Claro,",
+    "start": 450.14,
+    "end": 451.04
+   },
+   {
+    "text": "el",
+    "start": 451.04,
+    "end": 451.26
+   },
+   {
+    "text": "rico",
+    "start": 451.26,
+    "end": 451.7
+   },
+   {
+    "text": "piensa",
+    "start": 451.7,
+    "end": 452.34
+   },
+   {
+    "text": "que",
+    "start": 452.34,
+    "end": 452.8
+   },
+   {
+    "text": "con",
+    "start": 452.8,
+    "end": 453.06
+   },
+   {
+    "text": "una",
+    "start": 453.06,
+    "end": 453.4
+   },
+   {
+    "text": "monedita",
+    "start": 453.4,
+    "end": 454.33
+   },
+   {
+    "text": "puede",
+    "start": 454.33,
+    "end": 454.93
+   },
+   {
+    "text": "comprar",
+    "start": 454.93,
+    "end": 455.42
+   },
+   {
+    "text": "al",
+    "start": 455.42,
+    "end": 455.59
+   },
+   {
+    "text": "pobre.",
+    "start": 455.6,
+    "end": 456.33
+   }
+  ]
  },
  {
   "n": 148,
   "archivo": "escenas/escena_148.mp4",
   "inicio": 456.289,
   "fin": 459.326,
-  "dur": 3.037
+  "dur": 3.037,
+  "texto": "El futuro es hoy,¿oíste, viejo?",
+  "palabras": [
+   {
+    "text": "El",
+    "start": 456.33,
+    "end": 456.73
+   },
+   {
+    "text": "futuro",
+    "start": 456.73,
+    "end": 457.11
+   },
+   {
+    "text": "es",
+    "start": 457.11,
+    "end": 457.3
+   },
+   {
+    "text": "hoy,¿oíste,",
+    "start": 457.3,
+    "end": 458.52
+   },
+   {
+    "text": "viejo?",
+    "start": 458.52,
+    "end": 459.34
+   }
+  ]
  },
  {
   "n": 149,
   "archivo": "escenas/escena_149.mp4",
   "inicio": 459.326,
   "fin": 466.232,
-  "dur": 6.906
+  "dur": 6.906,
+  "texto": "No entiendo. Yo sí. Es que sí entendí la referencia. Eres",
+  "palabras": [
+   {
+    "text": "No",
+    "start": 459.34,
+    "end": 459.74
+   },
+   {
+    "text": "entiendo.",
+    "start": 459.74,
+    "end": 460.24
+   },
+   {
+    "text": "Yo",
+    "start": 460.32,
+    "end": 460.38
+   },
+   {
+    "text": "sí.",
+    "start": 460.38,
+    "end": 460.74
+   },
+   {
+    "text": "Es",
+    "start": 460.74,
+    "end": 461.416
+   },
+   {
+    "text": "que",
+    "start": 461.416,
+    "end": 462.092
+   },
+   {
+    "text": "sí",
+    "start": 462.092,
+    "end": 462.768
+   },
+   {
+    "text": "entendí",
+    "start": 462.768,
+    "end": 463.444
+   },
+   {
+    "text": "la",
+    "start": 463.444,
+    "end": 464.12
+   },
+   {
+    "text": "referencia.",
+    "start": 464.12,
+    "end": 465.54
+   },
+   {
+    "text": "Eres",
+    "start": 465.54,
+    "end": 466.74
+   }
+  ]
  },
  {
   "n": 150,
   "archivo": "escenas/escena_150.mp4",
   "inicio": 466.232,
   "fin": 467.934,
-  "dur": 1.702
+  "dur": 1.702,
+  "texto": "grande, Drake.",
+  "palabras": [
+   {
+    "text": "grande,",
+    "start": 466.74,
+    "end": 466.96
+   },
+   {
+    "text": "Drake.",
+    "start": 466.96,
+    "end": 467.94
+   }
+  ]
  },
  {
   "n": 151,
   "archivo": "escenas/escena_151.mp4",
   "inicio": 467.934,
   "fin": 470.47,
-  "dur": 2.536
+  "dur": 2.536,
+  "texto": "Eres un enfermo, amigo.¡Escapa",
+  "palabras": [
+   {
+    "text": "Eres",
+    "start": 468.02,
+    "end": 468.38
+   },
+   {
+    "text": "un",
+    "start": 468.38,
+    "end": 468.6
+   },
+   {
+    "text": "enfermo,",
+    "start": 468.6,
+    "end": 469.6
+   },
+   {
+    "text": "amigo.¡Escapa",
+    "start": 469.6,
+    "end": 471.24
+   }
+  ]
  },
  {
   "n": 152,
   "archivo": "escenas/escena_152.mp4",
   "inicio": 470.47,
   "fin": 473.173,
-  "dur": 2.703
+  "dur": 2.703,
+  "texto": "de aquí, esponja! La",
+  "palabras": [
+   {
+    "text": "de",
+    "start": 471.26,
+    "end": 471.44
+   },
+   {
+    "text": "aquí,",
+    "start": 471.44,
+    "end": 471.89
+   },
+   {
+    "text": "esponja!",
+    "start": 472.05,
+    "end": 473.14
+   },
+   {
+    "text": "La",
+    "start": 473.14,
+    "end": 473.47
+   }
+  ]
  },
  {
   "n": 153,
   "archivo": "escenas/escena_153.mp4",
   "inicio": 473.173,
   "fin": 474.975,
-  "dur": 1.802
+  "dur": 1.802,
+  "texto": "La esponja, el loco, es esta.",
+  "palabras": [
+   {
+    "text": "La",
+    "start": 473.14,
+    "end": 473.47
+   },
+   {
+    "text": "esponja,",
+    "start": 473.47,
+    "end": 473.86
+   },
+   {
+    "text": "el",
+    "start": 473.86,
+    "end": 473.99
+   },
+   {
+    "text": "loco,",
+    "start": 473.99,
+    "end": 474.38
+   },
+   {
+    "text": "es",
+    "start": 474.38,
+    "end": 474.4
+   },
+   {
+    "text": "esta.",
+    "start": 474.55,
+    "end": 475.04
+   }
+  ]
  },
  {
   "n": 154,
   "archivo": "escenas/escena_154.mp4",
   "inicio": 474.975,
   "fin": 476.076,
-  "dur": 1.101
+  "dur": 1.101,
+  "texto": "Anda, Shrek.",
+  "palabras": [
+   {
+    "text": "Anda,",
+    "start": 475.54,
+    "end": 475.67
+   },
+   {
+    "text": "Shrek.",
+    "start": 475.67,
+    "end": 476.51
+   }
+  ]
  },
  {
   "n": 155,
   "archivo": "escenas/escena_155.mp4",
   "inicio": 476.076,
   "fin": 478.912,
-  "dur": 2.836
+  "dur": 2.836,
+  "texto": "Firma. Adiós,",
+  "palabras": [
+   {
+    "text": "Firma.",
+    "start": 477.34,
+    "end": 478.04
+   },
+   {
+    "text": "Adiós,",
+    "start": 478.04,
+    "end": 479.94
+   }
+  ]
  },
  {
   "n": 156,
   "archivo": "escenas/escena_156.mp4",
   "inicio": 478.912,
   "fin": 481.948,
-  "dur": 3.036
+  "dur": 3.036,
+  "texto": "Shrek. Firma,",
+  "palabras": [
+   {
+    "text": "Shrek.",
+    "start": 479.94,
+    "end": 480.74
+   },
+   {
+    "text": "Firma,",
+    "start": 480.74,
+    "end": 482.54
+   }
+  ]
  },
  {
   "n": 157,
   "archivo": "escenas/escena_157.mp4",
   "inicio": 481.948,
   "fin": 484.584,
-  "dur": 2.636
+  "dur": 2.636,
+  "texto": "Shrek.¿Qué es eso?¡Firma!¿Hay",
+  "palabras": [
+   {
+    "text": "Shrek.¿Qué",
+    "start": 482.54,
+    "end": 483.4
+   },
+   {
+    "text": "es",
+    "start": 483.4,
+    "end": 483.48
+   },
+   {
+    "text": "eso?¡Firma!¿Hay",
+    "start": 483.48,
+    "end": 485.14
+   }
+  ]
  },
  {
   "n": 158,
   "archivo": "escenas/escena_158.mp4",
   "inicio": 484.584,
   "fin": 490.19,
-  "dur": 5.606
+  "dur": 5.606,
+  "texto": "alguien aquí con vida?¿Pueden escucharme?¡Sí,",
+  "palabras": [
+   {
+    "text": "alguien",
+    "start": 485.22,
+    "end": 485.38
+   },
+   {
+    "text": "aquí",
+    "start": 485.38,
+    "end": 485.76
+   },
+   {
+    "text": "con",
+    "start": 485.76,
+    "end": 486.04
+   },
+   {
+    "text": "vida?¿Pueden",
+    "start": 486.04,
+    "end": 488.54
+   },
+   {
+    "text": "escucharme?¡Sí,",
+    "start": 488.62,
+    "end": 490.24
+   }
+  ]
  },
  {
   "n": 159,
   "archivo": "escenas/escena_159.mp4",
   "inicio": 490.19,
   "fin": 492.092,
-  "dur": 1.902
+  "dur": 1.902,
+  "texto": "idiota, aléjate que puede explotar!",
+  "palabras": [
+   {
+    "text": "idiota,",
+    "start": 490.24,
+    "end": 490.52
+   },
+   {
+    "text": "aléjate",
+    "start": 490.52,
+    "end": 490.94
+   },
+   {
+    "text": "que",
+    "start": 490.94,
+    "end": 491.12
+   },
+   {
+    "text": "puede",
+    "start": 491.12,
+    "end": 491.42
+   },
+   {
+    "text": "explotar!",
+    "start": 491.42,
+    "end": 492.14
+   }
+  ]
  },
  {
   "n": 160,
   "archivo": "escenas/escena_160.mp4",
   "inicio": 492.092,
   "fin": 495.195,
-  "dur": 3.103
+  "dur": 3.103,
+  "texto": "Imbecil,¿te crees muy gracioso?",
+  "palabras": [
+   {
+    "text": "Imbecil,¿te",
+    "start": 492.14,
+    "end": 493.137
+   },
+   {
+    "text": "crees",
+    "start": 493.137,
+    "end": 494.133
+   },
+   {
+    "text": "muy",
+    "start": 494.133,
+    "end": 495.13
+   },
+   {
+    "text": "gracioso?",
+    "start": 495.13,
+    "end": 496.64
+   }
+  ]
  },
  {
   "n": 161,
   "archivo": "escenas/escena_161.mp4",
   "inicio": 495.195,
   "fin": 497.464,
-  "dur": 2.269
+  "dur": 2.269,
+  "texto": "gracioso? Flash, fue un accidente.",
+  "palabras": [
+   {
+    "text": "gracioso?",
+    "start": 495.13,
+    "end": 496.64
+   },
+   {
+    "text": "Flash,",
+    "start": 496.72,
+    "end": 497.07
+   },
+   {
+    "text": "fue",
+    "start": 497.07,
+    "end": 497.25
+   },
+   {
+    "text": "un",
+    "start": 497.25,
+    "end": 497.37
+   },
+   {
+    "text": "accidente.",
+    "start": 497.37,
+    "end": 498.13
+   }
+  ]
  },
  {
   "n": 162,
   "archivo": "escenas/escena_162.mp4",
   "inicio": 497.464,
   "fin": 499.132,
-  "dur": 1.668
+  "dur": 1.668,
+  "texto": "accidente.",
+  "palabras": [
+   {
+    "text": "accidente.",
+    "start": 497.37,
+    "end": 498.13
+   }
+  ]
  },
  {
   "n": 163,
   "archivo": "escenas/escena_163.mp4",
   "inicio": 499.132,
   "fin": 501.801,
-  "dur": 2.669
+  "dur": 2.669,
+  "texto": "No, no, no. Los",
+  "palabras": [
+   {
+    "text": "No,",
+    "start": 500.82,
+    "end": 501.04
+   },
+   {
+    "text": "no,",
+    "start": 501.06,
+    "end": 501.34
+   },
+   {
+    "text": "no.",
+    "start": 501.34,
+    "end": 501.73
+   },
+   {
+    "text": "Los",
+    "start": 501.73,
+    "end": 504.74
+   }
+  ]
  },
  {
   "n": 164,
   "archivo": "escenas/escena_164.mp4",
   "inicio": 501.801,
   "fin": 502.869,
-  "dur": 1.068
+  "dur": 1.068,
+  "texto": "Los",
+  "palabras": [
+   {
+    "text": "Los",
+    "start": 501.73,
+    "end": 504.74
+   }
+  ]
  },
  {
   "n": 165,
   "archivo": "escenas/escena_165.mp4",
   "inicio": 502.869,
   "fin": 506.239,
-  "dur": 3.37
+  "dur": 3.37,
+  "texto": "modales...",
+  "palabras": [
+   {
+    "text": "modales...",
+    "start": 504.74,
+    "end": 505.73
+   }
+  ]
  },
  {
   "n": 166,
   "archivo": "escenas/escena_166.mp4",
   "inicio": 506.239,
   "fin": 508.742,
-  "dur": 2.503
+  "dur": 2.503,
+  "texto": "hacen... al",
+  "palabras": [
+   {
+    "text": "hacen...",
+    "start": 507.74,
+    "end": 508.73
+   },
+   {
+    "text": "al",
+    "start": 508.73,
+    "end": 511.74
+   }
+  ]
  },
  {
   "n": 167,
   "archivo": "escenas/escena_167.mp4",
   "inicio": 508.742,
   "fin": 509.943,
-  "dur": 1.201
+  "dur": 1.201,
+  "texto": "al",
+  "palabras": [
+   {
+    "text": "al",
+    "start": 508.73,
+    "end": 511.74
+   }
+  ]
  },
  {
   "n": 168,
   "archivo": "escenas/escena_168.mp4",
   "inicio": 509.943,
   "fin": 526.059,
-  "dur": 16.116
+  "dur": 16.116,
+  "texto": "hombre.¿Y ahora qué?¡Sama",
+  "palabras": [
+   {
+    "text": "hombre.¿Y",
+    "start": 511.74,
+    "end": 524.14
+   },
+   {
+    "text": "ahora",
+    "start": 524.14,
+    "end": 524.14
+   },
+   {
+    "text": "qué?¡Sama",
+    "start": 524.14,
+    "end": 526.54
+   }
+  ]
  },
  {
   "n": 169,
   "archivo": "escenas/escena_169.mp4",
   "inicio": 526.059,
   "fin": 532.165,
-  "dur": 6.106
+  "dur": 6.106,
+  "texto": "no como si nada, o no ni siquiera lo que hagan! Omae wa mou shindeiru.¿NANI?¡Mou",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 526.54,
+    "end": 526.58
+   },
+   {
+    "text": "como",
+    "start": 526.58,
+    "end": 526.62
+   },
+   {
+    "text": "si",
+    "start": 526.62,
+    "end": 526.76
+   },
+   {
+    "text": "nada,",
+    "start": 526.76,
+    "end": 527.74
+   },
+   {
+    "text": "o",
+    "start": 527.74,
+    "end": 527.81
+   },
+   {
+    "text": "no",
+    "start": 527.81,
+    "end": 527.96
+   },
+   {
+    "text": "ni",
+    "start": 527.96,
+    "end": 528.11
+   },
+   {
+    "text": "siquiera",
+    "start": 528.11,
+    "end": 528.72
+   },
+   {
+    "text": "lo",
+    "start": 528.72,
+    "end": 528.74
+   },
+   {
+    "text": "que",
+    "start": 528.87,
+    "end": 529.1
+   },
+   {
+    "text": "hagan!",
+    "start": 529.2,
+    "end": 529.74
+   },
+   {
+    "text": "Omae",
+    "start": 530.02,
+    "end": 530.38
+   },
+   {
+    "text": "wa",
+    "start": 530.38,
+    "end": 530.6
+   },
+   {
+    "text": "mou",
+    "start": 530.6,
+    "end": 530.92
+   },
+   {
+    "text": "shindeiru.¿NANI?¡Mou",
+    "start": 531.05,
+    "end": 533.94
+   }
+  ]
  },
  {
   "n": 170,
   "archivo": "escenas/escena_170.mp4",
   "inicio": 532.165,
   "fin": 536.002,
-  "dur": 3.837
+  "dur": 3.837,
+  "texto": "wa takumi de hi rebu!",
+  "palabras": [
+   {
+    "text": "wa",
+    "start": 533.94,
+    "end": 534.02
+   },
+   {
+    "text": "takumi",
+    "start": 534.02,
+    "end": 534.63
+   },
+   {
+    "text": "de",
+    "start": 534.63,
+    "end": 534.9
+   },
+   {
+    "text": "hi",
+    "start": 535.05,
+    "end": 535.17
+   },
+   {
+    "text": "rebu!",
+    "start": 535.17,
+    "end": 536.14
+   }
+  ]
  },
  {
   "n": 171,
   "archivo": "escenas/escena_171.mp4",
   "inicio": 536.002,
   "fin": 538.638,
-  "dur": 2.636
+  "dur": 2.636,
+  "texto": "Esto tu privacidad",
+  "palabras": [
+   {
+    "text": "Esto",
+    "start": 536.14,
+    "end": 537.007
+   },
+   {
+    "text": "tu",
+    "start": 537.007,
+    "end": 537.873
+   },
+   {
+    "text": "privacidad",
+    "start": 537.873,
+    "end": 538.74
+   }
+  ]
  },
  {
   "n": 172,
   "archivo": "escenas/escena_172.mp4",
   "inicio": 538.638,
   "fin": 543.843,
-  "dur": 5.205
+  "dur": 5.205,
+  "texto": "tocando la puerta, pero reafirmo mi autoridad como padre entrando de todos modos. Estoy",
+  "palabras": [
+   {
+    "text": "tocando",
+    "start": 538.74,
+    "end": 539.36
+   },
+   {
+    "text": "la",
+    "start": 539.36,
+    "end": 539.64
+   },
+   {
+    "text": "puerta,",
+    "start": 539.64,
+    "end": 540.67
+   },
+   {
+    "text": "pero",
+    "start": 540.67,
+    "end": 540.94
+   },
+   {
+    "text": "reafirmo",
+    "start": 540.94,
+    "end": 541.26
+   },
+   {
+    "text": "mi",
+    "start": 541.26,
+    "end": 541.4
+   },
+   {
+    "text": "autoridad",
+    "start": 541.4,
+    "end": 541.74
+   },
+   {
+    "text": "como",
+    "start": 541.74,
+    "end": 542
+   },
+   {
+    "text": "padre",
+    "start": 542,
+    "end": 542.34
+   },
+   {
+    "text": "entrando",
+    "start": 542.34,
+    "end": 542.7
+   },
+   {
+    "text": "de",
+    "start": 542.7,
+    "end": 542.79
+   },
+   {
+    "text": "todos",
+    "start": 542.79,
+    "end": 543.07
+   },
+   {
+    "text": "modos.",
+    "start": 543.07,
+    "end": 543.44
+   },
+   {
+    "text": "Estoy",
+    "start": 543.44,
+    "end": 545.44
+   }
+  ]
  },
  {
   "n": 173,
   "archivo": "escenas/escena_173.mp4",
   "inicio": 543.843,
   "fin": 547.881,
-  "dur": 4.038
+  "dur": 4.038,
+  "texto": "rodeado de tontos. Tal",
+  "palabras": [
+   {
+    "text": "rodeado",
+    "start": 545.44,
+    "end": 545.66
+   },
+   {
+    "text": "de",
+    "start": 545.66,
+    "end": 546.03
+   },
+   {
+    "text": "tontos.",
+    "start": 546.03,
+    "end": 547.64
+   },
+   {
+    "text": "Tal",
+    "start": 547.64,
+    "end": 548.02
+   }
+  ]
  },
  {
   "n": 174,
   "archivo": "escenas/escena_174.mp4",
   "inicio": 547.881,
   "fin": 552.452,
-  "dur": 4.571
+  "dur": 4.571,
+  "texto": "vez sea un tonto. Pero no tanto,¿saben? Sus",
+  "palabras": [
+   {
+    "text": "vez",
+    "start": 548.02,
+    "end": 548.2
+   },
+   {
+    "text": "sea",
+    "start": 548.2,
+    "end": 548.43
+   },
+   {
+    "text": "un",
+    "start": 548.43,
+    "end": 548.58
+   },
+   {
+    "text": "tonto.",
+    "start": 548.58,
+    "end": 549.24
+   },
+   {
+    "text": "Pero",
+    "start": 549.24,
+    "end": 550.24
+   },
+   {
+    "text": "no",
+    "start": 550.24,
+    "end": 551.24
+   },
+   {
+    "text": "tanto,¿saben?",
+    "start": 551.24,
+    "end": 552.44
+   },
+   {
+    "text": "Sus",
+    "start": 552.44,
+    "end": 552.63
+   }
+  ]
  },
  {
   "n": 175,
   "archivo": "escenas/escena_175.mp4",
   "inicio": 552.452,
   "fin": 554.754,
-  "dur": 2.302
+  "dur": 2.302,
+  "texto": "Sus necesidades no son problema mío.",
+  "palabras": [
+   {
+    "text": "Sus",
+    "start": 552.44,
+    "end": 552.63
+   },
+   {
+    "text": "necesidades",
+    "start": 552.63,
+    "end": 553.28
+   },
+   {
+    "text": "no",
+    "start": 553.28,
+    "end": 553.4
+   },
+   {
+    "text": "son",
+    "start": 553.4,
+    "end": 553.57
+   },
+   {
+    "text": "problema",
+    "start": 553.65,
+    "end": 554.05
+   },
+   {
+    "text": "mío.",
+    "start": 554.07,
+    "end": 554.44
+   }
+  ]
  },
  {
   "n": 176,
   "archivo": "escenas/escena_176.mp4",
   "inicio": 554.754,
   "fin": 557.991,
-  "dur": 3.237
+  "dur": 3.237,
+  "texto": "",
+  "palabras": []
  },
  {
   "n": 177,
   "archivo": "escenas/escena_177.mp4",
   "inicio": 557.991,
   "fin": 561.594,
-  "dur": 3.603
+  "dur": 3.603,
+  "texto": "Give me just a little smile.¡Tú",
+  "palabras": [
+   {
+    "text": "Give",
+    "start": 560.02,
+    "end": 560.18
+   },
+   {
+    "text": "me",
+    "start": 560.18,
+    "end": 560.3
+   },
+   {
+    "text": "just",
+    "start": 560.3,
+    "end": 560.54
+   },
+   {
+    "text": "a",
+    "start": 560.54,
+    "end": 560.6
+   },
+   {
+    "text": "little",
+    "start": 560.6,
+    "end": 560.91
+   },
+   {
+    "text": "smile.¡Tú",
+    "start": 561.05,
+    "end": 562.74
+   }
+  ]
  },
  {
   "n": 178,
   "archivo": "escenas/escena_178.mp4",
   "inicio": 561.594,
   "fin": 565.165,
-  "dur": 3.571
+  "dur": 3.571,
+  "texto": "no mereces este poder! Yo",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 562.74,
+    "end": 562.8
+   },
+   {
+    "text": "mereces",
+    "start": 562.8,
+    "end": 563.26
+   },
+   {
+    "text": "este",
+    "start": 563.26,
+    "end": 563.87
+   },
+   {
+    "text": "poder!",
+    "start": 563.87,
+    "end": 564.94
+   },
+   {
+    "text": "Yo",
+    "start": 564.94,
+    "end": 565.83
+   }
+  ]
  },
  {
   "n": 179,
   "archivo": "escenas/escena_179.mp4",
   "inicio": 565.165,
   "fin": 569.335,
-  "dur": 4.17
+  "dur": 4.17,
+  "texto": "soy... el guerrero dragón. Ya,",
+  "palabras": [
+   {
+    "text": "soy...",
+    "start": 565.83,
+    "end": 566.74
+   },
+   {
+    "text": "el",
+    "start": 566.74,
+    "end": 567.22
+   },
+   {
+    "text": "guerrero",
+    "start": 567.22,
+    "end": 567.67
+   },
+   {
+    "text": "dragón.",
+    "start": 567.67,
+    "end": 568.54
+   },
+   {
+    "text": "Ya,",
+    "start": 568.54,
+    "end": 569.54
+   }
+  ]
  },
  {
   "n": 180,
   "archivo": "escenas/escena_180.mp4",
   "inicio": 569.335,
   "fin": 572.038,
-  "dur": 2.703
+  "dur": 2.703,
+  "texto": "Bifi, abajo.¿Cuál",
+  "palabras": [
+   {
+    "text": "Bifi,",
+    "start": 569.54,
+    "end": 569.64
+   },
+   {
+    "text": "abajo.¿Cuál",
+    "start": 569.64,
+    "end": 572.04
+   }
+  ]
  },
  {
   "n": 181,
   "archivo": "escenas/escena_181.mp4",
   "inicio": 572.038,
   "fin": 575.575,
-  "dur": 3.537
+  "dur": 3.537,
+  "texto": "es la siguiente fase?¿Robar autos?¿Nadar con vagabundos?¿Qué...",
+  "palabras": [
+   {
+    "text": "es",
+    "start": 572.04,
+    "end": 572.085
+   },
+   {
+    "text": "la",
+    "start": 572.085,
+    "end": 572.13
+   },
+   {
+    "text": "siguiente",
+    "start": 572.13,
+    "end": 572.61
+   },
+   {
+    "text": "fase?¿Robar",
+    "start": 572.61,
+    "end": 573.81
+   },
+   {
+    "text": "autos?¿Nadar",
+    "start": 573.81,
+    "end": 574.64
+   },
+   {
+    "text": "con",
+    "start": 574.66,
+    "end": 574.8
+   },
+   {
+    "text": "vagabundos?¿Qué...",
+    "start": 574.8,
+    "end": 576.74
+   }
+  ]
  },
  {
   "n": 182,
   "archivo": "escenas/escena_182.mp4",
   "inicio": 575.575,
   "fin": 580.213,
-  "dur": 4.638
+  "dur": 4.638,
+  "texto": "están haciendo en mi pantano? Acabo de",
+  "palabras": [
+   {
+    "text": "están",
+    "start": 576.74,
+    "end": 577.2
+   },
+   {
+    "text": "haciendo",
+    "start": 577.2,
+    "end": 577.94
+   },
+   {
+    "text": "en",
+    "start": 577.94,
+    "end": 578.04
+   },
+   {
+    "text": "mi",
+    "start": 578.13,
+    "end": 578.29
+   },
+   {
+    "text": "pantano?",
+    "start": 578.5,
+    "end": 579.24
+   },
+   {
+    "text": "Acabo",
+    "start": 579.24,
+    "end": 579.785
+   },
+   {
+    "text": "de",
+    "start": 579.785,
+    "end": 580.33
+   }
+  ]
  },
  {
   "n": 183,
   "archivo": "escenas/escena_183.mp4",
   "inicio": 580.213,
   "fin": 584.117,
-  "dur": 3.904
+  "dur": 3.904,
+  "texto": "salir de la cárcel y no pienso volver. Esclav...¡No pienso volver!¿Acaso",
+  "palabras": [
+   {
+    "text": "salir",
+    "start": 580.33,
+    "end": 580.69
+   },
+   {
+    "text": "de",
+    "start": 580.69,
+    "end": 580.93
+   },
+   {
+    "text": "la",
+    "start": 580.93,
+    "end": 581.17
+   },
+   {
+    "text": "cárcel",
+    "start": 581.17,
+    "end": 581.94
+   },
+   {
+    "text": "y",
+    "start": 581.94,
+    "end": 582
+   },
+   {
+    "text": "no",
+    "start": 582,
+    "end": 582.13
+   },
+   {
+    "text": "pienso",
+    "start": 582.13,
+    "end": 582.44
+   },
+   {
+    "text": "volver.",
+    "start": 582.89,
+    "end": 582.94
+   },
+   {
+    "text": "Esclav...¡No",
+    "start": 582.98,
+    "end": 583.38
+   },
+   {
+    "text": "pienso",
+    "start": 583.38,
+    "end": 583.67
+   },
+   {
+    "text": "volver!¿Acaso",
+    "start": 583.67,
+    "end": 584.45
+   }
+  ]
  },
  {
   "n": 184,
   "archivo": "escenas/escena_184.mp4",
   "inicio": 584.117,
   "fin": 585.452,
-  "dur": 1.335
+  "dur": 1.335,
+  "texto": "no los viste venir?¡Adivina",
+  "palabras": [
+   {
+    "text": "no",
+    "start": 584.45,
+    "end": 584.55
+   },
+   {
+    "text": "los",
+    "start": 584.56,
+    "end": 584.71
+   },
+   {
+    "text": "viste",
+    "start": 584.71,
+    "end": 584.97
+   },
+   {
+    "text": "venir?¡Adivina",
+    "start": 584.97,
+    "end": 586.19
+   }
+  ]
  },
  {
   "n": 185,
   "archivo": "escenas/escena_185.mp4",
   "inicio": 585.452,
   "fin": 588.455,
-  "dur": 3.003
+  "dur": 3.003,
+  "texto": "dónde estoy!¡Sólo",
+  "palabras": [
+   {
+    "text": "dónde",
+    "start": 586.19,
+    "end": 586.66
+   },
+   {
+    "text": "estoy!¡Sólo",
+    "start": 586.66,
+    "end": 588.64
+   }
+  ]
  },
  {
   "n": 186,
   "archivo": "escenas/escena_186.mp4",
   "inicio": 588.455,
   "fin": 593.259,
-  "dur": 4.804
+  "dur": 4.804,
+  "texto": "me queda hacer una cosa en un momento así!",
+  "palabras": [
+   {
+    "text": "me",
+    "start": 588.66,
+    "end": 588.76
+   },
+   {
+    "text": "queda",
+    "start": 588.76,
+    "end": 589.06
+   },
+   {
+    "text": "hacer",
+    "start": 589.06,
+    "end": 589.34
+   },
+   {
+    "text": "una",
+    "start": 589.45,
+    "end": 589.54
+   },
+   {
+    "text": "cosa",
+    "start": 589.54,
+    "end": 589.78
+   },
+   {
+    "text": "en",
+    "start": 589.78,
+    "end": 589.9
+   },
+   {
+    "text": "un",
+    "start": 589.9,
+    "end": 590.02
+   },
+   {
+    "text": "momento",
+    "start": 590.02,
+    "end": 590.44
+   },
+   {
+    "text": "así!",
+    "start": 590.44,
+    "end": 590.84
+   }
+  ]
  },
  {
   "n": 187,
   "archivo": "escenas/escena_187.mp4",
   "inicio": 593.259,
   "fin": 606.0,
-  "dur": 12.741
+  "dur": 12.741,
+  "texto": "",
+  "palabras": []
  }
 ]

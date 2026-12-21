@@ -1,0 +1,136 @@
+{
+ "efectos": [
+  {
+   "t": 0.0,
+   "archivo": "sfx_v010/barrido_1.wav",
+   "ajuste_db": -7
+  },
+  {
+   "t": 1.227,
+   "archivo": "sfx_v010/impacto.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 1.483,
+   "archivo": "sfx_v010/glitch_corto.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 2.25,
+   "archivo": "sfx_v010/blip.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 3.271,
+   "archivo": "sfx_v010/golpe_zoom.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 4.02,
+   "archivo": "sfx_v010/brillo.wav",
+   "ajuste_db": -7
+  },
+  {
+   "t": 4.75,
+   "archivo": "sfx_v010/glitch.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 5.23,
+   "archivo": "sfx_v010/blip.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 6.14,
+   "archivo": "sfx_v010/barrido_2.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 6.4,
+   "archivo": "sfx_v010/obturador.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 8.28,
+   "archivo": "sfx_v010/barrido_3.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 10.24,
+   "archivo": "sfx_v010/impacto.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 12.056,
+   "archivo": "sfx_v010/golpe_zoom.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 14.378,
+   "archivo": "sfx_v010/blip.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 14.76,
+   "archivo": "sfx_v010/glitch.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 14.888,
+   "archivo": "sfx_v010/impacto.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 15.11,
+   "archivo": "sfx_v010/barrido_1.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 15.37,
+   "archivo": "sfx_v010/obturador.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 17.73,
+   "archivo": "sfx_v010/barrido_2.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 18.05,
+   "archivo": "sfx_v010/brillo.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 20.798,
+   "archivo": "sfx_v010/impacto.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 20.81,
+   "archivo": "sfx_v010/glitch.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 21.22,
+   "archivo": "sfx_v010/subida.wav",
+   "ajuste_db": -9
+  },
+  {
+   "t": 21.93,
+   "archivo": "sfx_v010/barrido_3.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 22.17,
+   "archivo": "sfx_v010/caida_sub.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 22.32,
+   "archivo": "sfx_v010/brillo.wav",
+   "ajuste_db": -6
+  }
+ ],
+ "musica": "02_recursos/audio/musica_usuario/prettyjohn1-promo-music_35sec-595671.mp3",
+ "musica_desde_s": 3.45
+}

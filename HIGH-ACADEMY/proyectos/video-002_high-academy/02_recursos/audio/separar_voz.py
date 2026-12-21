@@ -7,7 +7,8 @@ Para cada meme se separa un tramo con 1 s de margen a cada lado (más contexto) 
 Salida: 02_recursos/audio/<clip>_voz.wav (mono, 48 kHz). No modifica los clips ni los audios anteriores.
 Uso (desde video-002_high-academy): python3 02_recursos/audio/separar_voz.py [ruta_al_modelo.onnx] [edl, por defecto edl_v005.json]
 v008: python3 02_recursos/audio/separar_voz.py <modelo> edl_v008.json (memes con la frase completa).
-v009: python3 02_recursos/audio/separar_voz.py <modelo> edl_v009.json (memes de Pinterest: cada segmento trae su «fuente»)."""
+v009: python3 02_recursos/audio/separar_voz.py <modelo> edl_v009.json (memes de Pinterest: cada segmento trae su «fuente»).
+v010: python3 02_recursos/audio/separar_voz.py <modelo> edl_v010.json (memes de la recopilación de YouTube)."""
 import json, subprocess, sys, pathlib
 import numpy as np
 import librosa
@@ -68,5 +69,5 @@ for s in edl["segmentos"]:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "48000",
                     "-c:a", "pcm_s16le", str(A / f"{s['clip']}_voz.wav")], input=mono.tobytes(), check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "48000",
-                    "-c:a", "pcm_s16le", f"/tmp/claude-0/s/456514653857/scratchpad/sep/{s['clip']}_musica.wav"],
+                    "-c:a", "pcm_s16le", str(pathlib.Path(MODELO).parent / f"{s['clip']}_musica.wav")],
                    input=(m - v).mean(0).astype(np.float32).tobytes(), check=True)
