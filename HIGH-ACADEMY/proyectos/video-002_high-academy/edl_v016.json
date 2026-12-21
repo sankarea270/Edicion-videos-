@@ -1,0 +1,55 @@
+{
+ "segmentos": [
+  {
+   "seg": 1,
+   "toma": "T1V2_1",
+   "clip": "m01_T1V2_1",
+   "entrada": 0.0,
+   "salida": 6.38,
+   "inicio": 0.0,
+   "duracion": 6.38
+  },
+  {
+   "seg": 2,
+   "toma": "MEME",
+   "clip": "m02_MEMEinteresa_v016",
+   "entrada": 210.85,
+   "salida": 212.99,
+   "inicio": 6.38,
+   "duracion": 2.14,
+   "fuente": "02_recursos/memes_recopilacion/fuente/recopilacion_con_audio.mp4",
+   "imagen_desde": 210.85,
+   "tamano": [
+    1080,
+    810
+   ],
+   "imagen_hasta": 212.61,
+   "imagen_congelada": false,
+   "imagen_ralentizada": {
+    "desde": 211.6,
+    "hasta": 212.61,
+    "factor": 0.727
+   }
+  },
+  {
+   "seg": 3,
+   "toma": "T2V2_1",
+   "clip": "m03_T2V2_1",
+   "entrada": 0.0,
+   "salida": 6.83,
+   "inicio": 8.52,
+   "duracion": 6.83
+  },
+  {
+   "seg": 5,
+   "toma": "T3V2_1",
+   "clip": "m05_T3V2_1",
+   "entrada": 0.0,
+   "salida": 4.2,
+   "inicio": 15.35,
+   "duracion": 4.2
+  }
+ ],
+ "fin_voz": 19.55,
+ "base": "edl_v015.json"
+}
