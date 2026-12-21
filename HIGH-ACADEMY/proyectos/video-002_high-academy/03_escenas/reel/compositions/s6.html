@@ -23,11 +23,29 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
-    #s6-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s6-zoom { position: absolute; inset: 0; transform-origin: 540px 900px; }
+    #s6-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(18px); }
+    /* parche de papel (zona vacía a la izquierda del logo) que tapa el logo impreso */
+    #s6-parche { position: absolute; left: 346px; top: 345px; width: 390px; height: 389px;
+      background: url("assets/img/cierre-high-academy.png") no-repeat; background-size: 1080px 1920px;
+      background-position: 54px -345px;
+      -webkit-mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); }
+    #s6-velo { position: absolute; inset: 0; background: #fff; opacity: .84; z-index: 3; }
+    #s6-logo { position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 4;
+      filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)); }
+    .brillo6 { position: absolute; top: -400px; left: -700px; width: 380px; height: 2800px; z-index: 5; pointer-events: none; opacity: .55;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); transform: rotate(18deg); mix-blend-mode: soft-light; }
   </style>
   <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
 
-    <img id="s6-img" data-layout-allow-overflow src="assets/img/cierre-high-academy.png" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 04 de enero · 963 846 115">
+    <div id="s6-zoom">
+      <img id="s6-img" data-layout-allow-overflow src="assets/img/cierre-high-academy.png" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 04 de enero · 963 846 115">
+      <div id="s6-parche" data-layout-ignore></div>
+      <div id="s6-velo" data-layout-ignore></div>
+      <img id="s6-logo" src="assets/img/logo-high-academy_transparente.png" alt="" data-layout-allow-overlap>
+      <div class="brillo6" id="s6-b1" data-layout-ignore data-layout-allow-overflow></div>
+      <div class="brillo6" id="s6-b2" data-layout-ignore data-layout-allow-overflow></div>
+    </div>
     <div class="flash" id="s6-fl"></div>
   </div>
   <script>
@@ -57,9 +75,25 @@
         tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
-      tl.fromTo("#s6-img", { scale: 1.12, filter: "blur(14px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, 0);
-      tl.to("#s6-img", { scale: 1.03, duration: 5.55, ease: "none" }, 0.45);
-      tl.fromTo("#s6-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 0);
+      // entrada: destello y tarjeta velada y desenfocada mientras el logo entra grande en el centro, girando
+      tl.fromTo("#s6-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s6-img", { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);   // velada y desenfocada desde el primer fotograma (CSS)
+      tl.fromTo("#s6-velo", { opacity: 0.84 }, { opacity: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, 0.85);
+      tl.fromTo("#s6-logo", { x: -1, y: 421, scale: 0.2, rotation: -260, opacity: 0 },
+                { scale: 2.3, rotation: 0, opacity: 1, duration: 0.7, ease: "back.out(1.6)", immediateRender: false }, 0.05);
+      tl.to("#s6-logo", { scale: 2.45, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.62);
+      // vuela a su sitio en la tarjeta y aterriza con rebote
+      tl.to("#s6-logo", { x: 0, y: 0, scale: 1, rotation: 360, duration: 0.55, ease: "power3.inOut" }, 0.9);
+      tl.to("#s6-logo", { scale: 1.14, duration: 0.1, ease: "power2.out" }, 1.45);
+      tl.to("#s6-logo", { scale: 1, duration: 0.45, ease: "elastic.out(1, 0.45)" }, 1.55);
+      // luego se balancea suave y respira
+      tl.to("#s6-logo", { rotation: 368, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 3 }, 2.0);
+      tl.to("#s6-logo", { scale: 1.05, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 3 }, 2.3);
+      // acercamiento lento de toda la tarjeta
+      tl.fromTo("#s6-zoom", { scale: 1.0 }, { scale: 1.07, duration: 8.0, ease: "sine.inOut", immediateRender: false }, 0);
+      // brillos que cruzan la tarjeta
+      tl.fromTo("#s6-b1", { x: 0 }, { x: 2100, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 1.6);
+      tl.fromTo("#s6-b2", { x: 0 }, { x: 2100, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 4.6);
       window.__timelines["s6"] = tl;
     })();
   </script>
