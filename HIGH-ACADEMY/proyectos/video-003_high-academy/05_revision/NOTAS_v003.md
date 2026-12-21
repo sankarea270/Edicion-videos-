@@ -124,3 +124,13 @@ Hay un solo sistema de curvas:
   - Nada toca la cara ni sale de los márgenes de 80 px.
   - Ajuste tras verlos: la tira del 35 sale con el rombo, para que el 35 ya se lea mientras lo dice.
 - **Render:** `--quality delivery --crf 12` → `04_versiones/v003.mp4`.
+  - Vídeo: H.264, 1080×1920, 30 fps, 33,47 s, ~21,9 Mbps.
+  - Sonido del render: −12,8 LUFS y pico −3,8 dBFS (AAC).
+  - Revisado sobre el MP4 final en 13 momentos:
+    - ZORRO;
+    - rombo 3 contando y 3 VENTAJAS;
+    - «número» con el 1 subiendo y ya asentado;
+    - el 2 y el 3;
+    - «solo 35»;
+    - GRUPOS REDUCIDOS y el cohete;
+    - ¡NO LO OLVIDES!, EXCLUSIVA, el logo y el cierre.
