@@ -6,3 +6,8 @@ ref03 (`ref03/ref03_pin_902619950324892867.mp4`, 15 s, 720×1280): referencia de
 Tipografía cinética: palabras que entran barridas con desenfoque de movimiento, letras que faltan y se completan («p_wer → power»,
 «i_ea → idea»), transiciones por barrido lateral con desenfoque y destellos de luz. El cliente pidió tomarla «pero fiel al estilo del
 vídeo 1»: se usa solo el movimiento, nunca su paleta, sus fondos ni sus cajas de texto.
+
+ref04 (`ref04/ref04_pin_935904366338892377.mp4`, 21,6 s, 720×1280): referencia de Pinterest para el vídeo 2 v010
+(https://www.pinterest.com/pin/935904366338892377/). Subtítulos cinéticos a la altura del ombligo con pesos mezclados, palabra
+clave roja en cursiva gruesa que se rompe con glitch, logos junto a la palabra, cortes a tomas oscuras con grano, tarjetas
+brillantes en 3D sobre fondo claro y cifra grande roja. El usuario pide mezclarla con el estilo del vídeo 1, «moderno y llamativo».
