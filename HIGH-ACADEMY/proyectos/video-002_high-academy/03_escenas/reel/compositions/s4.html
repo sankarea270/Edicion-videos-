@@ -40,25 +40,14 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
-    #root { background: #0d0b10; }
-    #s4-bg { position: absolute; inset: 0; overflow: hidden; }
-    #s4-bg video { position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(42px) brightness(.42) saturate(.85); }
-    #s4-gr { position: absolute; left: -80px; top: -80px; width: 1240px; height: 2080px; z-index: 3; opacity: .2; mix-blend-mode: overlay;
-      background: url("assets/img/grano_v010.png"); background-size: 540px 960px; }
-    #s4-vi { position: absolute; inset: 0; z-index: 4; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 40%, rgba(0,0,0,.6) 100%); }
-    #s4-es { position: absolute; inset: 0; z-index: 6; perspective: 1500px; }
-    #s4-card { position: absolute; left: 70px; top: 420px; width: 940px; height: 705px; border-radius: 46px; overflow: hidden; opacity: 0;
-      box-shadow: 0 46px 110px rgba(0,0,0,.65); }
-    #s4-card video { position: absolute; inset: 0; width: 940px; height: 705px; object-fit: cover; }
-    #s4-gl { position: absolute; top: -30%; left: -70%; width: 46%; height: 160%; z-index: 2;
-      background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.42) 50%, rgba(255,255,255,0) 100%); transform: rotate(10deg); }
-    .sub { top: 1250px; }
+    #root { background: #000; }
+    .sub { top: 330px; }
   </style>
   <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
 
-    <div id="s4-bg"><video id="s4-vb" class="clip" data-start="0" data-duration="2.94" src="assets/video/m04_MEMEfuturo_v011.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
-    <div id="s4-gr"></div><div id="s4-vi"></div>
-    <div id="s4-es"><div id="s4-card"><video id="s4-vf" class="clip" data-start="0" data-duration="2.94" src="assets/video/m04_MEMEfuturo_v011.mp4" data-hf-media-start-basis="local" muted playsinline ></video><div id="s4-gl"></div></div></div>
+    <div class="hh" id="s4-hh"><div class="cam" id="s4-cam"><video id="s4-v" class="clip" data-start="0" data-duration="2.94" src="assets/video/m04_MEMEfuturo_v012.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    </div>
+    <div class="cine"></div><div class="gr2" id="s4-g2"></div>
     <div class="sub" id="s4-a" style="z-index:20" data-layout-allow-overlap><span class="w l">El</span><span class="w"><b>futuro</b></span><span class="w">es</span><span class="w"><b>hoy</b>,</span></div>
     <div class="sub" id="s4-b" style="z-index:20" data-layout-allow-overlap><span class="w">¿oíste,</span><span class="w"><b>viejo</b>?</span></div>
     <div class="franjas" id="s4-fr" data-layout-allow-overflow data-layout-ignore><span data-layout-allow-overflow data-layout-ignore style="left:-420px;background:#1D5BA6"></span><span data-layout-allow-overflow data-layout-ignore style="left:-60px;background:#029C53"></span><span data-layout-allow-overflow data-layout-ignore style="left:300px;background:#F9D14E"></span><span data-layout-allow-overflow data-layout-ignore style="left:660px;background:#E51D27"></span><span data-layout-allow-overflow data-layout-ignore style="left:1020px;background:#610074"></span></div><div class="leak" id="s4-lk"></div>
@@ -114,15 +103,19 @@
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
       FR_IN(tl, "#s4-fr");
-      tl.fromTo("#s4-card", { opacity: 0, rotationY: -40, rotationX: 12, z: -500, x: 260, filter: "blur(0px)" }, { opacity: 1, rotationY: -6, rotationX: 3, z: 0, x: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, 0.02);
-      tl.fromTo("#s4-card", { y: 0 }, { y: -14, duration: 2.34, ease: "sine.inOut", immediateRender: false }, 0.5);
-      LEAK(tl, "#s4-lk", 0.1, 1.0);
-      tl.to("#s4-card", { rotationY: 5, rotationX: -2, duration: 2.14, ease: "sine.inOut" }, 0.52);
-      tl.fromTo("#s4-gl", { x: 0 }, { x: 2000, duration: 0.8, ease: "power2.inOut", immediateRender: false }, 0.3);
-      tl.fromTo("#s4-gr", { x: 0, y: 0 }, { x: -61, y: -47, duration: 2.94, ease: "steps(35)", immediateRender: false }, 0);
+      tl.fromTo("#s4-v", { scale: 1.0, transformOrigin: "540px 800px" }, { scale: 1.035, duration: 2.94, ease: "sine.inOut", immediateRender: false }, 0);
+      tl.to("#s4-hh", { x: -4.56, y: 3.43, rotation: -0.220, duration: 0.3, ease: "sine.inOut" }, 0.45);
+      tl.to("#s4-hh", { x: 4.57, y: 5.77, rotation: -0.202, duration: 0.3, ease: "sine.inOut" }, 0.75);
+      tl.to("#s4-hh", { x: 5.24, y: -0.51, rotation: -0.147, duration: 0.3, ease: "sine.inOut" }, 1.05);
+      tl.to("#s4-hh", { x: 3.54, y: -2.95, rotation: -0.065, duration: 0.3, ease: "sine.inOut" }, 1.35);
+      tl.to("#s4-hh", { x: 6.48, y: -1.52, rotation: 0.030, duration: 0.3, ease: "sine.inOut" }, 1.65);
+      tl.to("#s4-hh", { x: 4.51, y: -6.52, rotation: 0.118, duration: 0.3, ease: "sine.inOut" }, 1.95);
+      tl.to("#s4-hh", { x: -5.32, y: -5.34, rotation: 0.185, duration: 0.3, ease: "sine.inOut" }, 2.25);
+      MEME(tl, ["#s4-cam"], "540px 820px", 2.12, 1.0, 1.08, 0.45);   // el recorte ya es cercano: golpe suave
       SUB(tl, "#s4-a", 0.08, 1.6);
       SUB(tl, "#s4-b", 1.6, 2.94);
-      tl.fromTo("#s4-card", { filter: "blur(0px) brightness(1)" }, { x: -1000, scaleX: 1.55, scaleY: 1.4, filter: "blur(28px) brightness(1.12)", duration: 0.24, ease: "power3.in", immediateRender: false }, 2.7);
+      tl.fromTo("#s4-hh", { filter: "blur(0px) brightness(1)" }, { x: -230, scaleX: 1.55, scaleY: 1.4, filter: "blur(28px) brightness(1.12)", duration: 0.24, ease: "power3.in", immediateRender: false }, 2.7);
+      tl.fromTo("#s4-g2", { x: 0, y: 0 }, { x: -61, y: -47, duration: 2.94, ease: "steps(35)", immediateRender: false }, 0);
       window.__timelines["s4"] = tl;
     })();
   </script>

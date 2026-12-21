@@ -40,25 +40,14 @@
     .sticker { position: absolute; z-index: 14; padding: 14px 34px 18px; border-radius: 18px; font-weight: 900; white-space: nowrap; opacity: 0;
       box-shadow: 0 12px 0 rgba(0,0,0,.85); border: 6px solid #111; }
 
-    #root { background: #0d0b10; }
-    #s2-bg { position: absolute; inset: 0; overflow: hidden; }
-    #s2-bg video { position: absolute; left: -90px; top: -60px; width: 1260px; height: 2040px; object-fit: cover; filter: blur(42px) brightness(.42) saturate(.85); }
-    #s2-gr { position: absolute; left: -80px; top: -80px; width: 1240px; height: 2080px; z-index: 3; opacity: .2; mix-blend-mode: overlay;
-      background: url("assets/img/grano_v010.png"); background-size: 540px 960px; }
-    #s2-vi { position: absolute; inset: 0; z-index: 4; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 40%, rgba(0,0,0,.6) 100%); }
-    #s2-es { position: absolute; inset: 0; z-index: 6; perspective: 1500px; }
-    #s2-card { position: absolute; left: 70px; top: 420px; width: 940px; height: 705px; border-radius: 46px; overflow: hidden; opacity: 0;
-      box-shadow: 0 46px 110px rgba(0,0,0,.65); }
-    #s2-card video { position: absolute; inset: 0; width: 940px; height: 705px; object-fit: cover; }
-    #s2-gl { position: absolute; top: -30%; left: -70%; width: 46%; height: 160%; z-index: 2;
-      background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.42) 50%, rgba(255,255,255,0) 100%); transform: rotate(10deg); }
-    .sub { top: 1250px; }
+    #root { background: #000; }
+    .sub { top: 330px; }
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
 
-    <div id="s2-bg"><video id="s2-vb" class="clip" data-start="0" data-duration="2.14" src="assets/video/m02_MEMEinteresa_v011.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
-    <div id="s2-gr"></div><div id="s2-vi"></div>
-    <div id="s2-es"><div id="s2-card"><video id="s2-vf" class="clip" data-start="0" data-duration="2.14" src="assets/video/m02_MEMEinteresa_v011.mp4" data-hf-media-start-basis="local" muted playsinline ></video><div id="s2-gl"></div></div></div>
+    <div class="hh" id="s2-hh"><div class="cam" id="s2-cam"><video id="s2-v" class="clip" data-start="0" data-duration="2.14" src="assets/video/m02_MEMEinteresa_v012.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+    </div>
+    <div class="cine"></div><div class="gr2" id="s2-g2"></div>
     <div class="sub" id="s2-a" style="z-index:20" data-layout-allow-overlap><span class="w">¡Ah,</span><span class="w"><b>caray</b>!</span></div>
     <div class="sub" id="s2-b" style="z-index:20" data-layout-allow-overlap><span class="w l">Eso</span><span class="w l">sí</span><span class="w l">me</span><span class="w"><b>interesa</b></span></div>
     <div class="franjas" id="s2-fr" data-layout-allow-overflow data-layout-ignore><span data-layout-allow-overflow data-layout-ignore style="left:-420px;background:#1D5BA6"></span><span data-layout-allow-overflow data-layout-ignore style="left:-60px;background:#029C53"></span><span data-layout-allow-overflow data-layout-ignore style="left:300px;background:#F9D14E"></span><span data-layout-allow-overflow data-layout-ignore style="left:660px;background:#E51D27"></span><span data-layout-allow-overflow data-layout-ignore style="left:1020px;background:#610074"></span></div><div class="leak" id="s2-lk"></div>
@@ -113,16 +102,17 @@
         tl.fromTo(sel, { scale: 0.6, rotate: -12 }, { scale: 1, rotate: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, t); };
       const OUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.8, duration: 0.15, ease: "power2.in" }, t);
 
-      tl.fromTo("#s2-bg", { x: 260, filter: "blur(10px)" }, { x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, 0);
-      tl.fromTo("#s2-card", { opacity: 0, rotationY: -40, rotationX: 12, z: -500, x: 1000, filter: "blur(26px)" }, { opacity: 1, rotationY: -6, rotationX: 3, z: 0, x: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, 0.02);
-      tl.fromTo("#s2-card", { y: 0 }, { y: -14, duration: 1.54, ease: "sine.inOut", immediateRender: false }, 0.5);
-      LEAK(tl, "#s2-lk", 0.1, 1.0);
-      tl.to("#s2-card", { rotationY: 5, rotationX: -2, duration: 1.34, ease: "sine.inOut" }, 0.52);
-      tl.fromTo("#s2-gl", { x: 0 }, { x: 2000, duration: 0.8, ease: "power2.inOut", immediateRender: false }, 0.3);
-      tl.fromTo("#s2-gr", { x: 0, y: 0 }, { x: -61, y: -47, duration: 2.14, ease: "steps(25)", immediateRender: false }, 0);
+      tl.fromTo("#s2-hh", { x: 240, scaleX: 1.55, scaleY: 1.4, filter: "blur(28px) brightness(1.12)" }, { x: 0, scaleX: 1.04, scaleY: 1.04, filter: "blur(0px) brightness(1)", duration: 0.4, ease: "expo.out", immediateRender: false }, 0); LEAK(tl, "#s2-lk", 0.0);
+      tl.fromTo("#s2-v", { scale: 1.0, transformOrigin: "540px 800px" }, { scale: 1.035, duration: 2.14, ease: "sine.inOut", immediateRender: false }, 0);
+      tl.to("#s2-hh", { x: -0.79, y: -6.32, rotation: 0.056, duration: 0.3, ease: "sine.inOut" }, 0.45);
+      tl.to("#s2-hh", { x: -8.66, y: -1.62, rotation: -0.038, duration: 0.3, ease: "sine.inOut" }, 0.75);
+      tl.to("#s2-hh", { x: -9.00, y: -3.38, rotation: -0.126, duration: 0.3, ease: "sine.inOut" }, 1.05);
+      tl.to("#s2-hh", { x: -0.36, y: -0.48, rotation: -0.190, duration: 0.3, ease: "sine.inOut" }, 1.35);
+      MEME(tl, ["#s2-cam"], "540px 820px", 1.5, 1.0, 1.08, 0.45);   // el recorte ya es cercano: golpe suave
       SUB(tl, "#s2-a", 0.06, 0.98);
       SUB(tl, "#s2-b", 0.98, 2.14);
-      tl.fromTo("#s2-card", { filter: "blur(0px) brightness(1)" }, { scale: 2.6, rotationY: 0, rotationX: 0, filter: "blur(24px) brightness(1.35)", duration: 0.26, ease: "power2.in", immediateRender: false }, 1.88);
+      tl.fromTo("#s2-hh", { filter: "blur(0px) brightness(1)" }, { scale: 2.6, rotationY: 0, rotationX: 0, filter: "blur(24px) brightness(1.35)", duration: 0.26, ease: "power2.in", immediateRender: false }, 1.88);
+      tl.fromTo("#s2-g2", { x: 0, y: 0 }, { x: -61, y: -47, duration: 2.14, ease: "steps(25)", immediateRender: false }, 0);
       window.__timelines["s2"] = tl;
     })();
   </script>
