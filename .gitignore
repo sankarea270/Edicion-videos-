@@ -33,6 +33,7 @@ PRESTACLICK/proyectos/*/05_revision/snapshots/
 # Espacio High Academy: mismas reglas (sus brutos 720p sí se suben, con git add -f)
 HIGH-ACADEMY/proyectos/*/00_fuente/*.mp4
 HIGH-ACADEMY/proyectos/*/04_versiones/*.mp4
+HIGH-ACADEMY/proyectos/*/04_versiones/work-*/
 HIGH-ACADEMY/proyectos/*/05_revision/snapshots/
 HIGH-ACADEMY/entregas/*.mp4
 HIGH-ACADEMY/proyectos/*/02_recursos/memes_recopilacion/escenas/
