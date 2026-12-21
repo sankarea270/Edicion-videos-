@@ -63,6 +63,36 @@
     .tile.vino { background: linear-gradient(160deg, #be629a 0%, #822459 52%, #56163b 100%); --sombra: rgba(86,22,59,.42); }
     .tile.naranja { background: linear-gradient(160deg, #ffad78 0%, #F57021 52%, #b94c0f 100%); --sombra: rgba(185,76,15,.42); }
     .tile.rojo { background: linear-gradient(160deg, #ff7a80 0%, #E51D27 52%, #9c1018 100%); --sombra: rgba(156,16,24,.42); }
+    /* v004 · apoyos sin baldosa: cada uno con su propio lenguaje (referencias de Habita) */
+    .ico { position: relative; flex: none; width: 160px; height: 160px; opacity: 0; }
+    .ico svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .fila .ico ~ .txt { max-width: 740px; }
+    .ln { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    /* tarjeta de interfaz (ficha de matrícula) */
+    .ficha { position: relative; flex: none; width: 150px; height: 178px; border-radius: 26px; background: linear-gradient(180deg, #ffffff, #eef1f6);
+      opacity: 0; box-shadow: 0 26px 50px rgba(0,0,0,.32), inset 0 0 0 2px rgba(255,255,255,.9); }
+    .ficha .ok { position: absolute; left: 39px; top: 22px; width: 72px; height: 72px; border-radius: 50%; background: #029C53;
+      box-shadow: 0 8px 18px rgba(2,156,83,.45); transform: scale(0); }
+    .ficha .ok svg { position: absolute; inset: 14px; width: 44px; height: 44px; overflow: visible; }
+    .ficha .l { position: absolute; left: 26px; height: 12px; border-radius: 6px; background: #c9d0db; transform-origin: 0 50%; transform: scaleX(0); }
+    /* corchetes de GRUPOS REDUCIDOS */
+    .brk { flex: none; width: 46px; height: 240px; overflow: visible; }
+    /* cifra grande con volumen (35) + 35 figuras de alumno */
+    #s5-cifra { position: absolute; left: 0; width: 1080px; top: 96px; height: 330px; display: flex; align-items: center; justify-content: center;
+      gap: 46px; z-index: 18; pointer-events: none; }
+    #s5-gente { display: grid; grid-template-columns: repeat(7, 30px); gap: 9px 8px; flex: none; }
+    #s5-gente svg { width: 30px; height: 34px; overflow: visible; opacity: 0; }
+    #s5-gente svg * { fill: currentColor; }
+    #s5-num { position: relative; flex: none; width: 380px; text-align: center; }
+    #s5-solo { display: block; font-weight: 600; font-style: italic; font-size: 62px; line-height: 1; color: #1D5BA6; opacity: 0; letter-spacing: -0.01em;
+      text-shadow: 0 4px 14px rgba(255,255,255,.6); margin-bottom: -6px; }
+    #s5-n35 { display: block; font-weight: 900; font-size: 250px; line-height: .86; letter-spacing: -0.06em; color: #029C53; opacity: 0;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 1px 1px 0 #017a41, 2px 2px 0 #017a41, 3px 3px 0 #01703c, 4px 4px 0 #016b3c, 5px 5px 0 #016437, 6px 6px 0 #015d33,
+        7px 7px 0 #01562f, 8px 8px 0 #014f2b, 9px 9px 0 #014827, 10px 10px 0 #014223, 22px 26px 34px rgba(0,0,0,.35); }
+    /* pin de Cusco con volumen y ondas */
+    .pin { position: relative; flex: none; width: 150px; height: 170px; opacity: 0; }
+    .pin svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
     /* confeti de estrellas de 8 puntas */
     .conf { position: absolute; width: 56px; height: 56px; opacity: 0; z-index: 3; overflow: visible; }
     /* transiciones */
@@ -108,9 +138,9 @@
     <div class="hdr"><div class="rombo" id="s1-n" style="width:300px;height:300px" role="img" aria-label="3" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion data-layout-allow-overflow><div class="rb-in"><svg class="rb-onda" viewBox="0 0 300 300"><rect x="56.0" y="56.0" width="188" height="188" rx="45" transform="rotate(45 150.0 150.0)" stroke="#E51D27" /></svg><svg viewBox="0 0 300 300"><rect x="39.0" y="39.0" width="222" height="222" rx="53" transform="rotate(45 150.0 150.0)" stroke="#E51D27" class="rb-l" pathLength="100"/></svg><div class="rb-cara" style="left:56.0px;top:56.0px;width:188px;height:188px;border-radius:45px;background:radial-gradient(70% 70% at 20% 20%, rgba(255,255,255,.34), rgba(255,255,255,0) 62%), linear-gradient(135deg, #ff6a70 0%, #E51D27 50%, #a3121b 100%);box-shadow:inset 6px 6px 0 rgba(255,255,255,.20), inset -8px -8px 0 rgba(0,0,0,.14), 20px 20px 44px rgba(0,0,0,.30)"></div><div class="rb-win" aria-hidden="true" data-layout-ignore style="left:50.0px;top:56.0px;width:200px;height:188px"><div class="rb-col"><i style="height:188px;line-height:188px;font-size:168px">1</i><i style="height:188px;line-height:188px;font-size:168px">2</i><i style="height:188px;line-height:188px;font-size:168px">3</i></div></div></div></div><div id="s1-vent" data-layout-allow-overlap data-layout-allow-safe-zone><i class="barra"></i><span class="c">V</span><span class="c">E</span><span class="c">N</span><span class="c">T</span><span class="c">A</span><span class="c">J</span><span class="c">A</span><span class="c">S</span></div></div>
     <div class="velo" id="s1-velo"></div>
     <div class="fila" id="s1-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">Yo,</span> <span class="w w1"><b>Miguel</b></span> <span class="w w2"><b>Ugarte</b></span></div></div>
-    <div class="fila" id="s1-c" data-layout-allow-overlap data-layout-allow-safe-zone><div class="tile azul" id="s1-t1"><svg viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="44" ry="16"/><ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(120 50 50)"/><circle cx="50" cy="50" r="6"/></svg></div><div class="txt"><span class="w w0">de</span> <span class="w w1"><b>física</b></span></div></div>
+    <div class="fila" id="s1-c" data-layout-allow-overlap data-layout-allow-safe-zone><div class="ico" id="s1-t1" data-layout-allow-overlap><svg viewBox="0 0 160 160" style="filter:drop-shadow(0 0 10px #1D5BA6) drop-shadow(0 0 22px rgba(29,91,166,.8))"><g id="s1-t1-g"><g transform="rotate(0 80 80)"><ellipse class="ln" pathLength="100" cx="80" cy="80" rx="72" ry="25" stroke="#fff" stroke-width="5"/></g><g transform="rotate(60 80 80)"><ellipse class="ln" pathLength="100" cx="80" cy="80" rx="72" ry="25" stroke="#fff" stroke-width="5"/></g><g transform="rotate(120 80 80)"><ellipse class="ln" pathLength="100" cx="80" cy="80" rx="72" ry="25" stroke="#fff" stroke-width="5"/></g></g><circle id="s1-t1-nu" cx="80" cy="80" r="14" fill="#F9D14E"/><circle class="el" id="s1-t1-e0" cx="152" cy="80" r="9" fill="#F9D14E"/><circle class="el" id="s1-t1-e1" cx="152" cy="80" r="9" fill="#F9D14E"/><circle class="el" id="s1-t1-e2" cx="152" cy="80" r="9" fill="#F9D14E"/></svg></div><div class="txt"><span class="w w0">de</span> <span class="w w1"><b>física</b></span></div></div>
     <div class="fila" id="s1-d" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">te</span> <span class="w w1">doy</span></div></div>
-    <div class="fila" id="s1-e" data-layout-allow-overlap data-layout-allow-safe-zone><div class="tile verde" id="s1-t2"><svg viewBox="0 0 100 100"><rect x="20" y="16" width="60" height="74" rx="9"/><rect x="36" y="8" width="28" height="15" rx="5"/><polyline points="33,56 46,69 69,42"/></svg></div><div class="txt"><span class="w w0">para</span> <span class="w w1"><b>matricularte</b></span></div></div>
+    <div class="fila" id="s1-e" data-layout-allow-overlap data-layout-allow-safe-zone><div class="ficha" id="s1-t2" data-layout-allow-overlap><div class="ok"><svg viewBox="0 0 44 44"><polyline class="ln" pathLength="100" points="8,23 18,33 36,12" stroke="#fff" stroke-width="7"/></svg></div><i class="l" style="top:112px;width:98px"></i><i class="l" style="top:134px;width:70px"></i><i class="l" style="top:156px;width:84px;opacity:.6"></i></div><div class="txt"><span class="w w0">para</span> <span class="w w1"><b>matricularte</b></span></div></div>
     <div class="fila" id="s1-f" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">en</span> <span class="w w1"><b>High</b></span> <span class="w w2"><b>Academy</b></span></div></div>
     </div>
     <div class="flash" id="s1-fl"></div>
@@ -151,6 +181,12 @@
                   { opacity: 1, y: 0, scale: 1, rotationX: 0, rotationY: 0, transformPerspective: 700, filter: "blur(0px)", duration: 0.75, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06, immediateRender: false }, t + 0.12);
         tl.fromTo(sel, { rotationY: 0, transformPerspective: 700 }, { rotationY: rot > 0 ? -10 : 10, transformPerspective: 700, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t + 0.75); };
+      // v004 · apoyo que llega sin baldosa: sube con desenfoque, inclinado en 3D, y se asienta (sin rebote)
+      const LLEGA = (tl, sel, t, rx = 40) => tl.fromTo(sel, { opacity: 0, y: 40, scale: 0.8, rotationX: rx, transformPerspective: 700, filter: "blur(10px)" },
+        { opacity: 1, y: 0, scale: 1, rotationX: 0, transformPerspective: 700, filter: "blur(0px)", duration: 0.7, ease: "expo.out", immediateRender: false }, t);
+      // dibuja trazos con pathLength=100
+      const DIBUJA = (tl, sel, t, dur = 0.7, st = 0.08) => tl.fromTo(sel, { strokeDasharray: "100 100", strokeDashoffset: 100 },
+        { strokeDashoffset: 0, duration: dur, ease: "power2.inOut", stagger: st, immediateRender: false }, t);
       const VELO = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, a);
         tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, b - 0.25); };
       // ---- entradas de los títulos grandes
@@ -200,8 +236,16 @@
       tl.fromTo("#s1-c .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 1.77);
       tl.fromTo("#s1-c .txt", { scale: 1 }, { scale: 1.025, duration: 0.76, ease: "sine.out", immediateRender: false }, 1.65);
       tl.to("#s1-c", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 2.41);
-      TILE(tl, "#s1-t1", 1.65);
-      tl.fromTo("#s1-t1 ellipse", { rotation: 0, svgOrigin: "50 50" }, { rotation: 90, svgOrigin: "50 50", duration: 1.1, ease: "power2.inOut", immediateRender: false }, 1.87);
+      // átomo de línea con luz: las órbitas se dibujan y los electrones las recorren
+      LLEGA(tl, "#s1-t1", 1.65);
+      DIBUJA(tl, "#s1-t1 ellipse", 1.7, 0.6, 0.1);
+      tl.fromTo("#s1-t1-nu", { scale: 0, svgOrigin: "80 80" }, { scale: 1, svgOrigin: "80 80", duration: 0.5, ease: "expo.out", immediateRender: false }, 1.8499999999999999);
+      tl.fromTo("#s1-t1-g", { rotation: 0, svgOrigin: "80 80" }, { rotation: 40, svgOrigin: "80 80", duration: 0.92, ease: "sine.inOut", immediateRender: false }, 1.65);
+      (() => { const o = { p: 0 }, rot = [0, 60, 120];
+        tl.fromTo(o, { p: 0 }, { p: 1, duration: 0.92, ease: "none", immediateRender: false, onUpdate: () => {
+          rot.forEach((r, k) => { const e = document.getElementById("s1-t1-e" + k); if (!e) return;
+            const a = (o.p * 2 + k / 3) * Math.PI * 2, x = 72 * Math.cos(a), y = 25 * Math.sin(a), rr = r * Math.PI / 180;
+            e.setAttribute("cx", (80 + x * Math.cos(rr) - y * Math.sin(rr)).toFixed(2)); e.setAttribute("cy", (80 + x * Math.sin(rr) + y * Math.cos(rr)).toFixed(2)); }); } }, 1.65); })();
       tl.set("#s1-d", { opacity: 1, y: 0, filter: "blur(0px)" }, 2.57);
       tl.fromTo("#s1-d .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 2.57);
       tl.fromTo("#s1-d .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 2.69);
@@ -217,7 +261,11 @@
       tl.fromTo("#s1-e .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 3.97);
       tl.fromTo("#s1-e .txt", { scale: 1 }, { scale: 1.025, duration: 0.66, ease: "sine.out", immediateRender: false }, 3.75);
       tl.to("#s1-e", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 4.41);
-      TILE(tl, "#s1-t2", 3.75, 12);
+      // ficha de matrícula: tarjeta de interfaz que sube inclinada; se marca el check y se llenan sus líneas
+      LLEGA(tl, "#s1-t2", 3.75, 55);
+      tl.fromTo("#s1-t2 .ok", { scale: 0 }, { scale: 1, duration: 0.45, ease: "expo.out", immediateRender: false }, 4.0);
+      DIBUJA(tl, "#s1-t2 polyline", 3.97, 0.4);
+      tl.fromTo("#s1-t2 .l", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.out", stagger: 0.08, immediateRender: false }, 4.1);
       tl.set("#s1-f", { opacity: 1, y: 0, filter: "blur(0px)" }, 4.57);
       tl.fromTo("#s1-f .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.57);
       tl.fromTo("#s1-f .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 4.91);

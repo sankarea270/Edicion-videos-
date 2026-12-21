@@ -63,6 +63,36 @@
     .tile.vino { background: linear-gradient(160deg, #be629a 0%, #822459 52%, #56163b 100%); --sombra: rgba(86,22,59,.42); }
     .tile.naranja { background: linear-gradient(160deg, #ffad78 0%, #F57021 52%, #b94c0f 100%); --sombra: rgba(185,76,15,.42); }
     .tile.rojo { background: linear-gradient(160deg, #ff7a80 0%, #E51D27 52%, #9c1018 100%); --sombra: rgba(156,16,24,.42); }
+    /* v004 · apoyos sin baldosa: cada uno con su propio lenguaje (referencias de Habita) */
+    .ico { position: relative; flex: none; width: 160px; height: 160px; opacity: 0; }
+    .ico svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .fila .ico ~ .txt { max-width: 740px; }
+    .ln { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    /* tarjeta de interfaz (ficha de matrícula) */
+    .ficha { position: relative; flex: none; width: 150px; height: 178px; border-radius: 26px; background: linear-gradient(180deg, #ffffff, #eef1f6);
+      opacity: 0; box-shadow: 0 26px 50px rgba(0,0,0,.32), inset 0 0 0 2px rgba(255,255,255,.9); }
+    .ficha .ok { position: absolute; left: 39px; top: 22px; width: 72px; height: 72px; border-radius: 50%; background: #029C53;
+      box-shadow: 0 8px 18px rgba(2,156,83,.45); transform: scale(0); }
+    .ficha .ok svg { position: absolute; inset: 14px; width: 44px; height: 44px; overflow: visible; }
+    .ficha .l { position: absolute; left: 26px; height: 12px; border-radius: 6px; background: #c9d0db; transform-origin: 0 50%; transform: scaleX(0); }
+    /* corchetes de GRUPOS REDUCIDOS */
+    .brk { flex: none; width: 46px; height: 240px; overflow: visible; }
+    /* cifra grande con volumen (35) + 35 figuras de alumno */
+    #s5-cifra { position: absolute; left: 0; width: 1080px; top: 96px; height: 330px; display: flex; align-items: center; justify-content: center;
+      gap: 46px; z-index: 18; pointer-events: none; }
+    #s5-gente { display: grid; grid-template-columns: repeat(7, 30px); gap: 9px 8px; flex: none; }
+    #s5-gente svg { width: 30px; height: 34px; overflow: visible; opacity: 0; }
+    #s5-gente svg * { fill: currentColor; }
+    #s5-num { position: relative; flex: none; width: 380px; text-align: center; }
+    #s5-solo { display: block; font-weight: 600; font-style: italic; font-size: 62px; line-height: 1; color: #1D5BA6; opacity: 0; letter-spacing: -0.01em;
+      text-shadow: 0 4px 14px rgba(255,255,255,.6); margin-bottom: -6px; }
+    #s5-n35 { display: block; font-weight: 900; font-size: 250px; line-height: .86; letter-spacing: -0.06em; color: #029C53; opacity: 0;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 1px 1px 0 #017a41, 2px 2px 0 #017a41, 3px 3px 0 #01703c, 4px 4px 0 #016b3c, 5px 5px 0 #016437, 6px 6px 0 #015d33,
+        7px 7px 0 #01562f, 8px 8px 0 #014f2b, 9px 9px 0 #014827, 10px 10px 0 #014223, 22px 26px 34px rgba(0,0,0,.35); }
+    /* pin de Cusco con volumen y ondas */
+    .pin { position: relative; flex: none; width: 150px; height: 170px; opacity: 0; }
+    .pin svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
     /* confeti de estrellas de 8 puntas */
     .conf { position: absolute; width: 56px; height: 56px; opacity: 0; z-index: 3; overflow: visible; }
     /* transiciones */
@@ -133,6 +163,12 @@
                   { opacity: 1, y: 0, scale: 1, rotationX: 0, rotationY: 0, transformPerspective: 700, filter: "blur(0px)", duration: 0.75, ease: "expo.out", immediateRender: false }, t);
         tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.06, immediateRender: false }, t + 0.12);
         tl.fromTo(sel, { rotationY: 0, transformPerspective: 700 }, { rotationY: rot > 0 ? -10 : 10, transformPerspective: 700, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t + 0.75); };
+      // v004 · apoyo que llega sin baldosa: sube con desenfoque, inclinado en 3D, y se asienta (sin rebote)
+      const LLEGA = (tl, sel, t, rx = 40) => tl.fromTo(sel, { opacity: 0, y: 40, scale: 0.8, rotationX: rx, transformPerspective: 700, filter: "blur(10px)" },
+        { opacity: 1, y: 0, scale: 1, rotationX: 0, transformPerspective: 700, filter: "blur(0px)", duration: 0.7, ease: "expo.out", immediateRender: false }, t);
+      // dibuja trazos con pathLength=100
+      const DIBUJA = (tl, sel, t, dur = 0.7, st = 0.08) => tl.fromTo(sel, { strokeDasharray: "100 100", strokeDashoffset: 100 },
+        { strokeDashoffset: 0, duration: dur, ease: "power2.inOut", stagger: st, immediateRender: false }, t);
       const VELO = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, a);
         tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, b - 0.25); };
       // ---- entradas de los títulos grandes
