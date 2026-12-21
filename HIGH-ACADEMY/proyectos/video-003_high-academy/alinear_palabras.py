@@ -1,4 +1,4 @@
-"""High Academy vídeo 3 · alineado de palabras de las tres tomas (antes de montar).
+"""High Academy vídeo 3 · alineado de palabras de las tomas (antes de montar).
 
 Texto: Whisper medium en español, palabra por palabra (01_transcripcion/whisper/<toma>_whisper.json, whisper-cli -l es -ml 1),
 igual al de hyperframes transcribe (<toma>_palabras.json) en las tres tomas. Única corrección: «3» → «tres» (así lo dice).
@@ -28,12 +28,38 @@ PALABRAS = {
     # «Número 2, fichas y boletines actualizados.» (0,68–3,62 s)
     "T3V3": [("Número", 0.68, 1.30), ("2,", 1.68, 2.08), ("fichas", 2.14, 2.48), ("y", 2.48, 2.54), ("boletines", 2.54, 3.10),
              ("actualizados.", 3.12, 3.62)],
+    # T4V3 (llegó para la v002, 21-12-2026; 720p vertical): «Número 3, grupos reducidos, solo 35 alumnos por salón, y un
+    # ambiente motivador. No lo olvides, te espero en la academia más exclusiva del Cusco: High Academy.» (0,48–11,62 s)
+    # Frases ubicadas transcribiendo con Whisper medium cada tramo entre pausas (0,30–2,33 «Número 3 grupos reducidos»;
+    # 2,33–3,25 «solo 35»; 4,14–4,92 «por salón»; 4,90–5,82 «y un ambiente»; 5,60–6,80 «motivador»; 7,00–7,80 «No lo olvides»;
+    # 7,85–8,40 «te espero»; 9,62–10,62 «…clusiva del Cusco»; 10,30–11,70 «Cusco High Academy») y las sílabas por los valles
+    # de energía. Única corrección: «sólo» → «solo» (sin tilde, norma de la RAE desde 2010).
+    "T4V3": [("Número", 0.48, 0.88), ("3,", 0.92, 1.12), ("grupos", 1.30, 1.62), ("reducidos,", 1.62, 2.16), ("solo", 2.44, 2.72),
+             ("35", 2.80, 3.24), ("alumnos", 3.28, 3.96), ("por", 4.26, 4.44), ("salón,", 4.50, 4.80), ("y", 4.94, 5.02),
+             ("un", 5.02, 5.12), ("ambiente", 5.14, 5.60), ("motivador.", 5.64, 6.64), ("No", 7.04, 7.16), ("lo", 7.16, 7.26),
+             ("olvides,", 7.26, 7.70), ("te", 7.92, 8.02), ("espero", 8.16, 8.44), ("en", 8.50, 8.62), ("la", 8.62, 8.74),
+             ("academia", 8.80, 9.40), ("más", 9.46, 9.56), ("exclusiva", 9.64, 10.28), ("del", 10.36, 10.48),
+             ("Cusco:", 10.60, 10.76), ("High", 10.84, 11.06), ("Academy.", 11.20, 11.62)],
 }
-norm = lambda s: re.sub(r"[^\wáéíóúñ]", "", s.lower()).replace("3", "tres")
+norm = lambda s: re.sub(r"[^\wáéíóúñ]", "", s.lower()).replace("3", "tres").replace("sólo", "solo")
+
+
+def palabras_whisper(toma):
+    """Palabras de Whisper (-ml 1): un trozo sin espacio delante continúa la palabra anterior («redu»+«cidos»)."""
+    out = []
+    for s in json.load(open(T / "whisper" / f"{toma}_whisper.json"))["transcription"]:
+        t = s["text"]
+        if not t.strip():
+            continue
+        if t.startswith(" ") or not out:
+            out.append(t.strip())
+        else:
+            out[-1] += t.strip()
+    return out
 
 if __name__ == "__main__":
     for toma, pal in PALABRAS.items():
-        w = [s["text"].strip() for s in json.load(open(T / "whisper" / f"{toma}_whisper.json"))["transcription"] if s["text"].strip()]
+        w = palabras_whisper(toma)
         cola = [norm(x) for x in w][-len(pal):]
         assert cola == [norm(p[0]) for p in pal], (toma, cola)
         res = {"voz": [pal[0][1], pal[-1][2]], "palabras": [{"text": p, "start": a, "end": b} for p, a, b in pal]}

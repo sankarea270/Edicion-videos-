@@ -9,43 +9,51 @@
     .hh { position: absolute; inset: 0; transform: scale(1.03); }
     .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
     .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
-    /* palabra grande detrás de la cabeza */
-    .tras { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
+    .c { display: inline-block; }
+    /* título grande de la franja de cabecera (centrado, márgenes ≥ 80 px) */
+    .tit { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: .9; letter-spacing: -0.04em;
       white-space: nowrap; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,.18); }
-    .tras .c { display: inline-block; }
-    /* subtítulo a la altura del ombligo, palabra a palabra */
-    .sub { position: absolute; left: 60px; width: 960px; top: 1150px; text-align: center; color: #fff; font-weight: 800; font-size: 74px;
-      line-height: 1.05; letter-spacing: -0.01em; opacity: 0;
+    /* franja de cabecera: etiqueta + medalla (o etiqueta + título) como UN grupo centrado */
+    .hdr { position: absolute; left: 0; width: 1080px; top: 170px; height: 300px; display: flex; align-items: center; justify-content: center;
+      gap: 14px; z-index: 18; pointer-events: none; }
+    /* franja de subtítulo: [icono] + texto, centrados como un bloque; las palabras entran al ritmo de la voz */
+    .fila { position: absolute; left: 60px; width: 960px; top: 1160px; height: 170px; display: flex; align-items: center; justify-content: center;
+      gap: 26px; opacity: 0; z-index: 20; }
+    .fila .txt { color: #fff; font-weight: 800; font-size: 74px; line-height: 1.05; letter-spacing: -0.01em; text-align: center; max-width: 960px;
       text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
-    .sub .w { display: inline-block; opacity: 0; }
-    .sub b { color: #F9D14E; font-weight: 900; }
-    .velo { position: absolute; left: 0; top: 1010px; width: 1080px; height: 380px; pointer-events: none; opacity: 0; z-index: 15;
+    .fila .tile ~ .txt { max-width: 760px; }
+    .fila .w { display: inline-block; opacity: 0; }
+    .fila b { color: #F9D14E; font-weight: 900; }
+    .fila .big { font-weight: 900; font-size: 104px; line-height: .98; letter-spacing: -0.03em; text-align: left; }
+    .fila .big .c { opacity: 0; }
+    .velo { position: absolute; left: 0; top: 1055px; width: 1080px; height: 380px; pointer-events: none; opacity: 0; z-index: 15;
       background: radial-gradient(80% 50% at 50% 50%, rgba(12,10,30,.60) 0%, rgba(12,10,30,.55) 40%, rgba(12,10,30,.24) 72%, rgba(12,10,30,0) 100%); }
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #fff; }
     /* etiqueta amarilla de la marca, texto negro */
-    .chip { position: absolute; padding: 8px 30px 14px; border-radius: 20px; background: #F9D14E; color: #111; font-weight: 800;
-      font-size: 70px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; opacity: 0; z-index: 18;
+    .chip { position: relative; flex: none; padding: 8px 30px 14px; border-radius: 20px; background: #F9D14E; color: #111; font-weight: 800;
+      font-size: 66px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; opacity: 0;
       box-shadow: 0 6px 0 rgba(0,0,0,.12), 0 16px 36px rgba(0,0,0,.28); }
-    .chip .c { display: inline-block; }
-    /* medalla de número */
-    .med { position: absolute; width: 300px; height: 300px; opacity: 0; z-index: 18; }
+    /* medalla de número: disco con el color de la marca, cifra blanca, órbita punteada y 8 rayos con los colores del logo */
+    .med { position: relative; flex: none; width: 300px; height: 300px; margin: 0 -18px; opacity: 0; isolation: isolate; }
     .med .dis { position: absolute; left: 30px; top: 30px; width: 240px; height: 240px; border-radius: 50%;
       display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; font-size: 190px; line-height: 1;
       box-shadow: inset 0 8px 0 rgba(255,255,255,.28), inset 0 -12px 0 rgba(0,0,0,.22), 0 0 0 10px #fff, 0 24px 50px rgba(0,0,0,.35); }
     .med .dis span { display: block; transform: translateY(8px); text-shadow: 0 6px 18px rgba(0,0,0,.3); }
-    .med svg { position: absolute; inset: 0; width: 300px; height: 300px; overflow: visible; }
+    .med svg.o { position: absolute; inset: 0; width: 300px; height: 300px; overflow: visible; }
     .med .orb { fill: none; stroke: #fff; stroke-width: 7; stroke-dasharray: 3 21; stroke-linecap: round; filter: drop-shadow(0 2px 3px rgba(0,0,0,.45)); }
-    .rayos { position: absolute; overflow: visible; opacity: 0; z-index: 17; pointer-events: none; }
+    .rayos { position: absolute; overflow: visible; opacity: 0; pointer-events: none; }
     .rayos line { stroke-width: 18; stroke-linecap: round; }
-    /* baldosa 3D con icono de línea */
-    .tile { position: absolute; width: 190px; height: 190px; border-radius: 46px; opacity: 0; z-index: 12;
-      box-shadow: inset 0 6px 0 rgba(255,255,255,.30), inset 0 -10px 0 rgba(0,0,0,.20), 0 24px 46px rgba(0,0,0,.35); }
-    .tile svg { position: absolute; left: 28px; top: 28px; width: 134px; height: 134px; overflow: visible; }
+    .med .rayos { left: -140px; top: -140px; width: 580px; height: 580px; }   /* primero en el DOM: queda detrás del disco */
+    /* baldosa 3D con icono de línea (en línea con el subtítulo) */
+    .tile { position: relative; flex: none; width: 150px; height: 150px; border-radius: 38px; opacity: 0;
+      box-shadow: inset 0 5px 0 rgba(255,255,255,.30), inset 0 -8px 0 rgba(0,0,0,.20), 0 20px 40px rgba(0,0,0,.35); }
+    .tile svg { position: absolute; left: 22px; top: 22px; width: 106px; height: 106px; overflow: visible; }
     .tile svg * { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
     .tile.azul { background: linear-gradient(145deg, #5a8fd6 0%, #1D5BA6 55%, #133f76 100%); }
     .tile.verde { background: linear-gradient(145deg, #45c98a 0%, #029C53 55%, #01683a 100%); }
     .tile.vino { background: linear-gradient(145deg, #b2548b 0%, #822459 55%, #56163b 100%); }
     .tile.naranja { background: linear-gradient(145deg, #ffa064 0%, #F57021 55%, #b94c0f 100%); }
+    .tile.rojo { background: linear-gradient(145deg, #ff6a70 0%, #E51D27 55%, #9c1018 100%); }
     /* confeti de estrellas de 8 puntas */
     .conf { position: absolute; width: 56px; height: 56px; opacity: 0; z-index: 3; overflow: visible; }
     /* transiciones */
@@ -53,44 +61,50 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
 
-    #s5-zoom { position: absolute; inset: 0; transform-origin: 540px 900px; }
-    #s5-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(18px); }
-    /* parche de papel (zona vacía a la izquierda del logo) que tapa el logo impreso */
-    #s5-parche { position: absolute; left: 346px; top: 345px; width: 390px; height: 389px;
-      background: url("assets/img/cierre-high-academy.png") no-repeat; background-size: 1080px 1920px;
-      background-position: 54px -345px;
-      -webkit-mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); }
-    #s5-velo { position: absolute; inset: 0; background: #fff; opacity: .84; z-index: 3; }
-    #s5-logo { position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 4;
-      filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)); }
-    .brillo5 { position: absolute; top: -400px; left: -700px; width: 380px; height: 2800px; z-index: 5; pointer-events: none; opacity: .55;
-      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); transform: rotate(18deg); mix-blend-mode: soft-light; }
+    #s5-35 { position: relative; flex: none; display: flex; opacity: 0; filter: drop-shadow(0 10px 0 rgba(0,0,0,.10)) drop-shadow(0 18px 34px rgba(0,0,0,.28)); }
+    #s5-35 .win { position: relative; width: 140px; height: 220px; overflow: hidden; }
+    #s5-35 .col { position: absolute; left: 0; top: 0; width: 140px; }
+    #s5-35 .col i { display: block; height: 220px; font-style: normal; font-weight: 900; font-size: 220px; line-height: 220px; text-align: center;
+      color: #01683A; letter-spacing: -0.04em; }   /* verde de la marca, tono oscuro de las baldosas (contraste) */
+    #s5-ray { position: absolute; left: 350px; top: -40px; width: 580px; height: 580px; z-index: 17; }
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
 
-    <div id="s5-zoom">
-      <img id="s5-img" data-layout-allow-overflow src="assets/img/cierre-high-academy.png" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 04 de enero · 963 846 115">
-      <div id="s5-parche" data-layout-ignore></div>
-      <div id="s5-velo" data-layout-ignore></div>
-      <img id="s5-logo" src="assets/img/logo-high-academy_transparente.png" alt="" data-layout-allow-overlap>
-      <div class="brillo5" id="s5-b1" data-layout-ignore data-layout-allow-overflow></div>
-      <div class="brillo5" id="s5-b2" data-layout-ignore data-layout-allow-overflow></div>
+    <div class="wh" id="s5-w">
+    <div class="hh" id="s5-hh">
+      <div class="cam" id="s5-cam"><video id="s5-v" class="clip" data-start="0" data-duration="6.48" src="assets/video/m05_T4V3.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
     </div>
-    <div class="flash" id="s5-fl"></div>
+    <svg class="rayos" id="s5-ray" viewBox="0 0 540 540" style="" data-layout-allow-overlap data-layout-allow-occlusion><line x1="408.6" y1="327.4" x2="501.0" y2="365.7" stroke="#1D5BA6"/><line x1="327.4" y1="408.6" x2="365.7" y2="501.0" stroke="#029C53"/><line x1="212.6" y1="408.6" x2="174.3" y2="501.0" stroke="#E51D27"/><line x1="131.4" y1="327.4" x2="39.0" y2="365.7" stroke="#F9D14E"/><line x1="131.4" y1="212.6" x2="39.0" y2="174.3" stroke="#610074"/><line x1="212.6" y1="131.4" x2="174.3" y2="39.0" stroke="#9AC63F"/><line x1="327.4" y1="131.4" x2="365.7" y2="39.0" stroke="#F57021"/><line x1="408.6" y1="212.6" x2="501.0" y2="174.3" stroke="#8F331E"/></svg>
+    <div class="hdr"><div class="chip" id="s5-ch" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">n</span><span class="c">ú</span><span class="c">m</span><span class="c">e</span><span class="c">r</span><span class="c">o</span></div><div class="med" id="s5-m3" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion><svg class="rayos" viewBox="0 0 580 580" style="" data-layout-allow-overlap data-layout-allow-occlusion><line x1="451.7" y1="357.0" x2="539.4" y2="393.3" stroke="#1D5BA6"/><line x1="357.0" y1="451.7" x2="393.3" y2="539.4" stroke="#029C53"/><line x1="223.0" y1="451.7" x2="186.7" y2="539.4" stroke="#E51D27"/><line x1="128.3" y1="357.0" x2="40.6" y2="393.3" stroke="#F9D14E"/><line x1="128.3" y1="223.0" x2="40.6" y2="186.7" stroke="#610074"/><line x1="223.0" y1="128.3" x2="186.7" y2="40.6" stroke="#9AC63F"/><line x1="357.0" y1="128.3" x2="393.3" y2="40.6" stroke="#F57021"/><line x1="451.7" y1="223.0" x2="539.4" y2="186.7" stroke="#8F331E"/></svg><div class="dis" style="background:radial-gradient(circle at 35% 28%, rgba(255,255,255,.35), rgba(255,255,255,0) 45%), #029C53"><span>3</span></div><svg class="o" viewBox="0 0 300 300"><circle class="orb" cx="150" cy="150" r="146"/></svg></div></div>
+    <div class="hdr" style="gap:22px;top:120px;height:260px"><div class="chip" id="s5-solo" data-layout-allow-overlap data-layout-allow-safe-zone ><span class="c">s</span><span class="c">o</span><span class="c">l</span><span class="c">o</span></div><div id="s5-35" role="img" aria-label="35" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-overflow>
+      <div class="win" aria-hidden="true" data-layout-ignore><div class="col" id="s5-d1"><i>0</i><i>1</i><i>2</i><i>3</i></div></div>
+      <div class="win" aria-hidden="true" data-layout-ignore><div class="col" id="s5-d2"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div></div></div></div>
+    <svg class="conf" id="s5-k0" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#1D5BA6"/></svg>
+    <svg class="conf" id="s5-k1" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#029C53"/></svg>
+    <svg class="conf" id="s5-k2" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#E51D27"/></svg>
+    <svg class="conf" id="s5-k3" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#F9D14E"/></svg>
+    <svg class="conf" id="s5-k4" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#610074"/></svg>
+    <svg class="conf" id="s5-k5" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#9AC63F"/></svg>
+    <svg class="conf" id="s5-k6" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#F57021"/></svg>
+    <svg class="conf" id="s5-k7" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#8F331E"/></svg>
+    <svg class="conf" id="s5-k8" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#1D5BA6"/></svg>
+    <svg class="conf" id="s5-k9" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#029C53"/></svg>
+    <svg class="conf" id="s5-k10" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#E51D27"/></svg>
+    <svg class="conf" id="s5-k11" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#F9D14E"/></svg>
+    <svg class="conf" id="s5-k12" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#610074"/></svg>
+    <svg class="conf" id="s5-k13" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#9AC63F"/></svg>
+    <svg class="conf" id="s5-k14" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#F57021"/></svg>
+    <svg class="conf" id="s5-k15" viewBox="0 0 56 56" style="left:512px;top:1217px;z-index:19" data-layout-allow-overlap data-layout-allow-occlusion><polygon points="28.0,1.0 33.0,16.0 47.1,8.9 40.0,23.0 55.0,28.0 40.0,33.0 47.1,47.1 33.0,40.0 28.0,55.0 23.0,40.0 8.9,47.1 16.0,33.0 1.0,28.0 16.0,23.0 8.9,8.9 23.0,16.0" fill="#8F331E"/></svg>
+    <div class="velo" id="s5-velo"></div>
+    <div class="fila" id="s5-g" data-layout-allow-overlap data-layout-allow-safe-zone><div class="tile verde" id="s5-t1"><svg viewBox="0 0 100 100"><circle cx="50" cy="30" r="12"/><circle cx="22" cy="40" r="9"/><circle cx="78" cy="40" r="9"/><path d="M28 86 C28 60 72 60 72 86"/><path d="M6 80 C6 62 26 58 36 64"/><path d="M94 80 C94 62 74 58 64 64"/></svg></div>
+      <div class="txt big"><div id="s5-g1"><span class="c">G</span><span class="c">R</span><span class="c">U</span><span class="c">P</span><span class="c">O</span><span class="c">S</span></div><div id="s5-g2" style="color:#F9D14E"><span class="c">R</span><span class="c">E</span><span class="c">D</span><span class="c">U</span><span class="c">C</span><span class="c">I</span><span class="c">D</span><span class="c">O</span><span class="c">S</span></div></div></div>
+    <div class="fila" id="s5-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">alumnos</span> <span class="w w1">por</span> <span class="w w2"><b>salón</b></span></div></div>
+    <div class="fila" id="s5-c" data-layout-allow-overlap data-layout-allow-safe-zone><div class="tile naranja" id="s5-t2"><svg viewBox="0 0 100 100"><path d="M50 6 C66 18 72 40 66 64 L34 64 C28 40 34 18 50 6 Z"/><circle cx="50" cy="34" r="8"/><path d="M34 48 L20 66 L34 66"/><path d="M66 48 L80 66 L66 66"/><path d="M42 72 L50 92 L58 72"/></svg></div><div class="txt"><span class="w w0">y</span> <span class="w w1">un</span> <span class="w w2"><b>ambiente</b></span> <br> <span class="w w3"><b>motivador</b></span></div></div>
+    </div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      // entrada de cada toma: zoom que se asienta con desenfoque y destello corto
-      const ENTER = (tl, cams, fl, s0) => {
-        tl.fromTo(cams, { scale: s0 + 0.08, filter: "blur(8px)" }, { scale: s0, filter: "blur(0px)", duration: 0.32, ease: "expo.out", immediateRender: false }, 0);
-        if (fl) tl.fromTo(fl, { opacity: 0.5 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, 0); };
-      // palabra grande detrás de la cabeza: las letras suben con desenfoque y escala, una a una
-      const TRAS = (tl, sel, a, b, st = 0.035) => {
-        tl.set(sel, { opacity: 1 }, a);
-        tl.fromTo(sel + " .c", { opacity: 0, y: 130, scale: 1.25, filter: "blur(14px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)", stagger: st, immediateRender: false }, a);
-        tl.fromTo(sel, { scale: 1 }, { scale: 1.04, duration: Math.max(0.3, b - a - 0.25), ease: "none", immediateRender: false }, a + 0.05);
-        tl.to(sel, { opacity: 0, y: -24, filter: "blur(12px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
       // golpe de zoom sobre la cara, con temblor
       const PUNCH = (tl, cams, origin, a, s0, s1, d) => {
         tl.set(cams, { transformOrigin: origin }, a);
@@ -104,34 +118,117 @@
         tl.fromTo(sel + " .c", { opacity: 0, y: 20, filter: "blur(5px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.26, ease: "power3.out", stagger: 0.025, immediateRender: false }, a + 0.08);
         tl.to(sel, { opacity: 0, y: -16, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
       // medalla de número: entra girando con rebote; la órbita gira; 8 rayos con los colores del logo
-      const MED = (tl, sel, ray, a, b) => {
+      const MED = (tl, sel, a, b) => {
         tl.fromTo(sel, { opacity: 0, scale: 0.2, rotation: -200 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, a);
         tl.fromTo(sel + " .orb", { rotation: 0, svgOrigin: "150 150" }, { rotation: 140, svgOrigin: "150 150", duration: b - a, ease: "none", immediateRender: false }, a);
-        tl.fromTo(ray, { opacity: 1, scale: 0.35, rotation: -10 }, { opacity: 0, scale: 1.25, rotation: 12, duration: 0.6, ease: "power2.out", immediateRender: false }, a + 0.08);
+        tl.fromTo(sel + " .rayos", { opacity: 1, scale: 0.35, rotation: -10 }, { opacity: 0, scale: 1.25, rotation: 12, duration: 0.6, ease: "power2.out", immediateRender: false }, a + 0.08);
         tl.to(sel, { opacity: 0, scale: 0.7, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, b - 0.22); };
       // baldosa 3D: entra girando con rebote, el icono se dibuja y flota
       const TILE = (tl, sel, t, rot = -12) => {
-        tl.fromTo(sel, { opacity: 0, scale: 0.5, rotate: rot, y: 40 }, { opacity: 1, scale: 1, rotate: rot / 4, y: 0, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, t);
+        tl.fromTo(sel, { opacity: 0, scale: 0.4, rotate: rot }, { opacity: 1, scale: 1, rotate: rot / 4, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, t);
         tl.fromTo(sel + " svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.out", stagger: 0.05, immediateRender: false }, t + 0.1);
-        tl.to(sel, { y: -10, duration: 1.2, ease: "sine.inOut" }, t + 0.5); };
-      const TOUT = (tl, sel, t) => tl.to(sel, { opacity: 0, scale: 0.75, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, t);
+        tl.fromTo(sel + " svg", { y: 0 }, { y: -6, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t + 0.5); };
       const VELO = (tl, sel, a, b) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out", immediateRender: false }, a);
         tl.to(sel, { opacity: 0, duration: 0.25, ease: "power2.in" }, b - 0.25); };
+      // ---- entradas de los títulos grandes
+      // ZORRO: las letras caen desde arriba, girando, y rebotan una a una; salen subiendo en cascada
+      const DROP = (tl, sel, a, b) => {
+        tl.set(sel, { opacity: 1 }, a);
+        tl.fromTo(sel + " .c", { y: -620, rotation: (i) => (i % 2 ? 18 : -18), scaleY: 1.3 }, { y: 0, rotation: 0, scaleY: 1, duration: 0.6, ease: "bounce.out", stagger: 0.06, immediateRender: false }, a);
+        tl.fromTo(sel, { scale: 1 }, { scale: 1.04, duration: Math.max(0.2, b - a - 1.2), ease: "sine.inOut", immediateRender: false }, a + 0.88);
+        tl.to(sel + " .c", { y: -70, opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in", stagger: 0.025 }, b - 0.3); };
+      // VENTAJAS: una barra amarilla barre de izquierda a derecha, revela las letras y se recoge hacia la derecha
+      const BARRA = (tl, sel, a, b) => {
+        tl.set(sel + " .barra", { scaleX: 0, transformOrigin: "0% 50%" }, 0);
+        tl.set(sel, { opacity: 1 }, a);
+        tl.fromTo(sel + " .barra", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, transformOrigin: "0% 50%", duration: 0.2, ease: "power3.in", immediateRender: false }, a);
+        tl.fromTo(sel + " .c", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.24, ease: "power3.out", stagger: 0.018, immediateRender: false }, a + 0.17);
+        tl.fromTo(sel + " .barra", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, transformOrigin: "100% 50%", duration: 0.26, ease: "power3.out", immediateRender: false }, a + 0.2);
+        tl.to(sel, { opacity: 0, y: -18, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
+      // TOP: cae enorme y desenfocado, golpea y suelta dos ecos de contorno
+      const SLAM = (tl, sel, a, b) => {
+        tl.fromTo(sel, { opacity: 0, scale: 3.2, filter: "blur(18px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.in", immediateRender: false }, a);
+        tl.fromTo(sel + " .eco", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.6, duration: 0.5, ease: "power2.out", stagger: 0.09, immediateRender: false }, a + 0.24);
+        tl.fromTo(sel, { scale: 1 }, { scale: 1.05, duration: Math.max(0.3, b - a - 0.75), ease: "sine.inOut", immediateRender: false }, a + 0.45);
+        tl.to(sel, { opacity: 0, scale: 0.85, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, b - 0.2); };
+      // GRUPOS: las letras suben con rebote; REDUCIDOS: llegan separadas y se juntan (se «reducen»)
+      const SUBE = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, y: 70, rotation: 10 }, { opacity: 1, y: 0, rotation: 0, duration: 0.36, ease: "back.out(2)", stagger: 0.035, immediateRender: false }, a);
+      const JUNTA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, x: (i, el, arr) => (i - (arr.length - 1) / 2) * 75 }, { opacity: 1, x: 0, duration: 0.55, ease: "expo.out", immediateRender: false }, a);
+      // sello: la palabra se estampa (grande → tamaño real) y tiembla
+      const SELLO = (tl, sel, a, rot = -3) => {
+        tl.fromTo(sel, { opacity: 0, scale: 2.6, rotation: rot - 10 }, { opacity: 1, scale: 1, rotation: rot, duration: 0.16, ease: "power3.in", immediateRender: false }, a);
+        tl.fromTo(sel, { x: 0 }, { x: 7, duration: 0.03, ease: "none", yoyo: true, repeat: 3, immediateRender: false }, a + 0.16); };
+      // EXCLUSIVA: las letras giran en 3D una a una
+      const GIRA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, rotationX: -95, transformPerspective: 600, y: 24 }, { opacity: 1, rotationX: 0, transformPerspective: 600, y: 0, duration: 0.42, ease: "back.out(1.8)", stagger: 0.03, immediateRender: false }, a);
 
-      tl.fromTo("#s5-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
-      tl.fromTo("#s5-img", { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);
-      tl.fromTo("#s5-velo", { opacity: 0.84 }, { opacity: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, 0.85);
-      tl.fromTo("#s5-logo", { x: -1, y: 421, scale: 0.2, rotation: -260, opacity: 0 },
-                { scale: 2.3, rotation: 0, opacity: 1, duration: 0.7, ease: "back.out(1.6)", immediateRender: false }, 0.05);
-      tl.to("#s5-logo", { scale: 2.45, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.62);
-      tl.to("#s5-logo", { x: 0, y: 0, scale: 1, rotation: 360, duration: 0.55, ease: "power3.inOut" }, 0.9);
-      tl.to("#s5-logo", { scale: 1.14, duration: 0.1, ease: "power2.out" }, 1.45);
-      tl.to("#s5-logo", { scale: 1, duration: 0.45, ease: "elastic.out(1, 0.45)" }, 1.55);
-      tl.to("#s5-logo", { rotation: 368, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 3 }, 2.0);
-      tl.to("#s5-logo", { scale: 1.05, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 3 }, 2.3);
-      tl.fromTo("#s5-zoom", { scale: 1.0 }, { scale: 1.07, duration: 8.0, ease: "sine.inOut", immediateRender: false }, 0);
-      tl.fromTo("#s5-b1", { x: 0 }, { x: 2100, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 1.6);
-      tl.fromTo("#s5-b2", { x: 0 }, { x: 2100, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 4.6);
+      // barrido vertical de entrada (viene de la ventaja 2)
+      tl.fromTo("#s5-w", { y: 300, scale: 1.12, filter: "blur(24px)" }, { y: 0, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out", immediateRender: false }, 0);
+      tl.fromTo(["#s5-cam"], { scale: 1.0 }, { scale: 1.05, duration: 2.44, ease: "none", immediateRender: false }, 0);
+      CHIP(tl, "#s5-ch", 0.12, 2.0);
+      MED(tl, "#s5-m3", 0.56, 2.0);
+      VELO(tl, "#s5-velo", 0.94, 6.48);
+      // GRUPOS REDUCIDOS (titular de la ventaja, en la franja del subtítulo)
+      tl.set("#s5-g", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.94);
+      TILE(tl, "#s5-t1", 0.94);
+      SUBE(tl, "#s5-g1", 0.94);
+      JUNTA(tl, "#s5-g2", 1.26);
+      tl.to("#s5-g", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, 2.8);
+      // solo 35: etiqueta y contador de rodillo 00 → 35
+      CHIP(tl, "#s5-solo", 2.08, 4.56);
+      tl.fromTo("#s5-35", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)", immediateRender: false }, 2.34);
+      tl.fromTo("#s5-d1", { y: 0 }, { y: -660, duration: 0.6, ease: "power3.out", immediateRender: false }, 2.44);
+      tl.fromTo("#s5-d2", { y: 0 }, { y: -3300, duration: 0.6, ease: "power3.out", immediateRender: false }, 2.44);
+      tl.fromTo("#s5-35", { scale: 1 }, { scale: 1.14, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 3.04);
+      tl.fromTo("#s5-ray", { opacity: 1, scale: 0.4, rotation: -10 }, { opacity: 0, scale: 1.3, rotation: 12, duration: 0.6, ease: "power2.out", immediateRender: false }, 3.06);
+      tl.to("#s5-35", { opacity: 0, y: -20, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 4.36);
+      PUNCH(tl, ["#s5-cam"], "540px 620px", 3.04, 1.05, 1.12, 0.4);
+      tl.set("#s5-b", { opacity: 1, y: 0, filter: "blur(0px)" }, 2.92);
+      tl.fromTo("#s5-b .w0", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 2.92);
+      tl.fromTo("#s5-b .w1", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 3.9);
+      tl.fromTo("#s5-b .w2", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.14);
+      tl.to("#s5-b", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.1, ease: "power2.in" }, 4.48);
+      // y un ambiente motivador: cohete y confeti de estrellas
+      tl.set("#s5-c", { opacity: 1, y: 0, filter: "blur(0px)" }, 4.58);
+      tl.fromTo("#s5-c .w0", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.58);
+      tl.fromTo("#s5-c .w1", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.66);
+      tl.fromTo("#s5-c .w2", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 4.78);
+      tl.fromTo("#s5-c .w3", { opacity: 0, y: 28, scale: 0.9, filter: "blur(6px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, 5.28);
+      tl.to("#s5-c", { opacity: 0, y: -12, filter: "blur(6px)", duration: 0.1, ease: "power2.in" }, 6.38);
+      TILE(tl, "#s5-t2", 4.58, 12);
+      tl.fromTo("#s5-t2 svg", { x: 0 }, { x: 2, duration: 0.05, ease: "none", yoyo: true, repeat: 9, immediateRender: false }, 5.28);
+      tl.fromTo("#s5-k0", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 276, y: 41, scale: 0.55, rotation: 180, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.330);
+      tl.to("#s5-k0", { y: 131, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.050);
+      tl.fromTo("#s5-k1", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -361, y: 196, scale: 0.78, rotation: 220, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.342);
+      tl.to("#s5-k1", { y: 286, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.062);
+      tl.fromTo("#s5-k2", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 87, y: -276, scale: 1.01, rotation: 260, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.354);
+      tl.to("#s5-k2", { y: -186, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.074);
+      tl.fromTo("#s5-k3", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 224, y: 366, scale: 0.64, rotation: 300, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.366);
+      tl.to("#s5-k3", { y: 456, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.086);
+      tl.fromTo("#s5-k4", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -369, y: -115, scale: 0.86, rotation: 340, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.378);
+      tl.to("#s5-k4", { y: -25, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.098);
+      tl.fromTo("#s5-k5", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 279, y: -98, scale: 1.09, rotation: 180, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.390);
+      tl.to("#s5-k5", { y: -8, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.110);
+      tl.fromTo("#s5-k6", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -190, y: 346, scale: 0.72, rotation: 220, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.402);
+      tl.to("#s5-k6", { y: 436, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.122);
+      tl.fromTo("#s5-k7", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -107, y: -290, scale: 0.95, rotation: 260, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.414);
+      tl.to("#s5-k7", { y: -200, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.134);
+      tl.fromTo("#s5-k8", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 438, y: 216, scale: 0.58, rotation: 300, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.426);
+      tl.to("#s5-k8", { y: 306, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.146);
+      tl.fromTo("#s5-k9", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -405, y: 76, scale: 0.81, rotation: 340, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.438);
+      tl.to("#s5-k9", { y: 166, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.158);
+      tl.fromTo("#s5-k10", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 186, y: -225, scale: 1.04, rotation: 180, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.450);
+      tl.to("#s5-k10", { y: -135, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.170);
+      tl.fromTo("#s5-k11", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 61, y: 397, scale: 0.66, rotation: 220, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.462);
+      tl.to("#s5-k11", { y: 487, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.182);
+      tl.fromTo("#s5-k12", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -291, y: -208, scale: 0.89, rotation: 260, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.474);
+      tl.to("#s5-k12", { y: -118, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.194);
+      tl.fromTo("#s5-k13", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 288, y: -10, scale: 1.12, rotation: 300, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.486);
+      tl.to("#s5-k13", { y: 80, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.206);
+      tl.fromTo("#s5-k14", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: -309, y: 262, scale: 0.75, rotation: 340, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.498);
+      tl.to("#s5-k14", { y: 352, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.218);
+      tl.fromTo("#s5-k15", { opacity: 1, x: 0, y: 0, scale: 0.2, rotation: 0 }, { x: 16, y: -293, scale: 0.98, rotation: 180, duration: 0.7, ease: "power3.out", immediateRender: false }, 5.510);
+      tl.to("#s5-k15", { y: -203, opacity: 0, duration: 0.55, ease: "power1.in" }, 6.230);
+      tl.fromTo(["#s5-cam"], { scale: 1.05 }, { scale: 1.1, duration: 1.9, ease: "sine.inOut", immediateRender: false }, 4.58);
       window.__timelines["s5"] = tl;
     })();
   </script>

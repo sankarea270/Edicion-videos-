@@ -41,7 +41,25 @@
    "salida": 3.74,
    "inicio": 10.92,
    "duracion": 3.24
+  },
+  {
+   "seg": 5,
+   "toma": "T4V3",
+   "clip": "m05_T4V3",
+   "entrada": 0.36,
+   "salida": 6.84,
+   "inicio": 14.16,
+   "duracion": 6.48
+  },
+  {
+   "seg": 6,
+   "toma": "T4V3",
+   "clip": "m06_T4V3",
+   "entrada": 6.94,
+   "salida": 11.76,
+   "inicio": 20.64,
+   "duracion": 4.82
   }
  ],
- "fin_voz": 14.16
+ "fin_voz": 25.46
 }
