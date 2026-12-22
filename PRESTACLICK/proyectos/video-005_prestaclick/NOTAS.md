@@ -77,3 +77,15 @@
   - «prestarte» dura 1,03 s, menos de los 2 s que pide el check, pero la imagen de cierre lo remata.
 - **Render** `04_versiones/v001.mp4`: 1080×1920, 30 fps, 27,30 s, −14,2 LUFS, pico −3,1 dBFS.
   Fotogramas de control en `05_revision/render_v001.jpg`.
+
+## v002 (22-12-2026) — en revisión
+- Correcciones del cliente sobre la v001 aprobada: «Seg 0:24 – quitar la parte de la animación del logo "P" que sale; cambiar la
+  música de fondo por la subida; subir más y mejorar el volumen de la voz»; entrega en alta resolución.
+- Se quitó el zoom a través del isotipo (la «P» azul que crecía y giraba) y el iris azul del cierre. Ahora S6 se funde en un velo
+  crema de 0,24 s y la imagen de cierre aparece desde él (0,45 s) con su asentamiento. La perilla del deslizador conserva su
+  isotipo pequeño (`construir_v002.py`).
+- Música «Pop Pop Music» de Gr0za (archivo del usuario, `02_recursos/audio/musica/usuario_gr0za-pop-pop-music-627566.mp3`), desde el inicio.
+- Voz (`mezcla_v002.py`): EQ (250 Hz −2 dB, 3,5 kHz +2,5 dB, agudos +1,5 dB), compresión suave 2,5:1, +4 dB (antes +1,5);
+  música 1 dB más baja mientras habla. Tramo hablado −12,0 LUFS (antes −13,8).
+- check: 0 errores. Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~26 Mbps, 27,30 s,
+  −12,4 LUFS, pico −2,5 dBFS.

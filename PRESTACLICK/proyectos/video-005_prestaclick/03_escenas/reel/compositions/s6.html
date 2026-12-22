@@ -278,8 +278,7 @@
         <div class="perilla" id="s6-per"><i></i></div></div>
       <div class="rip" id="s6-rip" style="left:824px;top:1330px" data-layout-allow-overlap></div>
     </div>
-    <div class="azulz" id="s6-az"></div>
-    <img class="isoz" id="s6-isoz" src="assets/img/isotipo-prestaclick_transparente.png" alt="">
+    <div class="azulz" id="s6-az" style="background:#F8F7F4"></div>
     <div class="pers v cubre" id="s6-p" data-layout-allow-overlap data-layout-allow-occlusion><i style="left:0px" data-layout-allow-overflow></i><i style="left:135px" data-layout-allow-overflow></i><i style="left:270px" data-layout-allow-overflow></i><i style="left:405px" data-layout-allow-overflow></i><i style="left:540px" data-layout-allow-overflow></i><i style="left:675px" data-layout-allow-overflow></i><i style="left:810px" data-layout-allow-overflow></i><i style="left:945px" data-layout-allow-overflow></i></div>
     <div class="flash" id="s6-fl"></div>
   </div>
@@ -388,11 +387,8 @@
       tl.fromTo("#s6-lle", { scaleX: 0 }, { scaleX: 1, duration: 0.86, ease: "power2.inOut", immediateRender: false }, 2.14);
       tl.fromTo("#s6-per", { scale: 1 }, { scale: 1.16, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.02);
       tl.fromTo("#s6-rip", { opacity: 1, scale: 0.6 }, { opacity: 0, scale: 1.9, duration: 0.45, ease: "power2.out", immediateRender: false }, 3.04);
-      // cierre: zoom a través del isotipo
-      tl.fromTo("#s6-per i", { opacity: 1 }, { opacity: 0, duration: 0.02, ease: "none", immediateRender: false }, 3.66);
-      tl.fromTo("#s6-isoz", { opacity: 1, x: 426, y: 417, scale: 0.28, rotate: 0, transformOrigin: "19% 65%" }, { x: 0, y: 0, scale: 1.3, rotate: -6, duration: 0.26, ease: "power3.inOut", immediateRender: false }, 3.66);
-      tl.to("#s6-isoz", { scale: 16, rotate: 0, duration: 0.22, ease: "power3.in", transformOrigin: "19% 65%" }, 3.94);
-      tl.fromTo("#s6-az", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none", immediateRender: false }, 4.08);
+      // v002: sin la «P» que crece; la escena se funde en un velo crema (color de la imagen de cierre)
+      tl.fromTo("#s6-az", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power2.in", immediateRender: false }, 3.92);
       window.__timelines["s6"] = tl;
     })();
   </script>

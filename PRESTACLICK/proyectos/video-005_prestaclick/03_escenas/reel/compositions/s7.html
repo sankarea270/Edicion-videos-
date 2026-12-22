@@ -255,14 +255,12 @@
 
     #root { background: #F8F7F4; }
     #s7-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
-    #s7-az { opacity: 1; clip-path: circle(80% at 50% 50%); }
-    #s7-iso { opacity: 1; transform: scale(1.4); }
+    #s7-az { opacity: 1; background: #F8F7F4; }
   </style>
   <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
 
     <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-prestaclick.png" alt="¡Te prestamos en un click! Obtén efectivo dejando tus artículos en garantía · Contáctanos 917 661 758 · Prestaclick">
     <div class="azulz" id="s7-az"></div>
-    <img class="isoz" id="s7-iso" src="assets/img/isotipo-prestaclick_transparente.png" alt="">
   </div>
   <script>
     (function () {
@@ -341,9 +339,8 @@
       // pegatina que se estampa
       const PEGA = (tl, sel, t, r) => tl.fromTo(sel, { opacity: 0, scale: 1.8, rotate: r * 4 }, { opacity: 1, scale: 1, rotate: r, duration: 0.2, ease: "power3.in", immediateRender: false }, t);
 
-      // el azul del isotipo se cierra en un iris y descubre la imagen de cierre
-      tl.fromTo("#s7-az", { clipPath: "circle(80% at 50% 50%)" }, { clipPath: "circle(0% at 50% 50%)", duration: 0.55, ease: "power3.inOut", immediateRender: false }, 0);
-      tl.fromTo("#s7-iso", { opacity: 1, scale: 1.4, rotate: 0 }, { opacity: 0, scale: 0, rotate: 40, duration: 0.5, ease: "power3.inOut", immediateRender: false }, 0.06);
+      // v002: el velo crema se disuelve y descubre la imagen de cierre (sin iris ni isotipo)
+      tl.fromTo("#s7-az", { opacity: 1 }, { opacity: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, 0);
       tl.fromTo("#s7-img", { scale: 1.1 }, { scale: 1.0, duration: 0.7, ease: "expo.out", immediateRender: false }, 0);
       tl.to("#s7-img", { scale: 1.03, duration: 2.8, ease: "none" }, 0.7);
       window.__timelines["s7"] = tl;
