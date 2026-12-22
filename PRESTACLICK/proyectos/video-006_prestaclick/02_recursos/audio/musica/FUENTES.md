@@ -8,3 +8,6 @@
 - Se usa desde 2,68 s: el relleno de la pista (24,7–26,7 s) cae bajo «así es, Prestaclick» y el ritmo vuelve (27,17 s)
   justo con la imagen de cierre.
 - Niveles, los mismos de los vídeos 2–5: −12,3 LUFS −3 dB, −7 dB bajo la voz, −4 dB más mientras habla y −3 dB en el cierre.
+
+- `usuario_ikoliks_aj-upbeat-pop-music-423118.mp3` — «Upbeat Pop Music» de Ikoliks_aj (151 s). Fuente: archivo enviado por el
+  usuario el 22-12-2026 para el vídeo 6 v002. Se usa desde 17,02 s.

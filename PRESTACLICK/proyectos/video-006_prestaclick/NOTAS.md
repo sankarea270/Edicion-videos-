@@ -77,3 +77,13 @@
   iniciales de GSAP. Ahora `comp6()` lo repite en los finales y el titular «pagar» ya no toca el pelo.
 - **Render** `04_versiones/v001.mp4`: 1080×1920, 30 fps, 27,97 s, −14,0 LUFS, pico −3,2 dBFS.
   Fotogramas de control en `05_revision/render_v001.jpg`.
+
+## v002 (22-12-2026) — en revisión
+- Correcciones del cliente: «cambiar la música de fondo por la música subida; subir más y mejorar el volumen de la voz»;
+  entrega en alta resolución.
+- Música «Upbeat Pop Music» de Ikoliks_aj (archivo del usuario, `02_recursos/audio/musica/usuario_ikoliks_aj-upbeat-pop-music-423118.mp3`),
+  desde 17,02 s (golpe de entrada del ritmo completo).
+- Voz (`mezcla_v002.py`): EQ (250 Hz −2 dB, 3,5 kHz +2,5 dB, agudos +1,5 dB), compresión suave 2,5:1, +4 dB (antes +1,5);
+  música 1 dB más baja mientras habla. Tramo hablado −11,7 LUFS (antes −13,6).
+- Imagen igual que la v001 (`construir_v002.py` solo cambia el audio). check: 0 errores.
+- Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~27 Mbps, 27,97 s, −12,2 LUFS, pico −3,0 dBFS.
