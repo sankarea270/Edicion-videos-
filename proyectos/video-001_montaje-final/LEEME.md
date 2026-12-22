@@ -72,3 +72,17 @@
 
 ## v010 (19-12-2026)
 - Tarjetas del carrusel verticales con la proporción del reel (9:16, 300×533) y separadas entre sí (radio 400, hueco ≈ 85 px); mismo cilindro recto y sincronizado. Imágenes `assets/img/carrusel/*_v10.jpg`. Render `04_versiones/v010.mp4` (62,5 s, −13,7 LUFS, pico −1,0 dBFS); check 0 errores; snapshots `05_revision/snapshots/v010`.
+
+## v011 (pedido del 22-12-2026, en preparación)
+Correcciones del cliente («Video 01 Habita.pe»):
+1. Música: la del usuario (`02_recursos/audio/musica_usuario/nastelbom-funky-412552.mp3`).
+2. Las tomas del montaje no son las colorizadas de la carpeta «VIDEO 01». Tomas colorizadas recibidas en
+   `brutos/video-001_tomas-colorizadas/` (T1, T3–T6 4K verticales; T2 off 4K horizontal). Comprobación: son las mismas
+   que `../video-001_material-v1/00_fuente_1080/` (mismo color y tiempos, diferencia media 1,2/255), pero el montaje del
+   usuario (`final_9x16.mp4`) usa otra versión: más fría y menos saturada, y reencuadrada. Para cumplir hay que rehacer
+   las partes del presentador desde las tomas colorizadas (con los rótulos rehechos encima), no desde el montaje.
+3. 0:02 — agregar las tres imágenes del usuario (`02_recursos/imagenes/usuario_v011/Video_*f.jpg`).
+4. 0:07 — agregar una o varias fotos que entren con un efecto (`Foto_1–3.jpg`).
+5. 0:56 — quitar el cierre del montaje («¿Quieres vender tu propiedad en Cusco?»): queda solo la imagen de cierre.
+6. Bajar efectos y música, subir la voz.
+7. Imagen de cierre oficial nueva: `../../MARCA-HABITA/cierre/cierre-habita.png` (928 240 004 / 917 442 678).

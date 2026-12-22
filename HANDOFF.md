@@ -14,6 +14,8 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 | 2b · Vídeo 2 material V2 | `proyectos/video-002_material-v2/` | — | **ENTREGADO v005** (`entregas/video-02_habita-material-v2_v005.mp4`, aprobado 19-12-2026) (sin estrellas decorativas; correcciones 18-12: «agente» sin tapar rostro, CRM en portátil, chat cliente→Habita, 3 imágenes del usuario, isotipo centrado al ombligo, efectos/música −2 dB, voz +2 dB). Generador `03_escenas/reel/construir_v005.py`, audio `02_recursos/audio/mezcla_v003.py`. Notas `05_revision/NOTAS.md`. |
 | 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
 
+Imagen de cierre oficial de Habita desde el 22-12-2026: `MARCA-HABITA/cierre/cierre-habita.png` (ver `MARCA-HABITA/LEEME.md`). Vídeo 1: correcciones v011 recibidas el 22-12-2026 (ver `proyectos/video-001_montaje-final/LEEME.md`).
+
 Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
 
 ## Espacio Prestaclick (cliente nuevo)
