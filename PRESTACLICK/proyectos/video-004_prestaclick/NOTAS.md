@@ -59,3 +59,13 @@
   - «te prestamos en un click» dura menos de 2 s, pero la imagen de cierre lo repite.
 - **Render** `04_versiones/v001.mp4`: 1080×1920, 30 fps, 27,43 s, −14,1 LUFS, pico −3,1 dBFS.
   Fotogramas de control en `05_revision/render_v001.jpg`.
+
+## v002 (22-12-2026) — en revisión
+- Pedido: «procede con el siguiente vídeo 4, máxima resolución» con la música que pasó el usuario. Mismas correcciones de
+  audio que el vídeo 3 v002 (el vídeo 4 no tiene icono de audífonos).
+- Música «Summer Fever» de Twisterium (archivo del usuario, `02_recursos/audio/musica/usuario_twisterium-summer-fever-644053.mp3`),
+  desde su primer golpe (0,12 s). Es la misma canción que el usuario dio para High Academy vídeo 3.
+- Voz (`mezcla_v002.py`): EQ (250 Hz −2 dB, 3,5 kHz +2,5 dB, agudos +1,5 dB), compresión suave 2,5:1, +4 dB (antes +1,5);
+  música 1 dB más baja mientras habla. Tramo hablado −11,8 LUFS (antes −13,7).
+- Imagen igual que la v001 (`construir_v002.py` solo cambia el audio). check: 0 errores.
+- Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~24 Mbps, 27,43 s, −12,2 LUFS, pico −2,9 dBFS.
