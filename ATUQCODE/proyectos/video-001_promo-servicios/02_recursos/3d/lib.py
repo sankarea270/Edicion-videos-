@@ -6,7 +6,7 @@ def lin(h):
     h=h.lstrip("#"); c=[int(h[i:i+2],16)/255 for i in (0,2,4)]; return tuple((x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x in c)+(1,)
 def nueva(w=1080,h=1920,samples=28,transp=True,mundo=.55):
     bpy.ops.wm.read_factory_settings(use_empty=True); s=bpy.context.scene
-    s.render.engine="CYCLES"; s.cycles.device="CPU"; s.cycles.samples=int(samples*.5); s.cycles.use_adaptive_sampling=True; s.cycles.adaptive_threshold=.07; s.cycles.denoising_quality="BALANCED"; s.cycles.use_denoising=True; s.cycles.denoiser="OPENIMAGEDENOISE"
+    s.render.engine="CYCLES"; s.cycles.device="CPU"; s.cycles.samples=int(samples*.42); s.cycles.use_adaptive_sampling=True; s.cycles.adaptive_threshold=.07; s.cycles.denoising_quality="BALANCED"; s.cycles.use_denoising=True; s.cycles.denoiser="OPENIMAGEDENOISE"
     s.cycles.max_bounces=3; s.cycles.diffuse_bounces=1; s.cycles.glossy_bounces=2; s.cycles.transmission_bounces=1; s.cycles.caustics_reflective=False; s.cycles.caustics_refractive=False; s.cycles.use_light_tree=False; s.cycles.adaptive_min_samples=6; s.cycles.transparent_max_bounces=8; s.render.use_persistent_data=True
     s.render.resolution_x=w; s.render.resolution_y=h; s.render.film_transparent=transp; s.view_settings.view_transform="Standard"; s.render.fps=30
     s.render.image_settings.file_format="PNG"; s.render.image_settings.color_mode="RGBA" if transp else "RGB"; s.render.image_settings.compression=30
