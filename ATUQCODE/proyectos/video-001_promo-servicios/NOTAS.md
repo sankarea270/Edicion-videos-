@@ -26,7 +26,7 @@ incluye música de fondo, voz hombre, somos de Cusco», con 4 referencias de Pin
   (nombre propio). Pendiente de que el usuario confirme la pronunciación de «Atuq Code».
 - Avisos aceptados: contacto del cierre entre y 1214 y 1420 (el margen más estricto de Reels/TikTok lo marca), y «a tu marca» 0,6 s en pantalla (lo dice la voz).
 
-## v002 · Navidad (en producción)
+## v002 · Navidad (enviada, en revisión)
 **Pedido (23-12-2026):** «me gusta pero podrías darle el toque navideño, estilo navideño, recuerda que es Navidad; al final no incluyas el número, solo redes y demás».
 - **Igual que v001:** guion, tiempos, tipografía, música y composición. Dura 36,8 s (1 s más por el saludo).
 - **3D navideño** (`02_recursos/3d/navidad/`: `nav.py` con las piezas, `patch.py` crea `esc_nav.py` desde `esc.py`): gorro rojo en el gato (cuelga del hueso de la cabeza),
@@ -35,3 +35,6 @@ incluye música de fondo, voz hombre, somos de Cusco», con 4 referencias de Pin
 - **Cierre:** «feliz navidad», atuqcode.com, Instagram @atuqcodesite, Facebook «Atuq Code» y Cusco, Perú. **Sin número de teléfono.** Redes tomadas de `social.ts` de la web.
 - **Audio** (`mezcla_v002.py`): cascabeles y caja de música propios con «Jingle Bells» (J. L. Pierpont, 1857, dominio público); bajan solos mientras se habla.
   «¡Feliz Navidad!» con la misma voz sintética (Qwen3-TTS Base usando como referencia nuestra propia toma `na1.wav`, `gen_navidad.py`).
+- **Control de calidad del render** (`04_versiones/v002.mp4`, 48,9 MB, no está en git): 1080×1920, 30 fps, 36,8 s, −14,1 LUFS, pico −1,3 dBFS, `check` con 0 errores,
+  sin cuadros negros ni congelados; transcrito el audio final: coincide con el guion y termina en «Feliz Navidad».
+- Para regenerar el 3D: `patch.py` → `esc_nav.py`, `cola.sh` y `cola2.sh` (≈1 h 15), `codificar_nav.py` y `construir_v002.py`.
