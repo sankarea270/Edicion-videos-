@@ -15,12 +15,11 @@ r('def ico(n):','''def guirnalda(i, y=0):   # luces cálidas colgadas del borde 
             b += f'<g class="bo b{k % 3}"><circle cx="{x:.0f}" cy="{q + 20:.0f}" r="44" fill="url(#hal)"/><rect x="{x - 6:.0f}" y="{q - 4:.0f}" width="12" height="14" rx="3" fill="#2a2d33"/><ellipse cx="{x:.0f}" cy="{q + 22:.0f}" rx="12" ry="16" fill="#ffd08a"/></g>'; k += 1
     return f'<svg class="gui" id="{i}" viewBox="0 0 1080 260" style="top:{y}px" aria-hidden="true"><defs><radialGradient id="hal"><stop offset="0" stop-color="#ffb95e" stop-opacity=".62"/><stop offset=".45" stop-color="#ff9d3a" stop-opacity=".2"/><stop offset="1" stop-color="#ff9d3a" stop-opacity="0"/></radialGradient></defs><path d="{d}" fill="none" stroke="#2a2d33" stroke-width="5"/>{b}</svg>'
 def ico(n):''')
-r('.velo {{','.gui {{ position: absolute; left: 0; width: 1080px; height: 260px; overflow: visible; }} #nieve {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 8; pointer-events: none; }} #hilo {{ position: absolute; left: 538px; top: -40px; width: 4px; height: 640px; background: #24262b; opacity: 0; }}\n.velo {{')
+r('.velo {{','.gui {{ position: absolute; left: 0; width: 1080px; height: 260px; overflow: visible; }} #nieve {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 8; pointer-events: none; }}\n.velo {{')
 # gato grande: hueco para el gorro bajo el titular
 r('"left:-54px;top:470px;width:1188px;height:1430px"','"left:-13px;top:560px;width:1106px;height:1331px"',2)
 # adorno: el hilo sigue hasta arriba
-r('{fan("f10", "idea", -70, 860, 860)}','{fan("f10", "idea", -70, 860, 860)}<div id="hilo"></div>')
-r('OUT("p4 p5", C.esc - .3, .16);','ft("#hilo", {{ opacity: 0, scaleY: 0, transformOrigin: "50% 0%" }}, {{ opacity: 1, scaleY: 1, duration: .3, ease: "power3.out" }}, C.idea + 95 / 30); OUT("p4 p5", C.esc - .3, .16);')
+r('"por ti", M - 8, 480, 190, "a"','"por ti", M - 8, 484, 168, "a"'); r('left:0;top:500px;width:1080px;height:1400px','left:0;top:522px;width:1080px;height:1400px')
 # contacto y cierre
 r('<div class="sc azu" id="s11">','<div class="sc azu" id="s11">{guirnalda("gu1")}')
 r('{t("r1", "software y diseño a medida", 0, 908, 58, "s c")}','{t("r1", "feliz navidad", 0, 902, 150, "c")}{guirnalda("gu2")}')
@@ -47,3 +46,4 @@ const re = {{ s: 0 }}; tl.fromTo(re, {{ s: 0 }}, {{ s: FIN, duration: FIN, ease:
 window.__timelines["main"] = tl;''')
 r('NAV = {NAV};','NAV = {NAV}, PU = {J["pulso"]};')
 open(A+"reel_v002/construir_v002.py","w").write(t)
+t=open(A+"reel_v002/construir_v002.py").read(); r("MX, MY = 534, 1670, 932, 1395","MX, MY = 534, 1670, 978, 1410"); open(A+"reel_v002/construir_v002.py","w").write(t)

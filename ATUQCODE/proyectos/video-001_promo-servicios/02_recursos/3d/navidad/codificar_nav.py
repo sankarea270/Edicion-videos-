@@ -13,6 +13,7 @@ for n in sys.argv[3:]:
     r = np.ones((h, w), np.float32)
     if ab: r *= np.clip((h - 1 - np.arange(h)) / ab, 0, 1)[:, None] ** 1.2
     if la: x = np.minimum(np.arange(w), w - 1 - np.arange(w)) / la; r *= np.clip(x, 0, 1)[None]
+    corte = np.clip((np.arange(h) - 90) / 140, 0, 1).astype(np.float32)[:, None] if n == "idea" else 1.0   # el hilo del adorno se desvanece antes de llegar al texto
     sal = S / f"{n}.{ext}"
     if ext == "webm": args = ["-pix_fmt", "bgra"], ["-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-crf", "12", "-b:v", "0", "-cpu-used", "4", "-row-mt", "1", "-auto-alt-ref", "0", "-g", "30"]
     else: args = ["-pix_fmt", "bgr24"], ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "10", "-preset", "fast", "-g", "15", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-vf", "scale=out_color_matrix=bt709"]
@@ -22,5 +23,5 @@ for n in sys.argv[3:]:
         o = cv2.resize(np.dstack([m[..., :3] * al, al]), (w, h), interpolation=cv2.INTER_CUBIC if m.shape[1] < w else cv2.INTER_AREA); a = np.clip(o[..., 3:], 0, 1)
         if ext == "mp4": o = o[..., :3] + (1 - a) * np.array([7, 3, 2], np.float32); p.stdin.write(np.clip(o + .5, 0, 255).astype(np.uint8).tobytes()); continue
         c = np.where(a > .004, o[..., :3] / np.maximum(a, .004), 0); obj = np.clip((c.max(axis=2) - 6) / 30, 0, 1); k = r + (1 - r) * obj if la or ab else r   # solo se difumina la sombra (negra), no el objeto
-        p.stdin.write(np.clip(np.dstack([c, a[..., 0] * k * 255]) + .5, 0, 255).astype(np.uint8).tobytes())
+        p.stdin.write(np.clip(np.dstack([c, a[..., 0] * k * corte * 255]) + .5, 0, 255).astype(np.uint8).tobytes())
     p.stdin.close(); p.wait(); print(n, len(fs), sal.stat().st_size // 1024, "KB")
