@@ -19,7 +19,7 @@ r('.velo {{','.gui {{ position: absolute; left: 0; width: 1080px; height: 260px;
 # gato grande: hueco para el gorro bajo el titular
 r('"left:-54px;top:470px;width:1188px;height:1430px"','"left:-13px;top:560px;width:1106px;height:1331px"',2)
 # adorno: el hilo sigue hasta arriba
-r('"cusco", M - 12, 334, 300','"cusco", M - 10, 338, 250'); r('"por ti", M - 8, 480, 190, "a"','"por ti", M - 8, 484, 168, "a"'); r('left:0;top:500px;width:1080px;height:1400px','left:0;top:522px;width:1080px;height:1400px')
+r('"cusco", M - 12, 334, 300','"cusco", M - 10, 338, 250'); r('"rápidas y claras", M - 3, 656, 96','"rápidas y claras", M - 3, 656, 84'); r('"por ti", M - 8, 480, 190, "a"','"por ti", M - 8, 484, 168, "a"'); r('left:0;top:500px;width:1080px;height:1400px','left:0;top:522px;width:1080px;height:1400px')
 # contacto y cierre
 r('<div class="sc azu" id="s11">','<div class="sc azu" id="s11">{guirnalda("gu1")}')
 r('{t("r1", "software y diseño a medida", 0, 908, 58, "s c")}','{t("r1", "feliz navidad", 0, 902, 150, "c")}{guirnalda("gu2")}')
