@@ -4,7 +4,7 @@
 incluye música de fondo, voz hombre, somos de Cusco», con 4 referencias de Pinterest.
 
 ## v001 (en revisión)
-- 35,3 s · 1080×1920 · 30 fps · voz de hombre + música + efectos suaves.
+- 35,8 s · 1080×1920 · 30 fps · voz de hombre + música + efectos suaves.
 - **Guion** (frases propias de la web): Tu negocio puede ser increíble, pero si nadie lo encuentra… es invisible. / Somos Atuq Code, estudio de
   software y diseño, desde Cusco. / Páginas web rápidas y claras. Tiendas en línea abiertas a toda hora. Aplicaciones en la mano de tus clientes.
   Experiencias en 3D que hacen memorable a tu marca. Y automatizaciones que trabajan por ti. / Curiosos como un gato, precisos como el código. /
