@@ -10,7 +10,7 @@ def T(p, n=0):   # segundo del vídeo en que se dice la palabra p (n-ésima vez)
     return round([w["i"] for w in W if nor(w["t"]) == nor(p)][n] + V0, 3)
 def F(p, n=0): return round([w["f"] for w in W if nor(w["t"]) == nor(p)][n] + V0, 3)
 c = J["cortes"]; c["mem"] = round(c["tresd"] + 42 / 30, 4); c["forma"] = T("forma"); TOTAL = round(c["fin"] + 4.0, 4)   # cortes sobre los pulsos de la música
-PX, PY, MX, MY = 540, 1500, 900, 1300   # centro de la piedra azul y del cubo azul en su último fotograma
+PX, PY, MX, MY = 534, 1670, 900, 1300   # centro de la piedra azul y del cubo azul en su último fotograma
 NA = [nor(w["t"]) for w in W[:next(k for k, w in enumerate(W) if nor(w["t"]) == "abiertas") + 2]].count("a") - 1
 SVG = (R / "assets/img/marca_clara.svg").read_text(); IC = json.load(open(R / "assets/img/iconos.json"))
 def ico(n): return f'<svg viewBox="0 0 256 256"><path d="{IC[n]}"/></svg>'
@@ -99,7 +99,7 @@ ON("s2", C.somos, C.cusco + .4); ft("#v2", {{ opacity: 0, scale: .55 }}, {{ opac
 WD("c2", [q("estudio"), q("de")]); WD("c3", [q("software"), q("y"), q("diseno")]); tl.to("#k2", {{ y: -1500, filter: "blur(10px)", duration: .42, ease: "power3.inOut" }}, C.cusco - .06);
 ON("s2b", C.cusco - .06, C.web + .1); ft("#k2b", {{ y: 1560, filter: "blur(10px)" }}, {{ y: 0, filter: "blur(0px)", duration: .5, ease: "power3.out" }}, C.cusco - .04); WD("c4", [q("desde")]); BG("c5", q("cusco") - .05, .04);
 // la piedra azul del muro se acerca hasta ser el fondo siguiente
-OUT("c4 c5", C.web - .34, .2); ft("#k2b", {{ scale: 1, transformOrigin: "{PX}px {PY}px" }}, {{ scale: 15, duration: .44, ease: "power3.in" }}, C.web - .38);
+OUT("c4 c5", C.web - .46, .15); ft("#k2b", {{ scale: 1, transformOrigin: "{PX}px {PY}px" }}, {{ scale: 15, duration: .4, ease: "power3.in" }}, C.web - .34);
 // 3 · servicios
 ON("s3", C.web, C.tienda + .24); FAN("f3", C.web, C.tienda + .3, -160); ft("#v3", {{ y: 900, scale: .86 }}, {{ y: 0, scale: 1, duration: .75, ease: "expo.out" }}, C.web); WD("e1", [q("paginas")]); BG("e2", q("web") - .05, .04); WD("e3", [q("rapidas"), q("y", 1)]); WD("e4", [q("claras")]);
 const VAN = (a, b, t, x) => {{ ft(a, {{ x: 0, filter: "blur(0px)" }}, {{ x: -x, filter: "blur(18px)", duration: .24, ease: "power3.in" }}, t - .04); ft(b, {{ x: x, filter: "blur(18px)" }}, {{ x: 0, filter: "blur(0px)", duration: .4, ease: "expo.out" }}, t + .16); }};
