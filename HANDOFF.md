@@ -38,7 +38,7 @@ Vídeo 3 (`HIGH-ACADEMY/proyectos/video-003_high-academy/`, profe Miguel Ugarte,
 
 ## Espacio AtuqCode (estudio del propio usuario, 23-12-2026)
 Carpeta `ATUQCODE/` separada: `CLAUDE.md` propio con la marca sacada de la web (`atuqcode-web`): negro `#020307`, azul `#3d6cf0`, Hanken Grotesk, gato con `</>`.
-Vídeo 1 (`ATUQCODE/proyectos/video-001_promo-servicios/`, promo de servicios, 35,8 s): **v001 en revisión**. Objetos 3D propios (Blender) en blanco y negro con acento azul,
+Vídeo 1 (`ATUQCODE/proyectos/video-001_promo-servicios/`, promo de servicios, 35,8 s): **v001 enviada el 23-12-2026, en revisión (falta aprobación)**. Objetos 3D propios (Blender) en blanco y negro con acento azul,
 según 4 referencias de Pinterest; voz de hombre sintética, música Mixkit 623 «Deep Urban». Generador `03_escenas/reel_v001/construir_v001.py`, audio `02_recursos/audio/mezcla_v001.py`,
 3D en `02_recursos/3d/` (los fotogramas no están en git: se regeneran, ≈1 h 30). Notas en su `NOTAS.md`. Ladera y Forge son demos de portafolio, no clientes.
 

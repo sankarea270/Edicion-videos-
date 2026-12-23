@@ -21,3 +21,7 @@ incluye música de fondo, voz hombre, somos de Cusco», con 4 referencias de Pin
 - **Imagen real usada:** mano con móvil de Mixkit 42636 en blanco y negro (toma de recurso, no es un cliente). La app y la tienda que se ven son
   ejemplos ilustrativos rotulados «tu negocio». La pantalla del portátil es una captura real de atuqcode.com.
 - **No se usó:** Ladera ni Forge (son demos, no clientes), la promoción del 10 % (vence el 31-12-2026), cifras ni precios.
+- **Control de calidad del render** (`04_versiones/v001.mp4`, 40,6 MB, no está en git): 1080×1920, 30 fps, 35,8 s, −14,2 LUFS, pico −1,4 dBFS,
+  `check` con 0 errores. Transcrito el audio final: coincide con el guion; el reconocedor escribe la marca como «a TuCode» / «TatuCode»
+  (nombre propio). Pendiente de que el usuario confirme la pronunciación de «Atuq Code».
+- Avisos aceptados: contacto del cierre entre y 1214 y 1420 (el margen más estricto de Reels/TikTok lo marca), y «a tu marca» 0,6 s en pantalla (lo dice la voz).
