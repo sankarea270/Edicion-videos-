@@ -15,7 +15,7 @@ Lee primero `CLAUDE.md` (reglas permanentes) y `COMO-TRABAJAR.md` (cómo trabaja
 | 4 · Encuentra tu propiedad | `proyectos/video-004_material-v4/` | `reel-encuentra-tu-propiedad_v002.mp4` | Aprobado. Historial en `NOTAS.md`. |
 
 Imagen de cierre oficial de Habita desde el 22-12-2026: `MARCA-HABITA/cierre/cierre-habita.png` (ver `MARCA-HABITA/LEEME.md`). Vídeo 1: correcciones v011 recibidas el 22-12-2026 (ver `proyectos/video-001_montaje-final/LEEME.md`).
-**Vídeo 1 NUEVO (sustituye las correcciones v011):** `proyectos/video-005_video01-tomas-color/`, v003 en revisión (23-12-2026). Hecho desde cero con las tomas colorizadas, música «Funky», fotos, anuncios y cierre del usuario; del trabajo anterior solo tomas de apoyo y tipografía. Notas en su `NOTAS.md`. El vídeo 2 va después, cuando el usuario mande material e instrucciones.
+**Vídeo 1 NUEVO (sustituye las correcciones v011):** `proyectos/video-005_video01-tomas-color/`, v003 **APROBADO** (23-12-2026) → `entregas/video-01_habita-tomas-color_v003.mp4` (188 MB, no cabe en GitHub; en git va `…_v003_ligero.mp4`, 1080×1920, 85 MB). Hecho desde cero con las tomas colorizadas, música «Funky», fotos, anuncios y cierre del usuario; del trabajo anterior solo tomas de apoyo y tipografía. Notas en su `NOTAS.md`. Vídeo 2: v006 en curso con el mismo sistema visual y niveles de audio.
 
 Formato: vertical 1080×1920 (reel). `CLAUDE.md` pide horizontal por defecto; el usuario pidió reels, así que se mantiene vertical.
 

@@ -46,3 +46,10 @@ proyectos/video-005_video01-tomas-color/03_escenas/reel/assets/video/
 proyectos/video-005_video01-tomas-color/03_escenas/reel/assets/audio/*.wav
 proyectos/video-005_video01-tomas-color/02_recursos/broll/
 proyectos/video-005_video01-tomas-color/01_transcripcion/*.wav
+# Entrega a máxima calidad de 188 MB (GitHub no admite más de 100 MB); en git va la copia _ligero
+entregas/video-01_habita-tomas-color_v003.mp4
+
+# Vídeo 2 v006: clips, siluetas, audio sin comprimir y tomas de stock (se regeneran con montar_v006.py, silueta_v006.py y mezcla_v006.py)
+proyectos/video-002_material-v2/03_escenas/reel_v006/assets/video/
+proyectos/video-002_material-v2/03_escenas/reel_v006/assets/audio/*.wav
+proyectos/video-002_material-v2/02_recursos/broll/*.mp4

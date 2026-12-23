@@ -3,6 +3,8 @@
 Vídeo hecho de nuevo (no es una corrección del montaje anterior). El presentador y su voz salen solo de las tomas colorizadas que pasó
 el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo anterior solo se reutilizan tomas de apoyo y tipografía, con su permiso.
 
+**ESTADO: v003 aprobada por el usuario el 23-12-2026 y copiada a `entregas/`.**
+
 ## v003 (23-12-2026)
 Sobre la v002: «está perfecto, solo cambia las fotos o vídeos del carrusel por otros de terrenos o casas con vista de su área».
 Carrusel de «creamos videos» (21,9–24,1 s): seis tomas aéreas en movimiento, cada una con el contorno de su terreno pegado al suelo
