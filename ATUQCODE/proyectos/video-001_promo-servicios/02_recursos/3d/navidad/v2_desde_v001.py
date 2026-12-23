@@ -19,7 +19,7 @@ r('.velo {{','.gui {{ position: absolute; left: 0; width: 1080px; height: 260px;
 # gato grande: hueco para el gorro bajo el titular
 r('"left:-54px;top:470px;width:1188px;height:1430px"','"left:-13px;top:560px;width:1106px;height:1331px"',2)
 # adorno: el hilo sigue hasta arriba
-r('"por ti", M - 8, 480, 190, "a"','"por ti", M - 8, 484, 168, "a"'); r('left:0;top:500px;width:1080px;height:1400px','left:0;top:522px;width:1080px;height:1400px')
+r('"cusco", M - 12, 334, 300','"cusco", M - 10, 338, 250'); r('"por ti", M - 8, 480, 190, "a"','"por ti", M - 8, 484, 168, "a"'); r('left:0;top:500px;width:1080px;height:1400px','left:0;top:522px;width:1080px;height:1400px')
 # contacto y cierre
 r('<div class="sc azu" id="s11">','<div class="sc azu" id="s11">{guirnalda("gu1")}')
 r('{t("r1", "software y diseño a medida", 0, 908, 58, "s c")}','{t("r1", "feliz navidad", 0, 902, 150, "c")}{guirnalda("gu2")}')
@@ -31,7 +31,7 @@ r('FIN = {TOTAL};','FIN = {TOTAL}, NAV = {NAV};')
 r('<audio id="aud"','<canvas id="nieve" width="1080" height="1920" data-layout-ignore></canvas>\n<audio id="aud"')
 r('window.__timelines["main"] = tl;','''// luces: tres grupos que parpadean al pulso
 document.querySelectorAll(".gui").forEach((g, n) => {{ const a = n ? C.fin : C.esc, b = n ? FIN : C.fin + .5; [0, 1, 2].forEach(k => {{ for (let i = 0; a + i * PU + k * PU / 3 < b; i += 1) {{ const s = a + i * PU + k * PU / 3; ft(g.querySelectorAll(".b" + k), {{ opacity: 1 }}, {{ opacity: .5, duration: PU * .5, ease: "sine.in" }}, s); ft(g.querySelectorAll(".b" + k), {{ opacity: .5 }}, {{ opacity: 1, duration: PU * .5 - .002, ease: "sine.out" }}, s + PU * .5); }} }}); }});
-ft("#gu1", {{ y: -260 }}, {{ y: 0, duration: .7, ease: "back.out(1.4)" }}, C.esc + .05); ft("#gu2", {{ y: -280 }}, {{ y: 0, duration: .9, ease: "back.out(1.3)" }}, C.fin + .5);
+ft("#gu1", {{ y: -260 }}, {{ y: 0, duration: .7, ease: "back.out(1.4)" }}, C.esc + .05);
 // nieve: cada copo depende solo del segundo, así el render es exacto
 const cv = document.getElementById("nieve"), cx = cv.getContext("2d"); let sem = 7; const az = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
 const CO = Array.from({{ length: 120 }}, (_, i) => {{ const z = az(), g = i < 9; return {{ x: az() * 1180 - 50, y: az() * 2040, r: g ? 12 + az() * 10 : 3 + z * 6, v: g ? 330 + az() * 90 : 95 + z * 150, a: 14 + az() * 34, f: .5 + az() * 1.1, p: az() * 6.28, o: g ? .34 : .55 + z * .4, g }}; }});
