@@ -3,7 +3,13 @@
 Vídeo hecho de nuevo (no es una corrección del montaje anterior). El presentador y su voz salen solo de las tomas colorizadas que pasó
 el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo anterior solo se reutilizan tomas de apoyo y tipografía, con su permiso.
 
-## v002, la que se entrega a revisión (1080×1920, 30 fps, 58,4 s)
+## v003 (23-12-2026)
+Sobre la v002: «está perfecto, solo cambia las fotos o vídeos del carrusel por otros de terrenos o casas con vista de su área».
+Carrusel de «creamos videos» (21,9–24,1 s): seis tomas aéreas en movimiento, cada una con el contorno de su terreno pegado al suelo
+(`02_recursos/imagenes/areas.py` → `assets/broll/area1–6.mp4`), sin m² porque no hay datos reales. Botón de reproducir en la esquina.
+Todo lo demás, igual que la v002 (misma mezcla). Generador: `construir_v003.py`.
+
+## v002, enviada a revisión (1080×1920, 30 fps, 58,4 s)
 | Pedido | Cómo quedó |
 |---|---|
 | Música del usuario | «Funky» (Nastelbom) desde su golpe de entrada (17,80 s) |
@@ -22,4 +28,4 @@ el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo an
 ## Regenerar (los clips a 1620×2880 y las siluetas no van a git por tamaño)
 1. `00_fuente/*_color_1080.mov`: copias a 1080 de los brutos. 2. `python3 montar.py`
 3. `python3 02_recursos/imagenes/silueta.py` (T1V1 0–198, T3V1 40–120, T6V1 0–110)
-4. `python3 02_recursos/audio/mezcla_v001.py` 5. en `03_escenas/reel`: `python3 construir_v002.py`, check, render `--quality delivery --crf 12`
+4. `python3 02_recursos/audio/mezcla_v001.py` 5. en `03_escenas/reel`: `python3 construir_v003.py`, check, render `--quality delivery --crf 12`
