@@ -102,15 +102,15 @@ ON("s2b", C.cusco - .06, C.web + .1); ft("#k2b", {{ y: 1560, filter: "blur(10px)
 OUT("c4 c5", C.web - .46, .15); ft("#k2b", {{ scale: 1, y: 0, transformOrigin: "{PX}px {PY}px" }}, {{ scale: 15, y: 960 - {PY}, duration: .4, ease: "power3.in" }}, C.web - .34);
 // 3 · servicios
 ON("s3", C.web, C.tienda + .34); FAN("f3", C.web, C.tienda + .3, -160); ft("#v3", {{ y: 900, scale: .86 }}, {{ y: 0, scale: 1, duration: .75, ease: "expo.out" }}, C.web); WD("e1", [q("paginas")]); BG("e2", q("web") - .05, .04); WD("e3", [q("rapidas"), q("y", 1), q("claras")]);
-const VAN = (a, b, t) => {{ ft(a, {{ x: 0, filter: "blur(0px)" }}, {{ x: -1080, filter: "blur(7px)", duration: .44, ease: "power3.inOut" }}, t - .1); ft(b, {{ x: 1050, filter: "blur(7px)" }}, {{ x: 0, filter: "blur(0px)", duration: .44, ease: "power3.inOut" }}, t - .1); }};
-VAN("#s3", "#s4", C.tienda); ON("s4", C.tienda - .1, C.app + .42); FAN("f4", C.tienda, C.app + .3, -300); WD("g1", [q("tiendas")]); WD("g2", [q("en"), q("linea")]); WD("g3", [q("abiertas"), q("a", {NA}), q("toda"), q("hora")]);
+const VAN = (a, b, t) => {{ const M = {{ duration: .44, ease: "power3.inOut" }}; ft("#s" + a, {{ x: 0 }}, {{ x: -1080, ...M }}, t - .1); ft("#s" + b, {{ x: 1078 }}, {{ x: 0, ...M }}, t - .1); ft("#k" + a, {{ filter: "blur(0px)" }}, {{ filter: "blur(9px)", duration: .3 }}, t - .06); ft("#k" + b, {{ filter: "blur(9px)" }}, {{ filter: "blur(0px)", duration: .32 }}, t + .06); }};
+VAN(3, 4, C.tienda); ON("s4", C.tienda - .1, C.app + .42); FAN("f4", C.tienda, C.app + .3, -300); WD("g1", [q("tiendas")]); WD("g2", [q("en"), q("linea")]); WD("g3", [q("abiertas"), q("a", {NA}), q("toda"), q("hora")]);
 ON("s5", C.app, C.tresd + .22); ft("#s5", {{ clipPath: "circle(0px at 540px 1130px)" }}, {{ clipPath: "circle(1500px at 540px 1130px)", duration: .5, ease: "power2.inOut" }}, C.app); FAN("f5", C.app, C.tresd + .2, -140); ft("#v5", {{ y: 700, rotation: 9, transformOrigin: "20% 100%" }}, {{ y: 0, rotation: 0, duration: .75, ease: "expo.out" }}, C.app + .06);
 WD("h1", [q("aplicaciones")]); WD("h2", [q("en", 1), q("la"), q("mano"), q("de", 1), q("tus"), q("clientes")]);
 OUT("h1 h2", C.tresd - .12, .16); tl.to("#v5", {{ y: 1500, rotation: 12, duration: .34, ease: "power3.in" }}, C.tresd - .14);
 ON("s6", C.tresd + .1, C.mem + .55); ft("#v6", {{ opacity: 0, scale: .8 }}, {{ opacity: 1, scale: 1, duration: .6, ease: "expo.out" }}, C.tresd + .1); WD("j1", [q("experiencias"), q("en", 2)]); BG("j2", q("3d") - .05, .06); FAN("f6", C.tresd, C.mem + .5, -60);
 ON("s7", C.mem - .02, C.maq + .34); ft("#s7", {{ clipPath: "inset(1920px 0px 0px 0px)" }}, {{ clipPath: "inset(0px 0px 0px 0px)", duration: .55, ease: "power2.inOut" }}, C.mem - .02); tl.set("#raya", {{ opacity: 1 }}, C.mem - .02); ft("#raya", {{ y: 1917 }}, {{ y: -6, duration: .55, ease: "power2.inOut" }}, C.mem - .02); tl.set("#raya", {{ opacity: 0 }}, C.mem + .53);
 WD("l1", [C.mem + .16, C.mem + .2], .3); WD("l2", [q("memorable") - .04], .4); WD("l3", [q("a", {NA} + 1), q("tu", 1) + .02, q("marca")]); FAN("f7", C.mem, C.maq + .3, -200);
-VAN("#s7", "#s8", C.maq); ON("s8", C.maq - .1, C.poster); FAN("f8", C.maq, C.poster, -160); WD("n1", [q("automatizaciones")]); WD("n2", [q("que", 1), q("trabajan")]); WD("n3", [q("por"), q("ti")]);
+VAN(7, 8, C.maq); ON("s8", C.maq - .1, C.poster); FAN("f8", C.maq, C.poster, -160); WD("n1", [q("automatizaciones")]); WD("n2", [q("que", 1), q("trabajan")]); WD("n3", [q("por"), q("ti")]);
 ft("#k8", {{ scale: 1, transformOrigin: "{MX}px {MY}px" }}, {{ scale: 17, duration: .36, ease: "power3.in" }}, C.poster - .36); OUT("n1 n2 n3", C.poster - .34, .16);
 // 4 · póster
 ON("s9", C.poster, C.idea + .4); ft("#k9", {{ scale: 1.16 }}, {{ scale: 1, duration: .8, ease: "expo.out" }}, C.poster);
