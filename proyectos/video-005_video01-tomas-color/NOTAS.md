@@ -3,7 +3,7 @@
 Vídeo hecho de nuevo (no es una corrección del montaje anterior). El presentador y su voz salen solo de las tomas colorizadas que pasó
 el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo anterior solo se reutilizan tomas de apoyo y tipografía, con su permiso.
 
-## v001 (1080×1920, 30 fps, 58,4 s)
+## v002, la que se entrega a revisión (1080×1920, 30 fps, 58,4 s)
 | Pedido | Cómo quedó |
 |---|---|
 | Música del usuario | «Funky» (Nastelbom) desde su golpe de entrada (17,80 s) |
@@ -13,12 +13,13 @@ el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo an
 | 0:56 quitar cierre | Sin cierre propio: solo la imagen oficial `MARCA-HABITA/cierre/cierre-habita.png` (54,1–58,4 s) |
 | Voz más alta, música y efectos más bajos | Voz −13,5 LUFS; música 15 LU por debajo al hablar; efectos ~6 dB menos que en el montaje anterior |
 
+- v001 (no enviada): el carrusel reaparecía en 27,9 s sobre «para llegar a»; corregido en `construir_v002.py` (misma mezcla `mezcla_v001.py`).
 - Estilo: Inter Tight 800/600, blanco, verde #45d985–#1fae57, noche #06140c, claro #f3f7f3. Texto detrás del presentador (silueta con rembg).
 - «tu precio / mercado», «vistas / guardados / mensajes» y el tablero del CRM son ilustraciones sin cifras (no hay datos reales).
 - Voz: `montar.py` coloca cada toma midiendo su retardo; `05_revision/sync.py` confirma 0 ms respecto al original.
-- Los tiempos de `construir_v001.py` y `mezcla_v001.py` están en tiempos de la transcripción; ambos aplican el desplazamiento por toma.
+- Los tiempos de `construir_v002.py` y `mezcla_v001.py` están en tiempos de la transcripción; ambos aplican el desplazamiento por toma.
 
 ## Regenerar (los clips a 1620×2880 y las siluetas no van a git por tamaño)
 1. `00_fuente/*_color_1080.mov`: copias a 1080 de los brutos. 2. `python3 montar.py`
 3. `python3 02_recursos/imagenes/silueta.py` (T1V1 0–198, T3V1 40–120, T6V1 0–110)
-4. `python3 02_recursos/audio/mezcla_v001.py` 5. en `03_escenas/reel`: `python3 construir_v001.py`, check, render `--quality delivery --crf 12`
+4. `python3 02_recursos/audio/mezcla_v001.py` 5. en `03_escenas/reel`: `python3 construir_v002.py`, check, render `--quality delivery --crf 12`

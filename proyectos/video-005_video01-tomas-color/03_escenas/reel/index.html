@@ -210,7 +210,7 @@
   CAM("#marco", { rotation: -1.2, x: -6, y: 6 }, { keyframes: [{ rotation: .9, x: 7, y: -4 }, { rotation: -.7, x: -5, y: 5 }, { rotation: 0, x: 0, y: 0 }] }, 2.4, 7.0, "sine.inOut");
   tl.set("#f1, #vis", { opacity: 1 }, 6.6); SM("b0", 7.42); BG("b1", 8.1);
   const FOTO = (s, t) => { tl.set(s, { opacity: 1 }, t); ft(s, { scale: 1.07 }, { scale: 1, duration: .35, ease: "expo.out" }, t); FL(t, .55, .22); ft("#vis", { scale: 1.12 }, { scale: 1, duration: .3, ease: "power3.out" }, t); };
-  FOTO("#f2", 8.2); OUT("b0 b1", 8.62); FOTO("#f3", 8.76); SM("b3", 8.72, .07); BG("b4", 9.42); 
+  FOTO("#f2", 8.2); OUT("b0 b1", 8.52); FOTO("#f3", 8.76); SM("b3", 8.74, .07); BG("b4", 9.42); 
   // la línea barre la foto apagada y aparece su potencial
   tl.set("#g3, #lin", { opacity: 1 }, 9.5); tl.to("#vis", { opacity: 0, duration: .15 }, 9.45);
   ft("#g3", { clipPath: "inset(0px 100% 0px 0px round 40px)" }, { clipPath: "inset(0px 0% 0px 0px round 40px)", duration: .52, ease: "power2.inOut" }, 9.5);
@@ -266,7 +266,7 @@
     ft(s + " .ln", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: .75, ease: "power2.inOut" }, t + .14); ft(s + " .ar", { opacity: 0 }, { opacity: 1, duration: .4 }, t + .55); ft(s + " .pt", { opacity: 0, scale: 0, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: .3, ease: "back.out(2.4)" }, t + .84); });
   tl.to("#s5c", { scale: 1.25, filter: "blur(10px)", duration: .16, ease: "power2.in" }, 27.76);
   CAM("#c5", { scale: 1.42, filter: "blur(10px)", transformOrigin: "440px 420px" }, { scale: 1.2, filter: "blur(0px)" }, .4, 27.92, "expo.out"); CAM("#c5", { scale: 1.2 }, { scale: 1.26 }, 1.94, 28.32);
-  tl.set("#g4, #g5, #g6", { opacity: 0 }, 24.08); tl.set("#vb5", { opacity: 1 }, 27.92); SM("g7", 27.94, .1); BG("g8", 28.52); BG("g9", 29.26);
+  tl.set("#g4, #g5, #g6, #ra, #rb", { opacity: 0 }, 24.08); tl.set("#vb5", { opacity: 1 }, 27.92); SM("g7", 27.94, .1); BG("g8", 28.52); BG("g9", 29.26);
 
   // ---------- S6 · IA y CRM
   ON("s6", 30.2667, 36.9); CAM("#c6", { y: 60, scale: 1.08, transformOrigin: "540px 1500px", clipPath: "inset(0px 0px 0px 0px round 0px)" }, { y: 0, scale: 1 }, .5, 30.2667, "expo.out"); CAM("#c6", { scale: 1 }, { scale: 1.03 }, 2.1, 30.2667 + .55);
