@@ -10,7 +10,7 @@ def T(p, n=0):   # segundo del vídeo en que se dice la palabra p (n-ésima vez)
     return round([w["i"] for w in W if nor(w["t"]) == nor(p)][n] + V0, 3)
 def F(p, n=0): return round([w["f"] for w in W if nor(w["t"]) == nor(p)][n] + V0, 3)
 c = J["cortes"]; c["mem"] = round(c["tresd"] + 42 / 30, 4); c["forma"] = T("forma"); TOTAL = round(c["fin"] + 4.0, 4)   # cortes sobre los pulsos de la música
-PX, PY, MX, MY = 534, 1670, 900, 1300   # centro de la piedra azul y del cubo azul en su último fotograma
+PX, PY, MX, MY = 534, 1670, 932, 1395   # centro de la piedra azul y del cubo azul en su último fotograma
 NA = [nor(w["t"]) for w in W[:next(k for k, w in enumerate(W) if nor(w["t"]) == "abiertas") + 2]].count("a") - 1
 SVG = (R / "assets/img/marca_clara.svg").read_text(); IC = json.load(open(R / "assets/img/iconos.json"))
 def ico(n): return f'<svg viewBox="0 0 256 256"><path d="{IC[n]}"/></svg>'
@@ -111,7 +111,7 @@ ON("s6", C.tresd + .1, C.mem + .55); ft("#v6", {{ opacity: 0, scale: .8 }}, {{ o
 ON("s7", C.mem - .02, C.maq + .34); ft("#s7", {{ clipPath: "inset(1920px 0px 0px 0px)" }}, {{ clipPath: "inset(0px 0px 0px 0px)", duration: .55, ease: "power2.inOut" }}, C.mem - .02); tl.set("#raya", {{ opacity: 1 }}, C.mem - .02); ft("#raya", {{ y: 1917 }}, {{ y: -6, duration: .55, ease: "power2.inOut" }}, C.mem - .02); tl.set("#raya", {{ opacity: 0 }}, C.mem + .53);
 WD("l1", [C.mem + .16, C.mem + .2], .3); WD("l2", [q("memorable") - .04], .4); WD("l3", [q("a", {NA} + 1), q("tu", 1) + .02, q("marca")]); FAN("f7", C.mem, C.maq + .3, -200);
 VAN(7, 8, C.maq); ON("s8", C.maq - .1, C.poster); FAN("f8", C.maq, C.poster, -160); WD("n1", [q("automatizaciones")]); WD("n2", [q("que", 1), q("trabajan")]); WD("n3", [q("por"), q("ti")]);
-ft("#k8", {{ scale: 1, transformOrigin: "{MX}px {MY}px" }}, {{ scale: 17, duration: .36, ease: "power3.in" }}, C.poster - .36); OUT("n1 n2 n3", C.poster - .34, .16);
+ft("#k8", {{ scale: 1, x: 0, y: 0, filter: "blur(0px)", transformOrigin: "{MX}px {MY}px" }}, {{ scale: 17, x: 540 - {MX}, y: 960 - {MY}, filter: "blur(3px)", duration: .36, ease: "power3.in" }}, C.poster - .36); OUT("n1 n2 n3", C.poster - .34, .16);
 // 4 · póster
 ON("s9", C.poster, C.idea + .4); ft("#k9", {{ scale: 1.16 }}, {{ scale: 1, duration: .8, ease: "expo.out" }}, C.poster);
 // 5 · de la idea sin forma a la esfera
