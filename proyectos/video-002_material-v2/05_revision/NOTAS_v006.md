@@ -18,3 +18,5 @@ Las etiquetas del CRM y del flujo (nuevo cliente, consulta, visita, cierre…) s
 **Para rehacerlo** (desde `video-002_material-v2`): `montar_v006.py` → `02_recursos/siluetas/silueta_v006.py T1 0 127 TMP` y `T7 0 211 TMP` →
 `02_recursos/audio/mezcla_v006.py` → en `03_escenas/reel_v006`: `construir_v006.py`, check, render `--quality delivery --crf 12`.
 B-roll: descargar los tres ids en `02_recursos/broll/`, recortar a 1920×1080 (están también en `assets/broll/`).
+
+**Render v006:** 45,07 s, 1080×1920, 126 MB, −13,8 LUFS, pico −1,3 dBFS, voz a 1 ms de los labios en todos los tramos, check sin errores, sin negros.
