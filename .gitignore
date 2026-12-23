@@ -53,3 +53,13 @@ entregas/video-01_habita-tomas-color_v003.mp4
 proyectos/video-002_material-v2/03_escenas/reel_v006/assets/video/
 proyectos/video-002_material-v2/03_escenas/reel_v006/assets/audio/*.wav
 proyectos/video-002_material-v2/02_recursos/broll/*.mp4
+
+# Espacio AtuqCode: mismas reglas; los fotogramas 3D y clips pesados se regeneran con los scripts del proyecto
+ATUQCODE/proyectos/*/00_fuente/*.mp4
+ATUQCODE/proyectos/*/04_versiones/*.mp4
+ATUQCODE/proyectos/*/04_versiones/work-*/
+ATUQCODE/proyectos/*/05_revision/snapshots/
+ATUQCODE/proyectos/*/02_recursos/broll/*.mp4
+ATUQCODE/proyectos/*/02_recursos/3d/fotogramas/
+ATUQCODE/proyectos/*/03_escenas/*/assets/video/
+ATUQCODE/proyectos/*/03_escenas/*/assets/audio/*.wav
