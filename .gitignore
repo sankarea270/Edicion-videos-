@@ -6,6 +6,7 @@ RESULTADOS/
 
 # Renders intermedios, copias de trabajo y capturas de revisión (se regeneran)
 proyectos/*/00_fuente/*.mp4
+proyectos/*/00_fuente/*.mov
 proyectos/*/04_versiones/
 proyectos/*/05_revision/snapshots/
 
@@ -39,3 +40,9 @@ HIGH-ACADEMY/entregas/*.mp4
 HIGH-ACADEMY/proyectos/*/02_recursos/memes_recopilacion/escenas/
 HIGH-ACADEMY/proyectos/*/02_recursos/memes_recopilacion/transcripcion/
 HIGH-ACADEMY/proyectos/*/02_recursos/memes_recopilacion/fuente/
+
+# Vídeo 1 nuevo: clips a 1620×2880, siluetas y audio sin comprimir (se regeneran con montar.py, silueta.py y mezcla)
+proyectos/video-005_video01-tomas-color/03_escenas/reel/assets/video/
+proyectos/video-005_video01-tomas-color/03_escenas/reel/assets/audio/*.wav
+proyectos/video-005_video01-tomas-color/02_recursos/broll/
+proyectos/video-005_video01-tomas-color/01_transcripcion/*.wav
