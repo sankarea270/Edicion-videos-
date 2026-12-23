@@ -25,3 +25,13 @@ incluye música de fondo, voz hombre, somos de Cusco», con 4 referencias de Pin
   `check` con 0 errores. Transcrito el audio final: coincide con el guion; el reconocedor escribe la marca como «a TuCode» / «TatuCode»
   (nombre propio). Pendiente de que el usuario confirme la pronunciación de «Atuq Code».
 - Avisos aceptados: contacto del cierre entre y 1214 y 1420 (el margen más estricto de Reels/TikTok lo marca), y «a tu marca» 0,6 s en pantalla (lo dice la voz).
+
+## v002 · Navidad (en producción)
+**Pedido (23-12-2026):** «me gusta pero podrías darle el toque navideño, estilo navideño, recuerda que es Navidad; al final no incluyas el número, solo redes y demás».
+- **Igual que v001:** guion, tiempos, tipografía, música y composición. Dura 36,8 s (1 s más por el saludo).
+- **3D navideño** (`02_recursos/3d/navidad/`: `nav.py` con las piezas, `patch.py` crea `esc_nav.py` desde `esc.py`): gorro rojo en el gato (cuelga del hueso de la cabeza),
+  tienda con nieve, luces, corona y arbolito, muro nevado con luces, portátil y máquina con gorro, regalos azules con lazo, esfera convertida en adorno.
+- **Composición** (`03_escenas/reel_v002/construir_v002.py`): nieve en toda la pieza (casi invisible sobre los textos), guirnaldas de luces en el contacto y el cierre, logo con gorro.
+- **Cierre:** «feliz navidad», atuqcode.com, Instagram @atuqcodesite, Facebook «Atuq Code» y Cusco, Perú. **Sin número de teléfono.** Redes tomadas de `social.ts` de la web.
+- **Audio** (`mezcla_v002.py`): cascabeles y caja de música propios con «Jingle Bells» (J. L. Pierpont, 1857, dominio público); bajan solos mientras se habla.
+  «¡Feliz Navidad!» con la misma voz sintética (Qwen3-TTS Base usando como referencia nuestra propia toma `na1.wav`, `gen_navidad.py`).
