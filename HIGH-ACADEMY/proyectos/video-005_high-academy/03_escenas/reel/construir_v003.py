@@ -492,15 +492,14 @@ fx(16, Y["high"], "arpegio", -2); fx(16, Y["high"], "golpe", -4); fx(16, Y["high
 XF, YF, F17, IM = 620, 875, D[17], .6      # punta del índice en el fotograma 18; IM = pulso de la música en que el dedo «llega»
 LX, LY = XF + 8, YF - 15                   # donde está la yema al final de la toma
 # recorrido del logo: nace en la yema LG_A s antes del corte y termina LG_B s después, ya en el cierre; misma curva de velocidad en las dos escenas
-LG_A, LG_B = .44, .66; LG_V = round(LG_A / (LG_A + LG_B), 5); EL = lambda v: v * v * (3 - 2 * v)
+LG_A, LG_B = .54, .66; T0A = 1.14; PIEZAS = json.loads((R / 'logo_piezas.json').read_text()); LG_V = round(LG_A / (LG_A + LG_B), 5); EL = lambda v: v * v * (3 - 2 * v)
 LOGO_EASE = "const EL = (v) => v * v * (3 - 2 * v);"
-_a, _b = (LX - 541, LY - 539.5, .03, -150), (-1, 421, 2.25, 0); LG = (_a, tuple(round(x + (y - x) * EL(LG_V), 4) for x, y in zip(_a, _b)), _b)
+_a, _b = (LX - 541, LY - 539.5, .42, -110), (-1, 421, 2.25, 0); LG = (_a, tuple(round(x + (y - x) * EL(LG_V), 4) for x, y in zip(_a, _b)), _b)
 DEDO = json.loads((R / "dedo_p17b.json").read_text())      # seguimiento de la punta del dedo, fotograma a fotograma (desplazamiento en px)
 escena(17, f"""
     #s17-un {{ {vol(AMARILLO, "#3b0a47", 10)} opacity: 0; }} #s17-un .c {{ opacity: 1; }}
-    #s17-ia {{ position: absolute; left: {LX - 1400}px; top: {LY - 1400}px; width: 2800px; height: 2800px; opacity: 0; z-index: 40; border-radius: 50%;
-      background: radial-gradient(closest-side, #fff 52%, rgba(255,250,232,.96) 60%, rgba(255,232,160,.62) 74%, rgba(249,209,78,.22) 88%, rgba(249,209,78,0)); }}
-    #s17-lg {{ position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 41; opacity: 0; filter: drop-shadow(0 18px 26px rgba(0,0,0,.28)); }}
+    #s17-ia {{ position: absolute; inset: 0; opacity: 0; z-index: 40; background: #fff; }} #s17-cl {{ z-index: 41; }} .pz {{ position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; }}
+    #s17-lg {{ position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 42; opacity: 0; filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)); }}
     .lz {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }}""", f"""
       LLEGA_CAM(tl, {CAMS(17)}, {{ x: 170, filter: "blur(20px)" }}, 0.4);
       const camz = {CAMS(17)};
@@ -541,24 +540,34 @@ escena(17, f"""
              }});
         }});
         // luz en la yema del dedo
-        const lu = Math.max(0.55 * Math.pow(lim((s - 0.2) / (IM - 0.2)), 2) * (s < IM ? 1 : 0), s >= IM ? Math.pow(1 - lim((s - IM) / 0.45), 2) : 0, s >= IM + 0.6 ? 0.7 * Math.pow(1 - lim((s - IM - 0.6) / 0.4), 2) : 0);
+        const lu = Math.max(0.55 * Math.pow(lim((s - 0.2) / (IM - 0.2)), 2) * (s < IM ? 1 : 0), s >= IM ? Math.pow(1 - lim((s - IM) / 0.45), 2) : 0, 0);
         if (lu > 0.01) {{ const gr = cf.createRadialGradient(x, y, 0, x, y, 40 + 120 * lu); gr.addColorStop(0, "rgba(255,255,255," + lu + ")"); gr.addColorStop(0.35, "rgba(255,226,120," + 0.75 * lu + ")"); gr.addColorStop(1, "rgba(249,209,78,0)"); cf.fillStyle = gr; cf.fillRect(x - 170, y - 170, 340, 340); }}
         // la cabeza queda siempre por delante
         cf.globalCompositeOperation = "destination-out"; const q = s < IM ? 1 : 1.1; cf.translate({XF} + (500 - {XF}) * q, {YF} + (560 - {YF}) * q); cf.scale(0.78, 1);
         const m = cf.createRadialGradient(0, 0, 232 * q, 0, 0, 285 * q); m.addColorStop(0, "rgba(0,0,0,1)"); m.addColorStop(1, "rgba(0,0,0,0)"); cf.fillStyle = m; cf.fillRect(-420, -420, 840, 840); }});
-      // de la yema se abre un círculo de luz (un solo movimiento, cada vez más rápido) y dentro nace el logo, que sigue creciendo en el cierre
-      tl.fromTo("#s17-ia", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.14, ease: "sine.out", immediateRender: false }}, {T(F17 - .5)});
-      tl.fromTo("#s17-ia", {{ scale: 0.02 }}, {{ scale: 1.8, duration: 0.5, ease: (p) => 0.10 * p + 0.90 * Math.pow(p, 3), immediateRender: false }}, {T(F17 - .5)});
+      // la toma se funde despacio en el blanco del cierre (sin destello) mientras los trazos de colores se juntan en la yema y arman el logo
+      tl.fromTo("#s17-ia", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.38, ease: "sine.inOut", immediateRender: false }}, {T(F17 - .44)});
+      tl.fromTo(camz, {{ filter: "blur(0px)" }}, {{ filter: "blur(9px)", duration: 0.38, ease: "sine.in", immediateRender: false }}, {T(F17 - .44)});
       {LOGO_EASE}
-      tl.fromTo("#s17-lg", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.14, ease: "sine.out", immediateRender: false }}, {T(F17 - LG_A)});
+      const PZ = {json.dumps(PIEZAS["piezas"])}, AN = {PIEZAS["ancho"]}, AL = {PIEZAS["alto"]}, KP = 270 / AN, cl = document.getElementById("s17-cl").getContext("2d"), IMG = PZ.map((_, i) => document.getElementById("s17-p" + i)), CEN = document.getElementById("s17-pc");
+      VIVO(tl, {F17}, (s) => {{ cl.setTransform(1, 0, 0, 1, 0, 0); cl.globalAlpha = 1; cl.globalCompositeOperation = "source-over"; cl.shadowBlur = 0; cl.clearRect(0, 0, 1080, 1920); if (s < {T0A}) return; cl.imageSmoothingQuality = "high";
+        const g = EL(lim((s - {T(F17 - LG_A)}) / {T(LG_A + LG_B)})), S = {_a[2]} + {_b[2] - _a[2]} * g, cx = 541 + {_a[0]} + {_b[0] - _a[0]} * g, cy = 539.5 + {_a[1]} + {_b[1] - _a[1]} * g, th = ({_a[3]} + {_b[3] - _a[3]} * g) * Math.PI / 180;
+        PZ.forEach(([px, py, col], i) => {{ const v = lim((s - {T0A} - ((i * 3) % 8) * 0.016) / 0.44); if (v <= 0) return; const dx = (px - AN / 2) * KP, dy = (py - AL / 2) * KP, ro = Math.hypot(dx, dy), fi = Math.atan2(dy, dx), e = v * v * (3 - 2 * v) * 0.45 + sale3(v) * 0.55;
+          const f = (u) => {{ const r = ro * S + 330 * Math.pow(1 - u, 1.25), a = fi + th - 1.9 * (1 - u); return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; }}, al = lim(v / 0.25);
+          cl.globalAlpha = al * lim((1 - e) / 0.12); cinta(cl, f, Math.max(0, e - 0.42 * lim(v * 2.2)), e, 10 + 12 * (1 - e), col, 0.5); cl.shadowBlur = 0;
+          const p = f(e), k = S * KP * (0.22 + 0.78 * Math.pow(e, 1.6)); cl.globalAlpha = al; cl.save(); cl.translate(p[0], p[1]); cl.rotate(th - 1.9 * (1 - e)); cl.scale(k, k); cl.drawImage(IMG[i], -px, -py); cl.restore(); }});
+        const w = lim((s - {T(T0A + .36)}) / 0.2); if (w > 0) {{ cl.globalAlpha = w; cl.save(); cl.translate(cx, cy); cl.rotate(th); const k = S * KP * (0.7 + 0.3 * sale3(w)); cl.scale(k, k); cl.drawImage(CEN, -AN / 2, -AL / 2); cl.restore(); }}
+        // mientras llegan, la cara queda por delante
+        const m = 1 - lim((s - {T(F17 - .32)}) / 0.2); if (m > 0) {{ cl.globalAlpha = m; cl.globalCompositeOperation = "destination-out"; cl.setTransform(0.78, 0, 0, 1, {XF} + (500 - {XF}) * 1.12, {YF} + (560 - {YF}) * 1.12); const d = cl.createRadialGradient(0, 0, 262, 0, 0, 312); d.addColorStop(0, "rgba(0,0,0,1)"); d.addColorStop(1, "rgba(0,0,0,0)"); cl.fillStyle = d; cl.fillRect(-420, -420, 840, 840); }} }});
+      tl.fromTo("#s17-lg", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.08, ease: "none", immediateRender: false }}, {T(F17 - .1)});
       tl.fromTo("#s17-lg", {{ x: {LG[0][0]}, y: {LG[0][1]}, scale: {LG[0][2]}, rotation: {LG[0][3]} }}, {{ x: {LG[1][0]}, y: {LG[1][1]}, scale: {LG[1][2]}, rotation: {LG[1][3]}, duration: {LG_A}, ease: (p) => EL({LG_V} * p) / EL({LG_V}), immediateRender: false }}, {T(F17 - LG_A)});""",
     detras=f"""<canvas class="lz" id="s17-cb" width="1080" height="1920" style="z-index:3" {OV}></canvas>""" + tl_("s17-un", "¡ÚNETE!", 196, 232, z=4),
     fuera=f"""<canvas class="lz" id="s17-cf" width="1080" height="1920" style="z-index:21" {OV}></canvas>
-    <div id="s17-ia" {OV}></div><img id="s17-lg" src="assets/img/logo-high-academy_transparente.png" alt="" {OV}>""", velo=False)
-fx(17, .06, "remolino", 4); fx(17, IM, "toque", 6); fx(17, IM + .03, "cristal", 2); fx(17, IM + .6, "cristal_2", 0); fx(17, F17 - .3, "aire", 0); fx(17, F17 - .02, "cine", 0)
+    <div id="s17-ia" {OV}></div>{"".join(f'<img class="pz" id="s17-p{k}" src="assets/img/logo_pieza_{k}.png" alt="" {OV}>' for k in range(8))}<img class="pz" id="s17-pc" src="assets/img/logo_centro.png" alt="" {OV}><canvas class="lz" id="s17-cl" width="1080" height="1920" {OV}></canvas><img id="s17-lg" src="assets/img/logo-high-academy_transparente.png" alt="" {OV}>""", velo=False)
+fx(17, .06, "remolino", 4); fx(17, IM, "toque", 6); fx(17, IM + .03, "cristal", 2); fx(17, IM + .6, "cristal_2", 0); fx(17, F17 - .3, "aire", 0); fx(17, T0A + .52, "poplig", -2); fx(17, F17 - .02, "cine", 0)
 
 # ================================================================ cierre del cliente (8 s, el aprobado en los vídeos 2 y 3; solo cambia la llegada del logo)
-# Pedido: «esa animación de cierre de su dedo, sale en círculo el logo, está perfecto, anímala… no robótico»: el logo viene ya creciendo desde el dedo.
+# Pedido: «ese destello amarillo no; el otro, que se arma del logo, está perfecto»: los trazos de colores arman el logo en el dedo y aquí sigue creciendo.
 V3 = (R.parents[2] / "video-003_high-academy/03_escenas/reel/compositions/s7.html").read_text().replace("s7-", f"s{NC}-").replace('"s7"', f'"s{NC}"')
 _i = V3.index(f'      tl.fromTo("#s{NC}-logo", {{ x: -1'); _j = V3.index(f'      tl.to("#s{NC}-logo", {{ scale: 2.45', _i)
 V3 = V3[:_i] + f"""      {LOGO_EASE}

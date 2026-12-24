@@ -9,10 +9,10 @@ Correcciones del cliente sobre la v002 («perfecto, cambia…»). La voz, los co
 | «trayectoria: otra animación», «algo más profesional, elegante» y, con una imagen de referencia, «mejorar el gráfico como el de la imagen, animado, creciendo en gradas, con los colores y atrás de la persona» (0:12) | Gráfico en gradas detrás de él: ocho gradas de cristal con los ocho colores del logo que suben una a una, curva dorada con hitos (átomo y birrete) y flecha que llega arriba al decir «comprobada». Sala oscurecida en azul para que brille. Sin años ni porcentajes: no hay datos reales del cliente |
 | «cambia de música más al caso» | «PlaceIt World 02», de Lily J (Mixkit 725, licencia gratuita): cinematográfica, crece poco a poco; la percusión entra en «Y ojo» |
 | «efecto de sonido a lo que apunta su mano o mejorar esa sección» y luego «quítale ese fondo morado… animación en la mano, profesional, no robótico» (0:30) | Toma real sin fondo de color. Cintas de luz con los colores del logo se enroscan en la mano, llegan a la punta del dedo y se sueltan, con su propio sonido (giro, toque y cristal). El efecto sigue el dedo fotograma a fotograma. El cliente dio por buena esta animación |
-| «esa animación de cierre de su dedo, sale en círculo el logo, está perfecto, anímala… no robótico» (0:31) | Del dedo se abre un círculo de luz y dentro nace el logo, que crece y gira en un solo movimiento continuo hasta el cierre aprobado |
+| «esa animación de cierre de su dedo… anímala, no robótico» y «ese destello amarillo no; el otro, que se arma del logo, está perfecto» (0:31) | Los trazos de colores vuelven a la punta del dedo y arman el logo real de la academia (sus ocho puntas y el texto, `02_recursos/logos_piezas.py`); la toma se funde al blanco del cierre y el logo sigue creciendo y girando en un solo movimiento. Sin destello |
 
 Los médicos e ingenieros son imágenes de archivo gratuitas (Mixkit), **no** ingresados de la academia: `02_recursos/broll/FUENTES.md`. Si el cliente manda fotos reales, se cambian.
 
-Descartado durante la v003: camino amarillo con curvas y línea de luz alrededor de él en «trayectoria»; fondo morado con rayos y estrella amarilla en «¡ÚNETE!».
+Descartado durante la v003: camino amarillo con curvas y línea de luz alrededor de él en «trayectoria»; fondo morado con rayos, estrella amarilla y círculo de luz en «¡ÚNETE!».
 
 Sigue por confirmar: la voz dice «3 de enero» y la imagen de cierre «04 DE ENERO».

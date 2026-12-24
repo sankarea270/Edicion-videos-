@@ -421,6 +421,11 @@
    "ajuste_db": 0
   },
   {
+   "t": 31.66,
+   "efecto": "poplig",
+   "ajuste_db": -2
+  },
+  {
    "t": 31.78,
    "efecto": "cine",
    "ajuste_db": 0

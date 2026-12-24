@@ -204,7 +204,7 @@
       tl.fromTo("#s18-img", { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);
       tl.fromTo("#s18-velo", { opacity: 1 }, { opacity: 0, duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);
       const EL = (v) => v * v * (3 - 2 * v);
-      tl.fromTo("#s18-logo", { x: 56.024, y: 355.876, scale: 0.8114, rotation: -97.2, opacity: 1 }, { x: -1, y: 421, scale: 2.25, rotation: 0, opacity: 1, duration: 0.66, ease: (p) => (EL(0.4 + 0.60000 * p) - EL(0.4)) / (1 - EL(0.4)) }, 0);
+      tl.fromTo("#s18-logo", { x: 49.578, y: 363.2376, scale: 1.1982, rotation: -63.2225, opacity: 1 }, { x: -1, y: 421, scale: 2.25, rotation: 0, opacity: 1, duration: 0.66, ease: (p) => (EL(0.45 + 0.55000 * p) - EL(0.45)) / (1 - EL(0.45)) }, 0);
       tl.to("#s18-logo", { scale: 2.34, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.66);
       tl.to("#s18-logo", { x: 0, y: 0, scale: 1, rotation: 360, duration: 0.55, ease: "power3.inOut" }, 0.9);
       tl.to("#s18-logo", { scale: 1.14, duration: 0.1, ease: "power2.out" }, 1.45);

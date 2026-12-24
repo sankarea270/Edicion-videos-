@@ -535,6 +535,12 @@
    "ajuste_db": 0
   },
   {
+   "t": 31.66,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -2
+  },
+  {
    "t": 31.78,
    "efecto": "cine",
    "archivo": "1492.mp3",
