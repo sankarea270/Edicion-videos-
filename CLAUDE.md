@@ -34,6 +34,7 @@ MATERIAL-GRABADO/  Grabaciones de cámara del usuario (tratar como brutos: no mo
    Las imágenes de stock nunca se presentan como instalaciones reales de la empresa. Priorizar el material original del usuario.
 10. En `entregas/` solo van vídeos finales terminados; todo el trabajo intermedio se queda en `proyectos/`.
 11. El formato final por defecto es horizontal (16:9), salvo que el usuario pida otro.
+12. Al usuario se le envía **solo** el vídeo en la mejor resolución (`--quality delivery --crf 12`), nunca una versión ligera o en baja (pedido del 24-12-2026). La copia `_ligero` solo se usa para guardar en GitHub cuando el archivo pasa de 100 MB.
 
 ## Dirección artística (antes de editar)
 
