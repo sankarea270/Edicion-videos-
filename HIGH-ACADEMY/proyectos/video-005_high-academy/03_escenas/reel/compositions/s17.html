@@ -117,9 +117,9 @@
   <div id="root" data-composition-id="s17" data-width="1080" data-height="1920">
 
     <div class="wh" id="s17-w">
-      <div class="cam" id="s17-cam"><div class="cam" id="s17-mv1"><video id="s17-v" class="clip" data-start="0" data-duration="1.8" src="assets/video/p17b_C0644.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
+      <div class="cam" id="s17-cam"><div class="cam" id="s17-mv1"><video id="s17-v" class="clip" data-start="0" data-duration="1.0" src="assets/video/p17b_C0644.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
       <canvas class="lz" id="s17-cb" width="1080" height="1920" style="z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></canvas><div class="tl" id="s17-un" style="top:196px;font-size:232px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">¡</span><span class="c">Ú</span><span class="c">N</span><span class="c">E</span><span class="c">T</span><span class="c">E</span><span class="c">!</span></div>
-      <div class="cam" id="s17-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s17-mv2"><video id="s17-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p17b_C0644_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
+      <div class="cam" id="s17-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s17-mv2"><video id="s17-sil" class="clip" data-start="0" data-duration="1.0" src="assets/video/p17b_C0644_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
     <canvas class="lz" id="s17-cf" width="1080" height="1920" style="z-index:21" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></canvas>
     <div id="s17-ia" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><img class="pz" id="s17-p0" src="assets/img/logo_pieza_0.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p1" src="assets/img/logo_pieza_1.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p2" src="assets/img/logo_pieza_2.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p3" src="assets/img/logo_pieza_3.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p4" src="assets/img/logo_pieza_4.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p5" src="assets/img/logo_pieza_5.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p6" src="assets/img/logo_pieza_6.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-p7" src="assets/img/logo_pieza_7.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="pz" id="s17-pc" src="assets/img/logo_centro.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><canvas class="lz" id="s17-cl" width="1080" height="1920" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></canvas><img id="s17-lg" src="assets/img/logo-high-academy_transparente.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
@@ -228,12 +228,11 @@
       ENTRA(tl, ["#s17-cam", "#s17-cam2"], 0.4000, [-343, -250, 0.64, 1, 0.8]);
       const camz = ["#s17-cam", "#s17-cam2"];
       tl.set(camz, { transformOrigin: "620px 875px" }, 0.4);
-      tl.fromTo(camz, { scale: 1.0 }, { scale: 1.1, duration: 0.55, ease: "expo.out", immediateRender: false }, 0.57);
-      tl.fromTo(camz, { scale: 1.1 }, { scale: 1.15, duration: 0.66, ease: "sine.in", immediateRender: false }, 1.14);
-      tl.fromTo("#s17-fl", { opacity: 0.16 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0.6);
-      ESTAMPA(tl, "#s17-un", 0.62, 1.35);
+      tl.fromTo(camz, { scale: 1.0 }, { scale: 1.1, duration: 0.6, ease: "sine.out", immediateRender: false }, 0.4);
+      tl.fromTo("#s17-fl", { opacity: 0.16 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0.34);
+      ESTAMPA(tl, "#s17-un", 0.14, 1.35);
       // cintas: trazos de seda con los colores del logo; por delante del pecho y de la mano, por detrás de la cabeza
-      const TR = [[4.5, -43.8], [5.1, -43.3], [6.0, -42.1], [7.0, -40.2], [7.6, -37.8], [7.8, -34.8], [7.7, -31.4], [7.3, -27.5], [6.7, -23.5], [6.2, -19.6], [5.8, -16.0], [5.2, -12.5], [4.4, -9.0], [3.5, -5.9], [2.5, -3.5], [1.6, -1.9], [0.8, -0.9], [0.3, -0.3], [0.1, -0.1], [0.0, -0.0], [0.0, -0.1], [-0.0, -0.4], [-0.1, -1.2], [-0.3, -2.4], [-0.7, -4.1], [-1.3, -6.0], [-1.7, -7.9], [-1.9, -9.6], [-2.0, -10.8], [-2.0, -11.5], [-2.0, -11.5], [-2.1, -10.8], [-2.3, -9.6], [-2.8, -8.0], [-3.4, -6.3], [-4.0, -4.8], [-4.6, -3.4], [-5.2, -2.1], [-5.6, -1.2], [-5.6, -0.7], [-5.1, -1.0], [-4.3, -2.0], [-3.2, -3.5], [-2.0, -5.3], [-0.7, -7.0], [0.4, -8.4], [1.6, -9.8], [2.7, -11.4], [3.9, -12.9], [5.0, -14.0], [6.0, -14.5], [6.9, -14.6], [7.9, -14.7], [8.6, -14.7]], COL = ["#E51D27", "#F57021", "#F9D14E", "#029C53", "#1D5BA6", "#610074", "#9AC63F", "#822459"], IM = 0.6;
+      const TR = [[4.5, -43.8], [5.1, -43.3], [6.0, -42.1], [7.0, -40.2], [7.6, -37.8], [7.8, -34.8], [7.7, -31.4], [7.3, -27.5], [6.7, -23.5], [6.2, -19.6], [5.8, -16.0], [5.2, -12.5], [4.4, -9.0], [3.5, -5.9], [2.5, -3.5], [1.6, -1.9], [0.8, -0.9], [0.3, -0.3], [0.1, -0.1], [0.0, -0.0], [0.0, -0.1], [-0.0, -0.4], [-0.1, -1.2], [-0.3, -2.4], [-0.7, -4.1], [-1.3, -6.0], [-1.7, -7.9], [-1.9, -9.6], [-2.0, -10.8], [-2.0, -11.5], [-2.0, -11.5], [-2.1, -10.8], [-2.3, -9.6], [-2.8, -8.0], [-3.4, -6.3], [-4.0, -4.8], [-4.6, -3.4], [-5.2, -2.1], [-5.6, -1.2], [-5.6, -0.7], [-5.1, -1.0], [-4.3, -2.0], [-3.2, -3.5], [-2.0, -5.3], [-0.7, -7.0], [0.4, -8.4], [1.6, -9.8], [2.7, -11.4], [3.9, -12.9], [5.0, -14.0], [6.0, -14.5], [6.9, -14.6], [7.9, -14.7], [8.6, -14.7]], COL = ["#E51D27", "#F57021", "#F9D14E", "#029C53", "#1D5BA6", "#610074", "#9AC63F", "#822459"], IM = 0.34;
       const cf = document.getElementById("s17-cf").getContext("2d"), cb = document.getElementById("s17-cb").getContext("2d");
       const lim = (v) => Math.min(1, Math.max(0, v)), sale3 = (v) => 1 - Math.pow(1 - lim(v), 3), TAU = Math.PI * 2;
       const cinta = (g, f, a, b, an, col, luz) => { if (b - a < 0.004) return; const M = 46, L = [], Q = [], P = [];
@@ -244,47 +243,49 @@
         g.shadowColor = col; g.shadowBlur = 20; g.fillStyle = col; traza(L, Q);
         // brillo de la seda: un filo claro a un lado
         g.shadowBlur = 0; g.fillStyle = "rgba(255,255,255," + luz + ")"; traza(L, L.map((z, i) => [z[0] + (Q[i][0] - z[0]) * 0.3, z[1] + (Q[i][1] - z[1]) * 0.3])); };
+      // la cámara todavía se está asentando en los primeros instantes: el lienzo se mueve con ella. AN0 = inicio del giro (dentro del cambio de plano anterior)
+      const AN0 = -0.20, MIRA = (g, s) => { const [px, py, pz] = POSE(s + 0.4000, [-343, -250, 0.64, 1, 0.8]); g.setTransform(pz, 0, 0, pz, 540 * (1 - pz) + px, 672 * (1 - pz) + py); };
       // onda de agua: el contorno respira y el grosor varía
       const onda = (g, x, y, v, R, gr, col, fa) => { if (v <= 0 || v >= 1) return; const r = 26 + R * sale3(v), e = gr * Math.pow(1 - v, 1.5); g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 16; g.beginPath();
         for (let k = 0; k <= 90; k++) { const t = TAU * k / 90, w = r * (1 + 0.035 * Math.sin(3 * t + fa) + 0.02 * Math.sin(5 * t - fa * 1.7)); g.lineTo(x + w * Math.cos(t), y + w * 0.9 * Math.sin(t)); }
         for (let k = 90; k >= 0; k--) { const t = TAU * k / 90, w = r * (1 + 0.035 * Math.sin(3 * t + fa) + 0.02 * Math.sin(5 * t - fa * 1.7)) - e * (0.6 + 0.4 * Math.sin(t + fa)); g.lineTo(x + w * Math.cos(t), y + w * 0.9 * Math.sin(t)); } g.fill("evenodd"); g.shadowBlur = 0; };
-      VIVO(tl, 1.8, (s) => {
-        const n = Math.min(TR.length - 1, Math.max(0, s * 30)), k = Math.floor(n), h = TR[Math.min(TR.length - 1, k + 1)], e0 = s < IM ? 1 : 1.1, x = 620 + (TR[k][0] + (h[0] - TR[k][0]) * (n - k)) * e0, y = 875 + (TR[k][1] + (h[1] - TR[k][1]) * (n - k)) * e0;
-        [cb, cf].forEach((g) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.clearRect(0, 0, 1080, 1920);
+      VIVO(tl, 1.0, (s) => {
+        const n = Math.min(TR.length - 1, Math.max(0, s * 30)), k = Math.floor(n), h = TR[Math.min(TR.length - 1, k + 1)], e0 = 1 + 0.1 * LIM((s - 0.4) / 0.6), x = 620 + (TR[k][0] + (h[0] - TR[k][0]) * (n - k)) * e0, y = 875 + (TR[k][1] + (h[1] - TR[k][1]) * (n - k)) * e0;
+        [cb, cf].forEach((g) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.clearRect(0, 0, 1080, 1920); MIRA(g, s);
           // 1 · se enroscan alrededor de la mano y llegan a la punta del dedo
-          if (s > 0.05 && s < IM + 0.07) for (let i = 0; i < 6; i++) { const t0 = 0.05 + i * 0.022, t1 = IM - 0.05 + i * 0.009, v = lim((s - t0) / (t1 - t0)), hd = 0.55 * v + 0.45 * v * v * v, tl0 = lim(hd - 0.40 * Math.sin(Math.PI * Math.min(1, v * 0.9 + 0.08)) - (s > t1 ? (s - t1) * 12 : 0)), R0 = 470 + 58 * ((i * 0.618) % 1) * 4, th = i * TAU / 6 + 0.5;
+          if (s > AN0 && s < IM + 0.07) for (let i = 0; i < 6; i++) { const t0 = AN0 + i * 0.022, t1 = IM - 0.05 + i * 0.009, v = lim((s - t0) / (t1 - t0)), hd = 0.55 * v + 0.45 * v * v * v, tl0 = lim(hd - 0.40 * Math.sin(Math.PI * Math.min(1, v * 0.9 + 0.08)) - (s > t1 ? (s - t1) * 12 : 0)), R0 = 470 + 58 * ((i * 0.618) % 1) * 4, th = i * TAU / 6 + 0.5;
             const f = (q) => { const r = R0 * Math.pow(1 - q, 1.35), a = th + 4.6 * Math.pow(q, 0.8) + 0.12 * Math.sin(q * 7 + i); return [x + r * Math.cos(a), y + r * 0.8 * Math.sin(a) + 26 * Math.sin(q * Math.PI) * Math.cos(i)]; };
             cinta(g, f, tl0 + (s > t1 ? 0.0 : 0), hd, 25 - i, COL[i], 0.5); }
           // 2 · se sueltan: se abren desde el dedo en curva, se afinan y desaparecen
-          [[IM, 7, 1, 0], [IM + 0.6, 0, 0.8, 0.35]].forEach(([t, N, es, gi], j) => { if (s < t || s > t + 0.95) return;
-            for (let i = 0; i < N; i++) { const v = lim((s - t - i * 0.008) / (0.72 + 0.12 * ((i * 0.382) % 1))), a0 = gi + i * TAU / N, Rm = es * (430 + 130 * ((i * 0.618) % 1)), si = 1;
+          [[IM, 7, 0.62, 0]].forEach(([t, N, es, gi], j) => { if (s < t || s > t + 0.95) return;
+            for (let i = 0; i < N; i++) { const v = lim((s - t - i * 0.008) / (0.46 + 0.10 * ((i * 0.382) % 1))), a0 = gi + i * TAU / N, Rm = es * (430 + 130 * ((i * 0.618) % 1)), si = 1;
               const f = (q) => { const r = 14 + Rm * q, a = a0 + si * 1.25 * q; return [x + r * Math.cos(a), y + r * 0.92 * Math.sin(a)]; };
               cinta(g, f, Math.pow(lim((v - 0.12) / 0.88), 1.5), sale3(v), 24 * es * (1 - 0.55 * v), COL[(i + j * 3) % 8], 0.5); }
             if (j) onda(g, x, y, (s - t) / 0.7, 210, 20, "#F9D14E", 2.1);
              });
         });
         // luz en la yema del dedo
-        const lu = Math.max(0.55 * Math.pow(lim((s - 0.2) / (IM - 0.2)), 2) * (s < IM ? 1 : 0), s >= IM ? Math.pow(1 - lim((s - IM) / 0.45), 2) : 0, 0);
+        const lu = Math.max(0.55 * Math.pow(lim((s - 0.06) / (IM - 0.06)), 2) * (s < IM ? 1 : 0), s >= IM ? Math.pow(1 - lim((s - IM) / 0.45), 2) : 0, 0);
         if (lu > 0.01) { const gr = cf.createRadialGradient(x, y, 0, x, y, 40 + 120 * lu); gr.addColorStop(0, "rgba(255,255,255," + lu + ")"); gr.addColorStop(0.35, "rgba(255,226,120," + 0.75 * lu + ")"); gr.addColorStop(1, "rgba(249,209,78,0)"); cf.fillStyle = gr; cf.fillRect(x - 170, y - 170, 340, 340); }
         // la cabeza queda siempre por delante
-        cf.globalCompositeOperation = "destination-out"; const q = s < IM ? 1 : 1.1; cf.translate(620 + (500 - 620) * q, 875 + (560 - 875) * q); cf.scale(0.78, 1);
+        cf.globalCompositeOperation = "destination-out"; const q = e0; cf.translate(620 + (500 - 620) * q, 875 + (560 - 875) * q); cf.scale(0.78, 1);
         const m = cf.createRadialGradient(0, 0, 232 * q, 0, 0, 285 * q); m.addColorStop(0, "rgba(0,0,0,1)"); m.addColorStop(1, "rgba(0,0,0,0)"); cf.fillStyle = m; cf.fillRect(-420, -420, 840, 840); });
       // la toma se funde despacio en el blanco del cierre (sin destello) mientras los trazos de colores se juntan en la yema y arman el logo
-      tl.fromTo("#s17-ia", { opacity: 0 }, { opacity: 1, duration: 0.38, ease: "sine.inOut", immediateRender: false }, 1.36);
-      tl.fromTo(camz, { filter: "blur(0px)" }, { filter: "blur(9px)", duration: 0.38, ease: "sine.in", immediateRender: false }, 1.36);
+      tl.fromTo("#s17-ia", { opacity: 0 }, { opacity: 1, duration: 0.38, ease: "sine.inOut", immediateRender: false }, 0.56);
+      tl.fromTo(camz, { filter: "blur(0px)" }, { filter: "blur(9px)", duration: 0.38, ease: "sine.in", immediateRender: false }, 0.56);
       const EL = (v) => v * v * (3 - 2 * v);
       const PZ = [[183.3, 237.0, "#91321e"], [361.7, 127.2, "#1d5ba6"], [568.2, 178.1, "#029c53"], [679.7, 360.4, "#e51d27"], [623.8, 563.5, "#f9d14e"], [443.2, 674.6, "#822459"], [238.6, 622.3, "#9ac63f"], [132.6, 442.4, "#f57021"]], AN = 810, AL = 803, KP = 270 / AN, cl = document.getElementById("s17-cl").getContext("2d"), IMG = PZ.map((_, i) => document.getElementById("s17-p" + i)), CEN = document.getElementById("s17-pc");
-      VIVO(tl, 1.8, (s) => { cl.setTransform(1, 0, 0, 1, 0, 0); cl.globalAlpha = 1; cl.globalCompositeOperation = "source-over"; cl.shadowBlur = 0; cl.clearRect(0, 0, 1080, 1920); if (s < 1.14) return; cl.imageSmoothingQuality = "high";
-        const g = EL(lim((s - 1.26) / 1.2)), S = 0.42 + 1.83 * g, cx = 541 + 87 + -88 * g, cy = 539.5 + 320.5 + 100.5 * g, th = (-110 + 110 * g) * Math.PI / 180;
-        PZ.forEach(([px, py, col], i) => { const v = lim((s - 1.14 - ((i * 3) % 8) * 0.016) / 0.44); if (v <= 0) return; const dx = (px - AN / 2) * KP, dy = (py - AL / 2) * KP, ro = Math.hypot(dx, dy), fi = Math.atan2(dy, dx), e = v * v * (3 - 2 * v) * 0.45 + sale3(v) * 0.55;
+      VIVO(tl, 1.0, (s) => { cl.setTransform(1, 0, 0, 1, 0, 0); cl.globalAlpha = 1; cl.globalCompositeOperation = "source-over"; cl.shadowBlur = 0; cl.clearRect(0, 0, 1080, 1920); if (s < 0.34) return; cl.imageSmoothingQuality = "high";
+        const g = EL(lim((s - 0.46) / 1.0)), S = 0.42 + 1.83 * g, cx = 541 + 77 + -78 * g, cy = 539.5 + 324.5 + 96.5 * g, th = (-110 + 110 * g) * Math.PI / 180;
+        PZ.forEach(([px, py, col], i) => { const v = lim((s - 0.34 - ((i * 3) % 8) * 0.016) / 0.44); if (v <= 0) return; const dx = (px - AN / 2) * KP, dy = (py - AL / 2) * KP, ro = Math.hypot(dx, dy), fi = Math.atan2(dy, dx), e = v * v * (3 - 2 * v) * 0.45 + sale3(v) * 0.55;
           const f = (u) => { const r = ro * S + 330 * Math.pow(1 - u, 1.25), a = fi + th - 1.9 * (1 - u); return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; }, al = lim(v / 0.25);
           cl.globalAlpha = al * lim((1 - e) / 0.12); cinta(cl, f, Math.max(0, e - 0.42 * lim(v * 2.2)), e, 10 + 12 * (1 - e), col, 0.5); cl.shadowBlur = 0;
           const p = f(e), k = S * KP * (0.22 + 0.78 * Math.pow(e, 1.6)); cl.globalAlpha = al; cl.save(); cl.translate(p[0], p[1]); cl.rotate(th - 1.9 * (1 - e)); cl.scale(k, k); cl.drawImage(IMG[i], -px, -py); cl.restore(); });
-        const w = lim((s - 1.5) / 0.2); if (w > 0) { cl.globalAlpha = w; cl.save(); cl.translate(cx, cy); cl.rotate(th); const k = S * KP * (0.7 + 0.3 * sale3(w)); cl.scale(k, k); cl.drawImage(CEN, -AN / 2, -AL / 2); cl.restore(); }
+        const w = lim((s - 0.7) / 0.2); if (w > 0) { cl.globalAlpha = w; cl.save(); cl.translate(cx, cy); cl.rotate(th); const k = S * KP * (0.7 + 0.3 * sale3(w)); cl.scale(k, k); cl.drawImage(CEN, -AN / 2, -AL / 2); cl.restore(); }
         // mientras llegan, la cara queda por delante
-        const m = 1 - lim((s - 1.48) / 0.2); if (m > 0) { cl.globalAlpha = m; cl.globalCompositeOperation = "destination-out"; cl.setTransform(0.78, 0, 0, 1, 620 + (500 - 620) * 1.12, 875 + (560 - 875) * 1.12); const d = cl.createRadialGradient(0, 0, 262, 0, 0, 312); d.addColorStop(0, "rgba(0,0,0,1)"); d.addColorStop(1, "rgba(0,0,0,0)"); cl.fillStyle = d; cl.fillRect(-420, -420, 840, 840); } });
-      tl.fromTo("#s17-lg", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none", immediateRender: false }, 1.7);
-      tl.fromTo("#s17-lg", { x: 87, y: 320.5, scale: 0.42, rotation: -110 }, { x: 49.578, y: 363.2376, scale: 1.1982, rotation: -63.2225, duration: 0.54, ease: (p) => EL(0.45 * p) / EL(0.45), immediateRender: false }, 1.26);
+        const m = 1 - lim((s - 0.68) / 0.2); if (m > 0) { cl.globalAlpha = m; cl.globalCompositeOperation = "destination-out"; cl.setTransform(0.78, 0, 0, 1, 620 + (500 - 620) * 1.12, 875 + (560 - 875) * 1.12); const d = cl.createRadialGradient(0, 0, 262, 0, 0, 312); d.addColorStop(0, "rgba(0,0,0,1)"); d.addColorStop(1, "rgba(0,0,0,0)"); cl.fillStyle = d; cl.fillRect(-420, -420, 840, 840); } });
+      tl.fromTo("#s17-lg", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none", immediateRender: false }, 0.9);
+      tl.fromTo("#s17-lg", { x: 77, y: 324.5, scale: 0.42, rotation: -110 }, { x: 33.33, y: 378.5276, scale: 1.4446, rotation: -48.4141, duration: 0.54, ease: (p) => EL(0.54 * p) / EL(0.54), immediateRender: false }, 0.46);
       window.__timelines["s17"] = tl;
     })();
   </script>

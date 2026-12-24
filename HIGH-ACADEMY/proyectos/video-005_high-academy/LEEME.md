@@ -11,7 +11,7 @@ ponle música, efectos y así como siempre».
 | Repaso del recorte | `repasar_p05.py`; `repasar_borde.py p03_T1 12` y `repasar_borde.py p15_T5 17` (contorno blanco sin parpadeos) |
 | Cambios v003 | `montar_v003.py` (franja central y toma que señala), `siluetas/recortar_profesionales.py medicos` e `ingenieros`, `broll/fondos_v003.py`, `siluetas/recorte_fino.py p17b_C0644`, `p08b_T3` y `p03b_T1 borde` (p03b y p08b son copias de p03_T1 y p08_T3), `logos_piezas.py`, `cierre_fecha.py` (03 de enero); `dedo_p17b.json` = seguimiento de la punta del dedo |
 | Cambios v004 | `montar_v004.py` (tomas en que lo dice y enlaces `pre_NN`), `broll/ambientes_v004.py`, `siluetas/recorte_fino.py p07b_T3` y `p10b_C0642`, `caras_enlace.py`, `cierre_capas.py`, `audio/sintetizar_sfx_v004.py` |
-| Composición | `03_escenas/reel/construir_v004.py` (v003: `construir_v003.py`) + `base_ha.py` (estilo aprobado del vídeo 3) |
-| Audio | `02_recursos/audio/sintetizar_sfx_v003.py` y `sintetizar_sfx_v004.py`, `mezcla_v004.py`; fuentes en `02_recursos/audio/FUENTES.md` |
+| Composición | `03_escenas/reel/construir_v005.py` (v004: `construir_v004.py`; v005 = v004 con la animación de la mano 1 s más corta, `edl_v005.json`) + `base_ha.py` (estilo aprobado del vídeo 3) |
+| Audio | `02_recursos/audio/sintetizar_sfx_v003.py` y `sintetizar_sfx_v004.py`, `mezcla_v005.py`; fuentes en `02_recursos/audio/FUENTES.md` |
 
 Los clips de `assets/video/` y los WAV no están en git: se regeneran con los pasos de arriba (si faltan los 4K, usar `00_fuente/ligeras/` y `TOMAS-APOYO/pizarra/`).

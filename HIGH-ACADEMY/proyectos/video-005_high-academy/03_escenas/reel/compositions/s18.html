@@ -223,20 +223,20 @@
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
 
       const EL = (v) => v * v * (3 - 2 * v);
-      const LO = document.getElementById("s18-logo"), A = [49.578, 363.2376, 1.1982, -63.2225], B = [-1, 421, 2.25, 0];
-      VIVO(tl, 8.0, (s) => {
+      const LO = document.getElementById("s18-logo"), A = [33.33, 378.5276, 1.4446, -48.4141], B = [-1, 421, 2.25, 0];
+      VIVO(tl, 7.8, (s) => {
         // 1 · termina la llegada que empezó en el dedo; 2 · en el centro sigue creciendo un poco; 3 · sube derecho y se posa sin rebotar; 4 · respira
-        const g = (EL(0.45 + 0.55000 * LIM(s / 0.66)) - EL(0.45)) / (1 - EL(0.45)), C = A.map((a, i) => a + (B[i] - a) * g), r = JERK((s - 0.82) / 1.1), cr = 1 + 0.035 * BLANDO((s - 0.36) / 0.9);
-        const e = Math.pow(C[2] * cr, 1 - r) * (1 + 0.012 * Math.sin((s - 2.3) * 1.5) * BLANDO((s - 2.3) / 1.2)); LO.style.transform = `translate(${C[0] * (1 - r)}px, ${C[1] * (1 - r)}px) rotate(${C[3]}deg) scale(${e})`; });
-      tl.fromTo("#s18-pa", { opacity: 0 }, { opacity: 1, duration: 1.0, ease: "sine.inOut", immediateRender: false }, 0.5);
+        const g = (EL(0.54 + 0.46000 * LIM(s / 0.46)) - EL(0.54)) / (1 - EL(0.54)), C = A.map((a, i) => a + (B[i] - a) * g), r = JERK((s - 0.62) / 1.1), cr = 1 + 0.035 * BLANDO((s - 0.16) / 0.9);
+        const e = Math.pow(C[2] * cr, 1 - r) * (1 + 0.012 * Math.sin((s - 2.1) * 1.5) * BLANDO((s - 2.1) / 1.2)); LO.style.transform = `translate(${C[0] * (1 - r)}px, ${C[1] * (1 - r)}px) rotate(${C[3]}deg) scale(${e})`; });
+      tl.fromTo("#s18-pa", { opacity: 0 }, { opacity: 1, duration: 1.0, ease: "sine.inOut", immediateRender: false }, 0.3);
       
-      tl.fromTo("#s18-ciclo", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.56);
-      tl.fromTo("#s18-grupos", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.78);
-      tl.fromTo("#s18-inicio", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 2.0);
-      tl.fromTo("#s18-fono", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 2.22);
-      tl.fromTo("#s18-zoom", { scale: 1.0 }, { scale: 1.05, duration: 8.0, ease: "sine.inOut", immediateRender: false }, 0);
-      tl.fromTo("#s18-b1", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 3.3);
-      tl.fromTo("#s18-b2", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 6.0);
+      tl.fromTo("#s18-ciclo", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.36);
+      tl.fromTo("#s18-grupos", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.58);
+      tl.fromTo("#s18-inicio", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.8);
+      tl.fromTo("#s18-fono", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 2.02);
+      tl.fromTo("#s18-zoom", { scale: 1.0 }, { scale: 1.05, duration: 7.8, ease: "sine.inOut", immediateRender: false }, 0);
+      tl.fromTo("#s18-b1", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 3.1);
+      tl.fromTo("#s18-b2", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 5.8);
       window.__timelines["s18"] = tl;
     })();
   </script>

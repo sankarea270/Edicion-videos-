@@ -140,7 +140,7 @@
       <img id="s16-lo" src="assets/img/logo-high-academy_disco-blanco.png" alt="High Academy" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
       <div class="cam" id="s16-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s16-mv2"><video id="s16-sil" class="clip" data-start="0" data-duration="4.2" src="assets/video/p16_T6_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s16-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s16-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">a</span> <span class="w w1">la</span> <span class="w w2"><b>academia</b></span></div></div><div class="fila" id="s16-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">del</span> <span class="w w1"><b>Cusco,</b></span></div></div><div class="fila" id="s16-c" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>High</b></span> <span class="w w1"><b>Academy</b></span></div></div><div class="pre" id="s16-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s16-prv"><video id="s16-prx" class="clip" data-start="3.8" data-duration="0.4" src="assets/video/pre_17.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
+    <div class="velo" id="s16-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s16-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">a</span> <span class="w w1">la</span> <span class="w w2"><b>academia</b></span></div></div><div class="fila" id="s16-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">del</span> <span class="w w1"><b>Cusco,</b></span></div></div><div class="fila" id="s16-c" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>High</b></span> <span class="w w1"><b>Academy</b></span></div></div><canvas id="s16-cf" width="1080" height="1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:41;pointer-events:none" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></canvas><div class="pre" id="s16-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s16-prv"><video id="s16-prx" class="clip" data-start="3.8" data-duration="0.4" src="assets/video/pre_17.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     <div class="flash" id="s16-fl"></div>
   </div>
   <script>
@@ -310,6 +310,25 @@
       tl.fromTo("#s16-c .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 3.424);
       tl.fromTo("#s16-c .txt", { scale: 1 }, { scale: 1.025, duration: 1.156, ease: "sine.out", immediateRender: false }, 2.984);
       tl.to("#s16-c", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 4.14);
+      const IM = .34, lim = LIM, TAU = Math.PI * 2, sale3 = (v) => 1 - Math.pow(1 - lim(v), 3), COL = ["#E51D27", "#F57021", "#F9D14E", "#029C53", "#1D5BA6", "#610074"], g16 = document.getElementById("s16-cf").getContext("2d");
+      const cinta = (g, f, a, b, an, col, luz) => { if (b - a < 0.004) return; const M = 46, L = [], Q = [], P = [];
+        for (let i = 0; i <= M; i++) P.push(f(a + (b - a) * i / M));
+        for (let i = 0; i <= M; i++) { const u = i / M, p = P[Math.max(0, i - 1)], q = P[Math.min(M, i + 1)], dx = q[0] - p[0], dy = q[1] - p[1], d = Math.hypot(dx, dy) || 1, e = an * Math.pow(u, 0.9) * Math.sqrt(Math.max(0, 1 - Math.pow(u, 7))) / 2;
+          L.push([P[i][0] - dy / d * e, P[i][1] + dx / d * e]); Q.push([P[i][0] + dy / d * e, P[i][1] - dx / d * e]); }
+        const traza = (A, B) => { g.beginPath(); A.forEach((z, i) => i ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1])); for (let i = B.length - 1; i >= 0; i--) g.lineTo(B[i][0], B[i][1]); g.closePath(); g.fill(); };
+        g.shadowColor = col; g.shadowBlur = 20; g.fillStyle = col; traza(L, Q);
+        // brillo de la seda: un filo claro a un lado
+        g.shadowBlur = 0; g.fillStyle = "rgba(255,255,255," + luz + ")"; traza(L, L.map((z, i) => [z[0] + (Q[i][0] - z[0]) * 0.3, z[1] + (Q[i][1] - z[1]) * 0.3])); };
+      // la cámara todavía se está asentando en los primeros instantes: el lienzo se mueve con ella. AN0 = inicio del giro (dentro del cambio de plano anterior)
+      const AN0 = -0.20, MIRA = (g, s) => { const [px, py, pz] = POSE(s + 0.4000, [-343, -250, 0.64, 1, 0.8]); g.setTransform(pz, 0, 0, pz, 540 * (1 - pz) + px, 672 * (1 - pz) + py); };
+
+      VIVO(tl, 4.2, (t) => { const s = t - 4.2, g = g16, x = 620 + [4.5, -43.8][0], y = 875 + [4.5, -43.8][1]; g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.clearRect(0, 0, 1080, 1920); if (s <= AN0) return; MIRA(g, s);
+        for (let k = 0; k < 2; k++) {
+          if (s > AN0 && s < IM + 0.07) for (let i = 0; i < 6; i++) { const t0 = AN0 + i * 0.022, t1 = IM - 0.05 + i * 0.009, v = lim((s - t0) / (t1 - t0)), hd = 0.55 * v + 0.45 * v * v * v, tl0 = lim(hd - 0.40 * Math.sin(Math.PI * Math.min(1, v * 0.9 + 0.08)) - (s > t1 ? (s - t1) * 12 : 0)), R0 = 470 + 58 * ((i * 0.618) % 1) * 4, th = i * TAU / 6 + 0.5;
+            const f = (q) => { const r = R0 * Math.pow(1 - q, 1.35), a = th + 4.6 * Math.pow(q, 0.8) + 0.12 * Math.sin(q * 7 + i); return [x + r * Math.cos(a), y + r * 0.8 * Math.sin(a) + 26 * Math.sin(q * Math.PI) * Math.cos(i)]; };
+            cinta(g, f, tl0, hd, 25 - i, COL[i], 0.5); }
+        }
+        g.globalCompositeOperation = "destination-out"; g.translate(500, 560); g.scale(0.78, 1); const m = g.createRadialGradient(0, 0, 232, 0, 0, 285); m.addColorStop(0, "rgba(0,0,0,1)"); m.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = m; g.fillRect(-420, -420, 840, 840); });
       PASA(tl, 4.2, 16, 3.8, 0.4, [-343, -250, 0.64, 1, 0.8]);
       tl.fromTo("#s16-ve", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power1.out", immediateRender: false }, 0.502);
       tl.to("#s16-ve", { opacity: 0, duration: 0.18, ease: "power1.in" }, 1.092);
