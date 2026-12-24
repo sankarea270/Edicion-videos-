@@ -37,7 +37,7 @@ Colores medidos en los archivos originales (no hay manual de marca).
 
 ## Cierre de cada vídeo
 
-**Fecha correcta (cliente, 24-12-2026): 3 de enero** → usar `cierre/cierre-high-academy_03-enero.png`, igual que la original salvo la cifra.
+**Vídeo 5: 03 de enero** (cliente, 24-12-2026) → `cierre/cierre-high-academy_03-enero.png`, igual que la original salvo la cifra. Solo ese vídeo: los vídeos 1–4 se quedan con la original; en los nuevos, preguntar la fecha.
 
 `cierre/cierre-high-academy.png` (2250×4000): logo, «CICLO VERANO 2027», «Grupos A, B, C y D», «INICIO: 04 DE ENERO»,
 WhatsApp 963 846 115, sobre papel arrugado blanco. Va a pantalla completa al final de **todos** los vídeos (escalada a 1080×1920).
