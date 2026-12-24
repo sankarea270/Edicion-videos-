@@ -304,13 +304,14 @@ escena(8, f"""
     #s8-tr {{ {vol("#fff", "#0b2550")} }}
     {" ".join(f"#s8-tr .c:nth-child({k + 1}) {{{{ color: rgb({255 + (249 - 255) * u:.0f},{255 + (196 - 255) * u:.0f},{255 + (72 - 255) * u:.0f}); }}}}".replace("{{", "{").replace("}}", "}") for k in range(11) for u in [max(0, (k - 2) / 8)])}
     .lz {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }}
-    #s8-cam2 {{ filter: drop-shadow(0 0 34px rgba(4,10,28,.75)); }}
+    #s8-cam2 {{ filter: drop-shadow(0 0 34px rgba(4,10,28,0)); }}
     #s8-co {{ position: absolute; left: 130px; top: 1190px; width: 820px; height: 170px; border-radius: 85px; z-index: 22; opacity: 0; display: flex; align-items: center; justify-content: center; gap: 26px;
       background: linear-gradient(170deg, #17bd70, {VERDE} 55%, #017a41); box-shadow: inset 0 4px 0 rgba(255,255,255,.4), 0 26px 60px rgba(0,0,0,.36); font-weight: 900; font-size: 94px; letter-spacing: -0.035em; color: #fff; }}
     #s8-co svg {{ width: 104px; height: 104px; overflow: visible; flex: none; }}""", f"""
       tl.fromTo({CAMS(8)}, {{ scale: 1.07, transformOrigin: "540px 672px" }}, {{ scale: 1.1, transformOrigin: "540px 672px", duration: {D[8]}, ease: "sine.out", immediateRender: false }}, 0);
       // la sala se oscurece detrás de él para que brille el gráfico
       tl.fromTo("#s8-os", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.42, ease: "sine.inOut", immediateRender: false }}, 0);
+      tl.fromTo("#s8-cam2", {{ filter: "drop-shadow(0px 0px 34px rgba(4,10,28,0))" }}, {{ filter: "drop-shadow(0px 0px 34px rgba(4,10,28,0.75))", duration: 0.42, ease: "sine.inOut", immediateRender: false }}, 0);
       const g = document.getElementById("s8-cb").getContext("2d"), lim = (v) => Math.min(1, Math.max(0, v)), sale = (v, n) => 1 - Math.pow(1 - lim(v), n), TAU = Math.PI * 2;
       const CU = {json.dumps([[round(x, 1), round(y, 1)] for x, y in CU])}, QS = {json.dumps([round(q, 4) for q in _q])}, GT = {GT}, G_T = {G_T}, NODOS = {json.dumps(NODOS)}, RAYOS = {json.dumps(RAYOS)}, BASE = {BASE8};
       const eje = (q) => {{ q = lim(q); let a = 0, b = QS.length - 1; while (b - a > 1) {{ const m = (a + b) >> 1; QS[m] <= q ? a = m : b = m; }} const u = (q - QS[a]) / (QS[b] - QS[a]); return [CU[a][0] + (CU[b][0] - CU[a][0]) * u, CU[a][1] + (CU[b][1] - CU[a][1]) * u]; }};
