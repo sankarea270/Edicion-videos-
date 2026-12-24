@@ -99,7 +99,8 @@
     .rayas { position: absolute; left: -760px; top: -540px; width: 2600px; height: 3000px; display: flex; transform: rotate(-16deg); z-index: 45; pointer-events: none; }
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
-    #s3-pu, .co, .ra { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
+        .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
+    .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
     .bg { position: absolute; inset: 0; z-index: 2; overflow: hidden; opacity: 0; }
     .bg svg { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; }
     .cu { background-image: linear-gradient(rgba(255,255,255,.13) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.13) 2px, transparent 2px); background-size: 90px 90px; position: absolute; inset: -90px; }
@@ -115,11 +116,11 @@
   <div id="root" data-composition-id="s13" data-width="1080" data-height="1920">
 
     <div class="wh" id="s13-w">
-      <div class="cam" id="s13-cam"><video id="s13-v" class="clip" data-start="0" data-duration="1.5" src="assets/video/p13_T4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
+      <div class="cam" id="s13-cam"><div class="cam" id="s13-mv1"><video id="s13-v" class="clip" data-start="0" data-duration="1.5" src="assets/video/p13_T4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
       <div id="s13-st" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b1" src="assets/img/brazos/b1.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b2" src="assets/img/brazos/b2.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b3" src="assets/img/brazos/b3.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b4" src="assets/img/brazos/b4.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b5" src="assets/img/brazos/b5.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b6" src="assets/img/brazos/b6.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b7" src="assets/img/brazos/b7.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s13-b8" src="assets/img/brazos/b8.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="tl" id="s13-es" style="top:96px;font-size:140px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">E</span><span class="c">S</span><span class="c">P</span><span class="c">E</span><span class="c">C</span><span class="c">I</span><span class="c">A</span><span class="c">L</span><span class="c">I</span><span class="c">S</span><span class="c">T</span><span class="c">A</span></div>
-      <div class="cam" id="s13-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s13-sil" class="clip" data-start="0" data-duration="1.5" src="assets/video/p13_T4_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+      <div class="cam" id="s13-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s13-mv2"><video id="s13-sil" class="clip" data-start="0" data-duration="1.5" src="assets/video/p13_T4_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    
+    <div class="pre" id="s13-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s13-prv"><video id="s13-prx" class="clip" data-start="1.0" data-duration="0.5" src="assets/video/pre_14.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     <div class="flash" id="s13-fl"></div>
   </div>
   <script>
@@ -204,13 +205,29 @@
       const ESTAMPA = (tl, sel, t, s = 1.7) => tl.fromTo(sel, { opacity: 0, scale: s, filter: "blur(18px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", immediateRender: false }, t);
       const VIVO = (tl, dur, f) => { const r = { s: 0 }; tl.fromTo(r, { s: 0 }, { s: dur, duration: dur, ease: "none", onUpdate: () => f(r.s) }, 0); f(0); };
       const SUAVE = (s, a, d) => { const u = Math.min(1, Math.max(0, (s - a) / d)); return 1 - Math.pow(1 - u, 3); };
+      // cambio de plano: el siguiente ya corre y se descubre con un borde muy ancho; su cámara se asienta y sigue en la escena que viene. P = (dx, dy, exceso de escala, escala final, s)
+      const LIM = (v) => Math.min(1, Math.max(0, v)), BLANDO = (v) => { v = LIM(v); return v * v * (3 - 2 * v); }, JERK = (v) => { v = LIM(v); return v * v * v * (v * (6 * v - 15) + 10); };
+      const POSE = (t, P) => { const k = Math.pow(1 - LIM(t / P[4]), 3); return [P[0] * k, P[1] * k, P[3] + P[2] * k]; };
+      const PASA = (tl, dur, n, t0, d, P) => { const e = document.getElementById("s" + n + "-pre"), v = document.getElementById("s" + n + "-prv"), F = 90;
+        VIVO(tl, dur, (s) => { const p = LIM((s - t0) / d), a = -F + BLANDO(p) * (100 + F), m = p >= 1 ? "none" : `linear-gradient(${P[5] || 281}deg, #000 ${a.toFixed(2)}%, transparent ${(a + F).toFixed(2)}%)`, [x, y, z] = POSE(s - t0, P);
+          e.style.opacity = p > 0 ? 1 : 0; e.style.webkitMaskImage = m; e.style.maskImage = m; v.style.transformOrigin = "540px 672px"; v.style.transform = `translate(${x.toFixed(3)}px, ${y.toFixed(3)}px) scale(${z.toFixed(5)})`; }); };
+      const ENTRA = (tl, sel, d, P) => { const [x, y, z] = POSE(d, P); tl.fromTo(sel, { x: x, y: y, scale: z, transformOrigin: "540px 672px" }, { x: 0, y: 0, scale: P[3], transformOrigin: "540px 672px", duration: P[4] - d, ease: "power2.out", immediateRender: false }, 0); };
+      // él no salta: su recorte va hasta donde estará su cara en el plano siguiente y la acompaña mientras cambia lo de detrás. I, O = cara (x, y, ancho) en el plano que entra y en el que sale;
+      // M = cámara que ya lleva la escena (escala, origen x, origen y, desplazamiento x)
+      const CARA = (t, P, I) => { const [x, y, z] = POSE(t, P); return [540 + (I[0] - 540) * z + x, 672 + (I[1] - 672) * z + y, I[2] * z]; };
+      const SIGUE = (tl, dur, ids, t0, d, ant, P, I, O, M) => VIVO(tl, dur, (s) => { const m = JERK((s - t0 + ant) / (ant + 0.62 * d)), [x, y, w] = CARA(s - t0, P, I), cx = M[1] + (x - M[1] - M[3]) / M[0], cy = M[2] + (y - M[2]) / M[0], e = Math.max(M[4] ? 1 / M[0] : 0, Math.pow(w / M[0] / O[2], m)), X = O[0] + (cx - O[0]) * m, Y = O[1] + (cy - O[1]) * m;
+        // M[4]: la toma llena el cuadro, así que nunca se deja ver su borde
+        let tx = X - O[0] * e, ty = Y - O[1] * e; if (M[4]) { const tapa = (v, o, L) => Math.min(Math.max(v, (L - o) / M[0] + o - L * e), -o / M[0] + o); tx = tapa(tx, M[1], 1080); ty = tapa(ty, M[2], 1920); }
+        ids.forEach((q) => { const el = document.getElementById(q); el.style.transformOrigin = "0 0"; el.style.transform = `translate(${tx.toFixed(3)}px, ${ty.toFixed(3)}px) scale(${e.toFixed(5)})`; }); });
+      // título: las letras suben y se enfocan una tras otra, sin rebote
+      const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
+      const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
 
-      FLASH0(tl, "#s13-fl", 0.9, 0.35);
-      tl.fromTo(["#s13-cam", "#s13-cam2"], { scale: 1.2, transformOrigin: "470px 620px" }, { scale: 1.0, duration: 0.7, ease: "expo.out", immediateRender: false }, 0);
-      tl.fromTo(["#s13-cam", "#s13-cam2"], { scale: 1.0 }, { scale: 1.05, duration: 0.8, ease: "sine.inOut", immediateRender: false }, 0.7);
-      [1, 2, 3, 4, 5, 6, 7, 8].forEach((k) => tl.fromTo("#s13-b" + k, { opacity: 0, scale: 0.35, rotation: -60 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.7, ease: "back.out(1.4)", transformOrigin: "50% 50%", immediateRender: false }, 0.02 + k * 0.03));
+      tl.fromTo(["#s13-cam", "#s13-cam2"], { scale: 1.24, transformOrigin: "490px 640px" }, { scale: 1.0, transformOrigin: "490px 640px", duration: 0.95, ease: "power3.out", immediateRender: false }, 0);
+      [1, 2, 3, 4, 5, 6, 7, 8].forEach((k) => tl.fromTo("#s13-b" + k, { opacity: 0, scale: 0.35, rotation: -60 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.7, ease: "power3.out", transformOrigin: "50% 50%", immediateRender: false }, 0.02 + k * 0.03));
       tl.fromTo("#s13-st", { rotation: -10 }, { rotation: 14, duration: 1.5, ease: "none", transformOrigin: "50% 50%", immediateRender: false }, 0);
-      ESTAMPA(tl, "#s13-es", 0.026, 1.6);
+      ESTAMPA(tl, "#s13-es", 0.026, 1.25);
+      PASA(tl, 1.5, 13, 1.0, 0.5, [-218, 26, 0.8, 1, 1.1]);
       window.__timelines["s13"] = tl;
     })();
   </script>

@@ -1,0 +1,416 @@
+{
+ "efectos": [
+  {
+   "t": 0.0,
+   "efecto": "proyector",
+   "ajuste_db": -4
+  },
+  {
+   "t": 1.022,
+   "efecto": "golpe",
+   "ajuste_db": -5
+  },
+  {
+   "t": 1.072,
+   "efecto": "whoosh",
+   "ajuste_db": -9
+  },
+  {
+   "t": 1.8,
+   "efecto": "barrido_a",
+   "ajuste_db": -3
+  },
+  {
+   "t": 1.85,
+   "efecto": "pop",
+   "ajuste_db": -8
+  },
+  {
+   "t": 1.9,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 3.0,
+   "efecto": "paso",
+   "ajuste_db": -2
+  },
+  {
+   "t": 3.304,
+   "efecto": "vuelo",
+   "ajuste_db": -5
+  },
+  {
+   "t": 3.504,
+   "efecto": "marimba_1",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.185,
+   "efecto": "marimba_2",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.185,
+   "efecto": "vuelo",
+   "ajuste_db": -6
+  },
+  {
+   "t": 4.225,
+   "efecto": "paneo",
+   "ajuste_db": -1
+  },
+  {
+   "t": 5.183,
+   "efecto": "paso",
+   "ajuste_db": -4
+  },
+  {
+   "t": 5.804,
+   "efecto": "poplig",
+   "ajuste_db": -6
+  },
+  {
+   "t": 6.628,
+   "efecto": "arpegio",
+   "ajuste_db": -5
+  },
+  {
+   "t": 7.996,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 8.821,
+   "efecto": "cine",
+   "ajuste_db": -4
+  },
+  {
+   "t": 8.881,
+   "efecto": "golpe",
+   "ajuste_db": -3
+  },
+  {
+   "t": 8.901,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 9.4,
+   "efecto": "paso",
+   "ajuste_db": -4
+  },
+  {
+   "t": 9.821,
+   "efecto": "sello",
+   "ajuste_db": -3
+  },
+  {
+   "t": 10.521,
+   "efecto": "marimba_1",
+   "ajuste_db": -4
+  },
+  {
+   "t": 11.472,
+   "efecto": "trazo",
+   "ajuste_db": -4
+  },
+  {
+   "t": 11.64,
+   "efecto": "polvo",
+   "ajuste_db": -5
+  },
+  {
+   "t": 12.02,
+   "efecto": "estela",
+   "ajuste_db": -5
+  },
+  {
+   "t": 12.029,
+   "efecto": "grada_1",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.107,
+   "efecto": "grada_2",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.186,
+   "efecto": "grada_3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.267,
+   "efecto": "grada_4",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.351,
+   "efecto": "grada_5",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.44,
+   "efecto": "grada_6",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.539,
+   "efecto": "grada_7",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.667,
+   "efecto": "grada_8",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.794,
+   "efecto": "sello",
+   "ajuste_db": -8
+  },
+  {
+   "t": 12.804,
+   "efecto": "hito_3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 12.964,
+   "efecto": "destello",
+   "ajuste_db": -11
+  },
+  {
+   "t": 13.74,
+   "efecto": "paso",
+   "ajuste_db": -1
+  },
+  {
+   "t": 15.202,
+   "efecto": "canica",
+   "ajuste_db": -2
+  },
+  {
+   "t": 15.662,
+   "efecto": "canica",
+   "ajuste_db": -5
+  },
+  {
+   "t": 16.122,
+   "efecto": "canica",
+   "ajuste_db": -8
+  },
+  {
+   "t": 16.2,
+   "efecto": "aire",
+   "ajuste_db": -6
+  },
+  {
+   "t": 16.283,
+   "efecto": "popduro",
+   "ajuste_db": -7
+  },
+  {
+   "t": 17.224,
+   "efecto": "plop",
+   "ajuste_db": -5
+  },
+  {
+   "t": 17.704,
+   "efecto": "derrumbe",
+   "ajuste_db": -4
+  },
+  {
+   "t": 19.2,
+   "efecto": "cine",
+   "ajuste_db": -3
+  },
+  {
+   "t": 19.2,
+   "efecto": "golpe",
+   "ajuste_db": 0
+  },
+  {
+   "t": 19.22,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 19.3,
+   "efecto": "destello",
+   "ajuste_db": -8
+  },
+  {
+   "t": 20.45,
+   "efecto": "paso",
+   "ajuste_db": -4
+  },
+  {
+   "t": 21.562,
+   "efecto": "poplig",
+   "ajuste_db": -6
+  },
+  {
+   "t": 21.682,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 21.802,
+   "efecto": "poplig",
+   "ajuste_db": -9
+  },
+  {
+   "t": 22.592,
+   "efecto": "aire",
+   "ajuste_db": -8
+  },
+  {
+   "t": 23.003,
+   "efecto": "marimba_2",
+   "ajuste_db": -3
+  },
+  {
+   "t": 23.003,
+   "efecto": "sello",
+   "ajuste_db": -7
+  },
+  {
+   "t": 23.42,
+   "efecto": "poplig",
+   "ajuste_db": -7
+  },
+  {
+   "t": 24.0,
+   "efecto": "cine",
+   "ajuste_db": -4
+  },
+  {
+   "t": 24.245,
+   "efecto": "hoja",
+   "ajuste_db": -2
+  },
+  {
+   "t": 24.425,
+   "efecto": "hoja",
+   "ajuste_db": -2
+  },
+  {
+   "t": 24.525,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 24.525,
+   "efecto": "punch",
+   "ajuste_db": -7
+  },
+  {
+   "t": 25.567,
+   "efecto": "paso",
+   "ajuste_db": -4
+  },
+  {
+   "t": 25.901,
+   "efecto": "popduro",
+   "ajuste_db": -4
+  },
+  {
+   "t": 26.562,
+   "efecto": "marimba_1",
+   "ajuste_db": -7
+  },
+  {
+   "t": 27.383,
+   "efecto": "barrido_a",
+   "ajuste_db": -8
+  },
+  {
+   "t": 28.263,
+   "efecto": "marimba_1",
+   "ajuste_db": -6
+  },
+  {
+   "t": 28.784,
+   "efecto": "arpegio",
+   "ajuste_db": -2
+  },
+  {
+   "t": 28.784,
+   "efecto": "golpe",
+   "ajuste_db": -4
+  },
+  {
+   "t": 28.834,
+   "efecto": "magia",
+   "ajuste_db": -8
+  },
+  {
+   "t": 29.8,
+   "efecto": "paso",
+   "ajuste_db": -4
+  },
+  {
+   "t": 30.06,
+   "efecto": "remolino",
+   "ajuste_db": 4
+  },
+  {
+   "t": 30.6,
+   "efecto": "toque",
+   "ajuste_db": 6
+  },
+  {
+   "t": 30.63,
+   "efecto": "cristal",
+   "ajuste_db": 2
+  },
+  {
+   "t": 31.12,
+   "efecto": "junta",
+   "ajuste_db": 3
+  },
+  {
+   "t": 31.2,
+   "efecto": "cristal_2",
+   "ajuste_db": 0
+  },
+  {
+   "t": 32.24,
+   "efecto": "logo",
+   "ajuste_db": 8
+  },
+  {
+   "t": 33.12,
+   "efecto": "sube",
+   "ajuste_db": 1
+  },
+  {
+   "t": 33.48,
+   "efecto": "tecla_1",
+   "ajuste_db": 2
+  },
+  {
+   "t": 33.7,
+   "efecto": "tecla_2",
+   "ajuste_db": 2
+  },
+  {
+   "t": 33.92,
+   "efecto": "tecla_3",
+   "ajuste_db": 2
+  },
+  {
+   "t": 34.14,
+   "efecto": "tecla_4",
+   "ajuste_db": 2
+  },
+  {
+   "t": 35.5,
+   "efecto": "destello",
+   "ajuste_db": -8
+  }
+ ],
+ "fin_voz": 31.8,
+ "total": 39.8
+}
