@@ -1,0 +1,379 @@
+{
+ "efectos": [
+  {
+   "t": 0.0,
+   "efecto": "aire",
+   "archivo": "aire.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 1.626,
+   "efecto": "pop",
+   "archivo": "2358.mp3",
+   "ajuste_db": -8
+  },
+  {
+   "t": 1.897,
+   "efecto": "barrido_a",
+   "archivo": "barrido_a.wav",
+   "ajuste_db": -9
+  },
+  {
+   "t": 2.53,
+   "efecto": "marimba_1",
+   "archivo": "marimba_1.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.617,
+   "efecto": "arpegio",
+   "archivo": "arpegio.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 4.637,
+   "efecto": "whoosh",
+   "archivo": "1490.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 5.567,
+   "efecto": "cine",
+   "archivo": "1492.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 6.853,
+   "efecto": "cohete",
+   "archivo": "1714.mp3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 6.973,
+   "efecto": "pop",
+   "archivo": "2358.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 7.992,
+   "efecto": "flecha",
+   "archivo": "1491.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 8.673,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 8.773,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 8.873,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -5
+  },
+  {
+   "t": 9.967,
+   "efecto": "whoosh",
+   "archivo": "1490.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 10.636,
+   "efecto": "golpe",
+   "archivo": "golpe.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 11.22,
+   "efecto": "cohete",
+   "archivo": "1714.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 11.34,
+   "efecto": "pop",
+   "archivo": "2358.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 11.75,
+   "efecto": "flecha",
+   "archivo": "1491.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 11.8,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -7.0
+  },
+  {
+   "t": 11.99,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -6.4
+  },
+  {
+   "t": 12.18,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -5.8
+  },
+  {
+   "t": 12.37,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -5.2
+  },
+  {
+   "t": 12.56,
+   "efecto": "poplig",
+   "archivo": "3005.mp3",
+   "ajuste_db": -4.6
+  },
+  {
+   "t": 12.8,
+   "efecto": "popduro",
+   "archivo": "2364.mp3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.82,
+   "efecto": "marimba_2",
+   "archivo": "marimba_2.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 14.313,
+   "efecto": "cine",
+   "archivo": "1492.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 14.453,
+   "efecto": "pasos",
+   "archivo": "542.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 15.163,
+   "efecto": "barrido_b",
+   "archivo": "barrido_b.wav",
+   "ajuste_db": -7
+  },
+  {
+   "t": 15.203,
+   "efecto": "sello",
+   "archivo": "sello.wav",
+   "ajuste_db": -8
+  },
+  {
+   "t": 16.833,
+   "efecto": "whoosh",
+   "archivo": "1490.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 17.133,
+   "efecto": "ui",
+   "archivo": "2568.mp3",
+   "ajuste_db": -3
+  },
+  {
+   "t": 17.333,
+   "efecto": "pop",
+   "archivo": "2358.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 17.453,
+   "efecto": "barrido_a",
+   "archivo": "barrido_a.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 17.833,
+   "efecto": "marimba_1",
+   "archivo": "marimba_1.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 18.083,
+   "efecto": "destello",
+   "archivo": "destello.wav",
+   "ajuste_db": -7
+  },
+  {
+   "t": 19.333,
+   "efecto": "whoosh",
+   "archivo": "1490.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 20.197,
+   "efecto": "popmsg",
+   "archivo": "2354.mp3",
+   "ajuste_db": -4
+  },
+  {
+   "t": 21.059,
+   "efecto": "subida",
+   "archivo": "subida.wav",
+   "ajuste_db": -7
+  },
+  {
+   "t": 21.833,
+   "efecto": "cine",
+   "archivo": "1492.mp3",
+   "ajuste_db": -2
+  },
+  {
+   "t": 21.883,
+   "efecto": "pisos",
+   "archivo": "pisos.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 22.433,
+   "efecto": "golpe",
+   "archivo": "golpe.wav",
+   "ajuste_db": -6
+  },
+  {
+   "t": 22.453,
+   "efecto": "destello",
+   "archivo": "destello.wav",
+   "ajuste_db": -8
+  },
+  {
+   "t": 23.68,
+   "efecto": "cine",
+   "archivo": "1492.mp3",
+   "ajuste_db": -1
+  },
+  {
+   "t": 24.213,
+   "efecto": "punch",
+   "archivo": "punch.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 24.233,
+   "efecto": "sello",
+   "archivo": "sello.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 25.376,
+   "efecto": "arpegio",
+   "archivo": "arpegio.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 25.426,
+   "efecto": "magia",
+   "archivo": "2350.mp3",
+   "ajuste_db": -8
+  },
+  {
+   "t": 26.813,
+   "efecto": "barrido_b",
+   "archivo": "barrido_b.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 26.833,
+   "efecto": "whoosh",
+   "archivo": "1490.mp3",
+   "ajuste_db": -8
+  },
+  {
+   "t": 27.834,
+   "efecto": "marimba_1",
+   "archivo": "marimba_1.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 29.136,
+   "efecto": "barrido_a",
+   "archivo": "barrido_a.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 29.417,
+   "efecto": "marimba_2",
+   "archivo": "marimba_2.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 29.777,
+   "efecto": "punch",
+   "archivo": "punch.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 29.777,
+   "efecto": "sello",
+   "archivo": "sello.wav",
+   "ajuste_db": -1
+  },
+  {
+   "t": 30.738,
+   "efecto": "clic",
+   "archivo": "2997.mp3",
+   "ajuste_db": 1
+  },
+  {
+   "t": 31.18,
+   "efecto": "cine",
+   "archivo": "1492.mp3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 31.2,
+   "efecto": "caida",
+   "archivo": "caida.wav",
+   "ajuste_db": -2
+  },
+  {
+   "t": 31.25,
+   "efecto": "arpegio",
+   "archivo": "arpegio.wav",
+   "ajuste_db": -4
+  },
+  {
+   "t": 32.1,
+   "efecto": "aire",
+   "archivo": "aire.wav",
+   "ajuste_db": -5
+  },
+  {
+   "t": 32.65,
+   "efecto": "punch",
+   "archivo": "punch.wav",
+   "ajuste_db": -3
+  },
+  {
+   "t": 32.8,
+   "efecto": "destello",
+   "archivo": "destello.wav",
+   "ajuste_db": -8
+  },
+  {
+   "t": 35.8,
+   "efecto": "destello",
+   "archivo": "destello.wav",
+   "ajuste_db": -9
+  }
+ ],
+ "musica": "Mixkit 963 Just Keep Walking",
+ "musica_desde_s": 10.024,
+ "salto_cierre_pulsos": 116
+}

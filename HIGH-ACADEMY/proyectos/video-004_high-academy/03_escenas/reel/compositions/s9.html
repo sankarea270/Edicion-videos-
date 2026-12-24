@@ -109,7 +109,15 @@
     .circ { position: absolute; inset: 0; z-index: 40; pointer-events: none; }
     .ico2 { position: relative; flex: none; width: 130px; height: 130px; overflow: visible; }
 
-    #s9-hd { position: absolute; left: 0; width: 1080px; top: 120px; height: 380px; display: flex; align-items: center; justify-content: center; z-index: 18; }
+    #s9-n { position: absolute; left: 220px; top: 60px; width: 640px; height: 640px; z-index: 18; }
+    #s9-disco { position: absolute; inset: 0; border-radius: 50%; background: #fff; box-shadow: 0 30px 80px rgba(0,0,0,.42); }
+    #s9-est { position: absolute; left: 8px; top: 8px; width: 624px; height: 624px; }
+    #s9-est img { position: absolute; inset: 0; width: 624px; height: 624px; opacity: 0; }
+    #s9-tam { position: absolute; left: 160px; top: 160px; width: 320px; height: 320px; border-radius: 50%; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, transparent 3%, #000 16%, #000 84%, transparent 97%); mask-image: linear-gradient(180deg, transparent 3%, #000 16%, #000 84%, transparent 97%); }
+    #s9-tam span { position: absolute; left: 0; top: 0; width: 320px; height: 320px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 292px; line-height: 1;
+      letter-spacing: -0.05em; opacity: 0; }
+    #s9-onda { position: absolute; inset: 0; border-radius: 50%; border: 10px solid #F9D150; opacity: 0; }
   </style>
   <div id="root" data-composition-id="s9" data-width="1080" data-height="1920">
 
@@ -117,7 +125,9 @@
       <div class="cam" id="s9-cam"><video id="s9-v" class="clip" data-start="0" data-duration="1.8667" src="assets/video/p09_DRON4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
       
     </div>
-    <div id="s9-hd"><div class="rombo" id="s9-r" style="width:360px;height:360px" role="img" aria-label="4" data-layout-allow-overlap data-layout-allow-safe-zone data-layout-allow-occlusion data-layout-allow-overflow><div class="rb-in"><svg class="rb-onda" viewBox="0 0 360 360"><rect x="65.0" y="65.0" width="230" height="230" rx="55" transform="rotate(45 180.0 180.0)" stroke="#E51D27" /></svg><svg viewBox="0 0 360 360"><rect x="48.0" y="48.0" width="264" height="264" rx="63" transform="rotate(45 180.0 180.0)" stroke="#E51D27" class="rb-l" pathLength="100"/></svg><div class="rb-cara" style="left:65.0px;top:65.0px;width:230px;height:230px;border-radius:55px;background:radial-gradient(70% 70% at 20% 20%, rgba(255,255,255,.34), rgba(255,255,255,0) 62%), linear-gradient(135deg, #ff6a70 0%, #E51D27 50%, #a3121b 100%);box-shadow:inset 6px 6px 0 rgba(255,255,255,.20), inset -8px -8px 0 rgba(0,0,0,.14), 20px 20px 44px rgba(0,0,0,.30)"></div><div class="rb-win" aria-hidden="true" data-layout-ignore style="left:70.0px;top:73.5px;width:220px;height:213px"><div class="rb-col"><i style="height:213px;line-height:213px;font-size:190px">1</i><i style="height:213px;line-height:213px;font-size:190px">2</i><i style="height:213px;line-height:213px;font-size:190px">3</i><i style="height:213px;line-height:213px;font-size:190px">4</i></div></div></div></div></div>
+    <div id="s9-n" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div id="s9-onda" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s9-disco"></div>
+      <div id="s9-est"><img id="s9-b1" src="assets/img/brazos/b1.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b2" src="assets/img/brazos/b2.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b3" src="assets/img/brazos/b3.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b4" src="assets/img/brazos/b4.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b5" src="assets/img/brazos/b5.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b6" src="assets/img/brazos/b6.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b7" src="assets/img/brazos/b7.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img id="s9-b8" src="assets/img/brazos/b8.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div>
+      <div id="s9-tam" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span id="s9-d0" style="color:#1D5BA6" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>1</span><span id="s9-d1" style="color:#029C53" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>2</span><span id="s9-d2" style="color:#610074" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>3</span><span id="s9-d3" style="color:#E51D27" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>4</span></div></div>
     <div class="fila" id="s9-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>cuarto</b></span> <span class="w w1"><b>piso</b></span></div></div>
     <div class="circ" id="s9-t1" style="background:#1D5BA6" data-layout-ignore></div>
     <div class="flash" id="s9-fl"></div>
@@ -213,7 +223,22 @@
       tl.fromTo("#s9-w", { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.4, ease: "expo.out", immediateRender: false }, 0);
       tl.fromTo("#s9-cam", { scale: 1.55, y: -500, transformOrigin: "540px 960px" }, { scale: 1.04, y: 0, duration: 1.3, ease: "power2.out", immediateRender: false }, 0);
       tl.fromTo("#s9-cam", { scale: 1.04 }, { scale: 1.08, duration: 0.567, ease: "none", immediateRender: false }, 1.3);
-      ROMBO(tl, "#s9-r", 0.02, 2.167); SUBE_NUM(tl, "#s9-r", 0.05, 3, 213, 0.6, "power2.inOut");
+// la cifra rueda como un tambor (1 → 4) dentro de la estrella del logo: gira rápido, frena y se asienta con un rebote mínimo
+      tl.fromTo("#s9-n", { scale: 0.4, y: 60, filter: "blur(10px)" }, { scale: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, 0);
+      tl.fromTo("#s9-n", { opacity: 0 }, { opacity: 1, duration: 0.07, ease: "none", immediateRender: false }, 0);
+      [1, 2, 3, 4, 5, 6, 7, 8].forEach((k) => tl.fromTo("#s9-b" + k, { opacity: 0, scale: 0.42, rotation: -55 },
+        { opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(1.5)", transformOrigin: "50% 50%", immediateRender: false }, 0.03 + 0.135 * Math.floor((k - 1) / 2) + (k % 2 ? 0 : 0.045)));
+      VIVO(tl, 1.8667, (s) => {
+        const F = (x) => { const u = Math.min(1, Math.max(0, (x - 0.04) / 0.560)), e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2, v = Math.max(0, x - 0.6);
+          return 3 * e + (x > 0.6 ? 0.075 * Math.sin(v * 17) * Math.exp(-v * 9) : 0); };
+        const p = F(s), vel = Math.abs(F(s + 0.016) - F(s - 0.016)) / 0.032;
+        for (let k = 0; k < 4; k++) { const a = (k - p) * 62, el = document.getElementById("s9-d" + k), c = Math.cos(a * Math.PI / 180);
+          el.style.opacity = Math.abs(a) > 88 ? 0 : Math.max(0, c); el.style.transform = `perspective(900px) translateY(${Math.sin(a * Math.PI / 180) * 250}px) rotateX(${-a}deg) scale(${0.8 + 0.2 * Math.max(0, c)})`;
+          el.style.filter = `blur(${Math.min(7, vel * 0.9)}px)`; }
+        document.getElementById("s9-est").style.transform = `rotate(${-14 * (1 - SUAVE(s, 0, 0.9)) + 7 * Math.max(0, s - 0.6)}deg)`; });
+      // al llegar al 4: la cifra respira, una onda amarilla sale de la estrella y todo queda flotando despacio
+      tl.fromTo("#s9-tam", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.12, ease: "power2.out" }, { scale: 1, duration: 0.5, ease: "elastic.out(1, 0.55)" }], immediateRender: false }, 0.6);
+      tl.fromTo("#s9-onda", { opacity: 0.95, scale: 0.96 }, { opacity: 0, scale: 1.38, duration: 0.7, ease: "power2.out", immediateRender: false }, 0.6);
       tl.set("#s9-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.127);
       tl.fromTo("#s9-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.127);
       tl.fromTo("#s9-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.488);

@@ -11,3 +11,6 @@ ref04 (`ref04/ref04_pin_935904366338892377.mp4`, 21,6 s, 720×1280): referencia 
 (https://www.pinterest.com/pin/935904366338892377/). Subtítulos cinéticos a la altura del ombligo con pesos mezclados, palabra
 clave roja en cursiva gruesa que se rompe con glitch, logos junto a la palabra, cortes a tomas oscuras con grano, tarjetas
 brillantes en 3D sobre fondo claro y cifra grande roja. El usuario pide mezclarla con el estilo del vídeo 1, «moderno y llamativo».
+
+video-004 (`video-004/Referencia_Video_04.mp4`, 42 s): versión anterior de «cómo llegar a High Academy», enviada para el vídeo 4. Se toma la historia, las etiquetas
+blancas de lugar y los círculos amarillo y azul de transición; tipografía y subtítulos, los de la academia.

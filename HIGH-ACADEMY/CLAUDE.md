@@ -27,3 +27,7 @@ HIGH-ACADEMY/
 - Datos: solo los que aparecen en la imagen de cierre (Ciclo Verano 2027, grupos A, B, C y D, inicio 04 de enero,
   WhatsApp 963 846 115). No inventar precios, horarios, sedes ni otros datos.
 - Formato: vertical 1080×1920 (reel); las tomas llegan en vertical.
+
+## Tomas de apoyo
+
+El usuario mandó guardar en `TOMAS-APOYO/` las tomas de dron del local y del puente de Marcavalle (ver su `LEEME.md`): se pueden usar en cualquier vídeo de la academia.
