@@ -263,8 +263,8 @@ fx(7, Y["mi"], "destello", -9); fx(7, Y["método"], "marimba_1", -5); fx(7, Y["m
 # Ocho gradas = las ocho puntas de colores del logo; encima, la curva dorada con hitos y flecha. Sin años ni porcentajes: el cliente no ha dado datos.
 tt, tc = w(8, "trayectoria"), w(8, "comprobada"); L0, L1 = .06, T(tc - .02)
 GX, GA, GH, BASE8 = 24, 112, 18, 1650                                  # izquierda, ancho y hueco de las gradas; línea de suelo
-GT = [1130, 1082, 1016, 936, 846, 744, 630, 512]                       # altura de cada grada
-CTRL = [(-60, 1108), (GX + GA / 2, 1078)] + [(GX + GA / 2 + k * (GA + GH), GT[k] - 46) for k in range(1, 7)] + [(1004, 446)]
+GT = [925, 853, 786, 725, 668, 612, 556, 498]                       # altura de cada grada
+CTRL = [(-60, 948), (GX + GA / 2, 880)] + [(GX + GA / 2 + k * (GA + GH), GT[k] - 46) for k in range(1, 7)] + [(1006, 428)]
 def curva(P, m=36):
     """Curva suave que pasa por los puntos (Catmull-Rom) y su longitud acumulada."""
     P = [P[0]] + P + [(2 * P[-1][0] - P[-2][0], 2 * P[-1][1] - P[-2][1])]; o = []
@@ -304,7 +304,7 @@ escena(8, f"""
       VIVO(tl, {D[8]}, (s) => {{ const qh = 1 - Math.pow(1 - lim((s - {L0}) / {T(L1 - L0)}), 1.25), fin = lim((s - {T(tc)}) / 0.9), vivo = Math.max(0, s - {T(tc)});
         g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.shadowBlur = 0; g.clearRect(0, 0, 1080, 1920); g.lineCap = "round"; g.lineJoin = "round";
         // cuadrícula muy tenue y línea de suelo
-        g.lineWidth = 2; g.setLineDash([10, 14]); [560, 830, 1100, 1370].forEach((y, k) => {{ g.strokeStyle = `rgba(200,220,255,${{0.16 * lim(s / 0.3 - k * 0.12)}})`; g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }}); g.setLineDash([]);
+        g.lineWidth = 2; g.setLineDash([10, 14]); [500, 790, 1080, 1370].forEach((y, k) => {{ g.strokeStyle = `rgba(200,220,255,${{0.16 * lim(s / 0.3 - k * 0.12)}})`; g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }}); g.setLineDash([]);
         const cima = [];
         for (let k = 0; k < 8; k++) {{ const v = lim((s - G_T[k]) / 0.52), e = v <= 0 ? 0 : 1 + 0.07 * Math.sin(Math.PI * Math.min(1, v * 1.15)) * (1 - v) * 3 - Math.pow(1 - v, 4), x = {GX} + k * {GA + GH}, h = (BASE - GT[k]) * e * (1 + 0.012 * Math.sin(vivo * 3.2 - k * 0.55) * lim(vivo * 2)), y = BASE - h, col = RAYOS[k];
           cima.push(y); if (h < 2) continue; const luz = 0.75 * Math.exp(-Math.pow((s - G_T[k] - 0.16) / 0.12, 2)) + 0.55 * Math.exp(-Math.pow((fin * 9.5 - 1 - k) / 1.1, 2)) * (fin > 0 && fin < 1 ? 1 : 0);
@@ -316,7 +316,7 @@ escena(8, f"""
           const hr = Math.min(h * 0.4, 230); d = g.createLinearGradient(0, BASE, 0, BASE + hr); d.addColorStop(0, rgba(col, 0.30)); d.addColorStop(1, rgba(col, 0)); g.fillStyle = d; g.fillRect(x, BASE + 4, {GA}, hr); }}
         const su = sale(s / 0.4, 3); let d = g.createLinearGradient(0, 0, 1080, 0); d.addColorStop(0, "rgba(255,206,96,0)"); d.addColorStop(0.5, "rgba(255,206,96,.75)"); d.addColorStop(1, "rgba(255,240,200,1)"); g.fillStyle = d; g.shadowColor = "rgba(255,190,70,1)"; g.shadowBlur = 22; g.fillRect(0, BASE, 1080 * su, 4); g.shadowBlur = 0;
         // curva dorada
-        if (qh > 0.01) {{ const cuerpo = (q) => (6 + 8 * q) * (0.25 + 0.75 * lim(q / 0.1)), oro = g.createLinearGradient(0, 1100, 1080, 420); oro.addColorStop(0, "#f0a024"); oro.addColorStop(0.6, "#ffcf5c"); oro.addColorStop(1, "#fff0bf");
+        if (qh > 0.01) {{ const cuerpo = (q) => (6 + 8 * q) * (0.25 + 0.75 * lim(q / 0.1)), oro = g.createLinearGradient(0, 930, 1080, 420); oro.addColorStop(0, "#f0a024"); oro.addColorStop(0.6, "#ffcf5c"); oro.addColorStop(1, "#fff0bf");
           g.fillStyle = oro; g.shadowColor = "rgba(255,180,50,1)"; g.shadowBlur = 34; traza(0, qh, cuerpo); traza(0, qh, cuerpo); g.shadowBlur = 0; g.fillStyle = "rgba(255,253,240,.85)"; traza(0, qh, (q) => 0.36 * cuerpo(q), -1);
           if (fin > 0 && fin < 1) {{ const c1 = fin * 1.3, c0 = c1 - 0.22; g.fillStyle = "#fff"; g.shadowColor = "rgba(255,236,170,1)"; g.shadowBlur = 24; traza(Math.max(0, c0), Math.min(1, c1), (q) => 1.3 * cuerpo(q) * Math.sin(Math.PI * lim((q - c0) / (c1 - c0))), 0, 60); g.shadowBlur = 0; }}
           // punta de flecha
@@ -325,7 +325,7 @@ escena(8, f"""
           const f = s < {L1} ? 0 : Math.exp(-(s - {L1}) * 3.4); if (f > 0.02) {{ halo(p[0], p[1], 320, 0.8 * f); const l = 620 * (0.5 + 0.5 * f); d = g.createLinearGradient(p[0] - l, 0, p[0] + l, 0); d.addColorStop(0, "rgba(255,226,150,0)"); d.addColorStop(0.5, `rgba(255,250,230,${{f}})`); d.addColorStop(1, "rgba(255,226,150,0)"); g.fillStyle = d; g.fillRect(p[0] - l, p[1] - 3, 2 * l, 6); }} }}
         // hitos sobre la curva; dos llevan icono en un aro fino
         NODOS.forEach(([k, t]) => {{ const v = lim((s - t) / 0.4); if (v <= 0) return; const x = {GX + GA / 2:.0f} + k * {GA + GH}, y = GT[k] - 46, o = sale(v, 3); halo(x, y, 60 + 60 * (1 - o), 0.8); g.fillStyle = "#f5a623"; g.beginPath(); g.arc(x, y, 19 * o, 0, TAU); g.fill(); g.fillStyle = "#fffaf0"; g.beginPath(); g.arc(x, y, 11 * o, 0, TAU); g.fill();
-          if (icono[k]) {{ const w2 = sale((s - t - 0.08) / 0.45, 3), hi = k === 1 ? 210 : 172, yi = y - hi; if (w2 <= 0) return; g.strokeStyle = "rgba(255,244,214,.9)"; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.lineTo(x, y - 22 - (hi - 74) * w2); g.stroke(); const w3 = sale((s - t - 0.2) / 0.45, 3); if (w3 <= 0) return; g.globalAlpha = w3; g.fillStyle = "rgba(6,16,42,.72)"; g.beginPath(); g.arc(x, yi, 52, 0, TAU); g.fill(); g.strokeStyle = "#ffc857"; g.lineWidth = 4; g.shadowColor = "rgba(255,190,70,.9)"; g.shadowBlur = 16; g.beginPath(); g.arc(x, yi, 52, -Math.PI / 2, -Math.PI / 2 + TAU * w3); g.stroke(); g.shadowBlur = 0; g.strokeStyle = g.fillStyle = "#fff"; g.lineWidth = 3.4; icono[k](x, yi); g.globalAlpha = 1; }} }}); }});
+          if (icono[k]) {{ const w2 = sale((s - t - 0.08) / 0.45, 3), hi = k === 1 ? 186 : 122, yi = y - hi; if (w2 <= 0) return; g.strokeStyle = "rgba(255,244,214,.9)"; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.lineTo(x, y - 22 - (hi - 68) * w2); g.stroke(); const w3 = sale((s - t - 0.2) / 0.45, 3); if (w3 <= 0) return; g.globalAlpha = w3; g.fillStyle = "rgba(6,16,42,.72)"; g.beginPath(); g.arc(x, yi, 46, 0, TAU); g.fill(); g.strokeStyle = "#ffc857"; g.lineWidth = 4; g.shadowColor = "rgba(255,190,70,.9)"; g.shadowBlur = 16; g.beginPath(); g.arc(x, yi, 46, -Math.PI / 2, -Math.PI / 2 + TAU * w3); g.stroke(); g.shadowBlur = 0; g.strokeStyle = g.fillStyle = "#fff"; g.lineWidth = 3.4; icono[k](x, yi); g.globalAlpha = 1; }} }}); }});
       tl.fromTo("#s8-tr .c", {{ opacity: 0, y: 46, filter: "blur(14px)" }}, {{ opacity: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out", stagger: 0.035, immediateRender: false }}, {T(tt)});
       tl.fromTo("#s8-co", {{ opacity: 0, scale: 1.35, rotation: -6, filter: "blur(14px)" }}, {{ opacity: 1, scale: 1, rotation: -3, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }}, {T(tc - .02)});
       DIBUJA(tl, "#s8-co path", {T(tc + .2)}, 0.35, 0);
