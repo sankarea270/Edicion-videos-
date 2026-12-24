@@ -14,3 +14,6 @@ natural; en el 13 hace una transición tosca, cámbiala, fluida y profesional; e
 Sin cambios: voz, música, gráfico de «trayectoria», cintas de la mano, logo que se arma, fecha 03 DE ENERO.
 
 Los médicos e ingenieros siguen siendo imágenes de archivo gratuitas (Mixkit), **no** ingresados de la academia (`02_recursos/broll/FUENTES.md`).
+
+Render final `v004.mp4` (enviado el 24-12-2026, 167 MB, solo en máxima calidad): 1080×1920, 30 fps, 39,8 s, −13,8 LUFS, pico −1,7 dBFS, sin fotogramas negros; la única imagen
+quieta es la tarjeta final (últimos 0,4 s). `hyperframes check` sin errores; voz completa comprobada con transcripción. Pendiente: aprobación para copiar a `HIGH-ACADEMY/entregas/`.
