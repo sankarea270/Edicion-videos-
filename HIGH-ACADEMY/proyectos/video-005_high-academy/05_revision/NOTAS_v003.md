@@ -15,7 +15,7 @@ Los médicos e ingenieros son imágenes de archivo gratuitas (Mixkit), **no** in
 
 Descartado durante la v003: camino amarillo con curvas y línea de luz alrededor de él en «trayectoria»; fondo morado con rayos, estrella amarilla y círculo de luz en «¡ÚNETE!».
 
-Sigue por confirmar: la voz dice «3 de enero» y la imagen de cierre «04 DE ENERO».
+Fecha confirmada por el cliente: **3 de enero**. La imagen de cierre decía «04 DE ENERO»; se cambió la cifra sobre una copia (`MARCA/cierre/cierre-high-academy_03-enero.png`, `02_recursos/cierre_fecha.py`).
 
 Revisión: el primer render (`v003_borrador.mp4`, no enviado) tenía dos fallos de recorte, corregidos en `v003.mp4`: el profesor aparecía de golpe en «médicos» (a la silueta le
 faltaban los 12 primeros fotogramas) y su silueta se rompía al final de «trayectoria» (giro rápido de cámara con máscaras interpoladas). `recorte_fino.py` calcula ahora todos los

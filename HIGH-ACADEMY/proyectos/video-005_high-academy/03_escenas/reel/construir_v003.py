@@ -577,6 +577,8 @@ _z = "scale: 2.45, duration: 0.18, ease: \"sine.inOut\", yoyo: true, repeat: 1 }
 _z = "opacity: 0.9 }, { opacity: 0, duration: 0.3"; assert V3.count(_z) == 1; V3 = V3.replace(_z, "opacity: 0 }, { opacity: 0, duration: 0.3")      # la luz del dedo ya llega en blanco
 for _x, _y in (("background: #fff; opacity: .84;", "background: #fff; opacity: 1;"), ("{ opacity: 0.84 }, { opacity: 0, duration: 0.5", "{ opacity: 1 }, { opacity: 0, duration: 0.55")):      # los textos entran desde el blanco, sin asomar tras el logo
     assert V3.count(_x) == 1; V3 = V3.replace(_x, _y)
+# fecha confirmada por el cliente (24-12-2026): 3 de enero, como dice la voz (02_recursos/cierre_fecha.py)
+for _x, _y in (("cierre-high-academy.png", "cierre-high-academy_03-enero.png"), ("nicio 04 de enero", "nicio 03 de enero")): assert _x in V3, _x; V3 = V3.replace(_x, _y)
 (C / f"s{NC}.html").write_text(V3)
 fx(0, FIN, "caida", -2); fx(0, FIN + .05, "arpegio", -4); fx(0, FIN + .9, "aire", -5); fx(0, FIN + 1.45, "punch", -3); fx(0, FIN + 1.6, "destello", -8); fx(0, FIN + 4.8, "destello", -9)
 

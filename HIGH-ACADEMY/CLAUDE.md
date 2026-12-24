@@ -24,7 +24,7 @@ HIGH-ACADEMY/
 
 - Colores del logo (estrella de 8 puntas): azul, verde, rojo, amarillo, morado, verde claro, naranja y marrón; texto negro.
 - Cada vídeo termina con `MARCA/cierre/cierre-high-academy.png` a pantalla completa (1080×1920).
-- Datos: solo los que aparecen en la imagen de cierre (Ciclo Verano 2027, grupos A, B, C y D, inicio 04 de enero,
+- Datos: solo los que aparecen en la imagen de cierre (Ciclo Verano 2027, grupos A, B, C y D, inicio 03 de enero —confirmado el 24-12-2026; usar `MARCA/cierre/cierre-high-academy_03-enero.png`—,
   WhatsApp 963 846 115). No inventar precios, horarios, sedes ni otros datos.
 - Formato: vertical 1080×1920 (reel); las tomas llegan en vertical.
 
