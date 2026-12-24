@@ -121,7 +121,7 @@
       <div class="bg" id="s5-bg" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="fmj" id="s5-f0" style="top:-60px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f1" style="top:400px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f2" style="top:630px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f3" style="top:860px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f4" style="top:1090px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f5" style="top:1320px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f6" style="top:1550px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div></div><div id="s5-de" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="chp" id="s5-del">del</span></div><div class="tl" id="s5-mj" style="top:180px;font-size:262px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">E</span><span class="c">J</span><span class="c">O</span><span class="c">R</span></div>
       <div class="cam" id="s5-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s5-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p05_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s5-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s5-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">que</span> <span class="w w1">ellos</span> <span class="w w2">vinieron</span> <br> <span class="w w3">a</span> <span class="w w4"><b>aprender</b></span></div></div>
+    <div class="velo" id="s5-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s5-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">que</span> <span class="w w1">ellos</span> <span class="w w2">vinieron</span> <br> <span class="w w3">a</span> <span class="w w4"><b>aprender</b></span></div></div>
     <div class="flash" id="s5-fl"></div>
   </div>
   <script>
@@ -211,7 +211,6 @@
       ABRE(tl, "#s5-bg", 1.621, 46, 45, 0.45); tl.set("#s5-cam2", { opacity: 1 }, 1.621);
       tl.fromTo("#s5-cam2", { scale: 1.12 }, { keyframes: [{ scale: 1.2, duration: 0.14, ease: "power2.out" }, { scale: 1.13, duration: 0.639, ease: "power2.out" }], immediateRender: false }, 1.621);
       [0, 1, 2, 3, 4, 5, 6].forEach((k) => tl.fromTo("#s5-f" + k, { x: k % 2 ? -420 : 0 }, { x: k % 2 ? 60 : -480, duration: 0.779, ease: "power1.out", immediateRender: false }, 1.621));
-      tl.to("#s5-ve", { opacity: 0, duration: 0.2 }, 1.621);
       tl.fromTo("#s5-del", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.8)", immediateRender: false }, 1.419);
       ESTAMPA(tl, "#s5-mj", 1.651, 1.6);
       tl.set("#s5-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.011);
@@ -222,6 +221,8 @@
       tl.fromTo("#s5-a .w4", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.796);
       tl.fromTo("#s5-a .txt", { scale: 1 }, { scale: 1.025, duration: 1.218, ease: "sine.out", immediateRender: false }, 0.011);
       tl.to("#s5-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 1.229);
+      tl.set("#s5-ve", { opacity: 1 }, 0);
+      tl.to("#s5-ve", { opacity: 0, duration: 0.18, ease: "power1.in" }, 1.229);
       window.__timelines["s5"] = tl;
     })();
   </script>

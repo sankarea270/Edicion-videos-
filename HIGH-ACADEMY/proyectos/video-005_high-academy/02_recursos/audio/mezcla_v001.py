@@ -13,7 +13,7 @@ VER = "v001"; SR = 48000; A = pathlib.Path("02_recursos/audio"); MK = A / "mixki
 OUT = pathlib.Path(f"03_escenas/reel/assets/audio/mezcla_{VER}.wav"); EDL = json.load(open("edl.json")); MOM = json.load(open(f"03_escenas/reel/momentos_{VER}.json"))
 FIN, TOTAL = EDL["fin_voz"], MOM["total"]; PULSO = .6; M0 = .14 + 32 * PULSO
 MUS_BAJO_VOZ, MUS_HUECO, MUS_CIERRE, VOZ_DB, SFX_BUS, SFX_BAJO_VOZ = -13.0, 5.0, 6.0, 4.0, -6.5, -3.0
-MIX = {"whoosh": 1490, "cine": 1492, "flecha": 1491, "pop": 2358, "popduro": 2364, "popmsg": 2354, "ui": 2568, "clic": 2997, "magia": 2350, "poplig": 3005}
+MIX = {"whoosh": 1490, "cine": 1492, "flecha": 1491, "pop": 2358, "popduro": 2364, "popmsg": 2354, "ui": 2568, "magia": 2350, "poplig": 3005}
 PICO = {"whoosh", "cine", "barrido_a", "barrido_b"}       # su punto más fuerte cae en el instante pedido
 MAXD = {"magia": 1.8, "cine": 1.2, "whoosh": 1.3}
 def load(p, ss=0):

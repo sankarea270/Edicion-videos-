@@ -119,7 +119,7 @@
       <div class="bo" id="s10-b0" style="left:121px"><i></i><span>F</span></div><div class="bo" id="s10-b1" style="left:231px"><i></i><span>Í</span></div><div class="bo" id="s10-b2" style="left:346px"><i></i><span>S</span></div><div class="bo" id="s10-b3" style="left:461px"><i></i><span>I</span></div><div class="bo" id="s10-b4" style="left:583px"><i></i><span>C</span></div><div class="bo" id="s10-b5" style="left:743px"><i></i><span>A</span></div>
       <div class="cam" id="s10-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s10-sil" class="clip" data-start="0" data-duration="1.2" src="assets/video/p10_C0642_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s10-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s10-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">de</span> <span class="w w1"><b>verdad,</b></span></div></div>
+    <div class="velo" id="s10-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s10-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">de</span> <span class="w w1"><b>verdad,</b></span></div></div>
     <div class="flash" id="s10-fl"></div>
   </div>
   <script>
@@ -213,12 +213,12 @@
         if (s < T0) f = 30 * Math.cos(Math.PI / 2 * Math.pow(Math.max(0, s) / T0, 1.4));
         else { const q = (s - T0) / H, n = Math.floor(q), v = Math.sin(Math.PI * (q - n)) * 9.5 * Math.pow(0.86, n); if (n % 2) f = v; else a = v; }
         B.forEach((e, k) => { e.style.transform = `rotate(${k === 0 ? f : k === 5 ? -a : 0}deg)`; }); });
-      tl.fromTo("#s10-ve", { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, 0.452); gsap.set("#s10-ve", { opacity: 0 });
       tl.set("#s10-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.602);
       tl.fromTo("#s10-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.602);
       tl.fromTo("#s10-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.743);
       tl.fromTo("#s10-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.418, ease: "sine.out", immediateRender: false }, 0.602);
       tl.to("#s10-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 1.02);
+      tl.fromTo("#s10-ve", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power1.out", immediateRender: false }, 0.502);
       window.__timelines["s10"] = tl;
     })();
   </script>

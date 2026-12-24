@@ -9,7 +9,7 @@ ponle música, efectos y así como siempre».
 | Montaje y voz | `montar_v001.py` → `edl.json`, `palabras_montaje.json`, clips y `voz_v001.wav` (cada corte en un pulso de la música: 0,6 s = 18 fotogramas) |
 | Recorte del profesor | `02_recursos/siluetas/generar_siluetas.py`: p01 1000 · p03 todo borde · p04 1000 · p05 todo · p06 1000 · p07 1000 · p08 1000 · p10 1000 · p11 1000 · p13 1000 · p15 todo borde · p16 1000 · p17 1000 |
 | Repaso del recorte | `repasar_p05.py`; `repasar_borde.py p03_T1 12` y `repasar_borde.py p15_T5 17` (contorno blanco sin parpadeos) |
-| Composición | `03_escenas/reel/construir_v001.py` + `base_ha.py` (estilo aprobado del vídeo 3) |
-| Audio | `02_recursos/audio/sintetizar_sfx_v001.py`, `mezcla_v001.py`; fuentes en `02_recursos/audio/FUENTES.md` |
+| Composición | `03_escenas/reel/construir_v002.py` + `base_ha.py` (estilo aprobado del vídeo 3) |
+| Audio | `02_recursos/audio/sintetizar_sfx_v001.py`, `mezcla_v002.py`; fuentes en `02_recursos/audio/FUENTES.md` |
 
 Los clips de `assets/video/` y los WAV no están en git: se regeneran con los pasos de arriba (si faltan los 4K, usar `00_fuente/ligeras/` y `TOMAS-APOYO/pizarra/`).

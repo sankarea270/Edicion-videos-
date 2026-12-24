@@ -129,7 +129,7 @@
       <div id="s15-ca" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cu2"></div><div class="ho" id="s15-h0" style="z-index:10"><span>1</span><b>viernes</b><em></em></div><div class="ho" id="s15-h1" style="z-index:9"><span>2</span><b>sábado</b><em></em></div><div class="ho" id="s15-h2" style="z-index:8"><span>3</span><b>domingo</b><em></em></div><div class="cb">ENERO</div><div class="an" style="left:120px"></div><div class="an" style="left:354px"></div></div>
       <div class="cam" id="s15-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s15-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p15_T5_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s15-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="tl" id="s15-do" style="top:104px;font-size:196px;z-index:18" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">D</span><span class="c">O</span><span class="c">M</span><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">O</span></div><div class="fila" id="s15-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>empezamos</b></span></div></div><div class="fila" id="s15-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">este</span> <span class="w w1"><b>3</b></span> <br> <span class="w w2"><b>de</b></span> <span class="w w3"><b>enero</b></span></div></div>
+    <div class="velo" id="s15-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="tl" id="s15-do" style="top:104px;font-size:196px;z-index:18" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">D</span><span class="c">O</span><span class="c">M</span><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">O</span></div><div class="fila" id="s15-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>empezamos</b></span></div></div><div class="fila" id="s15-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">este</span> <span class="w w1"><b>3</b></span> <br> <span class="w w2"><b>de</b></span> <span class="w w3"><b>enero</b></span></div></div>
     <div class="flash" id="s15-fl"></div>
   </div>
   <script>
@@ -217,7 +217,6 @@
 
       tl.fromTo("#s15-cam", { scale: 1.14, transformOrigin: "490px 640px" }, { scale: 1.08, duration: 0.6, ease: "sine.out", immediateRender: false }, 0);
       tl.to("#s15-do", { y: -120, opacity: 0, filter: "blur(14px)", duration: 0.18, ease: "power2.in" }, 0.44);
-      tl.to("#s15-ve", { opacity: 0, duration: 0.2 }, 0.6);
       // golpe de la música: él se aparta y deja sitio al calendario
       ABRE(tl, "#s15-bg", 0.6, 42, 30, 0.45); tl.set("#s15-cam2", { opacity: 1 }, 0.6);
       tl.fromTo("#s15-cam2", { x: 0, y: 102, scale: 1.08, transformOrigin: "490px 1920px" }, { x: -135, y: 0, scale: 0.93, duration: 0.55, ease: "expo.out", immediateRender: false }, 0.6);
@@ -240,6 +239,8 @@
       tl.fromTo("#s15-b .txt", { scale: 1 }, { scale: 1.025, duration: 1.436, ease: "sine.out", immediateRender: false }, 0.784);
       tl.to("#s15-b", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 2.22);
       SALE(tl, "#s15-w", 2.25, { x: -420, filter: "blur(22px)" }, 0.15);
+      tl.set("#s15-ve", { opacity: 1 }, 0);
+      tl.to("#s15-ve", { opacity: 0, duration: 0.18, ease: "power1.in" }, 0.420);
       window.__timelines["s15"] = tl;
     })();
   </script>

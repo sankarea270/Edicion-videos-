@@ -1,0 +1,391 @@
+{
+ "efectos": [
+  {
+   "t": 0.0,
+   "efecto": "proyector",
+   "ajuste_db": -4
+  },
+  {
+   "t": 1.022,
+   "efecto": "golpe",
+   "ajuste_db": -5
+  },
+  {
+   "t": 1.072,
+   "efecto": "whoosh",
+   "ajuste_db": -9
+  },
+  {
+   "t": 1.8,
+   "efecto": "barrido_a",
+   "ajuste_db": -3
+  },
+  {
+   "t": 1.85,
+   "efecto": "pop",
+   "ajuste_db": -8
+  },
+  {
+   "t": 1.9,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 3.0,
+   "efecto": "cine",
+   "ajuste_db": -4
+  },
+  {
+   "t": 3.0,
+   "efecto": "punch",
+   "ajuste_db": -5
+  },
+  {
+   "t": 3.444,
+   "efecto": "aire",
+   "ajuste_db": -5
+  },
+  {
+   "t": 3.504,
+   "efecto": "latido",
+   "ajuste_db": -4
+  },
+  {
+   "t": 4.185,
+   "efecto": "marimba_2",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.195,
+   "efecto": "barrido_b",
+   "ajuste_db": -5
+  },
+  {
+   "t": 4.285,
+   "efecto": "engrane",
+   "ajuste_db": -7
+  },
+  {
+   "t": 5.4,
+   "efecto": "whoosh",
+   "ajuste_db": -4
+  },
+  {
+   "t": 5.804,
+   "efecto": "poplig",
+   "ajuste_db": -6
+  },
+  {
+   "t": 6.628,
+   "efecto": "arpegio",
+   "ajuste_db": -5
+  },
+  {
+   "t": 7.2,
+   "efecto": "punch",
+   "ajuste_db": -6
+  },
+  {
+   "t": 7.996,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 8.821,
+   "efecto": "cine",
+   "ajuste_db": -4
+  },
+  {
+   "t": 8.881,
+   "efecto": "golpe",
+   "ajuste_db": -3
+  },
+  {
+   "t": 8.901,
+   "efecto": "marimba_2",
+   "ajuste_db": -4
+  },
+  {
+   "t": 9.821,
+   "efecto": "sello",
+   "ajuste_db": -3
+  },
+  {
+   "t": 9.821,
+   "efecto": "ui",
+   "ajuste_db": -8
+  },
+  {
+   "t": 10.361,
+   "efecto": "destello",
+   "ajuste_db": -9
+  },
+  {
+   "t": 10.521,
+   "efecto": "marimba_1",
+   "ajuste_db": -5
+  },
+  {
+   "t": 11.322,
+   "efecto": "sello",
+   "ajuste_db": -7
+  },
+  {
+   "t": 11.372,
+   "efecto": "rasgo",
+   "ajuste_db": -4
+  },
+  {
+   "t": 11.9,
+   "efecto": "aire",
+   "ajuste_db": -6
+  },
+  {
+   "t": 12.0,
+   "efecto": "flecha",
+   "ajuste_db": -5
+  },
+  {
+   "t": 12.143,
+   "efecto": "subida",
+   "ajuste_db": -9
+  },
+  {
+   "t": 12.794,
+   "efecto": "sello",
+   "ajuste_db": -7
+  },
+  {
+   "t": 13.424,
+   "efecto": "marimba_2",
+   "ajuste_db": -5
+  },
+  {
+   "t": 14.1,
+   "efecto": "whoosh",
+   "ajuste_db": -5
+  },
+  {
+   "t": 15.202,
+   "efecto": "canica",
+   "ajuste_db": -2
+  },
+  {
+   "t": 15.662,
+   "efecto": "canica",
+   "ajuste_db": -5
+  },
+  {
+   "t": 16.122,
+   "efecto": "canica",
+   "ajuste_db": -8
+  },
+  {
+   "t": 16.2,
+   "efecto": "aire",
+   "ajuste_db": -6
+  },
+  {
+   "t": 16.283,
+   "efecto": "popduro",
+   "ajuste_db": -7
+  },
+  {
+   "t": 17.224,
+   "efecto": "plop",
+   "ajuste_db": -5
+  },
+  {
+   "t": 17.704,
+   "efecto": "derrumbe",
+   "ajuste_db": -4
+  },
+  {
+   "t": 18.0,
+   "efecto": "whoosh",
+   "ajuste_db": -6
+  },
+  {
+   "t": 18.385,
+   "efecto": "pop",
+   "ajuste_db": -8
+  },
+  {
+   "t": 19.2,
+   "efecto": "cine",
+   "ajuste_db": 0
+  },
+  {
+   "t": 19.2,
+   "efecto": "golpe",
+   "ajuste_db": 0
+  },
+  {
+   "t": 19.22,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 19.3,
+   "efecto": "destello",
+   "ajuste_db": -8
+  },
+  {
+   "t": 20.7,
+   "efecto": "barrido_a",
+   "ajuste_db": -4
+  },
+  {
+   "t": 21.562,
+   "efecto": "poplig",
+   "ajuste_db": -6
+  },
+  {
+   "t": 21.682,
+   "efecto": "poplig",
+   "ajuste_db": -8
+  },
+  {
+   "t": 21.802,
+   "efecto": "poplig",
+   "ajuste_db": -9
+  },
+  {
+   "t": 22.592,
+   "efecto": "aire",
+   "ajuste_db": -8
+  },
+  {
+   "t": 23.003,
+   "efecto": "marimba_2",
+   "ajuste_db": -3
+  },
+  {
+   "t": 23.003,
+   "efecto": "sello",
+   "ajuste_db": -7
+  },
+  {
+   "t": 23.42,
+   "efecto": "poplig",
+   "ajuste_db": -7
+  },
+  {
+   "t": 24.0,
+   "efecto": "cine",
+   "ajuste_db": -4
+  },
+  {
+   "t": 24.245,
+   "efecto": "hoja",
+   "ajuste_db": -2
+  },
+  {
+   "t": 24.425,
+   "efecto": "hoja",
+   "ajuste_db": -2
+  },
+  {
+   "t": 24.525,
+   "efecto": "arpegio",
+   "ajuste_db": -3
+  },
+  {
+   "t": 24.525,
+   "efecto": "punch",
+   "ajuste_db": -7
+  },
+  {
+   "t": 25.8,
+   "efecto": "whoosh",
+   "ajuste_db": -4
+  },
+  {
+   "t": 25.901,
+   "efecto": "popduro",
+   "ajuste_db": -4
+  },
+  {
+   "t": 26.562,
+   "efecto": "marimba_1",
+   "ajuste_db": -7
+  },
+  {
+   "t": 27.383,
+   "efecto": "barrido_a",
+   "ajuste_db": -8
+  },
+  {
+   "t": 28.263,
+   "efecto": "marimba_1",
+   "ajuste_db": -6
+  },
+  {
+   "t": 28.784,
+   "efecto": "arpegio",
+   "ajuste_db": -2
+  },
+  {
+   "t": 28.784,
+   "efecto": "golpe",
+   "ajuste_db": -4
+  },
+  {
+   "t": 28.834,
+   "efecto": "magia",
+   "ajuste_db": -8
+  },
+  {
+   "t": 30.0,
+   "efecto": "whoosh",
+   "ajuste_db": -4
+  },
+  {
+   "t": 30.14,
+   "efecto": "sello",
+   "ajuste_db": -4
+  },
+  {
+   "t": 30.3,
+   "efecto": "pop",
+   "ajuste_db": -7
+  },
+  {
+   "t": 31.18,
+   "efecto": "cine",
+   "ajuste_db": 0
+  },
+  {
+   "t": 31.2,
+   "efecto": "caida",
+   "ajuste_db": -2
+  },
+  {
+   "t": 31.25,
+   "efecto": "arpegio",
+   "ajuste_db": -4
+  },
+  {
+   "t": 32.1,
+   "efecto": "aire",
+   "ajuste_db": -5
+  },
+  {
+   "t": 32.65,
+   "efecto": "punch",
+   "ajuste_db": -3
+  },
+  {
+   "t": 32.8,
+   "efecto": "destello",
+   "ajuste_db": -8
+  },
+  {
+   "t": 36.0,
+   "efecto": "destello",
+   "ajuste_db": -9
+  }
+ ],
+ "fin_voz": 31.2,
+ "total": 39.2
+}

@@ -206,7 +206,7 @@
       const VIVO = (tl, dur, f) => { const r = { s: 0 }; tl.fromTo(r, { s: 0 }, { s: dur, duration: dur, ease: "none", onUpdate: () => f(r.s) }, 0); f(0); };
       const SUAVE = (s, a, d) => { const u = Math.min(1, Math.max(0, (s - a) / d)); return 1 - Math.pow(1 - u, 3); };
 
-      LLEGA_CAM(tl, ["#s17-cam", "#s17-cam2"], { x: 340, filter: "blur(20px)" }, 0.4);
+      LLEGA_CAM(tl, ["#s17-cam", "#s17-cam2"], { x: 170, filter: "blur(20px)" }, 0.4);
       tl.fromTo(["#s17-cam", "#s17-cam2"], { scale: 1.0, transformOrigin: "655px 880px" }, { scale: 1.12, duration: 0.8, ease: "power1.in", immediateRender: false }, 0.4);
       ESTAMPA(tl, "#s17-un", 0.12, 1.6);
       [0, 1].forEach((k) => tl.fromTo("#s17-o" + k, { opacity: 0.95, scale: 0.4 }, { opacity: 0, scale: 2.1, duration: 0.7, ease: "power2.out", immediateRender: false }, 0.3 + k * 0.17));

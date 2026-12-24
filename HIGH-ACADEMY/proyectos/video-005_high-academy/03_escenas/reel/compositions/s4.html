@@ -118,7 +118,7 @@
       <div class="tl" id="s4-di" style="top:236px;font-size:146px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">¿</span><span class="c">D</span><span class="c">I</span><span class="c">F</span><span class="c">E</span><span class="c">R</span><span class="c">E</span><span class="c">N</span><span class="c">C</span><span class="c">I</span><span class="c">A</span><span class="c">?</span></div>
       <div class="cam" id="s4-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s4-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p04_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s4-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s4-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">¿y</span> <span class="w w1"><b>sabes</b></span> <span class="w w2">cuál</span> <span class="w w3">es</span> <span class="w w4">la…</span></div></div>
+    <div class="velo" id="s4-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s4-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">¿y</span> <span class="w w1"><b>sabes</b></span> <span class="w w2">cuál</span> <span class="w w3">es</span> <span class="w w4">la…</span></div></div>
     <div class="flash" id="s4-fl"></div>
   </div>
   <script>
@@ -204,7 +204,7 @@
       const VIVO = (tl, dur, f) => { const r = { s: 0 }; tl.fromTo(r, { s: 0 }, { s: dur, duration: dur, ease: "none", onUpdate: () => f(r.s) }, 0); f(0); };
       const SUAVE = (s, a, d) => { const u = Math.min(1, Math.max(0, (s - a) / d)); return 1 - Math.pow(1 - u, 3); };
 
-      LLEGA_CAM(tl, ["#s4-cam", "#s4-cam2"], { x: 380, filter: "blur(22px)" }, 0.45);
+      LLEGA_CAM(tl, ["#s4-cam", "#s4-cam2"], { x: 260, filter: "blur(22px)" }, 0.45);
       tl.fromTo(["#s4-cam", "#s4-cam2"], { scale: 1.0, transformOrigin: "570px 620px" }, { scale: 1.07, duration: 1.35, ease: "sine.inOut", immediateRender: false }, 0.45);
       GIRA(tl, "#s4-di", 1.168);
       tl.set("#s4-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.243);
@@ -215,6 +215,7 @@
       tl.fromTo("#s4-a .w4", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 1.128);
       tl.fromTo("#s4-a .txt", { scale: 1 }, { scale: 1.025, duration: 1.377, ease: "sine.out", immediateRender: false }, 0.243);
       tl.to("#s4-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 1.62);
+      tl.fromTo("#s4-ve", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power1.out", immediateRender: false }, 0.143);
       window.__timelines["s4"] = tl;
     })();
   </script>

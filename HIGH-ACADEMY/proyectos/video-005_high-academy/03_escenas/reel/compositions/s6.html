@@ -117,7 +117,7 @@
       <div class="tl" id="s6-oj" style="top:128px;font-size:290px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">¡</span><span class="c">O</span><span class="c">J</span><span class="c">O</span><span class="c">!</span></div>
       <div class="cam" id="s6-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s6-sil" class="clip" data-start="0" data-duration="0.6" src="assets/video/p06_T3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s6-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s6-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">y</span> <span class="w w1"><b>ojo,</b></span></div></div>
+    <div class="velo" id="s6-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s6-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">y</span> <span class="w w1"><b>ojo,</b></span></div></div>
     <div class="flash" id="s6-fl"></div>
   </div>
   <script>
@@ -211,6 +211,7 @@
       tl.fromTo("#s6-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.321);
       tl.fromTo("#s6-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.379, ease: "sine.out", immediateRender: false }, 0.161);
       tl.to("#s6-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 0.54);
+      tl.set("#s6-ve", { opacity: 1 }, 0);
       window.__timelines["s6"] = tl;
     })();
   </script>

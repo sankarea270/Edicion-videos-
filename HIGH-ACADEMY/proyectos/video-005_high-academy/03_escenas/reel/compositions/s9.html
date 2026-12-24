@@ -116,7 +116,7 @@
       <div class="cam" id="s9-cam"><video id="s9-v" class="clip" data-start="0" data-duration="0.9" src="assets/video/p09_T4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div>
       
     </div>
-    <div class="velo" id="s9-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s9-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">si</span> <span class="w w1">quieres</span> <br> <span class="w w2"><b>aprender</b></span></div></div>
+    <div class="velo" id="s9-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s9-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">si</span> <span class="w w1">quieres</span> <br> <span class="w w2"><b>aprender</b></span></div></div>
     <div class="flash" id="s9-fl"></div>
   </div>
   <script>
@@ -202,7 +202,7 @@
       const VIVO = (tl, dur, f) => { const r = { s: 0 }; tl.fromTo(r, { s: 0 }, { s: dur, duration: dur, ease: "none", onUpdate: () => f(r.s) }, 0); f(0); };
       const SUAVE = (s, a, d) => { const u = Math.min(1, Math.max(0, (s - a) / d)); return 1 - Math.pow(1 - u, 3); };
 
-      LLEGA_CAM(tl, "#s9-cam", { x: 340, filter: "blur(20px)" }, 0.4);
+      LLEGA_CAM(tl, "#s9-cam", { x: 230, filter: "blur(20px)" }, 0.4);
       tl.fromTo("#s9-cam", { scale: 1.0, transformOrigin: "560px 640px" }, { scale: 1.1, duration: 0.5, ease: "power2.in", immediateRender: false }, 0.4);
       tl.set("#s9-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.141);
       tl.fromTo("#s9-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.141);
@@ -210,6 +210,7 @@
       tl.fromTo("#s9-a .w2", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.642);
       tl.fromTo("#s9-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.699, ease: "sine.out", immediateRender: false }, 0.141);
       tl.to("#s9-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 0.84);
+      tl.set("#s9-ve", { opacity: 1 }, 0);
       window.__timelines["s9"] = tl;
     })();
   </script>

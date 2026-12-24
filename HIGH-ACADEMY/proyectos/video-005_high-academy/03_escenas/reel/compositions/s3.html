@@ -126,7 +126,7 @@
       <div class="tl" id="s3-me" style="top:196px;font-size:212px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">É</span><span class="c">D</span><span class="c">I</span><span class="c">C</span><span class="c">O</span><span class="c">S</span></div><div class="tl" id="s3-in" style="top:214px;font-size:164px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">E</span><span class="c">N</span><span class="c">I</span><span class="c">E</span><span class="c">R</span><span class="c">O</span><span class="c">S</span></div>
       <div class="cam" id="s3-cam2" style="z-index:5" data-layout-allow-occlusion><video id="s3-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p03_T1_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
     </div>
-    <div class="velo" id="s3-ve" style="opacity:1" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s3-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">ya</span> <span class="w w1">son…</span></div></div>
+    <div class="velo" id="s3-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s3-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">ya</span> <span class="w w1">son…</span></div></div>
     <div class="flash" id="s3-fl"></div>
   </div>
   <script>
@@ -217,7 +217,6 @@
       // médicos: el fondo se vuelve verde, el pulso cruza la pantalla y él queda recortado delante
       ABRE(tl, "#s3-g", 0.444, 54, 45); tl.set("#s3-cam2", { opacity: 1 }, 0.444);
       tl.fromTo("#s3-cam2", { scale: 1.0, rotation: 0, transformOrigin: "580px 1500px" }, { keyframes: [{ scale: 1.06, rotation: -1.2, duration: 0.16, ease: "power2.out" }, { scale: 1.03, rotation: -0.6, duration: 0.4, ease: "sine.inOut" }], immediateRender: false }, 0.444);
-      tl.to("#s3-ve", { opacity: 0, duration: 0.2 }, 0.444);
       SUBE(tl, "#s3-me", 0.484);
       DIBUJA(tl, "#s3-pu", 0.524, 0.6, 0);
       ["#s3-c1", "#s3-c2", "#s3-c3"].forEach((q, i) => tl.fromTo(q, { scale: 0, rotation: -50, opacity: 0 }, { scale: 1, rotation: 0, opacity: 0.9, duration: 0.5, ease: "back.out(1.6)", immediateRender: false }, 0.554 + i * 0.07));
@@ -237,6 +236,8 @@
       tl.fromTo("#s3-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.941, ease: "sine.out", immediateRender: false }, 0.004);
       tl.to("#s3-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 0.945);
       SALE(tl, "#s3-w", 2.25, { x: -420, filter: "blur(22px)" }, 0.15);
+      tl.set("#s3-ve", { opacity: 1 }, 0);
+      tl.to("#s3-ve", { opacity: 0, duration: 0.18, ease: "power1.in" }, 0.444);
       window.__timelines["s3"] = tl;
     })();
   </script>
