@@ -1,5 +1,5 @@
 """Efectos propios del vídeo 5, v003: los de la v001 reafinados a la música nueva («PlaceIt World 02», sol mayor, llevada de 102 a 100
-pulsos/min, o sea 34 centésimas más grave) y los nuevos: remolino, toque y cristal (te señala), hito_1/2/3 y estela (trayectoria), timbal.
+pulsos/min, o sea 34 centésimas más grave) y los nuevos: remolino, toque y cristal (te señala), grada_1-8, hito_1/2/3 y estela (trayectoria), timbal.
 Uso (desde la carpeta del proyecto): python3 02_recursos/audio/sintetizar_sfx_v003.py"""
 import numpy as np, subprocess, pathlib
 from scipy.signal import butter, sosfilt
@@ -68,6 +68,8 @@ d = .95; t = t_(d); e = t / d; x = np.zeros(len(t))
 for lo, hi, a, f in ((300, 800, .8, 0), (800, 2400, 1, .9), (2400, 7000, .6, 1.8)): x += a * bp(R(d), lo, hi) * (.45 + .55 * np.sin(np.pi * 3 * e ** .8 - f) ** 2) * np.sin(np.pi * np.clip(e * 1.02, 0, 1)) ** .8 * (.5 + f / 3 * e)
 guarda("estela", verb(x, .6, .22))
 for k, (f, g) in enumerate(((G5, D6), (B5, G6), (D6, B6)), 1): guarda(f"hito_{k}", verb(suma(.6, [(0, f, 1, .5, 8), (.05, g, .55, .45, 9)]), .6, .22) + 0)
+# ocho gradas: notas que suben por la escala de sol (sol la si re mi sol la si), cortas y redondas, con un golpecito de aire
+for k, f in enumerate((391.995, 440, 493.883, 587.33, 659.255, 783.991, 880, 987.767), 1): guarda(f"grada_{k}", verb(suma(.42, [(0, f * AF, 1, .32, 5), (0, 2 * f * AF, .3, .16, 6)]), .35, .16))
 # ---- v003 · timbal: refuerzo grave de los golpes de la música
 t = t_(1.1); guarda("timbal", verb(np.sin(2 * np.pi * np.cumsum(49 * AF + 45 * np.exp(-t * 18)) / SR) * np.exp(-t * 4) + .5 * np.sin(2 * np.pi * 98 * AF * t) * np.exp(-t * 8) + .3 * bp(R(1.1), 200, 1800) * np.exp(-t * 40), .9, .16))
 print("ok", sorted(p.stem for p in O.glob("*.wav")))

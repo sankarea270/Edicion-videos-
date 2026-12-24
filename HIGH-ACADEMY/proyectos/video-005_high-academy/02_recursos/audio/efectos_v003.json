@@ -202,19 +202,55 @@
    "t": 12.02,
    "efecto": "estela",
    "archivo": "estela.wav",
-   "ajuste_db": -3
+   "ajuste_db": -5
   },
   {
-   "t": 12.22,
-   "efecto": "hito_1",
-   "archivo": "hito_1.wav",
-   "ajuste_db": -6
+   "t": 12.02,
+   "efecto": "grada_1",
+   "archivo": "grada_1.wav",
+   "ajuste_db": 0
   },
   {
-   "t": 12.44,
-   "efecto": "hito_2",
-   "archivo": "hito_2.wav",
-   "ajuste_db": -6
+   "t": 12.084,
+   "efecto": "grada_2",
+   "archivo": "grada_2.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.157,
+   "efecto": "grada_3",
+   "archivo": "grada_3.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.235,
+   "efecto": "grada_4",
+   "archivo": "grada_4.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.321,
+   "efecto": "grada_5",
+   "archivo": "grada_5.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.416,
+   "efecto": "grada_6",
+   "archivo": "grada_6.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.525,
+   "efecto": "grada_7",
+   "archivo": "grada_7.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.671,
+   "efecto": "grada_8",
+   "archivo": "grada_8.wav",
+   "ajuste_db": 0
   },
   {
    "t": 12.794,
@@ -226,7 +262,7 @@
    "t": 12.804,
    "efecto": "hito_3",
    "archivo": "hito_3.wav",
-   "ajuste_db": -6
+   "ajuste_db": -4
   },
   {
    "t": 12.964,
@@ -490,6 +526,12 @@
    "t": 31.2,
    "efecto": "cristal_2",
    "archivo": "cristal_2.wav",
+   "ajuste_db": 0
+  },
+  {
+   "t": 31.5,
+   "efecto": "aire",
+   "archivo": "aire.wav",
    "ajuste_db": 0
   },
   {

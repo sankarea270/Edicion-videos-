@@ -107,7 +107,7 @@
       background: url("assets/img/cierre-high-academy.png") no-repeat; background-size: 1080px 1920px;
       background-position: 54px -345px;
       -webkit-mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); mask-image: radial-gradient(closest-side, #000 84%, transparent 100%); }
-    #s18-velo { position: absolute; inset: 0; background: #fff; opacity: .84; z-index: 3; }
+    #s18-velo { position: absolute; inset: 0; background: #fff; opacity: 1; z-index: 3; }
     #s18-logo { position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 4;
       filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)); }
     .brillo5 { position: absolute; top: -400px; left: -700px; width: 380px; height: 2800px; z-index: 5; pointer-events: none; opacity: .55;
@@ -200,12 +200,12 @@
       // EXCLUSIVA: las letras giran en 3D una a una y frenan suave
       const GIRA = (tl, sel, a) => tl.fromTo(sel + " .c", { opacity: 0, rotationX: -90, transformPerspective: 600, y: 30, filter: "blur(6px)" }, { opacity: 1, rotationX: 0, transformPerspective: 600, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power4.out", stagger: 0.035, immediateRender: false }, a);
 
-      tl.fromTo("#s18-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s18-fl", { opacity: 0 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
       tl.fromTo("#s18-img", { filter: "blur(18px)" }, { filter: "blur(0px)", duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);
-      tl.fromTo("#s18-velo", { opacity: 0.84 }, { opacity: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, 0.85);
-      tl.fromTo("#s18-logo", { x: -1, y: 421, scale: 0.2, rotation: -260, opacity: 0 },
-                { scale: 2.3, rotation: 0, opacity: 1, duration: 0.7, ease: "back.out(1.6)", immediateRender: false }, 0.05);
-      tl.to("#s18-logo", { scale: 2.45, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.62);
+      tl.fromTo("#s18-velo", { opacity: 1 }, { opacity: 0, duration: 0.55, ease: "power2.out", immediateRender: false }, 0.85);
+      const EL = (v) => v * v * (3 - 2 * v);
+      tl.fromTo("#s18-logo", { x: 56.024, y: 355.876, scale: 0.8114, rotation: -97.2, opacity: 1 }, { x: -1, y: 421, scale: 2.25, rotation: 0, opacity: 1, duration: 0.66, ease: (p) => (EL(0.4 + 0.60000 * p) - EL(0.4)) / (1 - EL(0.4)) }, 0);
+      tl.to("#s18-logo", { scale: 2.34, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.66);
       tl.to("#s18-logo", { x: 0, y: 0, scale: 1, rotation: 360, duration: 0.55, ease: "power3.inOut" }, 0.9);
       tl.to("#s18-logo", { scale: 1.14, duration: 0.1, ease: "power2.out" }, 1.45);
       tl.to("#s18-logo", { scale: 1, duration: 0.45, ease: "elastic.out(1, 0.45)" }, 1.55);

@@ -158,17 +158,47 @@
   {
    "t": 12.02,
    "efecto": "estela",
-   "ajuste_db": -3
+   "ajuste_db": -5
   },
   {
-   "t": 12.22,
-   "efecto": "hito_1",
-   "ajuste_db": -6
+   "t": 12.02,
+   "efecto": "grada_1",
+   "ajuste_db": 0
   },
   {
-   "t": 12.44,
-   "efecto": "hito_2",
-   "ajuste_db": -6
+   "t": 12.084,
+   "efecto": "grada_2",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.157,
+   "efecto": "grada_3",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.235,
+   "efecto": "grada_4",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.321,
+   "efecto": "grada_5",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.416,
+   "efecto": "grada_6",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.525,
+   "efecto": "grada_7",
+   "ajuste_db": 0
+  },
+  {
+   "t": 12.671,
+   "efecto": "grada_8",
+   "ajuste_db": 0
   },
   {
    "t": 12.794,
@@ -178,7 +208,7 @@
   {
    "t": 12.804,
    "efecto": "hito_3",
-   "ajuste_db": -6
+   "ajuste_db": -4
   },
   {
    "t": 12.964,
@@ -383,6 +413,11 @@
   {
    "t": 31.2,
    "efecto": "cristal_2",
+   "ajuste_db": 0
+  },
+  {
+   "t": 31.5,
+   "efecto": "aire",
    "ajuste_db": 0
   },
   {

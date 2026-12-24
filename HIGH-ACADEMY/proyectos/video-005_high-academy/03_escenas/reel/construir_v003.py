@@ -1,7 +1,8 @@
 """High Academy · vídeo 5 «Trayectoria comprobada», v003 (correcciones del cliente sobre la v002, 24-12-2026):
 1. «por mis aulas»: la franja central ya no repite la toma de las manos en la cabeza; es él diciendo esa frase (montar_v003.py).
 2. «médicos e ingenieros»: se queda el borde blanco y detrás aparece un grupo de cada profesión (vídeos de archivo de Mixkit) y birretes al aire.
-3. «trayectoria»: en vez de la parábola, una línea de luz dorada que sube girando alrededor de él y llega arriba al decir «comprobada».
+3. «trayectoria»: en vez de la parábola, un gráfico en gradas (los ocho colores del logo) que crece detrás de él, con una curva dorada y flecha
+   que llega arriba al decir «comprobada».
 4. Música nueva (mezcla_v003.py).
 5. Te señala: cintas de luz con los colores del logo se enroscan en su mano, llegan a la punta del dedo en el pulso y se sueltan desde ahí, cada
    momento con su sonido. Sobre la toma real, sin fondo de color.
@@ -13,7 +14,8 @@ from base_ha import *
 import base_ha as B
 VER = "v003"; P = R.parent.parent
 EDL = json.loads((P / "edl_v003.json").read_text()); PAL = json.loads((P / "01_transcripcion/palabras_montaje.json").read_text())
-SEG = {s["seg"]: (s["clip"], s["inicio"], s["duracion"]) for s in EDL["segmentos"]}; D = {n: SEG[n][2] for n in SEG}
+NUEVO = {8: "p08b_T3"}   # mismo plano, con el recorte de cuerpo entero
+SEG = {s["seg"]: (NUEVO.get(s["seg"], s["clip"]), s["inicio"], s["duracion"]) for s in EDL["segmentos"]}; D = {n: SEG[n][2] for n in SEG}
 FIN, CIERRE = EDL["fin_voz"], 8.0; TOTAL = round(FIN + CIERRE, 3); SFX = []; NC = len(SEG) + 1
 nor = lambda s: s.strip("¿?¡!,.:").lower()
 def w(n, tx, k=0):
@@ -256,55 +258,82 @@ escena(7, f"""
     fuera=fila("s7-a", [("mi", 0), ("método", 1)]) + fila("s7-b", [("no", 0), ("es…", 0)]))
 fx(7, Y["mi"], "destello", -9); fx(7, Y["método"], "marimba_1", -5); fx(7, Y["moda"], "sello", -7); fx(7, tx, "rasgo", -4); fx(7, D[7] - .1, "aire", -6)
 
-# ================================================================ S8 · «trayectoria comprobada» (una línea de luz sube girando alrededor de él)
-# Pedido: «esa animación de trayectoria también cámbiala, algo más profesional, elegante» → sin dibujos ni fondo de color: toma real y una sola línea fina.
-tt, tc = w(8, "trayectoria"), w(8, "comprobada"); L0, L1 = .03, T(tc - .02)
-QH = [.335, .665, 1.0]; EAS = lambda v: 1 - (1 - v) ** 1.45      # hitos: dos giros y la llegada; curva de avance de la línea
-th = [T(L0 + (L1 - L0) * (1 - (1 - q) ** (1 / 1.45))) for q in QH]
+# ================================================================ S8 · «trayectoria comprobada» (gráfico en gradas que crece detrás de él)
+# Pedido: «mejorar el gráfico como el de la imagen, pero animado, dinámico, creciendo en gradas, acomodado a nuestro caso con los colores y atrás de la persona».
+# Ocho gradas = las ocho puntas de colores del logo; encima, la curva dorada con hitos y flecha. Sin años ni porcentajes: el cliente no ha dado datos.
+tt, tc = w(8, "trayectoria"), w(8, "comprobada"); L0, L1 = .06, T(tc - .02)
+GX, GA, GH, BASE8 = 24, 112, 18, 1650                                  # izquierda, ancho y hueco de las gradas; línea de suelo
+GT = [1130, 1082, 1016, 936, 846, 744, 630, 512]                       # altura de cada grada
+CTRL = [(-60, 1108), (GX + GA / 2, 1078)] + [(GX + GA / 2 + k * (GA + GH), GT[k] - 46) for k in range(1, 7)] + [(1004, 446)]
+def curva(P, m=36):
+    """Curva suave que pasa por los puntos (Catmull-Rom) y su longitud acumulada."""
+    P = [P[0]] + P + [(2 * P[-1][0] - P[-2][0], 2 * P[-1][1] - P[-2][1])]; o = []
+    for a, b, c_, d in zip(P, P[1:], P[2:], P[3:]):
+        for h in range(m): u = h / m; o.append([.5 * (2 * b[q] + (c_[q] - a[q]) * u + (2 * a[q] - 5 * b[q] + 4 * c_[q] - d[q]) * u ** 2 + (3 * b[q] - a[q] - 3 * c_[q] + d[q]) * u ** 3) for q in (0, 1)])
+    return o + [list(P[-2])]
+CU = curva(CTRL); _l = [0]
+for a, b in zip(CU, CU[1:]): _l.append(_l[-1] + math.dist(a, b))
+_q = [l / _l[-1] for l in _l]; EN_X = lambda x: _q[min(range(len(CU)), key=lambda k: abs(CU[k][0] - x))]     # fracción de la curva a la altura de x
+CUANDO = lambda q: L0 + (L1 - L0) * (1 - (1 - q) ** (1 / 1.25))        # instante en que la punta de la curva pasa por esa fracción
+G_T = [T(max(.02, CUANDO(EN_X(GX + GA / 2 + k * (GA + GH))) - .11)) for k in range(8)]                       # cada grada sube justo antes de que pase la curva
+NODOS = [(k, T(CUANDO(EN_X(GX + GA / 2 + k * (GA + GH))))) for k in (1, 3, 5, 6)]
+RAYOS = ["#2f7fe0", "#12b866", "#a5d63c", "#ffd34a", "#ff9a2e", "#f5333f", "#c73a76", "#8b45c9"]              # los ocho colores del logo, un punto más claros para fondo oscuro
 escena(8, f"""
-    #s8-tr {{ {vol("#fff", "#123f78")} }}
+    #s8-os {{ position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(60% 40% at 50% 34%, rgba(30,74,140,.72), rgba(9,24,58,.90) 58%, rgba(4,10,28,.95)); }}
+    #s8-tr {{ {vol("#fff", "#0b2550")} }}
+    {" ".join(f"#s8-tr .c:nth-child({k + 1}) {{{{ color: rgb({255 + (249 - 255) * u:.0f},{255 + (196 - 255) * u:.0f},{255 + (72 - 255) * u:.0f}); }}}}".replace("{{", "{").replace("}}", "}") for k in range(11) for u in [max(0, (k - 2) / 8)])}
     .lz {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }}
+    #s8-cam2 {{ filter: drop-shadow(0 0 34px rgba(4,10,28,.75)); }}
     #s8-co {{ position: absolute; left: 130px; top: 1190px; width: 820px; height: 170px; border-radius: 85px; z-index: 22; opacity: 0; display: flex; align-items: center; justify-content: center; gap: 26px;
       background: linear-gradient(170deg, #17bd70, {VERDE} 55%, #017a41); box-shadow: inset 0 4px 0 rgba(255,255,255,.4), 0 26px 60px rgba(0,0,0,.36); font-weight: 900; font-size: 94px; letter-spacing: -0.035em; color: #fff; }}
     #s8-co svg {{ width: 104px; height: 104px; overflow: visible; flex: none; }}""", f"""
       LLEGA_CAM(tl, {CAMS(8)}, {{ scale: 1.12, y: 60, filter: "blur(12px)", transformOrigin: "460px 700px" }}, 0.45);
       tl.fromTo({CAMS(8)}, {{ scale: 1.0 }}, {{ scale: 1.05, duration: {T(D[8] - .5)}, ease: "sine.inOut", immediateRender: false }}, 0.5);
-      // la línea: pasa por delante de la cintura, gira por detrás de la cabeza y sale hacia arriba detrás del título
-      const cf = document.getElementById("s8-cf").getContext("2d"), cb = document.getElementById("s8-cb").getContext("2d"), lim = (v) => Math.min(1, Math.max(0, v));
-      const eje = (q, k, s) => {{ const a = Math.PI * (1 - 3 * q), R = 600 - 165 * Math.sin(Math.PI * q) - 40 * q - 165 * q * q * q, ab = Math.sin(Math.PI * lim(q * 1.05)), of = k * 15 * ab * Math.sin(q * 7.5 + 0.9 + s * 0.7);
-        return [500 + 40 * q + R * Math.cos(a), 1185 - 1010 * Math.pow(q, 1.12) + 78 * Math.sin(a) * (1 - 0.35 * q) + of, Math.sin(a)]; }};
-      // trazo continuo de grosor variable entre q0 y q1 (relleno, no segmentos: así es luz y no cuerda)
-      const traza = (g, k, s, q0, q1, gro, dy, m = 220) => {{ if (q1 - q0 < 0.004) return; const A = [], B = [], h = 0.0015;
-        for (let i = 0; i <= m; i++) {{ const q = q0 + (q1 - q0) * i / m, p = eje(q, k, s), r = eje(q + h, k, s), dx = r[0] - p[0], dy2 = r[1] - p[1], d = Math.hypot(dx, dy2) || 1, e = gro(q, p[2]) / 2; A.push([p[0] - dy2 / d * e, p[1] + dx / d * e + dy]); B.push([p[0] + dy2 / d * e, p[1] - dx / d * e + dy]); }}
+      // la sala se oscurece detrás de él para que brille el gráfico
+      tl.fromTo("#s8-os", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.28, ease: "power2.out", immediateRender: false }}, 0);
+      const g = document.getElementById("s8-cb").getContext("2d"), lim = (v) => Math.min(1, Math.max(0, v)), sale = (v, n) => 1 - Math.pow(1 - lim(v), n), TAU = Math.PI * 2;
+      const CU = {json.dumps([[round(x, 1), round(y, 1)] for x, y in CU])}, QS = {json.dumps([round(q, 4) for q in _q])}, GT = {GT}, G_T = {G_T}, NODOS = {json.dumps(NODOS)}, RAYOS = {json.dumps(RAYOS)}, BASE = {BASE8};
+      const eje = (q) => {{ q = lim(q); let a = 0, b = QS.length - 1; while (b - a > 1) {{ const m = (a + b) >> 1; QS[m] <= q ? a = m : b = m; }} const u = (q - QS[a]) / (QS[b] - QS[a]); return [CU[a][0] + (CU[b][0] - CU[a][0]) * u, CU[a][1] + (CU[b][1] - CU[a][1]) * u]; }};
+      const traza = (q0, q1, gro, dy = 0, m = 160) => {{ if (q1 - q0 < 0.004) return; const A = [], B = []; for (let i = 0; i <= m; i++) {{ const q = q0 + (q1 - q0) * i / m, p = eje(q), a = eje(q - 0.004), b = eje(q + 0.004), dx = b[0] - a[0], dy2 = b[1] - a[1], d = Math.hypot(dx, dy2) || 1, e = gro(q) / 2; A.push([p[0] - dy2 / d * e, p[1] + dx / d * e + dy]); B.push([p[0] + dy2 / d * e, p[1] - dx / d * e + dy]); }}
         g.beginPath(); A.forEach((z, i) => i ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1])); for (let i = m; i >= 0; i--) g.lineTo(B[i][0], B[i][1]); g.closePath(); g.fill(); }};
-      const oro = (g) => {{ const d = g.createLinearGradient(0, 1240, 0, 160); d.addColorStop(0, "#e8860c"); d.addColorStop(0.45, "#f3b01f"); d.addColorStop(1, "#ffd75e"); return d; }};
-      VIVO(tl, {D[8]}, (s) => {{ const qh = 1 - Math.pow(1 - lim((s - {L0}) / {T(L1 - L0)}), 1.45), luz = lim((s - {T(tc + .12)}) / 0.8);
-        [cf, cb].forEach((g) => {{ g.setTransform(1, 0, 0, 1, 0, 0); g.shadowBlur = 0; g.clearRect(0, 0, 1080, 1920); }});
-        const QF = 0.336, tramo = [[cf, 0, Math.min(qh, QF)], [cb, QF - 0.004, qh]], afina = (q) => (0.12 + 0.88 * Math.pow(lim(q / 0.22), 0.8)) * Math.pow(lim((qh - q) / 0.05), 0.5);
-        tramo.forEach(([g, a, b]) => {{ if (b <= a) return;
-          const cuerpo = (q, z) => (7.5 + 2.2 * z) * afina(q), fino = (q, z) => (2.3 + 0.5 * z) * afina(q);
-          // sombra suave para que se lea sobre la pared clara, resplandor y cuerpo dorado
-          g.fillStyle = "rgba(84,36,0,0.22)"; g.shadowColor = "rgba(84,36,0,0.5)"; g.shadowBlur = 12; traza(g, 0, s, a, b, cuerpo, 6);
-          g.fillStyle = oro(g); g.shadowColor = "rgba(255,190,50,0.95)"; g.shadowBlur = 26; traza(g, 0, s, a, b, cuerpo, 0);
-          g.shadowBlur = 8; [-2, -1, 1, 2].forEach((k) => traza(g, k, s, a, b, fino, 0)); g.shadowBlur = 0;
-          g.fillStyle = "rgba(255,248,220,0.75)"; traza(g, 0, s, a, b, (q, z) => 0.36 * cuerpo(q, z), -1);
-          // destello que recorre la línea: con la punta mientras sube y otra vez, entera, al decir «comprobada»
-          [[qh - 0.16, qh, qh < 1], [luz * 1.25 - 0.2, luz * 1.25 - 0.02, luz > 0 && luz < 1]].forEach(([c0, c1, si]) => {{ const u = Math.max(a, c0), v = Math.min(b, c1); if (!si || v <= u) return;
-            g.fillStyle = "#fffdf2"; g.shadowColor = "rgba(255,226,130,1)"; g.shadowBlur = 22; traza(g, 0, s, u, v, (q, z) => 1.15 * cuerpo(q, z) * Math.sin(Math.PI * lim((q - c0) / (c1 - c0))), 0, 70); g.shadowBlur = 0; }}); }});
-        const halo = (g, x, y, r, al) => {{ const d = g.createRadialGradient(x, y, 0, x, y, r); d.addColorStop(0, `rgba(255,255,255,${{al}})`); d.addColorStop(0.22, `rgba(255,232,150,${{0.8 * al}})`); d.addColorStop(1, "rgba(249,190,60,0)"); g.fillStyle = d; g.fillRect(x - r, y - r, 2 * r, 2 * r); }};
-        if (qh > 0 && qh < 1) {{ const p = eje(qh, 0, s); halo(p[2] > 0 && qh < 0.4 ? cf : cb, p[0], p[1], 74, 1); }}
-        // en cada giro queda un punto de luz; el último brilla al decir «comprobada»
-        [[{QH[0]}, {th[0]}, 1], [{QH[1]}, {th[1]}, 1], [0.998, {th[2]}, 1.6]].forEach(([q, t, e]) => {{ const v = lim((s - t) / 0.5); if (v <= 0) return; const p = eje(q, 0, s), o = 1 - Math.pow(1 - v, 3); halo(cb, p[0], p[1], (46 + 70 * (1 - o)) * e, 0.95 - 0.35 * o);
-          cb.fillStyle = "#fff"; cb.beginPath(); cb.arc(p[0], p[1], 9 * o * Math.sqrt(e), 0, 7); cb.fill(); cb.strokeStyle = `rgba(236,140,20,${{1 - 0.45 * o}})`; cb.lineWidth = 3; cb.beginPath(); cb.arc(p[0], p[1], (10 + 16 * o) * Math.sqrt(e), 0, 7); cb.stroke(); }}); }});
+      const halo = (x, y, r, al, col = "255,206,96") => {{ if (al <= 0) return; const d = g.createRadialGradient(x, y, 0, x, y, r); d.addColorStop(0, `rgba(255,250,232,${{al}})`); d.addColorStop(0.2, `rgba(${{col}},${{0.7 * al}})`); d.addColorStop(1, `rgba(${{col}},0)`); g.fillStyle = d; g.fillRect(x - r, y - r, 2 * r, 2 * r); }};
+      const rgba = (h, a) => `rgba(${{parseInt(h.slice(1, 3), 16)}},${{parseInt(h.slice(3, 5), 16)}},${{parseInt(h.slice(5, 7), 16)}},${{a}})`;
+      // iconos de línea fina dentro del aro dorado: átomo (física) y birrete (ingreso)
+      const icono = {{ 1: (x, y) => {{ for (let k = 0; k < 3; k++) {{ g.beginPath(); g.ellipse(x, y, 31, 12, k * Math.PI / 3 + 0.5, 0, TAU); g.stroke(); }} g.beginPath(); g.arc(x, y, 5, 0, TAU); g.fill(); }},
+        5: (x, y) => {{ g.beginPath(); [[0, -20], [35, -4], [0, 12], [-35, -4]].forEach((p, i) => i ? g.lineTo(x + p[0], y + p[1]) : g.moveTo(x + p[0], y + p[1])); g.closePath(); g.stroke(); g.beginPath(); g.moveTo(x - 20, y + 4); g.lineTo(x - 20, y + 19); g.quadraticCurveTo(x, y + 31, x + 20, y + 19); g.lineTo(x + 20, y + 4); g.moveTo(x + 35, y - 4); g.lineTo(x + 35, y + 16); g.stroke(); }} }};
+      VIVO(tl, {D[8]}, (s) => {{ const qh = 1 - Math.pow(1 - lim((s - {L0}) / {T(L1 - L0)}), 1.25), fin = lim((s - {T(tc)}) / 0.9), vivo = Math.max(0, s - {T(tc)});
+        g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.shadowBlur = 0; g.clearRect(0, 0, 1080, 1920); g.lineCap = "round"; g.lineJoin = "round";
+        // cuadrícula muy tenue y línea de suelo
+        g.lineWidth = 2; g.setLineDash([10, 14]); [560, 830, 1100, 1370].forEach((y, k) => {{ g.strokeStyle = `rgba(200,220,255,${{0.16 * lim(s / 0.3 - k * 0.12)}})`; g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }}); g.setLineDash([]);
+        const cima = [];
+        for (let k = 0; k < 8; k++) {{ const v = lim((s - G_T[k]) / 0.52), e = v <= 0 ? 0 : 1 + 0.07 * Math.sin(Math.PI * Math.min(1, v * 1.15)) * (1 - v) * 3 - Math.pow(1 - v, 4), x = {GX} + k * {GA + GH}, h = (BASE - GT[k]) * e * (1 + 0.012 * Math.sin(vivo * 3.2 - k * 0.55) * lim(vivo * 2)), y = BASE - h, col = RAYOS[k];
+          cima.push(y); if (h < 2) continue; const luz = 0.75 * Math.exp(-Math.pow((s - G_T[k] - 0.16) / 0.12, 2)) + 0.55 * Math.exp(-Math.pow((fin * 9.5 - 1 - k) / 1.1, 2)) * (fin > 0 && fin < 1 ? 1 : 0);
+          // cristal de color: más denso arriba, transparente abajo
+          let d = g.createLinearGradient(0, y, 0, BASE); d.addColorStop(0, rgba(col, 0.95)); d.addColorStop(0.5, rgba(col, 0.55)); d.addColorStop(1, rgba(col, 0.20)); g.fillStyle = d; g.shadowColor = rgba(col, 0.55); g.shadowBlur = 26; g.beginPath(); g.roundRect(x, y, {GA}, h, [14, 14, 0, 0]); g.fill(); g.shadowBlur = 0;
+          d = g.createLinearGradient(x, 0, x + {GA}, 0); d.addColorStop(0, `rgba(255,255,255,${{0.26 + 0.4 * luz}})`); d.addColorStop(0.35, `rgba(255,255,255,${{0.04 + 0.3 * luz}})`); d.addColorStop(1, "rgba(4,10,28,0.20)"); g.fillStyle = d; g.fill();
+          g.strokeStyle = `rgba(255,255,255,${{0.75 + 0.25 * luz}})`; g.lineWidth = 4; g.beginPath(); g.moveTo(x + 13, y + 2); g.lineTo(x + {GA} - 13, y + 2); g.stroke();
+          // reflejo en el suelo
+          const hr = Math.min(h * 0.4, 230); d = g.createLinearGradient(0, BASE, 0, BASE + hr); d.addColorStop(0, rgba(col, 0.30)); d.addColorStop(1, rgba(col, 0)); g.fillStyle = d; g.fillRect(x, BASE + 4, {GA}, hr); }}
+        const su = sale(s / 0.4, 3); let d = g.createLinearGradient(0, 0, 1080, 0); d.addColorStop(0, "rgba(255,206,96,0)"); d.addColorStop(0.5, "rgba(255,206,96,.75)"); d.addColorStop(1, "rgba(255,240,200,1)"); g.fillStyle = d; g.shadowColor = "rgba(255,190,70,1)"; g.shadowBlur = 22; g.fillRect(0, BASE, 1080 * su, 4); g.shadowBlur = 0;
+        // curva dorada
+        if (qh > 0.01) {{ const cuerpo = (q) => (6 + 8 * q) * (0.25 + 0.75 * lim(q / 0.1)), oro = g.createLinearGradient(0, 1100, 1080, 420); oro.addColorStop(0, "#f0a024"); oro.addColorStop(0.6, "#ffcf5c"); oro.addColorStop(1, "#fff0bf");
+          g.fillStyle = oro; g.shadowColor = "rgba(255,180,50,1)"; g.shadowBlur = 34; traza(0, qh, cuerpo); traza(0, qh, cuerpo); g.shadowBlur = 0; g.fillStyle = "rgba(255,253,240,.85)"; traza(0, qh, (q) => 0.36 * cuerpo(q), -1);
+          if (fin > 0 && fin < 1) {{ const c1 = fin * 1.3, c0 = c1 - 0.22; g.fillStyle = "#fff"; g.shadowColor = "rgba(255,236,170,1)"; g.shadowBlur = 24; traza(Math.max(0, c0), Math.min(1, c1), (q) => 1.3 * cuerpo(q) * Math.sin(Math.PI * lim((q - c0) / (c1 - c0))), 0, 60); g.shadowBlur = 0; }}
+          // punta de flecha
+          const p = eje(qh), r = eje(qh - 0.03), an = Math.atan2(p[1] - r[1], p[0] - r[0]), k = (0.55 + 0.45 * qh) * (1 + 0.22 * Math.exp(-Math.pow((s - {L1} - 0.05) / 0.07, 2))); halo(p[0], p[1], 130 * k, 0.55 + 0.25 * qh); g.save(); g.translate(p[0], p[1]); g.rotate(an); g.scale(k, k); g.fillStyle = "#fff3cd"; g.shadowColor = "rgba(255,190,70,1)"; g.shadowBlur = 30; g.beginPath(); g.moveTo(46, 0); g.lineTo(-38, -40); g.quadraticCurveTo(-20, 0, -38, 40); g.closePath(); g.fill(); g.restore();
+          // destello al llegar: una línea de luz horizontal, como un reflejo de lente
+          const f = s < {L1} ? 0 : Math.exp(-(s - {L1}) * 3.4); if (f > 0.02) {{ halo(p[0], p[1], 320, 0.8 * f); const l = 620 * (0.5 + 0.5 * f); d = g.createLinearGradient(p[0] - l, 0, p[0] + l, 0); d.addColorStop(0, "rgba(255,226,150,0)"); d.addColorStop(0.5, `rgba(255,250,230,${{f}})`); d.addColorStop(1, "rgba(255,226,150,0)"); g.fillStyle = d; g.fillRect(p[0] - l, p[1] - 3, 2 * l, 6); }} }}
+        // hitos sobre la curva; dos llevan icono en un aro fino
+        NODOS.forEach(([k, t]) => {{ const v = lim((s - t) / 0.4); if (v <= 0) return; const x = {GX + GA / 2:.0f} + k * {GA + GH}, y = GT[k] - 46, o = sale(v, 3); halo(x, y, 60 + 60 * (1 - o), 0.8); g.fillStyle = "#f5a623"; g.beginPath(); g.arc(x, y, 19 * o, 0, TAU); g.fill(); g.fillStyle = "#fffaf0"; g.beginPath(); g.arc(x, y, 11 * o, 0, TAU); g.fill();
+          if (icono[k]) {{ const w2 = sale((s - t - 0.08) / 0.45, 3), hi = k === 1 ? 210 : 172, yi = y - hi; if (w2 <= 0) return; g.strokeStyle = "rgba(255,244,214,.9)"; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.lineTo(x, y - 22 - (hi - 74) * w2); g.stroke(); const w3 = sale((s - t - 0.2) / 0.45, 3); if (w3 <= 0) return; g.globalAlpha = w3; g.fillStyle = "rgba(6,16,42,.72)"; g.beginPath(); g.arc(x, yi, 52, 0, TAU); g.fill(); g.strokeStyle = "#ffc857"; g.lineWidth = 4; g.shadowColor = "rgba(255,190,70,.9)"; g.shadowBlur = 16; g.beginPath(); g.arc(x, yi, 52, -Math.PI / 2, -Math.PI / 2 + TAU * w3); g.stroke(); g.shadowBlur = 0; g.strokeStyle = g.fillStyle = "#fff"; g.lineWidth = 3.4; icono[k](x, yi); g.globalAlpha = 1; }} }}); }});
       tl.fromTo("#s8-tr .c", {{ opacity: 0, y: 46, filter: "blur(14px)" }}, {{ opacity: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out", stagger: 0.035, immediateRender: false }}, {T(tt)});
       tl.fromTo("#s8-co", {{ opacity: 0, scale: 1.35, rotation: -6, filter: "blur(14px)" }}, {{ opacity: 1, scale: 1, rotation: -3, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }}, {T(tc - .02)});
       DIBUJA(tl, "#s8-co path", {T(tc + .2)}, 0.35, 0);
       PUNCH(tl, {CAMS(8)}, "460px 700px", {T(tc + .02)}, 1.02, 1.07, 0.5);
-      SALE(tl, ["#s8-w", "#s8-co", "#s8-cf"], {T(D[8] - .16)}, {{ x: -520, filter: "blur(20px)" }}, 0.16);""",
-    detras=f"""<canvas class="lz" id="s8-cb" width="1080" height="1920" style="z-index:3" {OV}></canvas>{tl_("s8-tr", "TRAYECTORIA", 236, 142, z=4)}""",
-    fuera=f"""<canvas class="lz" id="s8-cf" width="1080" height="1920" style="z-index:20" {OV}></canvas>
-    <div id="s8-co" {OV}><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#fff"/><path pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100" d="M27 52 L44 69 L74 34" fill="none" stroke="{VERDE}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg><span>comprobada</span></div>""", velo=False)
-fx(8, 0.02, "estela", -3); fx(8, 0.0, "whoosh", -12); [fx(8, t, f"hito_{k + 1}", -6) for k, t in enumerate(th)]; fx(8, tc - .03, "sello", -8); fx(8, tc + .14, "destello", -11); fx(8, D[8], "whoosh", -5)
+      SALE(tl, ["#s8-w", "#s8-co"], {T(D[8] - .16)}, {{ x: -520, filter: "blur(20px)" }}, 0.16);""",
+    detras=f"""<div id="s8-os" {OV}></div><canvas class="lz" id="s8-cb" width="1080" height="1920" style="z-index:3" {OV}></canvas>{tl_("s8-tr", "TRAYECTORIA", 236, 142, z=4)}""",
+    fuera=f"""<div id="s8-co" {OV}><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#fff"/><path pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100" d="M27 52 L44 69 L74 34" fill="none" stroke="{VERDE}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg><span>comprobada</span></div>""", velo=False)
+fx(8, 0.02, "estela", -5); fx(8, 0.0, "whoosh", -12); [fx(8, t, f"grada_{k + 1}", 0) for k, t in enumerate(G_T)]; fx(8, L1, "hito_3", -4); fx(8, tc - .03, "sello", -8); fx(8, tc + .14, "destello", -11); fx(8, D[8], "whoosh", -5)
 
 # ================================================================ S9 · «Si quieres aprender»
 escena(9, "", f"""
@@ -461,9 +490,17 @@ fx(16, Y["high"], "arpegio", -2); fx(16, Y["high"], "golpe", -4); fx(16, Y["high
 # ================================================================ S17 · te señala: cintas de luz se enroscan en su mano y se sueltan desde la punta del dedo
 # Pedido: «quítale ese fondo morado de Únete; con la mano, animación en la mano, profesional, no robótico» → la toma real entera y el efecto solo en la mano.
 XF, YF, F17, IM = 620, 875, D[17], .6      # punta del índice en el fotograma 18; IM = pulso de la música en que el dedo «llega»
+LX, LY = XF + 8, YF - 15                   # donde está la yema al final de la toma
+# recorrido del logo: nace en la yema LG_A s antes del corte y termina LG_B s después, ya en el cierre; misma curva de velocidad en las dos escenas
+LG_A, LG_B = .44, .66; LG_V = round(LG_A / (LG_A + LG_B), 5); EL = lambda v: v * v * (3 - 2 * v)
+LOGO_EASE = "const EL = (v) => v * v * (3 - 2 * v);"
+_a, _b = (LX - 541, LY - 539.5, .03, -150), (-1, 421, 2.25, 0); LG = (_a, tuple(round(x + (y - x) * EL(LG_V), 4) for x, y in zip(_a, _b)), _b)
 DEDO = json.loads((R / "dedo_p17b.json").read_text())      # seguimiento de la punta del dedo, fotograma a fotograma (desplazamiento en px)
 escena(17, f"""
     #s17-un {{ {vol(AMARILLO, "#3b0a47", 10)} opacity: 0; }} #s17-un .c {{ opacity: 1; }}
+    #s17-ia {{ position: absolute; left: {LX - 1400}px; top: {LY - 1400}px; width: 2800px; height: 2800px; opacity: 0; z-index: 40; border-radius: 50%;
+      background: radial-gradient(closest-side, #fff 52%, rgba(255,250,232,.96) 60%, rgba(255,232,160,.62) 74%, rgba(249,209,78,.22) 88%, rgba(249,209,78,0)); }}
+    #s17-lg {{ position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 41; opacity: 0; filter: drop-shadow(0 18px 26px rgba(0,0,0,.28)); }}
     .lz {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }}""", f"""
       LLEGA_CAM(tl, {CAMS(17)}, {{ x: 170, filter: "blur(20px)" }}, 0.4);
       const camz = {CAMS(17)};
@@ -484,6 +521,10 @@ escena(17, f"""
         g.shadowColor = col; g.shadowBlur = 20; g.fillStyle = col; traza(L, Q);
         // brillo de la seda: un filo claro a un lado
         g.shadowBlur = 0; g.fillStyle = "rgba(255,255,255," + luz + ")"; traza(L, L.map((z, i) => [z[0] + (Q[i][0] - z[0]) * 0.3, z[1] + (Q[i][1] - z[1]) * 0.3])); }};
+      // onda de agua: el contorno respira y el grosor varía
+      const onda = (g, x, y, v, R, gr, col, fa) => {{ if (v <= 0 || v >= 1) return; const r = 26 + R * sale3(v), e = gr * Math.pow(1 - v, 1.5); g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 16; g.beginPath();
+        for (let k = 0; k <= 90; k++) {{ const t = TAU * k / 90, w = r * (1 + 0.035 * Math.sin(3 * t + fa) + 0.02 * Math.sin(5 * t - fa * 1.7)); g.lineTo(x + w * Math.cos(t), y + w * 0.9 * Math.sin(t)); }}
+        for (let k = 90; k >= 0; k--) {{ const t = TAU * k / 90, w = r * (1 + 0.035 * Math.sin(3 * t + fa) + 0.02 * Math.sin(5 * t - fa * 1.7)) - e * (0.6 + 0.4 * Math.sin(t + fa)); g.lineTo(x + w * Math.cos(t), y + w * 0.9 * Math.sin(t)); }} g.fill("evenodd"); g.shadowBlur = 0; }};
       VIVO(tl, {F17}, (s) => {{
         const n = Math.min(TR.length - 1, Math.max(0, s * 30)), k = Math.floor(n), h = TR[Math.min(TR.length - 1, k + 1)], e0 = s < IM ? 1 : 1.1, x = {XF} + (TR[k][0] + (h[0] - TR[k][0]) * (n - k)) * e0, y = {YF} + (TR[k][1] + (h[1] - TR[k][1]) * (n - k)) * e0;
         [cb, cf].forEach((g) => {{ g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-over"; g.clearRect(0, 0, 1080, 1920);
@@ -492,10 +533,11 @@ escena(17, f"""
             const f = (q) => {{ const r = R0 * Math.pow(1 - q, 1.35), a = th + 4.6 * Math.pow(q, 0.8) + 0.12 * Math.sin(q * 7 + i); return [x + r * Math.cos(a), y + r * 0.8 * Math.sin(a) + 26 * Math.sin(q * Math.PI) * Math.cos(i)]; }};
             cinta(g, f, tl0 + (s > t1 ? 0.0 : 0), hd, 25 - i, COL[i], 0.5); }}
           // 2 · se sueltan: se abren desde el dedo en curva, se afinan y desaparecen
-          [[IM, 7, 1, 0], [IM + 0.6, 5, 0.55, 0.35]].forEach(([t, N, es, gi], j) => {{ if (s < t || s > t + 0.95) return;
+          [[IM, 7, 1, 0], [IM + 0.6, 0, 0.8, 0.35]].forEach(([t, N, es, gi], j) => {{ if (s < t || s > t + 0.95) return;
             for (let i = 0; i < N; i++) {{ const v = lim((s - t - i * 0.008) / (0.72 + 0.12 * ((i * 0.382) % 1))), a0 = gi + i * TAU / N, Rm = es * (430 + 130 * ((i * 0.618) % 1)), si = 1;
               const f = (q) => {{ const r = 14 + Rm * q, a = a0 + si * 1.25 * q; return [x + r * Math.cos(a), y + r * 0.92 * Math.sin(a)]; }};
               cinta(g, f, Math.pow(lim((v - 0.12) / 0.88), 1.5), sale3(v), 24 * es * (1 - 0.55 * v), COL[(i + j * 3) % 8], 0.5); }}
+            if (j) onda(g, x, y, (s - t) / 0.7, 210, 20, "{AMARILLO}", 2.1);
              }});
         }});
         // luz en la yema del dedo
@@ -504,18 +546,29 @@ escena(17, f"""
         // la cabeza queda siempre por delante
         cf.globalCompositeOperation = "destination-out"; const q = s < IM ? 1 : 1.1; cf.translate({XF} + (500 - {XF}) * q, {YF} + (560 - {YF}) * q); cf.scale(0.78, 1);
         const m = cf.createRadialGradient(0, 0, 232 * q, 0, 0, 285 * q); m.addColorStop(0, "rgba(0,0,0,1)"); m.addColorStop(1, "rgba(0,0,0,0)"); cf.fillStyle = m; cf.fillRect(-420, -420, 840, 840); }});
-      // la estrella de la academia nace de la yema y abre el cierre
-      tl.set(["#s17-ia", "#s17-ib"], {{ scale: 0, svgOrigin: "{XF} {YF}" }}, 0);
-      tl.fromTo("#s17-ia", {{ scale: 0, rotation: 0, svgOrigin: "{XF} {YF}" }}, {{ scale: 16, rotation: 60, svgOrigin: "{XF} {YF}", duration: 0.36, ease: "power2.in", immediateRender: false }}, {T(F17 - .38)});
-      tl.fromTo("#s17-ib", {{ scale: 0, rotation: 0, svgOrigin: "{XF} {YF}" }}, {{ scale: 16, rotation: 75, svgOrigin: "{XF} {YF}", duration: 0.29, ease: "power2.in", immediateRender: false }}, {T(F17 - .3)});""",
+      // de la yema se abre un círculo de luz (un solo movimiento, cada vez más rápido) y dentro nace el logo, que sigue creciendo en el cierre
+      tl.fromTo("#s17-ia", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.14, ease: "sine.out", immediateRender: false }}, {T(F17 - .5)});
+      tl.fromTo("#s17-ia", {{ scale: 0.02 }}, {{ scale: 1.8, duration: 0.5, ease: (p) => 0.10 * p + 0.90 * Math.pow(p, 3), immediateRender: false }}, {T(F17 - .5)});
+      {LOGO_EASE}
+      tl.fromTo("#s17-lg", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.14, ease: "sine.out", immediateRender: false }}, {T(F17 - LG_A)});
+      tl.fromTo("#s17-lg", {{ x: {LG[0][0]}, y: {LG[0][1]}, scale: {LG[0][2]}, rotation: {LG[0][3]} }}, {{ x: {LG[1][0]}, y: {LG[1][1]}, scale: {LG[1][2]}, rotation: {LG[1][3]}, duration: {LG_A}, ease: (p) => EL({LG_V} * p) / EL({LG_V}), immediateRender: false }}, {T(F17 - LG_A)});""",
     detras=f"""<canvas class="lz" id="s17-cb" width="1080" height="1920" style="z-index:3" {OV}></canvas>""" + tl_("s17-un", "¡ÚNETE!", 196, 232, z=4),
     fuera=f"""<canvas class="lz" id="s17-cf" width="1080" height="1920" style="z-index:21" {OV}></canvas>
-    <svg class="iris" id="s17-iris" viewBox="0 0 1080 1920" {OV}><g id="s17-ia"><polygon points="{estrella8(XF, YF, 150, 92)}" fill="{AMARILLO}"/></g><g id="s17-ib"><polygon points="{estrella8(XF, YF, 150, 92)}" fill="#fff"/></g></svg>""", velo=False)
-fx(17, .06, "remolino", 4); fx(17, IM, "toque", 6); fx(17, IM + .03, "cristal", 2); fx(17, IM + .6, "cristal_2", 0); fx(17, F17 - .02, "cine", 0)
+    <div id="s17-ia" {OV}></div><img id="s17-lg" src="assets/img/logo-high-academy_transparente.png" alt="" {OV}>""", velo=False)
+fx(17, .06, "remolino", 4); fx(17, IM, "toque", 6); fx(17, IM + .03, "cristal", 2); fx(17, IM + .6, "cristal_2", 0); fx(17, F17 - .3, "aire", 0); fx(17, F17 - .02, "cine", 0)
 
-# ================================================================ cierre del cliente (8 s, el aprobado en los vídeos 2 y 3, sin cambios)
-V3 = (R.parents[2] / "video-003_high-academy/03_escenas/reel/compositions/s7.html").read_text()
-(C / f"s{NC}.html").write_text(V3.replace("s7-", f"s{NC}-").replace('"s7"', f'"s{NC}"'))
+# ================================================================ cierre del cliente (8 s, el aprobado en los vídeos 2 y 3; solo cambia la llegada del logo)
+# Pedido: «esa animación de cierre de su dedo, sale en círculo el logo, está perfecto, anímala… no robótico»: el logo viene ya creciendo desde el dedo.
+V3 = (R.parents[2] / "video-003_high-academy/03_escenas/reel/compositions/s7.html").read_text().replace("s7-", f"s{NC}-").replace('"s7"', f'"s{NC}"')
+_i = V3.index(f'      tl.fromTo("#s{NC}-logo", {{ x: -1'); _j = V3.index(f'      tl.to("#s{NC}-logo", {{ scale: 2.45', _i)
+V3 = V3[:_i] + f"""      {LOGO_EASE}
+      tl.fromTo("#s{NC}-logo", {{ x: {LG[1][0]}, y: {LG[1][1]}, scale: {LG[1][2]}, rotation: {LG[1][3]}, opacity: 1 }}, {{ x: {LG[2][0]}, y: {LG[2][1]}, scale: {LG[2][2]}, rotation: {LG[2][3]}, opacity: 1, duration: {LG_B}, ease: (p) => (EL({LG_V} + {1 - LG_V:.5f} * p) - EL({LG_V})) / (1 - EL({LG_V})) }}, 0);
+""" + V3[_j:]
+_z = "scale: 2.45, duration: 0.18, ease: \"sine.inOut\", yoyo: true, repeat: 1 }, 0.62"; assert V3.count(_z) == 1; V3 = V3.replace(_z, "scale: 2.34, duration: 0.12, ease: \"sine.inOut\", yoyo: true, repeat: 1 }, 0.66")
+_z = "opacity: 0.9 }, { opacity: 0, duration: 0.3"; assert V3.count(_z) == 1; V3 = V3.replace(_z, "opacity: 0 }, { opacity: 0, duration: 0.3")      # la luz del dedo ya llega en blanco
+for _x, _y in (("background: #fff; opacity: .84;", "background: #fff; opacity: 1;"), ("{ opacity: 0.84 }, { opacity: 0, duration: 0.5", "{ opacity: 1 }, { opacity: 0, duration: 0.55")):      # los textos entran desde el blanco, sin asomar tras el logo
+    assert V3.count(_x) == 1; V3 = V3.replace(_x, _y)
+(C / f"s{NC}.html").write_text(V3)
 fx(0, FIN, "caida", -2); fx(0, FIN + .05, "arpegio", -4); fx(0, FIN + .9, "aire", -5); fx(0, FIN + 1.45, "punch", -3); fx(0, FIN + 1.6, "destello", -8); fx(0, FIN + 4.8, "destello", -9)
 
 # ================================================================ index
