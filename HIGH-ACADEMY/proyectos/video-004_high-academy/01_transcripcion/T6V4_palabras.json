@@ -1,0 +1,74 @@
+[
+  {
+    "id": "w0",
+    "text": "Si",
+    "start": 0,
+    "end": 0.16
+  },
+  {
+    "id": "w1",
+    "text": "quieres",
+    "start": 0.16,
+    "end": 0.48
+  },
+  {
+    "id": "w2",
+    "text": "ingresar",
+    "start": 0.48,
+    "end": 0.88
+  },
+  {
+    "id": "w3",
+    "text": "a",
+    "start": 0.88,
+    "end": 0.96
+  },
+  {
+    "id": "w4",
+    "text": "la",
+    "start": 0.96,
+    "end": 1.12
+  },
+  {
+    "id": "w5",
+    "text": "universidad,",
+    "start": 1.12,
+    "end": 1.76
+  },
+  {
+    "id": "w6",
+    "text": "somos",
+    "start": 1.76,
+    "end": 2.08
+  },
+  {
+    "id": "w7",
+    "text": "tu",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "id": "w8",
+    "text": "mejor",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "id": "w9",
+    "text": "opción.",
+    "start": 2.48,
+    "end": 2.96
+  },
+  {
+    "id": "w10",
+    "text": "Matrículate",
+    "start": 2.96,
+    "end": 3.68
+  },
+  {
+    "id": "w11",
+    "text": "ahora.",
+    "start": 3.84,
+    "end": 4.64
+  }
+]

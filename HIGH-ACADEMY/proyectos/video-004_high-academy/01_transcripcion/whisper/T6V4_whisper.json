@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 100
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:00,130"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 130
+			},
+			"text": " Si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,130",
+				"to": "00:00:00,470"
+			},
+			"offsets": {
+				"from": 130,
+				"to": 470
+			},
+			"text": " quieres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,470",
+				"to": "00:00:00,890"
+			},
+			"offsets": {
+				"from": 470,
+				"to": 890
+			},
+			"text": " ingresar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,890",
+				"to": "00:00:00,920"
+			},
+			"offsets": {
+				"from": 890,
+				"to": 920
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,920",
+				"to": "00:00:01,020"
+			},
+			"offsets": {
+				"from": 920,
+				"to": 1020
+			},
+			"text": " la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,020",
+				"to": "00:00:01,770"
+			},
+			"offsets": {
+				"from": 1020,
+				"to": 1770
+			},
+			"text": " universidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,770",
+				"to": "00:00:02,080"
+			},
+			"offsets": {
+				"from": 1770,
+				"to": 2080
+			},
+			"text": " somos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,080",
+				"to": "00:00:02,210"
+			},
+			"offsets": {
+				"from": 2080,
+				"to": 2210
+			},
+			"text": " tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,210",
+				"to": "00:00:02,530"
+			},
+			"offsets": {
+				"from": 2210,
+				"to": 2530
+			},
+			"text": " mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,530",
+				"to": "00:00:02,940"
+			},
+			"offsets": {
+				"from": 2530,
+				"to": 2940
+			},
+			"text": " opción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,940",
+				"to": "00:00:03,670"
+			},
+			"offsets": {
+				"from": 2940,
+				"to": 3670
+			},
+			"text": " Matrículate"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,670",
+				"to": "00:00:04,260"
+			},
+			"offsets": {
+				"from": 3670,
+				"to": 4260
+			},
+			"text": " ahora."
+		}
+	]
+}

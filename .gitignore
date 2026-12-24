@@ -63,3 +63,11 @@ ATUQCODE/proyectos/*/02_recursos/broll/*.mp4
 ATUQCODE/proyectos/*/02_recursos/3d/fotogramas/
 ATUQCODE/proyectos/*/03_escenas/*/assets/video/
 ATUQCODE/proyectos/*/03_escenas/*/assets/audio/*.wav
+
+# High Academy vídeo 4: clips cortados desde 4K, siluetas y audio sin comprimir (se regeneran; copias ligeras en 00_fuente/ligeras)
+!HIGH-ACADEMY/proyectos/video-004_high-academy/00_fuente/ligeras/*.mp4
+HIGH-ACADEMY/proyectos/video-004_high-academy/03_escenas/reel/assets/video/
+HIGH-ACADEMY/proyectos/video-004_high-academy/03_escenas/reel/assets/audio/*.wav
+HIGH-ACADEMY/proyectos/video-004_high-academy/01_transcripcion/*.wav
+HIGH-ACADEMY/proyectos/video-004_high-academy/02_recursos/audio/T*_48k.wav
+__pycache__/

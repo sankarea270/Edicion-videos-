@@ -1,0 +1,104 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Quieres",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "ser",
+    "start": 0.56,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "parte",
+    "start": 0.72,
+    "end": 0.96
+  },
+  {
+    "id": "w3",
+    "text": "de",
+    "start": 0.96,
+    "end": 1.04
+  },
+  {
+    "id": "w4",
+    "text": "la",
+    "start": 1.04,
+    "end": 1.2
+  },
+  {
+    "id": "w5",
+    "text": "academia",
+    "start": 1.2,
+    "end": 1.6
+  },
+  {
+    "id": "w6",
+    "text": "más",
+    "start": 1.6,
+    "end": 1.76
+  },
+  {
+    "id": "w7",
+    "text": "exclusiva",
+    "start": 1.76,
+    "end": 2.32
+  },
+  {
+    "id": "w8",
+    "text": "del",
+    "start": 2.32,
+    "end": 2.48
+  },
+  {
+    "id": "w9",
+    "text": "Cusco?",
+    "start": 2.56,
+    "end": 3.2
+  },
+  {
+    "id": "w10",
+    "text": "Te",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "id": "w11",
+    "text": "enseñamos",
+    "start": 3.44,
+    "end": 3.92
+  },
+  {
+    "id": "w12",
+    "text": "cómo",
+    "start": 3.92,
+    "end": 4.08
+  },
+  {
+    "id": "w13",
+    "text": "llegar",
+    "start": 4.08,
+    "end": 4.4
+  },
+  {
+    "id": "w14",
+    "text": "a",
+    "start": 4.4,
+    "end": 4.56
+  },
+  {
+    "id": "w15",
+    "text": "High",
+    "start": 4.56,
+    "end": 4.88
+  },
+  {
+    "id": "w16",
+    "text": "Academy.",
+    "start": 5.04,
+    "end": 5.92
+  }
+]

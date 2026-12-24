@@ -1,0 +1,386 @@
+[
+ {
+  "text": "¿Quieres",
+  "start": 0.161,
+  "end": 0.392,
+  "toma": "T1V4"
+ },
+ {
+  "text": "ser",
+  "start": 0.462,
+  "end": 0.592,
+  "toma": "T1V4"
+ },
+ {
+  "text": "parte",
+  "start": 0.663,
+  "end": 0.873,
+  "toma": "T1V4"
+ },
+ {
+  "text": "de",
+  "start": 0.924,
+  "end": 1.014,
+  "toma": "T1V4"
+ },
+ {
+  "text": "la",
+  "start": 1.044,
+  "end": 1.114,
+  "toma": "T1V4"
+ },
+ {
+  "text": "academia",
+  "start": 1.104,
+  "end": 1.496,
+  "toma": "T1V4"
+ },
+ {
+  "text": "más",
+  "start": 1.626,
+  "end": 1.777,
+  "toma": "T1V4"
+ },
+ {
+  "text": "exclusiva",
+  "start": 1.847,
+  "end": 2.259,
+  "toma": "T1V4"
+ },
+ {
+  "text": "del",
+  "start": 2.309,
+  "end": 2.439,
+  "toma": "T1V4"
+ },
+ {
+  "text": "Cusco?",
+  "start": 2.53,
+  "end": 2.861,
+  "toma": "T1V4"
+ },
+ {
+  "text": "Te",
+  "start": 3.252,
+  "end": 3.343,
+  "toma": "T1V4"
+ },
+ {
+  "text": "enseñamos",
+  "start": 3.333,
+  "end": 3.844,
+  "toma": "T1V4"
+ },
+ {
+  "text": "cómo",
+  "start": 3.855,
+  "end": 4.005,
+  "toma": "T1V4"
+ },
+ {
+  "text": "llegar",
+  "start": 4.055,
+  "end": 4.326,
+  "toma": "T1V4"
+ },
+ {
+  "text": "a",
+  "start": 4.517,
+  "end": 4.567,
+  "toma": "T1V4"
+ },
+ {
+  "text": "High",
+  "start": 4.617,
+  "end": 4.788,
+  "toma": "T1V4"
+ },
+ {
+  "text": "Academy.",
+  "start": 4.858,
+  "end": 5.33,
+  "toma": "T1V4"
+ },
+ {
+  "text": "Nos",
+  "start": 5.728,
+  "end": 5.858,
+  "toma": "T2V4"
+ },
+ {
+  "text": "encontramos",
+  "start": 5.908,
+  "end": 6.419,
+  "toma": "T2V4"
+ },
+ {
+  "text": "en",
+  "start": 6.529,
+  "end": 6.619,
+  "toma": "T2V4"
+ },
+ {
+  "text": "el",
+  "start": 6.649,
+  "end": 6.72,
+  "toma": "T2V4"
+ },
+ {
+  "text": "paradero",
+  "start": 6.83,
+  "end": 7.321,
+  "toma": "T2V4"
+ },
+ {
+  "text": "o",
+  "start": 7.451,
+  "end": 7.501,
+  "toma": "T2V4"
+ },
+ {
+  "text": "puente",
+  "start": 7.551,
+  "end": 7.801,
+  "toma": "T2V4"
+ },
+ {
+  "text": "de",
+  "start": 7.852,
+  "end": 7.922,
+  "toma": "T2V4"
+ },
+ {
+  "text": "Marcavalle,",
+  "start": 7.992,
+  "end": 8.603,
+  "toma": "T2V4"
+ },
+ {
+  "text": "carril",
+  "start": 8.673,
+  "end": 8.983,
+  "toma": "T2V4"
+ },
+ {
+  "text": "de",
+  "start": 9.014,
+  "end": 9.124,
+  "toma": "T2V4"
+ },
+ {
+  "text": "bajada.",
+  "start": 9.154,
+  "end": 9.645,
+  "toma": "T2V4"
+ },
+ {
+  "text": "Sí,",
+  "start": 10.075,
+  "end": 10.186,
+  "toma": "T2V4"
+ },
+ {
+  "text": "aquí,",
+  "start": 10.636,
+  "end": 10.887,
+  "toma": "T2V4"
+ },
+ {
+  "text": "a",
+  "start": 11.177,
+  "end": 11.227,
+  "toma": "T2V4"
+ },
+ {
+  "text": "unos",
+  "start": 11.278,
+  "end": 11.488,
+  "toma": "T2V4"
+ },
+ {
+  "text": "pasos",
+  "start": 11.578,
+  "end": 11.828,
+  "toma": "T2V4"
+ },
+ {
+  "text": "del",
+  "start": 11.859,
+  "end": 11.969,
+  "toma": "T2V4"
+ },
+ {
+  "text": "paradero.",
+  "start": 11.999,
+  "end": 12.41,
+  "toma": "T2V4"
+ },
+ {
+  "text": "¡Sígannos!",
+  "start": 15.183,
+  "end": 15.896,
+  "toma": "T3V4"
+ },
+ {
+  "text": "Avanzamos",
+  "start": 19.115,
+  "end": 19.646,
+  "toma": "T4V4"
+ },
+ {
+  "text": "hasta",
+  "start": 19.716,
+  "end": 19.907,
+  "toma": "T4V4"
+ },
+ {
+  "text": "esta",
+  "start": 20.017,
+  "end": 20.187,
+  "toma": "T4V4"
+ },
+ {
+  "text": "entrada",
+  "start": 20.197,
+  "end": 20.608,
+  "toma": "T4V4"
+ },
+ {
+  "text": "y",
+  "start": 20.939,
+  "end": 20.989,
+  "toma": "T4V4"
+ },
+ {
+  "text": "subimos",
+  "start": 21.059,
+  "end": 21.469,
+  "toma": "T4V4"
+ },
+ {
+  "text": "hasta",
+  "start": 21.66,
+  "end": 21.85,
+  "toma": "T4V4"
+ },
+ {
+  "text": "el",
+  "start": 21.86,
+  "end": 21.93,
+  "toma": "T4V4"
+ },
+ {
+  "text": "cuarto",
+  "start": 21.96,
+  "end": 22.231,
+  "toma": "T4V4"
+ },
+ {
+  "text": "piso.",
+  "start": 22.321,
+  "end": 22.651,
+  "toma": "T4V4"
+ },
+ {
+  "text": "Y",
+  "start": 24.133,
+  "end": 24.183,
+  "toma": "T5V4"
+ },
+ {
+  "text": "llegamos",
+  "start": 24.213,
+  "end": 24.745,
+  "toma": "T5V4"
+ },
+ {
+  "text": "a",
+  "start": 24.915,
+  "end": 24.965,
+  "toma": "T5V4"
+ },
+ {
+  "text": "High",
+  "start": 25.376,
+  "end": 25.627,
+  "toma": "T5V4"
+ },
+ {
+  "text": "Academy.",
+  "start": 25.677,
+  "end": 26.228,
+  "toma": "T5V4"
+ },
+ {
+  "text": "Si",
+  "start": 26.953,
+  "end": 27.043,
+  "toma": "T6V4"
+ },
+ {
+  "text": "quieres",
+  "start": 27.073,
+  "end": 27.324,
+  "toma": "T6V4"
+ },
+ {
+  "text": "ingresar",
+  "start": 27.354,
+  "end": 27.704,
+  "toma": "T6V4"
+ },
+ {
+  "text": "a",
+  "start": 27.694,
+  "end": 27.744,
+  "toma": "T6V4"
+ },
+ {
+  "text": "la",
+  "start": 27.734,
+  "end": 27.804,
+  "toma": "T6V4"
+ },
+ {
+  "text": "universidad,",
+  "start": 27.834,
+  "end": 28.305,
+  "toma": "T6V4"
+ },
+ {
+  "text": "somos",
+  "start": 28.736,
+  "end": 28.986,
+  "toma": "T6V4"
+ },
+ {
+  "text": "tu",
+  "start": 29.016,
+  "end": 29.086,
+  "toma": "T6V4"
+ },
+ {
+  "text": "mejor",
+  "start": 29.136,
+  "end": 29.366,
+  "toma": "T6V4"
+ },
+ {
+  "text": "opción.",
+  "start": 29.417,
+  "end": 29.707,
+  "toma": "T6V4"
+ },
+ {
+  "text": "Matrículate",
+  "start": 29.777,
+  "end": 30.368,
+  "toma": "T6V4"
+ },
+ {
+  "text": "ahora.",
+  "start": 30.638,
+  "end": 31.049,
+  "toma": "T6V4"
+ }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w0",
+    "text": "Avanzamos",
+    "start": 0.96,
+    "end": 1.92
+  },
+  {
+    "id": "w1",
+    "text": "hasta",
+    "start": 1.92,
+    "end": 2.24
+  },
+  {
+    "id": "w2",
+    "text": "esta",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "id": "w3",
+    "text": "entrada",
+    "start": 2.48,
+    "end": 3.04
+  },
+  {
+    "id": "w4",
+    "text": "y",
+    "start": 3.04,
+    "end": 3.2
+  },
+  {
+    "id": "w5",
+    "text": "subimos",
+    "start": 3.2,
+    "end": 3.76
+  },
+  {
+    "id": "w6",
+    "text": "hasta",
+    "start": 3.76,
+    "end": 4
+  },
+  {
+    "id": "w7",
+    "text": "el",
+    "start": 4,
+    "end": 4.16
+  },
+  {
+    "id": "w8",
+    "text": "cuarto",
+    "start": 4.16,
+    "end": 4.64
+  },
+  {
+    "id": "w9",
+    "text": "piso.",
+    "start": 4.64,
+    "end": 5.44
+  }
+]

@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,390"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 390
+			},
+			"text": " ¿Nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,390",
+				"to": "00:00:01,090"
+			},
+			"offsets": {
+				"from": 390,
+				"to": 1090
+			},
+			"text": " encontramos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,090",
+				"to": "00:00:01,230"
+			},
+			"offsets": {
+				"from": 1090,
+				"to": 1230
+			},
+			"text": " en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,230",
+				"to": "00:00:01,370"
+			},
+			"offsets": {
+				"from": 1230,
+				"to": 1370
+			},
+			"text": " el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,370",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 1370,
+				"to": 2000
+			},
+			"text": " paradero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:02,060"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 2060
+			},
+			"text": " o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,060",
+				"to": "00:00:02,430"
+			},
+			"offsets": {
+				"from": 2060,
+				"to": 2430
+			},
+			"text": " puente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,430",
+				"to": "00:00:02,550"
+			},
+			"offsets": {
+				"from": 2430,
+				"to": 2550
+			},
+			"text": " de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,550",
+				"to": "00:00:03,290"
+			},
+			"offsets": {
+				"from": 2550,
+				"to": 3290
+			},
+			"text": " Mercadalle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,290",
+				"to": "00:00:03,660"
+			},
+			"offsets": {
+				"from": 3290,
+				"to": 3660
+			},
+			"text": " carril"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:03,780"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 3780
+			},
+			"text": " de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,780",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 3780,
+				"to": 4440
+			},
+			"text": " bajada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,830"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4830
+			},
+			"text": " Sí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,830",
+				"to": "00:00:05,390"
+			},
+			"offsets": {
+				"from": 4830,
+				"to": 5390
+			},
+			"text": " aquí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,390",
+				"to": "00:00:05,480"
+			},
+			"offsets": {
+				"from": 5390,
+				"to": 5480
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,480",
+				"to": "00:00:05,860"
+			},
+			"offsets": {
+				"from": 5480,
+				"to": 5860
+			},
+			"text": " unos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,860",
+				"to": "00:00:06,340"
+			},
+			"offsets": {
+				"from": 5860,
+				"to": 6340
+			},
+			"text": " pasos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,340",
+				"to": "00:00:06,630"
+			},
+			"offsets": {
+				"from": 6340,
+				"to": 6630
+			},
+			"text": " del"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,630",
+				"to": "00:00:07,440"
+			},
+			"offsets": {
+				"from": 6630,
+				"to": 7440
+			},
+			"text": " paradero."
+		}
+	]
+}

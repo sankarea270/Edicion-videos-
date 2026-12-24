@@ -1,0 +1,32 @@
+[
+  {
+    "id": "w0",
+    "text": "Y",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "id": "w1",
+    "text": "llegamos",
+    "start": 1.28,
+    "end": 1.92
+  },
+  {
+    "id": "w2",
+    "text": "a",
+    "start": 1.92,
+    "end": 2.08
+  },
+  {
+    "id": "w3",
+    "text": "High",
+    "start": 2.24,
+    "end": 2.64
+  },
+  {
+    "id": "w4",
+    "text": "Academy.",
+    "start": 2.88,
+    "end": 4.08
+  }
+]

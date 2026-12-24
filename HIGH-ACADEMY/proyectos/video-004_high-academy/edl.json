@@ -1,0 +1,137 @@
+{
+ "fin_voz": 31.2,
+ "segmentos": [
+  {
+   "seg": 1,
+   "clip": "p01_T1",
+   "archivo": "T1V4.mp4",
+   "desde": 0.1,
+   "inicio": 0.0,
+   "duracion": 5.5667
+  },
+  {
+   "seg": 2,
+   "clip": "p02_T2",
+   "archivo": "T2V4.mp4",
+   "desde": 0.3,
+   "inicio": 5.5667,
+   "duracion": 1.2667
+  },
+  {
+   "seg": 3,
+   "clip": "p03_DRON1",
+   "archivo": "DRON 1.mp4",
+   "desde": 0.5,
+   "inicio": 6.8334,
+   "duracion": 3.1333
+  },
+  {
+   "seg": 4,
+   "clip": "p04_T2",
+   "archivo": "T2V4.mp4",
+   "desde": 4.7,
+   "inicio": 9.9667,
+   "duracion": 1.2333
+  },
+  {
+   "seg": 5,
+   "clip": "p05_DRON5",
+   "archivo": "DRON 5.mp4",
+   "desde": 1.0,
+   "inicio": 11.2,
+   "duracion": 3.1333
+  },
+  {
+   "seg": 6,
+   "clip": "p06_T3",
+   "archivo": "T3V4.mp4",
+   "desde": 1.9,
+   "inicio": 14.3333,
+   "duracion": 2.5
+  },
+  {
+   "seg": 7,
+   "clip": "p07_DRON6",
+   "archivo": "DRON 6.mp4",
+   "desde": 1.6,
+   "inicio": 16.8333,
+   "duracion": 2.5
+  },
+  {
+   "seg": 8,
+   "clip": "p08_T4",
+   "archivo": "T4V4.mp4",
+   "desde": 1.6,
+   "inicio": 19.3333,
+   "duracion": 2.5
+  },
+  {
+   "seg": 9,
+   "clip": "p09_DRON4",
+   "archivo": "DRON 4.mp4",
+   "desde": 0.4,
+   "inicio": 21.8333,
+   "duracion": 1.8667
+  },
+  {
+   "seg": 10,
+   "clip": "p10_T5",
+   "archivo": "T5V4.mp4",
+   "desde": 0.85,
+   "inicio": 23.7,
+   "duracion": 3.1333
+  },
+  {
+   "seg": 11,
+   "clip": "p11_T6",
+   "archivo": "T6V4.mp4",
+   "desde": 0.0,
+   "inicio": 26.8333,
+   "duracion": 4.3667
+  }
+ ],
+ "voz": [
+  [
+   "T1V4",
+   0.1,
+   5.62,
+   1,
+   0.0
+  ],
+  [
+   "T2V4",
+   0.3,
+   7.5,
+   2,
+   0.0
+  ],
+  [
+   "T3V4",
+   2.68,
+   3.55,
+   6,
+   0.78
+  ],
+  [
+   "T4V4",
+   1.22,
+   5.05,
+   8,
+   -0.38
+  ],
+  [
+   "T5V4",
+   1.1,
+   3.8,
+   10,
+   0.25
+  ],
+  [
+   "T6V4",
+   0.06,
+   4.4,
+   11,
+   0.06
+  ]
+ ]
+}
