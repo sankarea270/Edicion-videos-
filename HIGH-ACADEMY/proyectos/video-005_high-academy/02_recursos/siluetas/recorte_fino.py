@@ -1,5 +1,5 @@
 """Recorte fino del profesor con birefnet-portrait (el general, u2net, se comía el hombro y la manga contra la ventana y la pizarra blanca).
-Máscara cada 3 fotogramas, un proceso por máscara (gasta mucha memoria), e intermedias interpoladas. Con «borde» añade el contorno blanco de ~19 px.
+Máscara cada 3 fotogramas (en todos donde hay movimiento rápido), un proceso por máscara (gasta mucha memoria), e intermedias interpoladas. Con «borde» añade el contorno blanco de ~19 px.
 Uso (desde la carpeta del proyecto): python3 02_recursos/siluetas/recorte_fino.py <clip> [borde]"""
 import subprocess, pathlib, sys, tempfile
 import numpy as np
@@ -12,7 +12,12 @@ if sys.argv[1] == "mascara":
     remove(Image.open(sys.argv[2]).convert("RGB"), session=new_session("birefnet-portrait", sess_opts=o), only_mask=True).save(sys.argv[3]); sys.exit()
 V = pathlib.Path("03_escenas/reel/assets/video"); clip = sys.argv[1]; borde = "borde" in sys.argv; W, H = 1296, 2304; T = pathlib.Path(tempfile.gettempdir()) / f"mascaras_{clip}"; T.mkdir(exist_ok=True)
 F = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(V / f"{clip}.mp4"), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout, np.uint8).reshape(-1, H, W, 3)
-M = {}; cl = sorted(set(list(range(0, len(F), 3)) + [len(F) - 1]))
+# cada 3 fotogramas; donde la imagen se mueve deprisa (giros de cámara, brazos), en todos: interpolar ahí deja fantasmas
+G = F[:, ::12, ::12].mean(3); mov = np.r_[0, np.abs(np.diff(G, axis=0)).mean((1, 2))]; cl = set(range(0, len(F), 3)) | {len(F) - 1}
+for a in range(0, len(F) - 1, 3):
+    if mov[a + 1:a + 4].max() > 9.2: cl |= set(range(a, min(a + 4, len(F))))
+M = {}; cl = sorted(cl); print("máscaras", len(cl), "movimiento", mov.round(1).tolist(), flush=True)
+if "medir" in sys.argv: sys.exit()
 for k in cl:
     q = T / f"m{k:03d}.png"
     if not q.exists(): Image.fromarray(F[k]).save(T / "f.png", compress_level=1); subprocess.run([sys.executable, __file__, "mascara", str(T / "f.png"), str(q)], check=True)

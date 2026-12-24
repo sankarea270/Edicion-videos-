@@ -14,7 +14,7 @@ from base_ha import *
 import base_ha as B
 VER = "v003"; P = R.parent.parent
 EDL = json.loads((P / "edl_v003.json").read_text()); PAL = json.loads((P / "01_transcripcion/palabras_montaje.json").read_text())
-NUEVO = {8: "p08b_T3"}   # mismo plano, con el recorte de cuerpo entero
+NUEVO = {3: "p03b_T1", 8: "p08b_T3"}   # mismo plano, con el recorte de cuerpo entero
 SEG = {s["seg"]: (NUEVO.get(s["seg"], s["clip"]), s["inicio"], s["duracion"]) for s in EDL["segmentos"]}; D = {n: SEG[n][2] for n in SEG}
 FIN, CIERRE = EDL["fin_voz"], 8.0; TOTAL = round(FIN + CIERRE, 3); SFX = []; NC = len(SEG) + 1
 nor = lambda s: s.strip("¿?¡!,.:").lower()
