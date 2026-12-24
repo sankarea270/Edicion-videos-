@@ -1,0 +1,80 @@
+[
+  {
+    "id": "w0",
+    "text": "Y",
+    "start": 0.16,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "sabes",
+    "start": 0.48,
+    "end": 0.96
+  },
+  {
+    "id": "w2",
+    "text": "cuál",
+    "start": 0.96,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "es",
+    "start": 1.28,
+    "end": 1.36
+  },
+  {
+    "id": "w4",
+    "text": "la",
+    "start": 1.36,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "diferencia",
+    "start": 1.52,
+    "end": 1.84
+  },
+  {
+    "id": "w6",
+    "text": "que",
+    "start": 2,
+    "end": 2.08
+  },
+  {
+    "id": "w7",
+    "text": "ellos",
+    "start": 2.16,
+    "end": 2.4
+  },
+  {
+    "id": "w8",
+    "text": "vinieron",
+    "start": 2.4,
+    "end": 2.88
+  },
+  {
+    "id": "w9",
+    "text": "a",
+    "start": 2.88,
+    "end": 2.96
+  },
+  {
+    "id": "w10",
+    "text": "aprender",
+    "start": 2.96,
+    "end": 3.28
+  },
+  {
+    "id": "w11",
+    "text": "del",
+    "start": 3.44,
+    "end": 3.68
+  },
+  {
+    "id": "w12",
+    "text": "mejor.",
+    "start": 3.84,
+    "end": 4.4
+  }
+]

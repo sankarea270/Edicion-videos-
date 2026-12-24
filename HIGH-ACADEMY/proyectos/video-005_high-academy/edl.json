@@ -1,0 +1,202 @@
+{
+ "fin_voz": 31.2,
+ "segmentos": [
+  {
+   "seg": 1,
+   "clip": "p01_C0642",
+   "archivo": "C0642.MP4",
+   "desde": 0.0,
+   "velocidad": 0.7,
+   "inicio": 0.0,
+   "duracion": 1.8
+  },
+  {
+   "seg": 2,
+   "clip": "p02_C0642",
+   "archivo": "C0642.MP4",
+   "desde": 2.4,
+   "velocidad": 0.8,
+   "inicio": 1.8,
+   "duracion": 1.2
+  },
+  {
+   "seg": 3,
+   "clip": "p03_T1",
+   "archivo": "T1V5.MP4",
+   "desde": 3.8,
+   "velocidad": 1,
+   "inicio": 3.0,
+   "duracion": 2.4
+  },
+  {
+   "seg": 4,
+   "clip": "p04_T2",
+   "archivo": "T2V5.MP4",
+   "desde": 0.3,
+   "velocidad": 1,
+   "inicio": 5.4,
+   "duracion": 1.8
+  },
+  {
+   "seg": 5,
+   "clip": "p05_T2",
+   "archivo": "T2V5.MP4",
+   "desde": 2.1,
+   "velocidad": 1,
+   "inicio": 7.2,
+   "duracion": 2.4
+  },
+  {
+   "seg": 6,
+   "clip": "p06_T3",
+   "archivo": "T3V5.MP4",
+   "desde": 0.5,
+   "velocidad": 1,
+   "inicio": 9.6,
+   "duracion": 0.6
+  },
+  {
+   "seg": 7,
+   "clip": "p07_C0645",
+   "archivo": "C0645.MP4",
+   "desde": 0.1,
+   "velocidad": 0.8,
+   "inicio": 10.2,
+   "duracion": 1.8
+  },
+  {
+   "seg": 8,
+   "clip": "p08_T3",
+   "archivo": "T3V5.MP4",
+   "desde": 2.9,
+   "velocidad": 1,
+   "inicio": 12.0,
+   "duracion": 2.1
+  },
+  {
+   "seg": 9,
+   "clip": "p09_T4",
+   "archivo": "T4V5.MP4",
+   "desde": 0.9,
+   "velocidad": 1,
+   "inicio": 14.1,
+   "duracion": 0.9
+  },
+  {
+   "seg": 10,
+   "clip": "p10_C0642",
+   "archivo": "C0642.MP4",
+   "desde": 1.3,
+   "velocidad": 0.85,
+   "inicio": 15.0,
+   "duracion": 1.2
+  },
+  {
+   "seg": 11,
+   "clip": "p11_T4",
+   "archivo": "T4V5.MP4",
+   "desde": 3.0,
+   "velocidad": 1,
+   "inicio": 16.2,
+   "duracion": 1.8
+  },
+  {
+   "seg": 12,
+   "clip": "p12_C0641",
+   "archivo": "C0641.MP4",
+   "desde": 0.72,
+   "velocidad": 1,
+   "inicio": 18.0,
+   "duracion": 1.2
+  },
+  {
+   "seg": 13,
+   "clip": "p13_T4",
+   "archivo": "T4V5.MP4",
+   "desde": 6.0,
+   "velocidad": 1,
+   "inicio": 19.2,
+   "duracion": 1.5
+  },
+  {
+   "seg": 14,
+   "clip": "p14_T5",
+   "archivo": "T5V5.MP4",
+   "desde": 0.84,
+   "velocidad": 1,
+   "inicio": 20.7,
+   "duracion": 2.7
+  },
+  {
+   "seg": 15,
+   "clip": "p15_T5",
+   "archivo": "T5V5.MP4",
+   "desde": 3.54,
+   "velocidad": 1,
+   "inicio": 23.4,
+   "duracion": 2.4
+  },
+  {
+   "seg": 16,
+   "clip": "p16_T6",
+   "archivo": "T6V5.MP4",
+   "desde": 0.94,
+   "velocidad": 1,
+   "inicio": 25.8,
+   "duracion": 4.2
+  },
+  {
+   "seg": 17,
+   "clip": "p17_C0644",
+   "archivo": "C0644.MP4",
+   "desde": 0.3,
+   "velocidad": 0.6,
+   "inicio": 30.0,
+   "duracion": 1.2
+  }
+ ],
+ "voz": [
+  [
+   "T1V5",
+   0.8,
+   6.0,
+   1,
+   0.0
+  ],
+  [
+   "T2V5",
+   0.44,
+   4.45,
+   4,
+   0.14
+  ],
+  [
+   "T3V5",
+   0.56,
+   4.75,
+   6,
+   0.06
+  ],
+  [
+   "T4V5",
+   0.92,
+   7.2,
+   9,
+   0.02
+  ],
+  [
+   "T5V5",
+   0.84,
+   5.6,
+   14,
+   0.0
+  ],
+  [
+   "T6V5",
+   0.94,
+   5.14,
+   16,
+   0.0
+  ]
+ ]
+}

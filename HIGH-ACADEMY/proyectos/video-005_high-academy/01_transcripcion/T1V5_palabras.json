@@ -1,0 +1,98 @@
+[
+  {
+    "id": "w0",
+    "text": "He",
+    "start": 0.48,
+    "end": 0.8
+  },
+  {
+    "id": "w1",
+    "text": "visto",
+    "start": 0.8,
+    "end": 1.2
+  },
+  {
+    "id": "w2",
+    "text": "pasar",
+    "start": 1.2,
+    "end": 1.68
+  },
+  {
+    "id": "w3",
+    "text": "miles",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "id": "w4",
+    "text": "de",
+    "start": 2,
+    "end": 2.16
+  },
+  {
+    "id": "w5",
+    "text": "alumnos",
+    "start": 2.16,
+    "end": 2.56
+  },
+  {
+    "id": "w6",
+    "text": "por",
+    "start": 2.56,
+    "end": 2.64
+  },
+  {
+    "id": "w7",
+    "text": "mis",
+    "start": 2.64,
+    "end": 2.88
+  },
+  {
+    "id": "w8",
+    "text": "aulas",
+    "start": 2.88,
+    "end": 3.2
+  },
+  {
+    "id": "w9",
+    "text": "que",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "id": "w10",
+    "text": "ahora",
+    "start": 3.44,
+    "end": 3.76
+  },
+  {
+    "id": "w11",
+    "text": "ya",
+    "start": 3.76,
+    "end": 4
+  },
+  {
+    "id": "w12",
+    "text": "son",
+    "start": 4,
+    "end": 4.24
+  },
+  {
+    "id": "w13",
+    "text": "médicos",
+    "start": 4.24,
+    "end": 4.8
+  },
+  {
+    "id": "w14",
+    "text": "e",
+    "start": 4.8,
+    "end": 5.04
+  },
+  {
+    "id": "w15",
+    "text": "ingenieros.",
+    "start": 5.04,
+    "end": 6.08
+  }
+]

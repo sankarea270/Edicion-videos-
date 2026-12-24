@@ -14,3 +14,6 @@ brillantes en 3D sobre fondo claro y cifra grande roja. El usuario pide mezclarl
 
 video-004 (`video-004/Referencia_Video_04.mp4`, 42 s): versión anterior de «cómo llegar a High Academy», enviada para el vídeo 4. Se toma la historia, las etiquetas
 blancas de lugar y los círculos amarillo y azul de transición; tipografía y subtítulos, los de la academia.
+
+video-005 (`video-005/Referencia_Video_05.mp4`, 59,5 s): reel de un profesor de física de otra academia, enviado para el vídeo 5. Se toma la apertura en blanco y negro,
+las tres franjas, el recorte con borde blanco y la palabra repetida detrás; marca, tipografía, datos y cierre, los de High Academy.

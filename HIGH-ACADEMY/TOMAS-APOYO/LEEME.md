@@ -11,3 +11,14 @@ Copias a 1080×1920, 30 fps, sin tocar el color ni sonido (los originales 4K los
 | `dron/dron-4_edificio-letrero_cerca.mp4` | 2,7 s | Letrero «Academia preuniversitaria · High Academy» de cerca | marca, contacto |
 | `dron/dron-5_paradero-puente-edificio_panoramica.mp4` | 6,0 s | Paradero, puente, plazoleta y edificio en el mismo cuadro | recorridos |
 | `dron/dron-6_edificio-y-calle.mp4` | 5,0 s | Edificio con el letrero y la calle con tráfico | presentación del local |
+
+## Pizarra (enviadas el 24-12-2026 con el vídeo 5)
+
+El profesor de física en el aula. 1080×1920 a 60 fps: admiten cámara lenta al 50 %. Sin sonido ni cambios de color.
+
+| Archivo | Dura | Qué se ve | Sirve para |
+| --- | --- | --- | --- |
+| `pizarra/C0641_profesor-de-la-pizarra-a-camara.mp4` | 2,0 s | Deja la pizarra, se gira y camina señalando a cámara | invitar, presentar al profesor |
+| `pizarra/C0642_explica-problema-de-viga.mp4` | 4,5 s | Explica un problema de equilibrio de una viga | clases, método, física |
+| `pizarra/C0644_senala-a-camara-sonrie.mp4` | 2,0 s | Sonríe y señala a cámara | llamada a la acción |
+| `pizarra/C0645_manos-a-la-cabeza-idea.mp4` | 4,5 s | Índices a la cabeza, la cámara se acerca | «piensa», «método», «ojo» |

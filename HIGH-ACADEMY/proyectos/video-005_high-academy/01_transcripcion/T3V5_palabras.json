@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w0",
+    "text": "Y",
+    "start": 0.32,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "ojo,",
+    "start": 0.56,
+    "end": 1.2
+  },
+  {
+    "id": "w2",
+    "text": "mi",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "id": "w3",
+    "text": "método",
+    "start": 1.36,
+    "end": 1.76
+  },
+  {
+    "id": "w4",
+    "text": "no",
+    "start": 1.76,
+    "end": 1.92
+  },
+  {
+    "id": "w5",
+    "text": "es",
+    "start": 1.92,
+    "end": 2.16
+  },
+  {
+    "id": "w6",
+    "text": "moda,",
+    "start": 2.16,
+    "end": 2.72
+  },
+  {
+    "id": "w7",
+    "text": "es",
+    "start": 2.72,
+    "end": 2.96
+  },
+  {
+    "id": "w8",
+    "text": "trayectoria",
+    "start": 2.96,
+    "end": 3.76
+  },
+  {
+    "id": "w9",
+    "text": "comprobada.",
+    "start": 3.76,
+    "end": 4.88
+  }
+]
