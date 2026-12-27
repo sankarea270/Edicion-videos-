@@ -236,7 +236,9 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
-      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
+      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
+        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
       const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       const MOV = (u) => { const e = 1.22 - 0.44 * u; return [e, 540 * (1 - e) + 26 * (1 - u), 229.04 + 193.36 * u]; };
@@ -250,7 +252,7 @@
         const R = (p) => { let [a, b, c] = p; [a, c] = [a * cy + c * sy, -a * sy + c * cy]; [b, c] = [b * cx - c * sx, b * sx + c * cx]; return [a * cz - b * sz, a * sz + b * cz, c]; }, V = (p) => { const f = 900 / (900 + p[2]) * e; return [x + p[0] * f, y + p[1] * f]; };
         const L = CARAS.map(([c, t]) => { const q = c.map(R), u = q[1].map((v, i) => v - q[0][i]), w = q[2].map((v, i) => v - q[0][i]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], m = Math.hypot(...n) || 1; return [q, t, Math.abs((n[0] * -0.35 + n[1] * -0.8 + n[2] * -0.5) / m), q.reduce((s, v) => s + v[2], 0) / q.length]; }).sort((a, b) => b[3] - a[3]);
         g.globalAlpha = al; g.shadowColor = "rgba(0,0,0,.35)"; g.shadowBlur = 26 * e; g.shadowOffsetY = 16 * e;
-        L.forEach(([q, t, l], i) => { const c = [[62, 65, 86], [44, 46, 62], [112, 117, 146]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
+        L.forEach(([q, t, l], i) => { const c = [[60, 61, 67], [42, 43, 48], [112, 114, 123]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
         // borla: del botón a la esquina y de ahí cuelga; va con retraso respecto al giro
         const o = V(R([0, -8, 0])), b = V(R([96, -7, 20])), h = 74 * e, f = [b[0] + bor * 46 * e, b[1] + h]; g.strokeStyle = "#f4c63f"; g.lineCap = "round"; g.lineWidth = 6 * e; g.beginPath(); g.moveTo(o[0], o[1]); g.lineTo(b[0], b[1]); g.quadraticCurveTo(b[0] + bor * 10 * e, b[1] + h * 0.6, f[0], f[1]); g.stroke();
         g.lineWidth = 17 * e; g.beginPath(); g.moveTo(f[0], f[1]); g.lineTo(f[0] + bor * 14 * e, f[1] + 30 * e); g.stroke(); g.fillStyle = "#f9d14e"; g.beginPath(); g.arc(o[0], o[1], 8 * e, 0, 7); g.fill(); g.globalAlpha = 1; };

@@ -77,7 +77,9 @@ B.BASE += f"""
     .aura video {{ mix-blend-mode: normal; }}
     .velo {{ filter: grayscale(1); }}"""
 B.JS += """
-      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
+      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
+        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
       const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);"""
 OSC = lambda n: f'<div class="osc" id="s{n}-os" {OV}></div>'
 def AURA(n, clip, t0, extra=""):
@@ -195,7 +197,7 @@ CAPS = """
         const R = (p) => { let [a, b, c] = p; [a, c] = [a * cy + c * sy, -a * sy + c * cy]; [b, c] = [b * cx - c * sx, b * sx + c * cx]; return [a * cz - b * sz, a * sz + b * cz, c]; }, V = (p) => { const f = 900 / (900 + p[2]) * e; return [x + p[0] * f, y + p[1] * f]; };
         const L = CARAS.map(([c, t]) => { const q = c.map(R), u = q[1].map((v, i) => v - q[0][i]), w = q[2].map((v, i) => v - q[0][i]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], m = Math.hypot(...n) || 1; return [q, t, Math.abs((n[0] * -0.35 + n[1] * -0.8 + n[2] * -0.5) / m), q.reduce((s, v) => s + v[2], 0) / q.length]; }).sort((a, b) => b[3] - a[3]);
         g.globalAlpha = al; g.shadowColor = "rgba(0,0,0,.35)"; g.shadowBlur = 26 * e; g.shadowOffsetY = 16 * e;
-        L.forEach(([q, t, l], i) => { const c = [[62, 65, 86], [44, 46, 62], [112, 117, 146]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
+        L.forEach(([q, t, l], i) => { const c = [[60, 61, 67], [42, 43, 48], [112, 114, 123]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
         // borla: del botón a la esquina y de ahí cuelga; va con retraso respecto al giro
         const o = V(R([0, -8, 0])), b = V(R([96, -7, 20])), h = 74 * e, f = [b[0] + bor * 46 * e, b[1] + h]; g.strokeStyle = "#f4c63f"; g.lineCap = "round"; g.lineWidth = 6 * e; g.beginPath(); g.moveTo(o[0], o[1]); g.lineTo(b[0], b[1]); g.quadraticCurveTo(b[0] + bor * 10 * e, b[1] + h * 0.6, f[0], f[1]); g.stroke();
         g.lineWidth = 17 * e; g.beginPath(); g.moveTo(f[0], f[1]); g.lineTo(f[0] + bor * 14 * e, f[1] + 30 * e); g.stroke(); g.fillStyle = "#f9d14e"; g.beginPath(); g.arc(o[0], o[1], 8 * e, 0, 7); g.fill(); g.globalAlpha = 1; };"""
@@ -253,7 +255,7 @@ escena(5, f"""
     #s5-cam2, #s5-cam3 {{ opacity: 0; }}
     #s5-de {{ position: absolute; left: 0; top: 88px; width: 1080px; text-align: center; z-index: 4; }}""", f"""
       tl.fromTo({CAMS(5)}, {{ scale: 1.09, transformOrigin: "540px 672px" }}, {{ scale: 1.11, transformOrigin: "540px 672px", duration: {tb}, ease: "sine.inOut", immediateRender: false }}, 0);
-      ABRE(tl, "#s5-bg", {tb}, 46, 45, 0.45); tl.set(["#s5-cam2", "#s5-cam3"], {{ opacity: 1 }}, {tb}); GRADO(tl, 5, {tb}, 0.10, "{SOBRIO}", "{BN}");
+      ABRE(tl, "#s5-bg", {tb}, 46, 45, 0.45); tl.set(["#s5-cam2", "#s5-cam3"], {{ opacity: 1 }}, {tb}); GRADO(tl, 5, {tb}, 0.10, "{SOBRIO}", "{BN}", {D[5]});
       tl.fromTo(["#s5-cam2", "#s5-cam3"], {{ scale: 1.11, transformOrigin: "540px 672px" }}, {{ scale: 1.14, transformOrigin: "540px 672px", duration: {T(D[5] - tb)}, ease: "sine.out", immediateRender: false }}, {tb});
       [0, 1, 2, 3, 4, 5, 6].forEach((k) => tl.fromTo("#s5-f" + k, {{ x: k % 2 ? -420 : 0 }}, {{ x: k % 2 ? 60 : -480, duration: {T(D[5] - tb)}, ease: "power1.out", immediateRender: false }}, {tb}));
       tl.fromTo("#s5-del", {{ opacity: 0, scale: 0.4 }}, {{ opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", immediateRender: false }}, {T(Y["del"])});
@@ -268,7 +270,7 @@ to = w(6, "ojo")
 escena(6, f"""
     #s6-oj {{ {vol("#fff", CANTO, 9)} opacity: 0; }} #s6-oj .c {{ opacity: 1; }}""", f"""
       ENTRA(tl, {CAMS(6)}, {ENL[6]:.4f}, {json.dumps(ENT[6])});
-      ESTAMPA(tl, "#s6-oj", {T(to - .16)}, 1.22); GRADO(tl, 6, {T(to - .16)}, 0.14, "{SOBRIO}", "{BN}"); APAGA(tl, 6, {T(to - .16)}, 0.22);
+      ESTAMPA(tl, "#s6-oj", {T(to - .16)}, 1.22); GRADO(tl, 6, {T(to - .16)}, 0.14, "{SOBRIO}", "{BN}", {D[6]}); APAGA(tl, 6, {T(to - .16)}, 0.22);
       {fila_js("#s6-a", [w(6, "y"), to], T(D[6] + .1))}""",
     detras=OSC(6) + tl_("s6-oj", "¡OJO!", 128, 290), fuera=fila("s6-a", [("y", 0), ("ojo,", 1)]))
 fx(6, to - .1, "impacto_corto", -1); 
@@ -410,7 +412,7 @@ fx(11, Y["no"], "popduro", -7); fx(11, Y["principiantes"], "plop", -5); fx(11, t
 Y = {k: w(12, k) for k in ("ven", "con", "el", "verdadero")}
 escena(12, "", f"""
       tl.fromTo("#s12-cam", {{ scale: 1.05, transformOrigin: "490px 640px" }}, {{ scale: 1.24, transformOrigin: "490px 640px", duration: {D[12]}, ease: "sine.inOut", immediateRender: false }}, 0);
-      GRADO(tl, 12, {T(Y["verdadero"] - .25)}, {T(D[12] - Y["verdadero"] + .25)}, "{SOBRIO}", "{BN}");
+      GRADO(tl, 12, {T(Y["verdadero"] - .25)}, {T(D[12] - Y["verdadero"] + .25)}, "{SOBRIO}", "{BN}", {D[12]});
       tl.fromTo("#s12-vi", {{ opacity: 0 }}, {{ opacity: 1, duration: {T(D[12] - Y["el"])}, ease: "sine.in", immediateRender: false }}, {Y["el"]});
       {fila_js("#s12-a", [Y["ven"], Y["con"], Y["el"], Y["verdadero"]], T(D[12] + .1))}""",
     fuera=f'<div class="vi" id="s12-vi" {OV}></div>' + fila("s12-a", [("ven", 0), ("con", 0), ("el", 0), ("<br>", None), ("verdadero", 1)]), sil=False)
@@ -483,7 +485,7 @@ escena(15, f"""
         tl.fromTo(q + " em", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.24, ease: "power2.in", immediateRender: false }}, t); tl.set(q, {{ opacity: 0 }}, t + 0.24); }});
       tl.fromTo("#s15-h2 span", {{ scale: 0.9 }}, {{ keyframes: [{{ scale: 1.1, duration: 0.16, ease: "power2.out" }}, {{ scale: 1, duration: 0.45, ease: "power3.out" }}], immediateRender: false }}, {T(t3 + .08)});
       tl.fromTo("#s15-h2", {{ backgroundColor: "#ffffff" }}, {{ backgroundColor: "{AMARILLO}", duration: 0.16, ease: "power2.out", immediateRender: false }}, {T(t3 + .08)});
-      GRADO(tl, 15, {TB}, 0.16, "{SOBRIO}", "{BN}");
+      GRADO(tl, 15, {TB}, 0.16, "{SOBRIO}", "{BN}", {D[15]});
       {fila_js("#s15-a", [w(15, "empezamos")], T(TB - .02))}
       {fila_js("#s15-b", [w(15, "este"), t3, w(15, "de"), w(15, "enero")], T(D[15] - ENL[16] - .12))}""",
     detras=f"""<div class="bg" id="s15-bg" {OV}></div>
@@ -509,7 +511,7 @@ escena(16, f"""
       tl.to(["#s16-ex", "#s16-ma"], {{ y: -60, opacity: 0, filter: "blur(12px)", duration: 0.2, ease: "power2.in" }}, {T(Y["high"] - .2)});
       tl.fromTo("#s16-lo", {{ opacity: 0, scale: 0.35, rotation: -80, filter: "blur(12px)" }}, {{ opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.65, ease: "expo.out", immediateRender: false }}, {T(Y["high"] - .04)});
       tl.fromTo("#s16-lo", {{ rotation: 0 }}, {{ rotation: 7, duration: {T(D[16] - Y["high"] - .62)}, ease: "sine.inOut", immediateRender: false }}, {T(Y["high"] + .62)});
-      GRADO(tl, 16, {T(Y["high"] - .06)}, 0.16, "{SOBRIO}", "{BN}"); APAGA(tl, 16, {T(Y["high"] - .06)}, 0.30);
+      GRADO(tl, 16, {T(Y["high"] - .06)}, 0.16, "{SOBRIO}", "{BN}", {D[16]}); APAGA(tl, 16, {T(Y["high"] - .06)}, 0.30);
       {fila_js("#s16-a", [Y["a"], Y["la"], Y["academia"]], T(Y["más"] - .03))}
       {fila_js("#s16-b", [Y["del"], Y["cusco"]], T(Y["high"] - .03))}
       {fila_js("#s16-c", [Y["high"], Y["academy"]], T(D[16] + .1))}""",

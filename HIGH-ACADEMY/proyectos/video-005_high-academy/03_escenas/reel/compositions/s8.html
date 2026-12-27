@@ -233,7 +233,9 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
-      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
+      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
+        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
       const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       tl.fromTo(["#s8-cam", "#s8-cam2", "#s8-cam3"], { scale: 1.07, transformOrigin: "540px 672px" }, { scale: 1.1, transformOrigin: "540px 672px", duration: 2.1, ease: "sine.out", immediateRender: false }, 0);

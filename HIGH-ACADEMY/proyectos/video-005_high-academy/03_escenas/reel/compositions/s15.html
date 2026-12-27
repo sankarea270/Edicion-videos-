@@ -238,7 +238,9 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
-      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
+      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
+        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
       const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       tl.fromTo("#s15-cam", { scale: 1.07, transformOrigin: "570px 700px" }, { scale: 1.08, duration: 0.6, ease: "sine.out", immediateRender: false }, 0);
@@ -255,7 +257,7 @@
         tl.fromTo(q + " em", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power2.in", immediateRender: false }, t); tl.set(q, { opacity: 0 }, t + 0.24); });
       tl.fromTo("#s15-h2 span", { scale: 0.9 }, { keyframes: [{ scale: 1.1, duration: 0.16, ease: "power2.out" }, { scale: 1, duration: 0.45, ease: "power3.out" }], immediateRender: false }, 1.125);
       tl.fromTo("#s15-h2", { backgroundColor: "#ffffff" }, { backgroundColor: "#F9D14E", duration: 0.16, ease: "power2.out", immediateRender: false }, 1.125);
-      GRADO(tl, 15, 0.6, 0.16, "grayscale(0.62) contrast(1.13) brightness(0.91)", "grayscale(1) contrast(1.20) brightness(0.90)");
+      GRADO(tl, 15, 0.6, 0.16, "grayscale(0.62) contrast(1.13) brightness(0.91)", "grayscale(1) contrast(1.20) brightness(0.90)", 2.4);
       tl.set("#s15-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.044);
       tl.fromTo("#s15-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.044);
       tl.fromTo("#s15-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.376, ease: "sine.out", immediateRender: false }, 0.044);
