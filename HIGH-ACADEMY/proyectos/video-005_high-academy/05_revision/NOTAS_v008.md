@@ -12,3 +12,6 @@ el aura debe ser, como se pidió, blanco y negro, no toda la pantalla, solo el a
 - **Lo demás:** igual que la v007.
 
 Archivos: `construir_v008.py`, `edl_v008.json`, `momentos_v008.json`, `efectos_v008.json`, `04_versiones/v008.mp4`.
+
+Enviada el 27-12-2026, solo en máxima calidad: `v008.mp4` (165 MB, 1080×1920, 30 fps, 38,8 s, 1164 fotogramas, −13,8 LUFS, pico −1,6 dBFS). `hyperframes check` sin errores; hasta 29,6 s la imagen es la de la v007
+(SSIM medio 0,9996); voz completa con la música nueva (Whisper) y sin letra detectada en el tramo usado de la canción. Pendiente: aprobación del cliente para copiarla a `HIGH-ACADEMY/entregas/`.
