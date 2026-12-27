@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
@@ -130,7 +131,7 @@
       <div class="tl" id="s3-me" style="top:182px;font-size:212px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">É</span><span class="c">D</span><span class="c">I</span><span class="c">C</span><span class="c">O</span><span class="c">S</span></div><div id="s3-ec" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="chp" id="s3-ech">e</span></div><div class="tl" id="s3-in" style="top:196px;font-size:168px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">E</span><span class="c">N</span><span class="c">I</span><span class="c">E</span><span class="c">R</span><span class="c">O</span><span class="c">S</span></div>
       <div class="cam" id="s3-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s3-mv2"><video id="s3-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p03b_T1_limpia.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s3-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s3-a" style="top:1500px" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">ya</span> <span class="w w1">son…</span></span></div></div><div class="pre" id="s3-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s3-prv"><video id="s3-prx" class="clip" data-start="1.967" data-duration="0.433" src="assets/video/pre_04.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
+    <div class="velo" id="s3-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s3-a" style="top:1500px" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0">ya</span> <span class="w w1">son…</span></span></div></div><div class="pre" id="s3-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s3-prv"><video id="s3-prx" class="clip" data-start="1.967" data-duration="0.433" src="assets/video/pre_04.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     <div class="flash" id="s3-fl"></div>
   </div>
   <script>

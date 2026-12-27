@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
@@ -123,7 +124,7 @@
       <div class="bo" id="s10-b0" style="left:121px"><i></i><span>F</span></div><div class="bo" id="s10-b1" style="left:231px"><i></i><span>Í</span></div><div class="bo" id="s10-b2" style="left:346px"><i></i><span>S</span></div><div class="bo" id="s10-b3" style="left:461px"><i></i><span>I</span></div><div class="bo" id="s10-b4" style="left:583px"><i></i><span>C</span></div><div class="bo" id="s10-b5" style="left:743px"><i></i><span>A</span></div>
       <div class="cam" id="s10-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s10-mv2"><video id="s10-sil" class="clip" data-start="0" data-duration="1.2" src="assets/video/p10b_C0642_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s10-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s10-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">de</span> <span class="w w1"><b>verdad,</b></span></span></div></div>
+    <div class="velo" id="s10-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s10-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0">de</span> <span class="w w1"><b>verdad,</b></span></span></div></div>
     <div class="flash" id="s10-fl"></div>
   </div>
   <script>
@@ -233,8 +234,9 @@
         if (s < T0) f = 30 * Math.cos(Math.PI / 2 * Math.pow(Math.max(0, s) / T0, 1.4));
         else { const q = (s - T0) / H, n = Math.floor(q), v = Math.sin(Math.PI * (q - n)) * 9.5 * Math.pow(0.86, n); if (n % 2) f = v; else a = v; }
         B.forEach((e, k) => { e.style.transform = `rotate(${k === 0 ? f : k === 5 ? -a : 0}deg)`; }); });
-      gsap.utils.toArray("#s10-a .ln").forEach((l) => { const t = [0.602, 0.743][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
-        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
+      tl.fromTo("#s10-a .l0 .et", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.602);
+      tl.set("#s10-a .l0 .et", { width: "33.52%" }, 0.602);
+      tl.fromTo("#s10-a .l0 .et", { width: "33.52%" }, { width: "100%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.662);
       tl.set("#s10-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.602);
       tl.fromTo("#s10-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.602);
       tl.fromTo("#s10-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.743);

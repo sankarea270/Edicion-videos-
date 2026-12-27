@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
@@ -121,7 +122,7 @@
       <div class="tl" id="s4-di" style="top:236px;font-size:146px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">¿</span><span class="c">D</span><span class="c">I</span><span class="c">F</span><span class="c">E</span><span class="c">R</span><span class="c">E</span><span class="c">N</span><span class="c">C</span><span class="c">I</span><span class="c">A</span><span class="c">?</span></div>
       <div class="cam" id="s4-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s4-mv2"><video id="s4-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p04_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s4-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s4-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">¿y</span> <span class="w w1"><b>sabes</b></span> <span class="w w2">cuál</span> <span class="w w3">es</span> <span class="w w4">la…</span></span></div></div>
+    <div class="velo" id="s4-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s4-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0">¿y</span> <span class="w w1"><b>sabes</b></span> <span class="w w2">cuál</span> <span class="w w3">es</span> <span class="w w4">la…</span></span></div></div>
     <div class="flash" id="s4-fl"></div>
   </div>
   <script>
@@ -227,8 +228,12 @@
       ENTRA(tl, ["#s4-cam", "#s4-cam2"], 0.4333, [0, 0, -0.05, 1.05, 1.1]);
       tl.fromTo(["#s4-cam", "#s4-cam2"], { scale: 1.05, transformOrigin: "540px 672px" }, { scale: 1.09, transformOrigin: "540px 672px", duration: 1.12, ease: "sine.inOut", immediateRender: false }, 0.68);
       GIRA(tl, "#s4-di", 1.168);
-      gsap.utils.toArray("#s4-a .ln").forEach((l) => { const t = [0.243, 0.404, 0.786, 0.987, 1.128][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
-        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
+      tl.fromTo("#s4-a .l0 .et", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.243);
+      tl.set("#s4-a .l0 .et", { width: "18.49%" }, 0.243);
+      tl.fromTo("#s4-a .l0 .et", { width: "18.49%" }, { width: "48.1%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.303);
+      tl.fromTo("#s4-a .l0 .et", { width: "48.1%" }, { width: "70.07%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.666);
+      tl.fromTo("#s4-a .l0 .et", { width: "70.07%" }, { width: "82.27%", duration: 0.141, ease: "power2.out", immediateRender: false }, 0.867);
+      tl.fromTo("#s4-a .l0 .et", { width: "82.27%" }, { width: "100%", duration: 0.150, ease: "power2.out", immediateRender: false }, 1.008);
       tl.set("#s4-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.243);
       tl.fromTo("#s4-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.243);
       tl.fromTo("#s4-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.404);

@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
@@ -121,7 +122,7 @@
       <div class="tl" id="s11-pr" style="top:252px;font-size:128px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">P</span><span class="c">R</span><span class="c">I</span><span class="c">N</span><span class="c">C</span><span class="c">I</span><span class="c">P</span><span class="c">I</span><span class="c">A</span><span class="c">N</span><span class="c">T</span><span class="c">E</span><span class="c">S</span></div>
       <div class="cam" id="s11-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s11-mv2"><video id="s11-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p11_T4_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s11-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s11-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0"><b>no</b></span> <span class="w w1">vayas</span> <span class="w w2">con…</span></span></div></div>
+    <div class="velo" id="s11-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s11-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0"><b>no</b></span> <span class="w w1">vayas</span> <span class="w w2">con…</span></span></div></div>
     <div class="flash" id="s11-fl"></div>
   </div>
   <script>
@@ -228,8 +229,10 @@
       gsap.utils.toArray("#s11-pr .c").forEach((e, k) => { const r = [7, -9, 5, -6, 10, -4, 8, -10, 6, -7, 9, -5, 8][k], x = [-60, 40, -20, 70, -50, 30, -70, 50, -30, 60, -40, 20, -60][k];
         tl.fromTo(e, { opacity: 0, y: 70, rotation: r * 3, filter: "blur(8px)" }, { opacity: 1, y: r * .35, rotation: r * .18, filter: "blur(0px)", duration: 0.34, ease: "power3.out", immediateRender: false }, 0.984 + k * 0.018);
         tl.to(e, { y: 1500 + r * 20, x: x, rotation: r * 14, duration: 0.5, ease: "power2.in" }, 1.484 + ((k * 5) % 13) * 0.012); });
-      gsap.utils.toArray("#s11-a .ln").forEach((l) => { const t = [0.083, 0.243, 0.804][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
-        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
+      tl.fromTo("#s11-a .l0 .et", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.083);
+      tl.set("#s11-a .l0 .et", { width: "25.85%" }, 0.083);
+      tl.fromTo("#s11-a .l0 .et", { width: "25.85%" }, { width: "65.76%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.143);
+      tl.fromTo("#s11-a .l0 .et", { width: "65.76%" }, { width: "100%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.684);
       tl.set("#s11-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.083);
       tl.fromTo("#s11-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.083);
       tl.fromTo("#s11-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.243);

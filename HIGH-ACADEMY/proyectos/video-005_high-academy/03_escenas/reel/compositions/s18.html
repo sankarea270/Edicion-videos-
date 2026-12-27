@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }

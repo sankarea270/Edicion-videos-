@@ -29,7 +29,8 @@ def vol(cara, canto, n=8):
 
 B.BASE = B.BASE.replace(B.SOMBRA_SUB, "0 2px 10px rgba(4,10,24,.45)") + '''
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }'''
 B.BASE = B.BASE.replace("top: 1290px; height: 170px;", "top: 1200px; height: 170px;").replace("top: 1055px; width: 1080px; height: 380px;", "top: 1075px; width: 1080px; height: 420px;")
 B.BASE += f"""
@@ -73,15 +74,21 @@ V = lambda n: vid(f"s{n}-v", f"assets/video/{SEG[n][0]}.mp4", 0, D[n])
 SIL = lambda n: vid(f"s{n}-sil", f"assets/video/{SEG[n][0]}{"_limpia" if n in (3, 15) else "_silueta"}.webm", 0, D[n], "data-layout-allow-occlusion")
 # el velo aparece con el subtítulo y se va con él
 VELOS, VELO_FIN = {}, {}
+ETI = json.loads((R / "etiquetas_v010.json").read_text()) if (R / "etiquetas_v010.json").exists() else {}
 _fila_js, _comp, _fila = fila_js, comp, fila
 def fila(*a, **k):
-    h = _fila(*a, **k); i = h.index('<div class="txt">') + 17; j = h.rindex("</div></div>"); return h[:i] + "<br>".join(f'<span class="ln">{x.strip()}</span>' for x in h[i:j].split("<br>")) + h[j:]
+    h = _fila(*a, **k); i = h.index('<div class="txt">') + 17; j = h.rindex("</div></div>"); return h[:i] + "<br>".join(f'<span class="ln l{k_}"><i class="et"></i>{x.strip()}</span>' for k_, x in enumerate(h[i:j].split("<br>"))) + h[j:]
 def fila_js(sel, tiempos, b):
     VELOS.setdefault(sel.split("-")[0][1:], []).append((min(tiempos), b))
-    # etiqueta azul marino, una por línea: aparece con la primera palabra de esa línea
-    et = "" if sel in ("#s3-a", "#s15-b") else f"""gsap.utils.toArray("{sel} .ln").forEach((l) => {{ const t = {json.dumps(tiempos)}[+l.querySelector(".w").className.match(/w(\\d+)/)[1]];
-        tl.fromTo(l, {{ backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }}, {{ backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }}, t); }});
-      """
+    # etiqueta azul marino, una por línea: nace con la primera palabra y crece con cada una (anchos medidos por medir_etiquetas.cjs)
+    et = ""
+    for k, L in enumerate([] if sel in ("#s3-a", "#s15-b") else ETI.get(sel, [])):
+        q = f"{sel} .l{k} .et"; t0 = tiempos[L[0][0]]
+        # cada crecimiento empieza 0,12 s antes de su palabra y nunca se pisa con el siguiente
+        ini = [t0] + [max(tiempos[n] - .12, t0 + .06 * (m + 1)) for m, (n, _) in enumerate(L[1:])]
+        et += f'tl.fromTo("{q}", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }}, {t0});\n      tl.set("{q}", {{ width: "{L[0][1]}%" }}, {t0});\n      '
+        for m, ((_, a), (n, z)) in enumerate(zip(L, L[1:]), 1):
+            d = min(.15, (ini[m + 1] if m + 1 < len(ini) else 99) - ini[m]); et += f'tl.fromTo("{q}", {{ width: "{a}%" }}, {{ width: "{z}%", duration: {d:.3f}, ease: "power2.out", immediateRender: false }}, {ini[m]:.3f});\n      '
     return et + _fila_js(sel, tiempos, b)
 def comp(cid, dur, css, body, js):
     if f'id="{cid}-ve"' in body:

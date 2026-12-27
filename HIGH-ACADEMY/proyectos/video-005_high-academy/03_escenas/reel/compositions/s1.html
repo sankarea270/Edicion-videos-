@@ -100,7 +100,8 @@
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
     .velo { visibility: hidden; }
-    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    .fila .ln { position: relative; display: inline-block; padding: 8px 32px 14px; } .fila .ln .w { position: relative; }
+    .fila .et { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 22px; background: rgba(12,26,54,.80); box-shadow: 0 14px 36px rgba(6,14,34,.24); opacity: 0; } .fila br + .ln { margin-top: 8px; }
     #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
@@ -125,7 +126,7 @@
       <div class="tl eco1" id="s1-e0" style="top:210px;font-size:300px;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>MILES</div><div class="tl eco1" id="s1-e1" style="top:210px;font-size:300px;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>MILES</div><div class="tl eco1" id="s1-e2" style="top:210px;font-size:300px;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>MILES</div><div class="tl eco1" id="s1-e3" style="top:210px;font-size:300px;z-index:2" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>MILES</div><div class="tl" id="s1-mi" style="top:210px;font-size:300px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">I</span><span class="c">L</span><span class="c">E</span><span class="c">S</span></div>
       <div class="cam" id="s1-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s1-mv2"><video id="s1-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p01_C0642_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s1-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s1-vi" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s1-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">he</span> <span class="w w1">visto</span> <span class="w w2">pasar</span></span></div></div><div class="fila" id="s1-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">de</span> <span class="w w1"><b>alumnos</b></span></span></div></div>
+    <div class="velo" id="s1-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s1-vi" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s1-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0">he</span> <span class="w w1">visto</span> <span class="w w2">pasar</span></span></div></div><div class="fila" id="s1-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln l0"><i class="et"></i><span class="w w0">de</span> <span class="w w1"><b>alumnos</b></span></span></div></div>
     <div class="flash" id="s1-fl"></div>
   </div>
   <script>
@@ -232,16 +233,19 @@
       ESTAMPA(tl, "#s1-mi", 0.982, 1.8);
       // «miles»: la palabra se multiplica
       [1, 2, 3, 4].forEach((k) => tl.fromTo("#s1-e" + (k - 1), { opacity: 0, y: 0 }, { opacity: 0.85 - k * 0.15, y: k * 232, duration: 0.75, ease: "expo.out", immediateRender: false }, 1.082 + k * 0.035));
-      gsap.utils.toArray("#s1-a .ln").forEach((l) => { const t = [0.061, 0.201, 0.501][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
-        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
+      tl.fromTo("#s1-a .l0 .et", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.061);
+      tl.set("#s1-a .l0 .et", { width: "26.68%" }, 0.061);
+      tl.fromTo("#s1-a .l0 .et", { width: "26.68%" }, { width: "60.4%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.121);
+      tl.fromTo("#s1-a .l0 .et", { width: "60.4%" }, { width: "100%", duration: 0.150, ease: "power2.out", immediateRender: false }, 0.381);
       tl.set("#s1-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.061);
       tl.fromTo("#s1-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.061);
       tl.fromTo("#s1-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.201);
       tl.fromTo("#s1-a .w2", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.501);
       tl.fromTo("#s1-a .txt", { scale: 1 }, { scale: 1.025, duration: 1.071, ease: "sine.out", immediateRender: false }, 0.061);
       tl.to("#s1-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 1.132);
-      gsap.utils.toArray("#s1-b .ln").forEach((l) => { const t = [1.322, 1.402][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
-        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
+      tl.fromTo("#s1-b .l0 .et", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 1.322);
+      tl.set("#s1-b .l0 .et", { width: "30.85%" }, 1.322);
+      tl.fromTo("#s1-b .l0 .et", { width: "30.85%" }, { width: "100%", duration: 0.150, ease: "power2.out", immediateRender: false }, 1.382);
       tl.set("#s1-b", { opacity: 1, y: 0, filter: "blur(0px)" }, 1.322);
       tl.fromTo("#s1-b .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 1.322);
       tl.fromTo("#s1-b .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 1.402);
