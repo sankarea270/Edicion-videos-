@@ -10,3 +10,5 @@ Se le enseñaron muestras en imagen (`muestras_v010/`) y respondió: «aura la 1
 - **Profesor sin contorno de pegatina** en «médicos e ingenieros» y en el calendario: siluetas nuevas (`silueta_limpia.py`; antes, `generar_siluetas.py <clip> todo` con la máscara de cada fotograma sola, guardada como `<clip>_cruda.webm`).
 - **Sin filtro de color** sobre el vídeo (lección de la v006). Música, efectos, tiempos, gráfico de «trayectoria» y cierre del zorro: idénticos a la v009 (`mezcla_v010.wav` es copia de `mezcla_v009.wav`).
 - Descartado al probar: seda dibujada (globo gris), halo grueso (pegatina), ondas de líneas (mecánico), franja de lado a lado bajo el subtítulo (raya gris en la pared).
+
+**Comprobado:** `check` sin errores; 1080×1920, 38,8 s, 1164 fotogramas, 167 MB; −13,8 LUFS, pico −1,6 dBFS; sonido idéntico al de la v009; cierre (desde 0:31,5) idéntico al de la v009; sin saltos de brillo. Enviado al cliente el 27-12-2026, a la espera de su visto bueno.
