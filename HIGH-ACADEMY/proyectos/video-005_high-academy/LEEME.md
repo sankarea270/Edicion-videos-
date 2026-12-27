@@ -14,6 +14,7 @@ ponle música, efectos y así como siempre».
 | Cambios v006 | `cierre_capas_v006.py` (cierre nuevo con el zorro), `siluetas/silueta_completa.py p06_T3 p06n_T3`, `p13_T4 p13n_T4` y `p16_T6 p16n_T6 84`, `siluetas/aura_v006.py p05_T2 49 23`, `p13n_T4 0 45`, `p17b_C0644 0 30` y `p08b_T3 22 41`, `audio/sintetizar_sfx_v006.py`, `audio/mezcla_v006_canciones.py retrograde` y `tiki-tiki` (la imagen se renderiza una vez, `v006.mp4`, y cada mezcla se une sin recomprimirla) |
 | Composición v006 | `03_escenas/reel/construir_v006.py [versión]` (seria, blanco y negro y aura; `edl_v006.json`) |
 | Composición v007 | `03_escenas/reel/construir_v007.py` (colores de la v005; blanco y negro solo con el aura de 0:30–0:31; `edl_v007.json`) y `audio/mezcla_v007_canciones.py retrograde` y `tiki-tiki` |
+| Composición v008 | `siluetas/aura_v008.py` (aura en blanco y negro sobre la toma en color), `03_escenas/reel/construir_v008.py` (`edl_v008.json`) y `audio/mezcla_v008.py` (TIKI TIKI desde su mitad) |
 | Composición v005 | `03_escenas/reel/construir_v005.py` (v004: `construir_v004.py`; v005 = v004 con la animación de la mano 1 s más corta, `edl_v005.json`) + `base_ha.py` (estilo aprobado del vídeo 3) |
 | Audio | `02_recursos/audio/sintetizar_sfx_v003.py` y `sintetizar_sfx_v004.py`, `mezcla_v005.py`; fuentes en `02_recursos/audio/FUENTES.md` |
 
