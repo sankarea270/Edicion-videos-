@@ -22,3 +22,7 @@ entorno). Tocadas desde su principio, en las dos el golpe fuerte de la canción 
 - Voz unos 12 dB por encima y con hueco en la zona de la palabra; cada canción termina con su propia nota grave.
 - `v006.mp4` es solo la imagen con la música de la v005: de ahí sale la imagen de las dos (no se entrega).
 - Son canciones comerciales: Instagram, TikTok o Facebook pueden silenciar el vídeo en cuentas de empresa o en anuncios (avisado al cliente).
+
+Renders enviados el 27-12-2026, solo en máxima calidad: `v006_retrograde.mp4` (139 MB, −13,8 LUFS, pico −1,7 dBFS) y `v006_tiki-tiki.mp4` (139 MB, −13,7 LUFS, pico −1,7 dBFS); 1080×1920, 30 fps,
+38,8 s, 1164 fotogramas. `hyperframes check` sin errores, sin fotogramas negros, sin saltos de luz y con la voz completa en las dos (Whisper). Primer render descartado: al pasar a blanco y negro la imagen
+se oscurecía un instante (8,8 y 9,8 s). Pendiente: que el cliente elija versión para copiarla a `HIGH-ACADEMY/entregas/`.
