@@ -8,3 +8,6 @@ Pedido del cliente sobre la v008: «pero el aura que se vea natural, con forma, 
 - **Lo demás:** idéntico a la v008 (imagen, TIKI TIKI desde su mitad y efectos).
 
 Archivos: `construir_v009.py`, `edl_v009.json`, `momentos_v009.json`, `04_versiones/v009.mp4`. `assets/audio/mezcla_v009.wav` es copia de `mezcla_v008.wav`.
+
+Enviada el 27-12-2026, solo en máxima calidad: `v009.mp4` (165 MB, 1080×1920, 30 fps, 38,8 s, 1164 fotogramas, −13,8 LUFS, pico −1,6 dBFS). `hyperframes check` sin errores; comparada con la v008, solo cambia de 29,8 a 30,9 s.
+Pendiente: aprobación del cliente para copiarla a `HIGH-ACADEMY/entregas/`.
