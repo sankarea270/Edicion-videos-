@@ -20,7 +20,7 @@
     .fila { position: absolute; left: 60px; width: 960px; top: 1200px; height: 170px; display: flex; align-items: center; justify-content: center;
       gap: 26px; opacity: 0; z-index: 20; }
     .fila .txt { color: #fff; font-weight: 800; font-size: 74px; line-height: 1.05; letter-spacing: -0.01em; text-align: center; max-width: 960px;
-      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
+      text-shadow: 0 2px 10px rgba(4,10,24,.45); }
     .fila .tile ~ .txt { max-width: 760px; }
     .fila .w { display: inline-block; opacity: 0; }
     .fila b { color: #F9D14E; font-weight: 900; }
@@ -99,6 +99,9 @@
     .rayas { position: absolute; left: -760px; top: -540px; width: 2600px; height: 3000px; display: flex; transform: rotate(-16deg); z-index: 45; pointer-events: none; }
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
+    .velo { visibility: hidden; }
+    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
     .bg { position: absolute; inset: 0; z-index: 2; overflow: hidden; opacity: 0; }
@@ -109,8 +112,8 @@
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
 
-    #s7-oj { color: #E51D27; text-shadow: 1px 1px 0 #7d0b11, 2px 2px 0 #7d0b11, 3px 3px 0 #7d0b11, 4px 4px 0 #7d0b11, 5px 5px 0 #7d0b11, 6px 6px 0 #7d0b11, 7px 7px 0 #7d0b11, 8px 8px 0 #7d0b11, 9px 9px 0 #7d0b11, 18px 22px 34px rgba(0,0,0,.35); } #s7-oj .c { opacity: 1; }
-    #s7-me { color: #1D5BA6; text-shadow: 1px 1px 0 #0d2f5c, 2px 2px 0 #0d2f5c, 3px 3px 0 #0d2f5c, 4px 4px 0 #0d2f5c, 5px 5px 0 #0d2f5c, 6px 6px 0 #0d2f5c, 7px 7px 0 #0d2f5c, 8px 8px 0 #0d2f5c, 18px 22px 34px rgba(0,0,0,.35); } #s7-mo { color: #868c99; text-shadow: 1px 1px 0 #3f444e, 2px 2px 0 #3f444e, 3px 3px 0 #3f444e, 4px 4px 0 #3f444e, 5px 5px 0 #3f444e, 6px 6px 0 #3f444e, 7px 7px 0 #3f444e, 8px 8px 0 #3f444e, 18px 22px 34px rgba(0,0,0,.35); }
+    #s7-oj { color: #12284c; letter-spacing: -0.035em; text-shadow: 0 0 30px rgba(255,255,255,.55), 0 12px 30px rgba(10,20,45,.20); } #s7-oj .c { opacity: 1; }
+    #s7-me { color: #12284c; letter-spacing: -0.035em; text-shadow: 0 0 30px rgba(255,255,255,.55), 0 12px 30px rgba(10,20,45,.20); } #s7-mo { color: #77808f; letter-spacing: -0.035em; text-shadow: 0 0 30px rgba(255,255,255,.55), 0 12px 30px rgba(10,20,45,.20); }
     #s7-ta { position: absolute; left: 130px; top: 215px; width: 820px; height: 200px; z-index: 4; overflow: visible; filter: drop-shadow(0 10px 14px rgba(0,0,0,.25)); clip-path: inset(-40px 100% -40px 0); }
   </style>
   <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
@@ -121,7 +124,7 @@
       <svg id="s7-ta" viewBox="0 0 820 200" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><path d="M6 128 C120 112 300 88 470 74 C610 62 720 52 806 40 C818 40 820 50 808 56 C730 74 620 90 480 106 C310 126 150 142 26 156 C4 158 -6 134 6 128 Z" fill="#E51D27"/></svg>
       <div class="cam" id="s7-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s7-mv2"><video id="s7-sil" class="clip" data-start="0" data-duration="1.8" src="assets/video/p07b_T3_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s7-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s7-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">mi</span> <span class="w w1"><b>método</b></span></div></div><div class="fila" id="s7-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">no</span> <span class="w w1">es…</span></div></div>
+    <div class="velo" id="s7-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s7-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">mi</span> <span class="w w1"><b>método</b></span></span></div></div><div class="fila" id="s7-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">no</span> <span class="w w1">es…</span></span></div></div>
     <div class="flash" id="s7-fl"></div>
   </div>
   <script>
@@ -233,11 +236,15 @@
       tl.fromTo("#s7-ta", { clipPath: "inset(-40px 100% -40px 0px)" }, { clipPath: "inset(-40px 0% -40px 0px)", duration: 0.24, ease: "power2.inOut", immediateRender: false }, 1.252);
       gsap.utils.toArray("#s7-mo .c").forEach((e, k) => tl.to(e, { x: 70 + 26 * k, y: -34 + 9 * ((k * 7) % 5), rotation: 5 - 3 * (k % 3), scale: 1.06, opacity: 0, filter: "blur(20px)", duration: 0.34, ease: "sine.in" }, 1.4 + k * 0.022));
       tl.to("#s7-ta", { x: 90, opacity: 0, filter: "blur(16px)", duration: 0.36, ease: "sine.in" }, 1.4);
+      gsap.utils.toArray("#s7-a .ln").forEach((l) => { const t = [0.161, 0.321][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
+        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
       tl.set("#s7-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.161);
       tl.fromTo("#s7-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.161);
       tl.fromTo("#s7-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.321);
       tl.fromTo("#s7-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.471, ease: "sine.out", immediateRender: false }, 0.161);
       tl.to("#s7-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 0.632);
+      gsap.utils.toArray("#s7-b .ln").forEach((l) => { const t = [0.822, 0.982][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
+        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
       tl.set("#s7-b", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.822);
       tl.fromTo("#s7-b .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.822);
       tl.fromTo("#s7-b .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.982);

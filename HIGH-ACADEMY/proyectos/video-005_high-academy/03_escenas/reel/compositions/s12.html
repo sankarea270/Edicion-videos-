@@ -20,7 +20,7 @@
     .fila { position: absolute; left: 60px; width: 960px; top: 1200px; height: 170px; display: flex; align-items: center; justify-content: center;
       gap: 26px; opacity: 0; z-index: 20; }
     .fila .txt { color: #fff; font-weight: 800; font-size: 74px; line-height: 1.05; letter-spacing: -0.01em; text-align: center; max-width: 960px;
-      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
+      text-shadow: 0 2px 10px rgba(4,10,24,.45); }
     .fila .tile ~ .txt { max-width: 760px; }
     .fila .w { display: inline-block; opacity: 0; }
     .fila b { color: #F9D14E; font-weight: 900; }
@@ -99,6 +99,9 @@
     .rayas { position: absolute; left: -760px; top: -540px; width: 2600px; height: 3000px; display: flex; transform: rotate(-16deg); z-index: 45; pointer-events: none; }
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
+    .velo { visibility: hidden; }
+    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
     .bg { position: absolute; inset: 0; z-index: 2; overflow: hidden; opacity: 0; }
@@ -116,7 +119,7 @@
       <div class="cam" id="s12-cam"><div class="cam" id="s12-mv1"><video id="s12-v" class="clip" data-start="0" data-duration="1.2" src="assets/video/p12b_T4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
       
     </div>
-    <div class="velo" id="s12-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s12-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">ven</span> <span class="w w1">con</span> <span class="w w2">el</span> <br> <span class="w w3"><b>verdadero</b></span></div></div>
+    <div class="velo" id="s12-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s12-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">ven</span> <span class="w w1">con</span> <span class="w w2">el</span></span><br><span class="ln"><span class="w w3"><b>verdadero</b></span></span></div></div>
     <div class="flash" id="s12-fl"></div>
   </div>
   <script>
@@ -220,6 +223,8 @@
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
 
       tl.fromTo("#s12-cam", { scale: 1.05, transformOrigin: "490px 640px" }, { scale: 1.24, transformOrigin: "490px 640px", duration: 1.2, ease: "sine.inOut", immediateRender: false }, 0);
+      gsap.utils.toArray("#s12-a .ln").forEach((l) => { const t = [0.085, 0.405, 0.625, 0.786][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
+        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
       tl.set("#s12-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.085);
       tl.fromTo("#s12-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.085);
       tl.fromTo("#s12-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.405);

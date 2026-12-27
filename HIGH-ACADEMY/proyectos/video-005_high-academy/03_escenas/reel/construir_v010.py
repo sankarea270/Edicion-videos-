@@ -1,6 +1,8 @@
-"""High Academy · vídeo 5, PRUEBA v010 (sin aprobar): tratamiento más sobrio para enseñar en un antes/después.
-Pedido: «cómo podrías darme más profesionalismo, seriedad y también mejorar ese aura».
-Títulos planos en azul marino, blanco y dorado · sin contorno de pegatina · fondos más profundos · sombra limpia tras los subtítulos. No hay filtro de color sobre la imagen."""
+"""High Academy · vídeo 5 «Trayectoria comprobada», v010: tratamiento más serio y aura de humo real.
+Pedido: «cómo podrías darme más profesionalismo, seriedad y también mejorar ese aura, tal vez otro tipo de forma, pero no tosca» → vio las muestras y eligió: «aura la 1 y 2 y aplica tu propuesta».
+Aura (02_recursos/siluetas/aura_v010.py): humo negro transparente con seda blanca por dentro, filmado de verdad.
+Más serio: títulos planos en azul marino, blanco y dorado; el profesor sin contorno de pegatina; fondos más profundos; subtítulo en etiqueta azul marino. No hay filtro de color sobre la imagen.
+Música, efectos, tiempos y cierre: idénticos a la v009. Datos: solo los de la voz y la imagen de cierre. Uso: python3 construir_v010.py (en 03_escenas/reel)"""
 import json
 from base_ha import *
 import base_ha as B
@@ -27,8 +29,8 @@ def vol(cara, canto, n=8):
 
 B.BASE = B.BASE.replace(B.SOMBRA_SUB, "0 2px 10px rgba(4,10,24,.45)") + '''
     .velo { visibility: hidden; }
-    .fila .txt { background: rgba(12,26,54,.80); border-radius: 24px; padding: 12px 36px 18px; box-shadow: 0 18px 44px rgba(6,14,34,.26); }
-    #s3-a .txt, #s15-b .txt { background: none; box-shadow: none; padding: 0; }'''
+    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }'''
 B.BASE = B.BASE.replace("top: 1290px; height: 170px;", "top: 1200px; height: 170px;").replace("top: 1055px; width: 1080px; height: 380px;", "top: 1075px; width: 1080px; height: 420px;")
 B.BASE += f"""
         .pre {{ position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }}
@@ -71,9 +73,16 @@ V = lambda n: vid(f"s{n}-v", f"assets/video/{SEG[n][0]}.mp4", 0, D[n])
 SIL = lambda n: vid(f"s{n}-sil", f"assets/video/{SEG[n][0]}{"_limpia" if n in (3, 15) else "_silueta"}.webm", 0, D[n], "data-layout-allow-occlusion")
 # el velo aparece con el subtítulo y se va con él
 VELOS, VELO_FIN = {}, {}
-_fila_js, _comp = fila_js, comp
+_fila_js, _comp, _fila = fila_js, comp, fila
+def fila(*a, **k):
+    h = _fila(*a, **k); i = h.index('<div class="txt">') + 17; j = h.rindex("</div></div>"); return h[:i] + "<br>".join(f'<span class="ln">{x.strip()}</span>' for x in h[i:j].split("<br>")) + h[j:]
 def fila_js(sel, tiempos, b):
-    VELOS.setdefault(sel.split("-")[0][1:], []).append((min(tiempos), b)); return _fila_js(sel, tiempos, b)
+    VELOS.setdefault(sel.split("-")[0][1:], []).append((min(tiempos), b))
+    # etiqueta azul marino, una por línea: aparece con la primera palabra de esa línea
+    et = "" if sel in ("#s3-a", "#s15-b") else f"""gsap.utils.toArray("{sel} .ln").forEach((l) => {{ const t = {json.dumps(tiempos)}[+l.querySelector(".w").className.match(/w(\\d+)/)[1]];
+        tl.fromTo(l, {{ backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }}, {{ backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }}, t); }});
+      """
+    return et + _fila_js(sel, tiempos, b)
 def comp(cid, dur, css, body, js):
     if f'id="{cid}-ve"' in body:
         fin = VELO_FIN.get(cid, dur); iv = []
@@ -93,7 +102,7 @@ def escena(n, css, js, detras="", fuera="", sil=True, velo=True, dentro="", pasa
     if pasa:      # el plano siguiente entra al final de este
         d = ENL[pasa]; js += f'\n      PASA(tl, {D[n]}, {n}, {T(D[n] - d)}, {T(d)}, {json.dumps(ENT[pasa])});'
         if sigue: js += f'\n      SIGUE(tl, {D[n]}, {json.dumps(sigue[2])}, {T(D[n] - d)}, {T(d)}, {sigue[0]}, {json.dumps(ENT[pasa])}, {CARAS[str(pasa)]["entra"][:3]}, {CARAS[str(pasa)]["sale"][:3]}, {json.dumps(sigue[1])});'
-        fuera += f'<div class="pre" id="s{n}-pre" {OV}><div class="cam" id="s{n}-prv">{vid(f"s{n}-prx", f"assets/video/pre_{pasa:02d}{'_aura9' if pasa == 17 else ''}.mp4", T(D[n] - d), T(d), "data-layout-allow-occlusion")}</div></div>'
+        fuera += f'<div class="pre" id="s{n}-pre" {OV}><div class="cam" id="s{n}-prv">{vid(f"s{n}-prx", f"assets/video/pre_{pasa:02d}{'_aura10' if pasa == 17 else ''}.mp4", T(D[n] - d), T(d), "data-layout-allow-occlusion")}</div></div>'
     comp(f"s{n}", D[n], css, f"""
     <div class="wh" id="s{n}-w">
       <div class="cam" id="s{n}-cam"><div class="cam" id="s{n}-mv1">{V(n)}</div>{dentro}</div>
@@ -509,7 +518,7 @@ escena(17, f"""
       ESTAMPA(tl, "#s17-un", {T(IM - .20)}, 1.35);
       tl.fromTo("#s17-ia", {{ opacity: 0, scale: 0.35 }}, {{ opacity: 1, scale: 1.25, duration: 0.36, ease: "sine.in", immediateRender: false }}, {T(F17 - .37)});
       tl.fromTo("#s17-bl", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.25, ease: "sine.inOut", immediateRender: false }}, {T(F17 - .26)});""",
-    detras=capa(3, 3, "aura9_p17b") + tl_("s17-un", "¡ÚNETE!", 196, 232, z=4) + capa(4, 6, "luz9_p17b"),
+    detras=capa(3, 3, "aura10_p17b") + tl_("s17-un", "¡ÚNETE!", 196, 232, z=4) + capa(4, 6, "luz10_p17b"),
     fuera=f'<div id="s17-ia" {OV}></div><div id="s17-bl" {OV}></div>', velo=False)
 
 # ================================================================ cierre: papel, logo, el zorro entra por la derecha y lo señala; después los textos del cliente, uno a uno

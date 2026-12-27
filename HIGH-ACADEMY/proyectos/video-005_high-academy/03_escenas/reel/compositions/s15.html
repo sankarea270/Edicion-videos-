@@ -20,7 +20,7 @@
     .fila { position: absolute; left: 60px; width: 960px; top: 1200px; height: 170px; display: flex; align-items: center; justify-content: center;
       gap: 26px; opacity: 0; z-index: 20; }
     .fila .txt { color: #fff; font-weight: 800; font-size: 74px; line-height: 1.05; letter-spacing: -0.01em; text-align: center; max-width: 960px;
-      text-shadow: 0 0 3px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.55), 0 6px 22px rgba(0,0,0,.55); }
+      text-shadow: 0 2px 10px rgba(4,10,24,.45); }
     .fila .tile ~ .txt { max-width: 760px; }
     .fila .w { display: inline-block; opacity: 0; }
     .fila b { color: #F9D14E; font-weight: 900; }
@@ -99,6 +99,9 @@
     .rayas { position: absolute; left: -760px; top: -540px; width: 2600px; height: 3000px; display: flex; transform: rotate(-16deg); z-index: 45; pointer-events: none; }
     .rayas b { display: block; flex: 1; height: 100%; }
     .iris { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 45; pointer-events: none; overflow: visible; }
+    .velo { visibility: hidden; }
+    .fila .ln { display: inline-block; padding: 8px 32px 14px; border-radius: 22px; } .fila br + .ln { margin-top: 8px; }
+    #s3-a .ln, #s15-b .ln { padding: 0; margin: 0; }
         .pre { position: absolute; inset: 0; z-index: 40; opacity: 0; overflow: hidden; }
     .co { stroke-dasharray: 100 100; stroke-dashoffset: 100; }
     .bg { position: absolute; inset: 0; z-index: 2; overflow: hidden; opacity: 0; }
@@ -109,10 +112,10 @@
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
 
-    #s15-bg { right: -620px; background: radial-gradient(58% 60% at 39% 32%, #ff5a61, #E51D27 52%, #a30d15); }
+    #s15-bg { right: -620px; background: radial-gradient(70% 58% at 42% 34%, #28508c, #142f5a 50%, #091630); }
     #s15-cam2 { opacity: 0; filter: drop-shadow(0 26px 40px rgba(0,0,0,.28)); }
     #s15-ca { position: absolute; left: 520px; top: 170px; width: 500px; height: 610px; z-index: 4; opacity: 0; }
-    #s15-ca .cu2 { position: absolute; inset: 0; border-radius: 44px; background: #fff; box-shadow: 0 44px 80px rgba(70,0,5,.42); overflow: hidden; }
+    #s15-ca .cu2 { position: absolute; inset: 0; border-radius: 44px; background: #fff; box-shadow: 0 44px 80px rgba(2,8,22,.55); overflow: hidden; }
     #s15-ca .cb { position: absolute; left: 0; top: 0; width: 500px; height: 146px; border-radius: 44px 44px 0 0; background: linear-gradient(170deg, #3f86d8, #1D5BA6 60%, #123f78); color: #fff; font-weight: 900; font-size: 92px; line-height: 146px; text-align: center; letter-spacing: -0.03em; z-index: 12; }
     #s15-ca .an { position: absolute; top: -34px; width: 26px; height: 78px; border-radius: 13px; background: linear-gradient(90deg, #d8dbe1, #fff, #aeb3bd); box-shadow: 0 6px 10px rgba(0,0,0,.25); z-index: 14; }
     .ho { position: absolute; left: 0; top: 146px; width: 500px; height: 372px; background: #fff; transform-origin: 50% 0; backface-visibility: hidden; border-radius: 0 0 30px 30px; }
@@ -120,7 +123,7 @@
     .ho em { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.42)); opacity: 0; border-radius: inherit; }
     .ho { height: 464px; border-radius: 0 0 44px 44px; } .ho b { position: absolute; left: 0; bottom: 34px; width: 500px; text-align: center; font-weight: 800; font-size: 62px; line-height: 1; color: #1a1a1a; letter-spacing: -0.02em; }
     #s15-b { left: 590px; width: 450px; top: 1230px; }
-    #s15-do { color: #E51D27; text-shadow: 1px 1px 0 #7d0b11, 2px 2px 0 #7d0b11, 3px 3px 0 #7d0b11, 4px 4px 0 #7d0b11, 5px 5px 0 #7d0b11, 6px 6px 0 #7d0b11, 7px 7px 0 #7d0b11, 8px 8px 0 #7d0b11, 9px 9px 0 #7d0b11, 18px 22px 34px rgba(0,0,0,.35); } #s15-do .c { opacity: 1; }
+    #s15-do { color: #12284c; letter-spacing: -0.035em; text-shadow: 0 0 30px rgba(255,255,255,.55), 0 12px 30px rgba(10,20,45,.20); } #s15-do .c { opacity: 1; }
   </style>
   <div id="root" data-composition-id="s15" data-width="1080" data-height="1920">
 
@@ -128,9 +131,9 @@
       <div class="cam" id="s15-cam"><div class="cam" id="s15-mv1"><video id="s15-v" class="clip" data-start="0" data-duration="2.4" src="assets/video/p15_T5.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
       <div class="bg" id="s15-bg" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div>
       <div id="s15-ca" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cu2"></div><div class="ho" id="s15-h0" style="z-index:10"><span>1</span><b>viernes</b><em></em></div><div class="ho" id="s15-h1" style="z-index:9"><span>2</span><b>sábado</b><em></em></div><div class="ho" id="s15-h2" style="z-index:8"><span>3</span><b>domingo</b><em></em></div><div class="cb">ENERO</div><div class="an" style="left:120px"></div><div class="an" style="left:354px"></div></div>
-      <div class="cam" id="s15-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s15-mv2"><video id="s15-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p15_T5_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
+      <div class="cam" id="s15-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s15-mv2"><video id="s15-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p15_T5_limpia.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div class="velo" id="s15-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="tl" id="s15-do" style="top:104px;font-size:196px;z-index:18" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">D</span><span class="c">O</span><span class="c">M</span><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">O</span></div><div class="fila" id="s15-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0"><b>empezamos</b></span></div></div><div class="fila" id="s15-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">este</span> <span class="w w1"><b>3</b></span> <br> <span class="w w2"><b>de</b></span> <span class="w w3"><b>enero</b></span></div></div><div class="pre" id="s15-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s15-prv"><video id="s15-prx" class="clip" data-start="1.933" data-duration="0.467" src="assets/video/pre_16.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
+    <div class="velo" id="s15-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="tl" id="s15-do" style="top:104px;font-size:196px;z-index:18" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">D</span><span class="c">O</span><span class="c">M</span><span class="c">I</span><span class="c">N</span><span class="c">G</span><span class="c">O</span></div><div class="fila" id="s15-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0"><b>empezamos</b></span></span></div></div><div class="fila" id="s15-b" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="ln"><span class="w w0">este</span> <span class="w w1"><b>3</b></span></span><br><span class="ln"><span class="w w2"><b>de</b></span> <span class="w w3"><b>enero</b></span></span></div></div><div class="pre" id="s15-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s15-prv"><video id="s15-prx" class="clip" data-start="1.933" data-duration="0.467" src="assets/video/pre_16.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     <div class="flash" id="s15-fl"></div>
   </div>
   <script>
@@ -246,6 +249,8 @@
       [["#s15-h0", 0.745], ["#s15-h1", 0.925]].forEach(([q, t]) => { tl.fromTo(q, { rotationX: 0, transformPerspective: 1100 }, { rotationX: 100, transformPerspective: 1100, y: -10, duration: 0.24, ease: "power2.in", immediateRender: false }, t);
         tl.fromTo(q + " em", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power2.in", immediateRender: false }, t); tl.set(q, { opacity: 0 }, t + 0.24); });
       tl.fromTo("#s15-h2 span", { scale: 0.9, color: "#1D5BA6" }, { keyframes: [{ scale: 1.1, color: "#E51D27", duration: 0.16, ease: "power2.out" }, { scale: 1, duration: 0.45, ease: "power3.out" }], immediateRender: false }, 1.125);
+      gsap.utils.toArray("#s15-a .ln").forEach((l) => { const t = [0.044][+l.querySelector(".w").className.match(/w(\d+)/)[1]];
+        tl.fromTo(l, { backgroundColor: "rgba(12,26,54,0)", boxShadow: "0px 14px 36px rgba(6,14,34,0)" }, { backgroundColor: "rgba(12,26,54,0.8)", boxShadow: "0px 14px 36px rgba(6,14,34,0.24)", duration: 0.22, ease: "power2.out", immediateRender: false }, t); });
       tl.set("#s15-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.044);
       tl.fromTo("#s15-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.044);
       tl.fromTo("#s15-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.376, ease: "sine.out", immediateRender: false }, 0.044);
