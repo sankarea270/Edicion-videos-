@@ -108,21 +108,14 @@
     .tl .c { opacity: 0; }
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
-    .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
-    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
-    .aura video { mix-blend-mode: normal; }
-    .velo { filter: grayscale(1); }
 
-    #s3-mv1, #s3-mv2 { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
     #s3-cam, #s3-cam2 { transform-origin: 0 0; } #s3-cam { -webkit-box-reflect: above -2px; } #s3-cam2 { opacity: 0; filter: drop-shadow(0 26px 40px rgba(0,0,0,.42)); }
-    #s3-me, #s3-in { color: #fff; text-shadow: 1px 1px 0 #141519, 2px 2px 0 #141519, 3px 3px 0 #141519, 4px 4px 0 #141519, 5px 5px 0 #141519, 6px 6px 0 #141519, 7px 7px 0 #141519, 8px 8px 0 #141519, 9px 9px 0 #141519, 18px 22px 34px rgba(0,0,0,.35); }
-    #s3-es::after { content: ""; position: absolute; inset: 0; background: radial-gradient(75% 48% at 50% 36%, rgba(8,8,10,.10), rgba(8,8,10,.62) 70%, rgba(8,8,10,.84)); }
+    #s3-me { color: #fff; text-shadow: 1px 1px 0 #014f2b, 2px 2px 0 #014f2b, 3px 3px 0 #014f2b, 4px 4px 0 #014f2b, 5px 5px 0 #014f2b, 6px 6px 0 #014f2b, 7px 7px 0 #014f2b, 8px 8px 0 #014f2b, 9px 9px 0 #014f2b, 18px 22px 34px rgba(0,0,0,.35); } #s3-in { color: #fff; text-shadow: 1px 1px 0 #0d2f5c, 2px 2px 0 #0d2f5c, 3px 3px 0 #0d2f5c, 4px 4px 0 #0d2f5c, 5px 5px 0 #0d2f5c, 6px 6px 0 #0d2f5c, 7px 7px 0 #0d2f5c, 8px 8px 0 #0d2f5c, 9px 9px 0 #0d2f5c, 18px 22px 34px rgba(0,0,0,.35); }
     #s3-es { position: absolute; inset: 0; z-index: 2; opacity: 0; transform-origin: 540px 760px; } #s3-mu { position: absolute; left: 0; top: 0; width: 2460px; height: 1920px; }
-    .amb { position: absolute; top: 0; height: 1920px; } .amb video { position: absolute; inset: 0; width: 100%; height: 1920px; filter: grayscale(1) contrast(1.30) brightness(.80); }
+    .amb { position: absolute; top: 0; height: 1920px; } .amb video { position: absolute; inset: 0; width: 100%; height: 1920px; }
     #s3-ai { -webkit-mask-image: linear-gradient(90deg, transparent, #000 300px); mask-image: linear-gradient(90deg, transparent, #000 300px); }
     .lz { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
     #s3-ec { position: absolute; left: 0; top: 104px; width: 1080px; text-align: center; z-index: 4; }
-    #s3-prv { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
   </style>
   <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
 
@@ -236,10 +229,6 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
-      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
-      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
-        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
-      const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       const MOV = (u) => { const e = 1.22 - 0.44 * u; return [e, 540 * (1 - e) + 26 * (1 - u), 229.04 + 193.36 * u]; };
       // birrete en tres dimensiones: tabla, copa y borla; cada cara recibe la luz según su giro
@@ -252,7 +241,7 @@
         const R = (p) => { let [a, b, c] = p; [a, c] = [a * cy + c * sy, -a * sy + c * cy]; [b, c] = [b * cx - c * sx, b * sx + c * cx]; return [a * cz - b * sz, a * sz + b * cz, c]; }, V = (p) => { const f = 900 / (900 + p[2]) * e; return [x + p[0] * f, y + p[1] * f]; };
         const L = CARAS.map(([c, t]) => { const q = c.map(R), u = q[1].map((v, i) => v - q[0][i]), w = q[2].map((v, i) => v - q[0][i]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], m = Math.hypot(...n) || 1; return [q, t, Math.abs((n[0] * -0.35 + n[1] * -0.8 + n[2] * -0.5) / m), q.reduce((s, v) => s + v[2], 0) / q.length]; }).sort((a, b) => b[3] - a[3]);
         g.globalAlpha = al; g.shadowColor = "rgba(0,0,0,.35)"; g.shadowBlur = 26 * e; g.shadowOffsetY = 16 * e;
-        L.forEach(([q, t, l], i) => { const c = [[60, 61, 67], [42, 43, 48], [112, 114, 123]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
+        L.forEach(([q, t, l], i) => { const c = [[62, 65, 86], [44, 46, 62], [112, 117, 146]][t], k = 0.62 + 0.75 * l; g.fillStyle = g.strokeStyle = `rgb(${c.map((v) => Math.round(Math.min(255, v * k))).join(",")})`; g.lineWidth = 1; g.beginPath(); q.forEach((p, j) => { const z = V(p); j ? g.lineTo(z[0], z[1]) : g.moveTo(z[0], z[1]); }); g.closePath(); g.fill(); g.shadowColor = "transparent"; g.stroke(); });
         // borla: del botón a la esquina y de ahí cuelga; va con retraso respecto al giro
         const o = V(R([0, -8, 0])), b = V(R([96, -7, 20])), h = 74 * e, f = [b[0] + bor * 46 * e, b[1] + h]; g.strokeStyle = "#f4c63f"; g.lineCap = "round"; g.lineWidth = 6 * e; g.beginPath(); g.moveTo(o[0], o[1]); g.lineTo(b[0], b[1]); g.quadraticCurveTo(b[0] + bor * 10 * e, b[1] + h * 0.6, f[0], f[1]); g.stroke();
         g.lineWidth = 17 * e; g.beginPath(); g.moveTo(f[0], f[1]); g.lineTo(f[0] + bor * 14 * e, f[1] + 30 * e); g.stroke(); g.fillStyle = "#f9d14e"; g.beginPath(); g.arc(o[0], o[1], 8 * e, 0, 7); g.fill(); g.globalAlpha = 1; };

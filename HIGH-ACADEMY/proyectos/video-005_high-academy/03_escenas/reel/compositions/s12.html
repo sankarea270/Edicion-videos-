@@ -108,12 +108,7 @@
     .tl .c { opacity: 0; }
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
-    .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
-    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
-    .aura video { mix-blend-mode: normal; }
-    .velo { filter: grayscale(1); }
 
-    #s12-mv1, #s12-mv2 { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
   </style>
   <div id="root" data-composition-id="s12" data-width="1080" data-height="1920">
 
@@ -121,7 +116,7 @@
       <div class="cam" id="s12-cam"><div class="cam" id="s12-mv1"><video id="s12-v" class="clip" data-start="0" data-duration="1.2" src="assets/video/p12b_T4.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
       
     </div>
-    <div class="velo" id="s12-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="vi" id="s12-vi" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s12-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">ven</span> <span class="w w1">con</span> <span class="w w2">el</span> <br> <span class="w w3"><b>verdadero</b></span></div></div>
+    <div class="velo" id="s12-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s12-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">ven</span> <span class="w w1">con</span> <span class="w w2">el</span> <br> <span class="w w3"><b>verdadero</b></span></div></div>
     <div class="flash" id="s12-fl"></div>
   </div>
   <script>
@@ -223,14 +218,8 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
-      // de un grado a otro, número a número en cada fotograma (el pase automático del texto del filtro oscurecía la imagen un instante)
-      const GRADO = (tl, n, t, d, a, b, dur) => { const N = (q) => q.match(/[\d.]+/g).map(Number), A = N(a), Z = N(b), E = ["mv1", "mv2"].map((q) => document.getElementById(`s${n}-${q}`)).filter(Boolean);
-        VIVO(tl, dur, (s) => { const u = LIM((s - t) / d), k = 1 - (1 - u) * (1 - u), v = A.map((x, i) => (x + (Z[i] - x) * k).toFixed(4)); E.forEach((e) => { e.style.filter = `grayscale(${v[0]}) contrast(${v[1]}) brightness(${v[2]})`; }); }); };
-      const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       tl.fromTo("#s12-cam", { scale: 1.05, transformOrigin: "490px 640px" }, { scale: 1.24, transformOrigin: "490px 640px", duration: 1.2, ease: "sine.inOut", immediateRender: false }, 0);
-      GRADO(tl, 12, 0.536, 0.664, "grayscale(0.62) contrast(1.13) brightness(0.91)", "grayscale(1) contrast(1.20) brightness(0.90)", 1.2);
-      tl.fromTo("#s12-vi", { opacity: 0 }, { opacity: 1, duration: 0.575, ease: "sine.in", immediateRender: false }, 0.625);
       tl.set("#s12-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.085);
       tl.fromTo("#s12-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.085);
       tl.fromTo("#s12-a .w1", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.405);

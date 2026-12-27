@@ -109,11 +109,8 @@
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
     .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
-    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
-    .aura video { mix-blend-mode: normal; }
-    .velo { filter: grayscale(1); }
 
-    #s17-mv1, #s17-mv2 { filter: grayscale(1) contrast(1.20) brightness(0.90); }
+    #s17-le { position: absolute; inset: 0; z-index: 30; opacity: 0; background: radial-gradient(78% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.20) 82%, rgba(0,0,0,.42) 100%); }
     #s17-un { color: #F9D14E; text-shadow: 1px 1px 0 #0c0c0e, 2px 2px 0 #0c0c0e, 3px 3px 0 #0c0c0e, 4px 4px 0 #0c0c0e, 5px 5px 0 #0c0c0e, 6px 6px 0 #0c0c0e, 7px 7px 0 #0c0c0e, 8px 8px 0 #0c0c0e, 9px 9px 0 #0c0c0e, 10px 10px 0 #0c0c0e, 18px 22px 34px rgba(0,0,0,.35); opacity: 0; } #s17-un .c { opacity: 1; }
     #s17-ia { position: absolute; inset: -400px; opacity: 0; z-index: 40; background: radial-gradient(50% 50% at 50% 44%, #fff 40%, rgba(255,255,255,.0) 100%); } #s17-bl { position: absolute; inset: 0; opacity: 0; z-index: 41; background: #fff; }
   </style>
@@ -124,7 +121,7 @@
       <div class="osc" id="s17-os" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="cam aura" id="s17-cam3" style="z-index:3;" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s17-mv3"><video id="s17-au" class="clip" data-start="0" data-duration="1.0" src="assets/video/aura_p17b_C0644.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div><div class="tl" id="s17-un" style="top:196px;font-size:232px;z-index:4" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">¡</span><span class="c">Ú</span><span class="c">N</span><span class="c">E</span><span class="c">T</span><span class="c">E</span><span class="c">!</span></div>
       <div class="cam" id="s17-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s17-mv2"><video id="s17-sil" class="clip" data-start="0" data-duration="1.0" src="assets/video/p17b_C0644_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
-    <div id="s17-ia" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s17-bl" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div>
+    <div id="s17-le" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s17-ia" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div id="s17-bl" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div>
     <div class="flash" id="s17-fl"></div>
   </div>
   <script>
@@ -233,7 +230,9 @@
 
       ENTRA(tl, ["#s17-cam", "#s17-cam2", "#s17-cam3"], 0.4000, [-343, -250, 0.64, 1, 0.8]);
       const camz = ["#s17-cam", "#s17-cam2", "#s17-cam3"];
-      APAGA(tl, 17, 0, 0.24);
+      GRADO(tl, 17, 0, 0.26, "grayscale(0) contrast(1) brightness(1)", "grayscale(1) contrast(1.20) brightness(0.90)", 1.0); APAGA(tl, 17, 0, 0.24);
+      tl.fromTo("#s17-le", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "sine.inOut", immediateRender: false }, 0);
+      tl.fromTo("#s17-le", { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "sine.inOut", immediateRender: false }, 0.56);
       tl.set(camz, { transformOrigin: "620px 875px" }, 0.4);
       tl.fromTo(camz, { scale: 1.0 }, { scale: 1.16, duration: 0.6, ease: "power2.in", immediateRender: false }, 0.4);
       ESTAMPA(tl, "#s17-un", 0.14, 1.35);
