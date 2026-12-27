@@ -15,5 +15,7 @@
 
 ## v006 (más seria)
 
-- Música: la misma de la v005 (Mixkit 725) mientras llegan las dos canciones que pidió el cliente (ver `05_revision/NOTAS_v006.md`).
+- Música elegida y subida por el cliente (27-12-2026), una versión por canción. Canciones comerciales, sin licencia comprobada: los archivos no están en git (repositorio público); pedirlos al cliente si faltan:
+  - `retrograde_aura-phonk.m4a`: «RETROGRADE», AURA PHONK, https://www.youtube.com/watch?v=zbfm5vBl4CE
+  - `tiki-tiki-slowed_hypertunes.m4a`: «TIKI TIKI (Slowed)», canal HyperTunes, https://www.youtube.com/watch?v=aSGeQA5eRqw
 - Efectos propios nuevos (`sintetizar_sfx_v006.py` → `sfx_v006/`): impacto, impacto_corto (golpe grave en sol), aura y aura_sube (soplo de aire).

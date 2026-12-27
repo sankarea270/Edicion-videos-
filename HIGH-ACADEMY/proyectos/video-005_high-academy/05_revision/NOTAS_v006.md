@@ -13,9 +13,12 @@ blanco y negro… darle más aura; por ejemplo quitar el efecto de colores del s
 - Cierre: `MARCA/cierre/cierre-high-academy_exclusivo-fisica_original.webp` en capas (`02_recursos/cierre_capas_v006.py`): el logo se posa, el zorro entra por la derecha, lo señala y
   parpadea, y los textos entran uno a uno. Textos sin cambios.
 
-**Sonido** (`sintetizar_sfx_v006.py`, `mezcla_v006.py`): golpe grave de cine y soplo del aura en lugar de marimbas y brillos.
+**Sonido** (`sintetizar_sfx_v006.py`): golpe grave de cine y soplo del aura en lugar de marimbas y brillos.
 
-**Música pendiente.** Las dos canciones pedidas son «RETROGRADE» (AURA PHONK, youtube zbfm5vBl4CE) y «TIKI TIKI (Slowed)» (canal HyperTunes, youtube aSGeQA5eRqw). YouTube exige iniciar
-sesión desde este entorno («confirm you're not a bot») y no se descargó nada: el cliente tiene que subir los archivos. La v006 lleva mientras tanto la música de la v005.
-Con los archivos: v007, una versión por canción (`construir_v006.py v007_retrograde`, etc.: misma imagen, otra mezcla; afinar los golpes con `sintetizar_sfx_v006.py <Hz> <carpeta>`).
-Son canciones comerciales: avisar de que Instagram, TikTok o Facebook pueden silenciar el vídeo en cuentas de empresa o en anuncios.
+**Música** (`mezcla_v006_canciones.py <retrograde|tiki-tiki>`): dos versiones con la misma imagen, una por canción. El cliente bajó los archivos y los subió (YouTube pide iniciar sesión desde este
+entorno). Tocadas desde su principio, en las dos el golpe fuerte de la canción cae solo en «¡OJO!» (9,6 s), y hay primer tiempo en «especialista», el calendario, «High Academy» y el logo.
+- `v006_retrograde.mp4`: «RETROGRADE», AURA PHONK (youtube zbfm5vBl4CE). De 104 a 100 pulsos/min, un poco más lenta y grave; los efectos propios bajan al tono de la canción.
+- `v006_tiki-tiki.mp4`: «TIKI TIKI (Slowed)» (canal HyperTunes, youtube aSGeQA5eRqw). De 138 a 150 pulsos/min sin cambiar el tono.
+- Voz unos 12 dB por encima y con hueco en la zona de la palabra; cada canción termina con su propia nota grave.
+- `v006.mp4` es solo la imagen con la música de la v005: de ahí sale la imagen de las dos (no se entrega).
+- Son canciones comerciales: Instagram, TikTok o Facebook pueden silenciar el vídeo en cuentas de empresa o en anuncios (avisado al cliente).
