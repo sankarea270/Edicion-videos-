@@ -108,19 +108,25 @@
     .tl .c { opacity: 0; }
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
+    .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
+    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
+    .aura video { mix-blend-mode: normal; }
+    .velo { filter: grayscale(1); }
 
-    #s15-bg { right: -620px; background: radial-gradient(58% 60% at 39% 32%, #ff5a61, #E51D27 52%, #a30d15); }
+    #s15-mv1, #s15-mv2 { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
+    #s15-bg { right: -620px; background: radial-gradient(58% 52% at 39% 34%, #5a5e68, #1d1e23 56%, #08080a); }
     #s15-cam2 { opacity: 0; filter: drop-shadow(0 26px 40px rgba(0,0,0,.28)); }
     #s15-ca { position: absolute; left: 520px; top: 170px; width: 500px; height: 610px; z-index: 4; opacity: 0; }
-    #s15-ca .cu2 { position: absolute; inset: 0; border-radius: 44px; background: #fff; box-shadow: 0 44px 80px rgba(70,0,5,.42); overflow: hidden; }
-    #s15-ca .cb { position: absolute; left: 0; top: 0; width: 500px; height: 146px; border-radius: 44px 44px 0 0; background: linear-gradient(170deg, #3f86d8, #1D5BA6 60%, #123f78); color: #fff; font-weight: 900; font-size: 92px; line-height: 146px; text-align: center; letter-spacing: -0.03em; z-index: 12; }
+    #s15-ca .cu2 { position: absolute; inset: 0; border-radius: 44px; background: #fff; box-shadow: 0 44px 80px rgba(0,0,0,.6); overflow: hidden; }
+    #s15-ca .cb { position: absolute; left: 0; top: 0; width: 500px; height: 146px; border-radius: 44px 44px 0 0; background: linear-gradient(170deg, #3a3c44, #17181c 60%, #0b0b0d); color: #fff; font-weight: 900; font-size: 92px; line-height: 146px; text-align: center; letter-spacing: -0.03em; z-index: 12; }
     #s15-ca .an { position: absolute; top: -34px; width: 26px; height: 78px; border-radius: 13px; background: linear-gradient(90deg, #d8dbe1, #fff, #aeb3bd); box-shadow: 0 6px 10px rgba(0,0,0,.25); z-index: 14; }
     .ho { position: absolute; left: 0; top: 146px; width: 500px; height: 372px; background: #fff; transform-origin: 50% 0; backface-visibility: hidden; border-radius: 0 0 30px 30px; }
-    .ho span { position: absolute; inset: 0; font-weight: 900; font-size: 400px; line-height: 372px; text-align: center; letter-spacing: -0.05em; color: #1D5BA6; }
+    .ho span { position: absolute; inset: 0; font-weight: 900; font-size: 400px; line-height: 372px; text-align: center; letter-spacing: -0.05em; color: #17181c; } #s15-h2 { background: #fff; }
     .ho em { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.42)); opacity: 0; border-radius: inherit; }
     .ho { height: 464px; border-radius: 0 0 44px 44px; } .ho b { position: absolute; left: 0; bottom: 34px; width: 500px; text-align: center; font-weight: 800; font-size: 62px; line-height: 1; color: #1a1a1a; letter-spacing: -0.02em; }
     #s15-b { left: 590px; width: 450px; top: 1230px; }
-    #s15-do { color: #E51D27; text-shadow: 1px 1px 0 #7d0b11, 2px 2px 0 #7d0b11, 3px 3px 0 #7d0b11, 4px 4px 0 #7d0b11, 5px 5px 0 #7d0b11, 6px 6px 0 #7d0b11, 7px 7px 0 #7d0b11, 8px 8px 0 #7d0b11, 9px 9px 0 #7d0b11, 18px 22px 34px rgba(0,0,0,.35); } #s15-do .c { opacity: 1; }
+    #s15-do { color: #F9D14E; text-shadow: 1px 1px 0 #141519, 2px 2px 0 #141519, 3px 3px 0 #141519, 4px 4px 0 #141519, 5px 5px 0 #141519, 6px 6px 0 #141519, 7px 7px 0 #141519, 8px 8px 0 #141519, 9px 9px 0 #141519, 18px 22px 34px rgba(0,0,0,.35); } #s15-do .c { opacity: 1; }
+    #s15-prv { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
   </style>
   <div id="root" data-composition-id="s15" data-width="1080" data-height="1920">
 
@@ -232,6 +238,8 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
+      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       tl.fromTo("#s15-cam", { scale: 1.07, transformOrigin: "570px 700px" }, { scale: 1.08, duration: 0.6, ease: "sine.out", immediateRender: false }, 0);
       tl.to("#s15-do", { y: -120, opacity: 0, filter: "blur(14px)", duration: 0.18, ease: "power2.in" }, 0.44);
@@ -245,7 +253,9 @@
       // las hojas 1 y 2 pasan y queda el 3 al decirlo
       [["#s15-h0", 0.745], ["#s15-h1", 0.925]].forEach(([q, t]) => { tl.fromTo(q, { rotationX: 0, transformPerspective: 1100 }, { rotationX: 100, transformPerspective: 1100, y: -10, duration: 0.24, ease: "power2.in", immediateRender: false }, t);
         tl.fromTo(q + " em", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power2.in", immediateRender: false }, t); tl.set(q, { opacity: 0 }, t + 0.24); });
-      tl.fromTo("#s15-h2 span", { scale: 0.9, color: "#1D5BA6" }, { keyframes: [{ scale: 1.1, color: "#E51D27", duration: 0.16, ease: "power2.out" }, { scale: 1, duration: 0.45, ease: "power3.out" }], immediateRender: false }, 1.125);
+      tl.fromTo("#s15-h2 span", { scale: 0.9 }, { keyframes: [{ scale: 1.1, duration: 0.16, ease: "power2.out" }, { scale: 1, duration: 0.45, ease: "power3.out" }], immediateRender: false }, 1.125);
+      tl.fromTo("#s15-h2", { backgroundColor: "#ffffff" }, { backgroundColor: "#F9D14E", duration: 0.16, ease: "power2.out", immediateRender: false }, 1.125);
+      GRADO(tl, 15, 0.6, 0.16, "grayscale(0.62) contrast(1.13) brightness(0.91)", "grayscale(1) contrast(1.20) brightness(0.90)");
       tl.set("#s15-a", { opacity: 1, y: 0, filter: "blur(0px)" }, 0.044);
       tl.fromTo("#s15-a .w0", { opacity: 0, y: 30, scale: 1.16, filter: "blur(10px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out", immediateRender: false }, 0.044);
       tl.fromTo("#s15-a .txt", { scale: 1 }, { scale: 1.025, duration: 0.376, ease: "sine.out", immediateRender: false }, 0.044);

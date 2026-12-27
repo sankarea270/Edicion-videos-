@@ -12,3 +12,8 @@
 - Música: «PlaceIt World 02», Lily J, Mixkit 725 (https://mixkit.co/free-stock-music/, apartado Cinematic/Corporate), licencia gratuita de Mixkit. Instrumental, sol mayor,
   102 pulsos/min llevados a 100. Crece por partes: introducción → entra la percusión en «Y ojo» (9,6 s) → su final propio bajo la imagen de cierre. Montaje en `mezcla_v003.py`.
 - Efectos propios reafinados a sol mayor (`sintetizar_sfx_v003.py` → `sfx_v003/`) y nuevos: remolino, toque y cristal (te señala), estela, gradas 1-8 e hitos (trayectoria), timbal.
+
+## v006 (más seria)
+
+- Música: la misma de la v005 (Mixkit 725) mientras llegan las dos canciones que pidió el cliente (ver `05_revision/NOTAS_v006.md`).
+- Efectos propios nuevos (`sintetizar_sfx_v006.py` → `sfx_v006/`): impacto, impacto_corto (golpe grave en sol), aura y aura_sube (soplo de aire).

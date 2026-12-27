@@ -108,18 +108,24 @@
     .tl .c { opacity: 0; }
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
+    .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
+    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
+    .aura video { mix-blend-mode: normal; }
+    .velo { filter: grayscale(1); }
 
-    #s5-bg { background: radial-gradient(90% 60% at 45% 40%, #8a1aa3, #610074 55%, #33003f); z-index: 2; }
-    .fmj { position: absolute; left: -900px; width: 5200px; font-weight: 900; font-size: 236px; line-height: 1; letter-spacing: -0.04em; white-space: pre; color: transparent; -webkit-text-stroke: 4px rgba(255,255,255,.42); }
-    #s5-mj { color: #F9D14E; text-shadow: 1px 1px 0 #2a0033, 2px 2px 0 #2a0033, 3px 3px 0 #2a0033, 4px 4px 0 #2a0033, 5px 5px 0 #2a0033, 6px 6px 0 #2a0033, 7px 7px 0 #2a0033, 8px 8px 0 #2a0033, 9px 9px 0 #2a0033, 10px 10px 0 #2a0033, 11px 11px 0 #2a0033, 18px 22px 34px rgba(0,0,0,.35); opacity: 0; } #s5-mj .c { opacity: 1; }
-    #s5-cam2 { opacity: 0; }
+    #s5-mv1, #s5-mv2 { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
+    #s5-bg { background: radial-gradient(80% 52% at 50% 38%, #43464e, #17181c 58%, #060608); z-index: 2; }
+    .fmj { position: absolute; left: -900px; width: 5200px; font-weight: 900; font-size: 236px; line-height: 1; letter-spacing: -0.04em; white-space: pre; color: transparent; -webkit-text-stroke: 4px rgba(255,255,255,.15); }
+    #s5-mj { color: #F9D14E; text-shadow: 1px 1px 0 #0c0c0e, 2px 2px 0 #0c0c0e, 3px 3px 0 #0c0c0e, 4px 4px 0 #0c0c0e, 5px 5px 0 #0c0c0e, 6px 6px 0 #0c0c0e, 7px 7px 0 #0c0c0e, 8px 8px 0 #0c0c0e, 9px 9px 0 #0c0c0e, 10px 10px 0 #0c0c0e, 11px 11px 0 #0c0c0e, 18px 22px 34px rgba(0,0,0,.35); opacity: 0; } #s5-mj .c { opacity: 1; }
+    #s5-cam2, #s5-cam3 { opacity: 0; }
     #s5-de { position: absolute; left: 0; top: 88px; width: 1080px; text-align: center; z-index: 4; }
+    #s5-prv { filter: grayscale(0.62) contrast(1.13) brightness(0.91); }
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
 
     <div class="wh" id="s5-w">
       <div class="cam" id="s5-cam"><div class="cam" id="s5-mv1"><video id="s5-v" class="clip" data-start="0" data-duration="2.4" src="assets/video/p05_T2.mp4" data-hf-media-start-basis="local" muted playsinline ></video></div></div>
-      <div class="bg" id="s5-bg" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="fmj" id="s5-f0" style="top:-60px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f1" style="top:400px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f2" style="top:630px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f3" style="top:860px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f4" style="top:1090px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f5" style="top:1320px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f6" style="top:1550px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div></div><div id="s5-de" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="chp" id="s5-del">del</span></div><div class="tl" id="s5-mj" style="top:180px;font-size:262px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">E</span><span class="c">J</span><span class="c">O</span><span class="c">R</span></div>
+      <div class="bg" id="s5-bg" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="fmj" id="s5-f0" style="top:-60px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f1" style="top:400px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f2" style="top:630px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f3" style="top:860px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f4" style="top:1090px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f5" style="top:1320px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div><div class="fmj" id="s5-f6" style="top:1550px">MEJOR MEJOR MEJOR MEJOR MEJOR MEJOR </div></div><div class="cam aura" id="s5-cam3" style="z-index:3;" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s5-mv3"><video id="s5-au" class="clip" data-start="1.621" data-duration="0.779" src="assets/video/aura_p05_T2.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div><div id="s5-de" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="chp" id="s5-del">del</span></div><div class="tl" id="s5-mj" style="top:180px;font-size:262px;z-index:3" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><span class="c">M</span><span class="c">E</span><span class="c">J</span><span class="c">O</span><span class="c">R</span></div>
       <div class="cam" id="s5-cam2" style="z-index:5" data-layout-allow-occlusion><div class="cam" id="s5-mv2"><video id="s5-sil" class="clip" data-start="0" data-duration="2.4" src="assets/video/p05_T2_silueta.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
     </div>
     <div class="velo" id="s5-ve" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="fila" id="s5-a" data-layout-allow-overlap data-layout-allow-safe-zone><div class="txt"><span class="w w0">que</span> <span class="w w1">ellos</span> <span class="w w2">vinieron</span> <br> <span class="w w3">a</span> <span class="w w4"><b>aprender</b></span></div></div><div class="pre" id="s5-pre" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><div class="cam" id="s5-prv"><video id="s5-prx" class="clip" data-start="2.0" data-duration="0.4" src="assets/video/pre_06.mp4" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div></div>
@@ -224,10 +230,12 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
+      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
       tl.fromTo(["#s5-cam", "#s5-cam2"], { scale: 1.09, transformOrigin: "540px 672px" }, { scale: 1.11, transformOrigin: "540px 672px", duration: 1.621, ease: "sine.inOut", immediateRender: false }, 0);
-      ABRE(tl, "#s5-bg", 1.621, 46, 45, 0.45); tl.set("#s5-cam2", { opacity: 1 }, 1.621);
-      tl.fromTo("#s5-cam2", { scale: 1.11 }, { scale: 1.14, duration: 0.779, ease: "sine.out", immediateRender: false }, 1.621);
+      ABRE(tl, "#s5-bg", 1.621, 46, 45, 0.45); tl.set(["#s5-cam2", "#s5-cam3"], { opacity: 1 }, 1.621); GRADO(tl, 5, 1.621, 0.10, "grayscale(0.62) contrast(1.13) brightness(0.91)", "grayscale(1) contrast(1.20) brightness(0.90)");
+      tl.fromTo(["#s5-cam2", "#s5-cam3"], { scale: 1.11, transformOrigin: "540px 672px" }, { scale: 1.14, transformOrigin: "540px 672px", duration: 0.779, ease: "sine.out", immediateRender: false }, 1.621);
       [0, 1, 2, 3, 4, 5, 6].forEach((k) => tl.fromTo("#s5-f" + k, { x: k % 2 ? -420 : 0 }, { x: k % 2 ? 60 : -480, duration: 0.779, ease: "power1.out", immediateRender: false }, 1.621));
       tl.fromTo("#s5-del", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, 1.419);
       ESTAMPA(tl, "#s5-mj", 1.651, 1.25);
@@ -240,7 +248,7 @@
       tl.fromTo("#s5-a .txt", { scale: 1 }, { scale: 1.025, duration: 1.218, ease: "sine.out", immediateRender: false }, 0.011);
       tl.to("#s5-a", { opacity: 0, y: -14, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 1.229);
       PASA(tl, 2.4, 5, 2.0, 0.4, [0, 0, -0.04, 1.04, 1.0]);
-      SIGUE(tl, 2.4, ["s5-mv2"], 2.0, 0.4, 0.22, [0, 0, -0.04, 1.04, 1.0], [556.0, 616.0, 332.0], [596.0, 516.0, 245.0], [1.14, 540, 672, 0]);
+      SIGUE(tl, 2.4, ["s5-mv2", "s5-mv3"], 2.0, 0.4, 0.22, [0, 0, -0.04, 1.04, 1.0], [556.0, 616.0, 332.0], [596.0, 516.0, 245.0], [1.14, 540, 672, 0]);
       tl.set("#s5-ve", { opacity: 1 }, 0);
       tl.to("#s5-ve", { opacity: 0, duration: 0.18, ease: "power1.in" }, 1.229);
       window.__timelines["s5"] = tl;

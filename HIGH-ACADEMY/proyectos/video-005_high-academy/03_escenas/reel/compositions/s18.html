@@ -108,18 +108,23 @@
     .tl .c { opacity: 0; }
     .chp { display: inline-block; padding: 4px 26px 10px; border-radius: 18px; background: #F9D14E; color: #111; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -0.02em; opacity: 0;
       box-shadow: inset 0 3px 0 rgba(255,255,255,.55), 0 14px 32px rgba(0,0,0,.24); }
+    .osc { position: absolute; inset: 0; z-index: 2; opacity: 0; background: radial-gradient(62% 44% at 50% 35%, rgba(70,73,80,.80), rgba(20,21,25,.93) 60%, rgba(6,6,8,.97)); }
+    .vi { position: absolute; inset: 0; z-index: 14; opacity: 0; box-shadow: inset 0 0 260px 40px rgba(0,0,0,.78); pointer-events: none; }
+    .aura video { mix-blend-mode: normal; }
+    .velo { filter: grayscale(1); }
 
     #root { background: #fff; }
     #s18-zoom { position: absolute; inset: 0; transform-origin: 540px 900px; } #s18-pa { position: absolute; inset: 0; width: 1080px; height: 1920px; opacity: 0; }
-    .cp { position: absolute; opacity: 0; }
-    #s18-logo { position: absolute; left: 406px; top: 405px; width: 270px; height: 269px; object-fit: contain; z-index: 4; filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)); }
+    .cp { position: absolute; opacity: 0; } #s18-zo { position: absolute; opacity: 0; transform-origin: 100% 100%; } #s18-zo video { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s18-logo { position: absolute; object-fit: contain; opacity: 0; z-index: 4; }
     .bri { position: absolute; top: -400px; left: -760px; width: 460px; height: 2800px; z-index: 5; pointer-events: none; opacity: .5; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); transform: rotate(18deg); mix-blend-mode: soft-light; }
   </style>
   <div id="root" data-composition-id="s18" data-width="1080" data-height="1920">
 
-    <div id="s18-zoom"><img id="s18-pa" src="assets/img/cierre_papel.jpg" alt="High Academy · Ciclo Verano 2027 · Grupos A, B, C y D · Inicio 03 de enero · 963 846 115" data-layout-allow-overflow>
-      <img class="cp" id="s18-ciclo" src="assets/img/cierre_ciclo.png" alt="" style="left:173px;top:778px;width:734px;height:176px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-grupos" src="assets/img/cierre_grupos.png" alt="" style="left:237px;top:941px;width:606px;height:133px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-inicio" src="assets/img/cierre_inicio.png" alt="" style="left:285px;top:1146px;width:512px;height:70px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-fono" src="assets/img/cierre_fono.png" alt="" style="left:348px;top:1216px;width:382px;height:94px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
-      <img id="s18-logo" src="assets/img/logo-high-academy_transparente.png" alt="" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
+    <div id="s18-zoom"><img id="s18-pa" src="assets/img/cierre6_papel.jpg" alt="High Academy · Ciclo exclusivo de física · ¡Asegura tu vacante! · Inicio: 3 de enero · 963 846 115" data-layout-allow-overflow>
+      <div id="s18-zo" style="left:573.86px;top:183.63px;width:558.94px;height:883.74px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><video id="s18-zv" class="clip" data-start="0" data-duration="7.8" src="assets/video/zorro.webm" data-hf-media-start-basis="local" muted playsinline data-layout-allow-occlusion></video></div>
+      <img class="cp" id="s18-placa" src="assets/img/cierre6_placa.png" alt="" style="left:96.41px;top:933.09px;width:890.63px;height:119.36px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-vacante" src="assets/img/cierre6_vacante.png" alt="" style="left:263.97px;top:1071.97px;width:553.2px;height:71.16px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-inicio" src="assets/img/cierre6_inicio.png" alt="" style="left:259.38px;top:1175.26px;width:564.68px;height:66.57px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow><img class="cp" id="s18-fono" src="assets/img/cierre6_fono.png" alt="" style="left:323.66px;top:1260.19px;width:433.84px;height:89.52px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
+      <img id="s18-logo" src="assets/img/logo-high-academy_transparente.png" alt="" style="left:410.88px;top:576.15px;width:262.83px;height:261.68px" data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow>
       <div class="bri" id="s18-b1" data-layout-ignore data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div><div class="bri" id="s18-b2" data-layout-ignore data-layout-allow-overlap data-layout-allow-occlusion data-layout-allow-safe-zone data-layout-allow-overflow></div></div>
   </div>
   <script>
@@ -221,22 +226,24 @@
       // título: las letras suben y se enfocan una tras otra, sin rebote
       const ASOMA = (tl, sel, t, y = 54, st = 0.028, d = 0.6) => tl.fromTo(sel + " .c", { opacity: 0, y: y, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: d, ease: "power3.out", stagger: st, immediateRender: false }, t);
       const SEVA = (tl, sel, t, d = 0.28) => tl.to(sel, { y: -46, opacity: 0, filter: "blur(14px)", duration: d, ease: "sine.in" }, t);
+      const GRADO = (tl, n, t, d, a, b) => tl.fromTo([`#s${n}-mv1`, `#s${n}-mv2`].filter((q) => document.querySelector(q)), { filter: a }, { filter: b, duration: d, ease: "power2.out", immediateRender: false }, t);
+      const APAGA = (tl, n, t, d = 0.3) => tl.fromTo(`#s${n}-os`, { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t);
 
-      const EL = (v) => v * v * (3 - 2 * v);
-      const LO = document.getElementById("s18-logo"), A = [33.33, 378.5276, 1.4446, -48.4141], B = [-1, 421, 2.25, 0];
+      const LO = document.getElementById("s18-logo"), ZR = document.getElementById("s18-zo"), TOQ = [1.6400000000000001, 2.08, 4.92, 5.36];
       VIVO(tl, 7.8, (s) => {
-        // 1 · termina la llegada que empezó en el dedo; 2 · en el centro sigue creciendo un poco; 3 · sube derecho y se posa sin rebotar; 4 · respira
-        const g = (EL(0.54 + 0.46000 * LIM(s / 0.46)) - EL(0.54)) / (1 - EL(0.54)), C = A.map((a, i) => a + (B[i] - a) * g), r = JERK((s - 0.62) / 1.1), cr = 1 + 0.035 * BLANDO((s - 0.16) / 0.9);
-        const e = Math.pow(C[2] * cr, 1 - r) * (1 + 0.012 * Math.sin((s - 2.1) * 1.5) * BLANDO((s - 2.1) / 1.2)); LO.style.transform = `translate(${C[0] * (1 - r)}px, ${C[1] * (1 - r)}px) rotate(${C[3]}deg) scale(${e})`; });
-      tl.fromTo("#s18-pa", { opacity: 0 }, { opacity: 1, duration: 1.0, ease: "sine.inOut", immediateRender: false }, 0.3);
+        // el logo aparece grande en el centro, se posa en su sitio y deja paso al zorro; cada vez que él lo toca, responde un poco
+        const a = BLANDO((s - 0.02) / 0.42), p = JERK((s - 0.38) / 0.95), e = (0.90 + 0.10 * (1 - Math.pow(1 - LIM(s / 0.7), 3))) * Math.pow(2.05, 1 - p) * (1 + 0.045 * TOQ.reduce((v, t) => v + (s > t ? Math.sin(Math.PI * LIM((s - t) / 0.34)) * (1 - LIM((s - t) / 0.34)) * 1.6 : 0), 0));
+        LO.style.opacity = a; LO.style.filter = a < 1 ? `blur(${(14 * (1 - a)).toFixed(2)}px)` : "none"; LO.style.transform = `translate(0px, ${(150 * (1 - p)).toFixed(3)}px) scale(${e.toFixed(5)})`;
+        const z = 1 - Math.pow(1 - LIM((s - 0.55) / 1.05), 4); ZR.style.opacity = s >= 0.55 ? 1 : 0; ZR.style.transform = `translate(${(620 * (1 - z)).toFixed(3)}px, ${(26 * (1 - z)).toFixed(3)}px) rotate(${(7 * (1 - z)).toFixed(3)}deg)`; });
+      tl.fromTo("#s18-pa", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "sine.inOut", immediateRender: false }, 0.05);
       
-      tl.fromTo("#s18-ciclo", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.36);
-      tl.fromTo("#s18-grupos", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.58);
-      tl.fromTo("#s18-inicio", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 1.8);
-      tl.fromTo("#s18-fono", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.95, ease: "power3.out", immediateRender: false }, 2.02);
-      tl.fromTo("#s18-zoom", { scale: 1.0 }, { scale: 1.05, duration: 7.8, ease: "sine.inOut", immediateRender: false }, 0);
-      tl.fromTo("#s18-b1", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 3.1);
-      tl.fromTo("#s18-b2", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 5.8);
+      tl.fromTo("#s18-placa", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.85, ease: "power3.out", immediateRender: false }, 1.4);
+      tl.fromTo("#s18-vacante", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.85, ease: "power3.out", immediateRender: false }, 1.72);
+      tl.fromTo("#s18-inicio", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.85, ease: "power3.out", immediateRender: false }, 1.98);
+      tl.fromTo("#s18-fono", { opacity: 0, y: 58, scale: 0.97, filter: "blur(12px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.85, ease: "power3.out", immediateRender: false }, 2.24);
+      tl.fromTo("#s18-zoom", { scale: 1.0 }, { scale: 1.04, duration: 7.8, ease: "sine.inOut", immediateRender: false }, 0);
+      tl.fromTo("#s18-b1", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 3.3);
+      tl.fromTo("#s18-b2", { x: 0 }, { x: 2300, duration: 1.5, ease: "sine.inOut", immediateRender: false }, 6.0);
       window.__timelines["s18"] = tl;
     })();
   </script>
