@@ -69,3 +69,15 @@
   música 1 dB más baja mientras habla. Tramo hablado −11,8 LUFS (antes −13,7).
 - Imagen igual que la v001 (`construir_v002.py` solo cambia el audio). check: 0 errores.
 - Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~24 Mbps, 27,43 s, −12,2 LUFS, pico −2,9 dBFS.
+
+## v003 (27-12-2026) — en revisión
+- Pedido: «Del Seg 0:08 al Seg 0:14 el sonido del audio está medio distorsionado, mejorar la calidad. y mejora la voz».
+- Causa: ese tramo (8,53–14,96 s) es la voz en off grabada con el móvil. Tenía golpes de viento en el micrófono, los más fuertes en «vale, te ofrecemos»,
+  y el filtro `afftdn` de `voz.py` dejaba huecos en los agudos entre palabras. No había recorte de picos ni exceso del limitador final.
+- Voz nueva en todo el vídeo: `limpiar_v003.py` (red neuronal DPDFNet-8 48 kHz, Apache 2.0; solo atenúa lo que no es voz) → `voz_v003.py` (menos caja a 480 Hz, más claridad y aire,
+  la voz en off igualada al timbre del micro de solapa con +4,5 dB a 4,8 kHz, compresión suave, misma sonoridad en las seis tomas) → `mezcla_v003.py`.
+- Misma música, mismos 39 efectos y mismos tiempos. En la voz en off, los efectos bajan 3 dB; la música baja 1 dB más mientras se habla en todo el vídeo.
+- Medido con DNSMOS (0–5) en ese tramo, solo voz: fondo 2,31 → 4,14; global 2,37 → 3,26. Transcripción de la mezcla: todas las palabras del guion.
+- Desfase de la voz con la imagen: 27 ms → 7 ms.
+- Imagen: la misma de la v002, copiada sin recomprimir (`-c:v copy`, mismo MD5); audio AAC a 320 kb/s. check: 0 errores.
+- Render `04_versiones/v003.mp4`: 1080×1920, 27,43 s, 83 MB, −12,4 LUFS, pico −3,2 dBFS.
