@@ -87,3 +87,19 @@
   música 1 dB más baja mientras habla. Tramo hablado −11,7 LUFS (antes −13,6).
 - Imagen igual que la v001 (`construir_v002.py` solo cambia el audio). check: 0 errores.
 - Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~27 Mbps, 27,97 s, −12,2 LUFS, pico −3,0 dBFS.
+
+## v003 (28-12-2026) — en revisión
+- Correcciones del cliente: «Seg 0:15 cambiar los audífonos por el mando de consola, igual en el Seg 0:18»; «Del Seg 0:17 al Seg 0:22 mejorar
+  la calidad de la voz, mejorando los iconos no tan básicos».
+- **Mando de consola** en lugar de los audífonos: foto del centro (0:14–0:16) y artículos protegidos (0:17–0:20).
+- **Iconos en 3D de verdad**, modelados por código en Blender con la paleta de marca (`02_recursos/3d/`: `piezas.py`, `escenas.py`, `pantallas.cjs`,
+  `montar.py`; sin modelos de terceros): celular, mando, cámara, laptop, escudo, corazón y bóveda.
+  - 0:17–0:21: los tres artículos entran girando y flotan dentro del hexágono; escudo 3D arriba; la bóveda se abre, los guarda en la balda, cierra la puerta,
+    gira la rueda y enciende la luz lima en «seguro».
+  - 0:21: la puerta a pantalla completa y su rueda también son 3D. 0:21–0:23: medallas de escudo y corazón en 3D.
+  - 0:14–0:16: las tres fotos son fotos de estudio de esos mismos objetos. 0:05–0:06 (campana de cristal): los mismos objetos, para que el estilo sea uno solo.
+  - Las pantallas no llevan cifras ni datos: solo el logo e iconos.
+- **Voz** (`limpiar_v003.py` con DPDFNet-8 48 kHz, Apache 2.0 → `voz_v003.py` → `mezcla_v003.py`): sin viento en la voz en off de 0:16–0:21 y más clara en todo el vídeo.
+  Medida automática (DNSMOS) de ese tramo: global 2,11 → 2,71 y fondo 1,92 → 3,13.
+- Sin cambios: tiempos, textos, transiciones, música, los 50 efectos (3 dB más bajos solo bajo las dos voces en off) e imagen de cierre.
+- check: 0 errores; avisos aceptados, los mismos de la v001 y la v002.

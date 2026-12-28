@@ -571,7 +571,7 @@ comp6("s2", D[2], f"""
       <div class="lgw" id="s2-lg" style="top:720px" data-layout-allow-overlap><div class="lgc"><img src="{LOGO}" alt="Prestaclick"><div class="brillo"></div></div></div>
       {tt("s2-b", "cuidamos tus", "artículos", 230, 160)}
       <div class="apoyo" id="s2-som" style="left:170px;top:1205px;width:740px;height:74px;z-index:6" data-layout-allow-overlap></div>
-      {capa3d("s2-obj", "articulos_s2", 110, 890, 860, 440, 40, 40, 7)}
+      {capa3d("s2-obj", "articulos_s2", 146, 916, 860, 440, 40, 40, 7, 0.9)}
       {cloche}
       {tt("s2-c", "y te damos las", "herramientas", 230, 130)}
       <div class="tel" id="s2-tel" data-layout-allow-overlap><div class="pant"><div class="isla"></div>

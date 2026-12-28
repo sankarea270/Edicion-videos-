@@ -132,12 +132,13 @@ def _escudo(w, h, n=16):
     a = (0, h * .5); d = (w / 2, h * .32); e = (0, -h * .5); q(a, (w * .22, h * .34), d); q(d, (w * .52, -h * .24), e); q(e, (-w * .52, -h * .24), (-w / 2, h * .32)); q((-w / 2, h * .32), (-w * .22, h * .34), a); return P[::-1]
 def escudo(M, padre=None):
     g = nulo("escudo", padre); perfil(_escudo(1.9, 2.24), .42, .12, M["lima"], g, res=8); perfil(_escudo(1.46, 1.74), .2, .05, M["azul"], g, (0, -.17, 0)); barra((-.36, -.32, -.02), (-.08, -.32, -.32), .1, M["blanco"], g); barra((-.08, -.32, -.32), (.42, -.32, .34), .1, M["blanco"], g); return g
-def _corazon(k, n=64):
-    P = []
-    for i in range(n): a = 2 * math.pi * i / n; P.append((k * 16 * math.sin(a) ** 3 / 17, k * (13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a) + 2.4) / 17))
-    return P[::-1]
+def _corazon(k):
+    """Corazón de media altura k, con curvas y la punta redondeada (sin vértice, que deforma el bisel)."""
+    def bez(a, b, c, d, n=22): return [tuple((1 - t) ** 3 * a[q] + 3 * t * (1 - t) ** 2 * b[q] + 3 * t * t * (1 - t) * c[q] + t ** 3 * d[q] for q in (0, 1)) for t in (i / n for i in range(n))]
+    D = bez((0, .56), (.16, .98), (1.06, 1.02), (1.06, .28)) + bez((1.06, .28), (1.06, -.26), (.44, -.62), (.13, -.93)) + bez((.13, -.93), (.06, -1.), (.03, -1.), (0, -1.), 8) + [(0, -1.)]
+    return [(x * k, z * k) for x, z in D + [(-x, z) for x, z in D[1:-1][::-1]]][::-1]
 def corazon(M, padre=None):
-    g = nulo("corazon", padre); perfil(_corazon(1.16), .46, .13, M["lima"], g, res=8); perfil(_corazon(.84), .24, .06, M["azul"], g, (0, -.17, .02)); barra((-.36, -.34, .02), (-.08, -.34, -.27), .1, M["blanco"], g); barra((-.08, -.34, -.27), (.42, -.34, .36), .1, M["blanco"], g); return g
+    g = nulo("corazon", padre); perfil(_corazon(1.1), .44, .11, M["lima"], g, res=8); perfil(_corazon(.82), .22, .05, M["azul"], g, (0, -.17, .02)); barra((-.36, -.34, .02), (-.08, -.34, -.27), .1, M["blanco"], g); barra((-.08, -.34, -.27), (.42, -.34, .36), .1, M["blanco"], g); return g
 def rueda(M, padre=None, R=1.15):
     g = nulo("rueda", padre); aro(R * .8, .085, M["cromo"], g, (0, -.2, 0)); disco(.33, .34, M["navy"], g, (0, -.16, 0), bev=.07); disco(.17, .12, M["lima"], g, (0, -.36, 0), bev=.04); aro(.33, .03, M["cromo"], g, (0, -.3, 0))
     for k in range(4): a = math.pi / 4 + k * math.pi / 2; c, s = math.cos(a), math.sin(a); barra((.2 * c, -.2, .2 * s), (R * c, -.2, R * s), .075, M["cromo"], g); bola(.17, M["lima"], g, (R * c, -.2, R * s))

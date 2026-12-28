@@ -50,8 +50,9 @@ if que == "escudo":      # insignia: gira al entrar (local 1,78) y se queda viva
     for f in range(*(num or [53, 97])): t = f / 30; k = ac(t, 1.78, .5); e.scale = (max(1e-4, rebote(ac(t, 1.78, .36), 1.8)),) * 3; e.rotation_euler = (0, 0, -5.6 * (1 - sale(k)) + .32 * math.sin((t - 1.9) * 2.6)); guarda(s, "escudo", f)
 if que == "medallas":      # S6: escudo (local 0,24) y corazón (local 1,16), con el mismo giro de entrada
     for n, t0, f0, f1 in (("medalla1", .24, 7, 58), ("medalla2", 1.16, 34, 58)):
+        if num and str(num[0]) != n[-1]: continue
         s = escena(420, 420, 30); M = paleta(); camara_vista((0, -14, .6), (0, 0, 0), 3.1); luz((-6, -9, 7), (0, 0, 0), 900, 5); luz((7, -6, 2), (0, 0, 0), 350, 4, (.8, .87, 1)); luz((2, 6, 6), (0, 0, 0), 700, 4); e = (escudo if n == "medalla1" else corazon)(M)
-        for f in range(f0, f1): t = f / 30; e.scale = (max(1e-4, rebote(ac(t, t0, .36), 1.8)),) * 3; e.rotation_euler = (0, 0, -5.6 * (1 - sale(ac(t, t0, .5))) + .32 * math.sin((t - t0 - .1) * 2.6)); guarda(s, n, f)
+        for f in range(f0, f1, 23 if PREV else 1): t = f / 30; e.scale = (max(1e-4, rebote(ac(t, t0, .36), 1.8)),) * 3; e.rotation_euler = (0, 0, -5.6 * (1 - sale(ac(t, t0, .5))) + .32 * math.sin((t - t0 - .1) * 2.6)); guarda(s, n, f)
 if que == "fotos":
     for n, fondo, piso in (("celular", "#DEF989", "#cfee78"), ("mando", "#2f56ff", "#1d46ff"), ("camara", "#CAD2F8", "#b9c4f7")):
         s = escena(820, 820, 40, transp=False); M = paleta(); camara_vista((0, -15, 2.4), (0, 0, -.05), 3.9 if n != "celular" else 4.3); luz((-6, -8, 9), (0, 0, 0), 620, 4); luz((7, -6, 3), (0, 0, 0), 200, 4, (.85, .9, 1)); luz((3, 4, 7), (0, 0, 0), 190, 3); s.world.node_tree.nodes['Background'].inputs[1].default_value = .42
