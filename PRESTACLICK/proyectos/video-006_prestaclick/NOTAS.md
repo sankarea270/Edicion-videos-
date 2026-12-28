@@ -103,3 +103,5 @@
   Medida automática (DNSMOS) de ese tramo: global 2,11 → 2,71 y fondo 1,92 → 3,13.
 - Sin cambios: tiempos, textos, transiciones, música, los 50 efectos (3 dB más bajos solo bajo las dos voces en off) e imagen de cierre.
 - check: 0 errores; avisos aceptados, los mismos de la v001 y la v002.
+- Render `04_versiones/v003.mp4` (`--quality delivery --crf 12`): 1080×1920, 30 fps, 839 fotogramas, 27,97 s, 99 MB (~28 Mbps), −12,6 LUFS, pico −3,1 dBFS.
+  Los tramos no tocados son iguales a la v002 (solo ruido de compresión). Fotogramas de control en `05_revision/render_v003.jpg`.
