@@ -3,7 +3,16 @@
 Vídeo hecho de nuevo (no es una corrección del montaje anterior). El presentador y su voz salen solo de las tomas colorizadas que pasó
 el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo anterior solo se reutilizan tomas de apoyo y tipografía, con su permiso.
 
-**ESTADO: v003 aprobada por el usuario el 23-12-2026 y copiada a `entregas/`.**
+**ESTADO: v003 aprobada el 23-12-2026 (en `entregas/`). v004 con correcciones del 28-12-2026, en revisión.**
+
+## v004 (28-12-2026) · 60,4 s
+| Pedido | Cómo quedó |
+|---|---|
+| 0:02–0:04, «meses» y «nadie» no detectan bien la cabeza | Recorte nuevo de la toma 1 (`silueta_fina.py`: birefnet-portrait sobre cabeza y hombros, flujo óptico entre fotogramas, borde sin el color del fondo). Además, «meses» pasa de 305 a 250 px y «nadie» de 360 a 280 px, más arriba: solo rozan el pelo |
+| 0:08–0:09, cambiar las fotos en negro | Las tres fotos «malas» del usuario (28-12-2026) a todo color, sin filtro: fachada → casa → cuarto; la línea convierte el cuarto en la sala buena. Se recortaron los márgenes blancos, el coche con matrícula y los rótulos ajenos (`fotos_v004.py`) |
+| 2 s más de imagen de cierre | 54,1–60,4 s; la música sigue y se apaga al final (`mezcla_v004.py`; voz, efectos y niveles iguales) |
+
+Todo lo demás, igual que la v003. Generador: `construir_v004.py`.
 
 ## v003 (23-12-2026)
 Sobre la v002: «está perfecto, solo cambia las fotos o vídeos del carrusel por otros de terrenos o casas con vista de su área».
@@ -29,5 +38,5 @@ Todo lo demás, igual que la v002 (misma mezcla). Generador: `construir_v003.py`
 
 ## Regenerar (los clips a 1620×2880 y las siluetas no van a git por tamaño)
 1. `00_fuente/*_color_1080.mov`: copias a 1080 de los brutos. 2. `python3 montar.py`
-3. `python3 02_recursos/imagenes/silueta.py` (T1V1 0–198, T3V1 40–120, T6V1 0–110)
-4. `python3 02_recursos/audio/mezcla_v001.py` 5. en `03_escenas/reel`: `python3 construir_v003.py`, check, render `--quality delivery --crf 12`
+3. `python3 02_recursos/imagenes/silueta.py` (T3V1 40–120, T6V1 0–110) y, para la toma 1, `silueta_fina.py mascaras CARPETA` (unos 16 min) y `silueta_fina.py montar CARPETA`
+4. `python3 02_recursos/audio/mezcla_v004.py` 5. en `03_escenas/reel`: `python3 construir_v004.py`, check, render `--quality delivery --crf 12`

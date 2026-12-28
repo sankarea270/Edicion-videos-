@@ -6,3 +6,4 @@
   Descarga: https://assets.mixkit.co/videos/<id>/<id>-720.mp4 (41397 en 1080) a `02_recursos/broll/aereas/`.
 - Efectos de sonido: biblioteca «SFX 1» y los del usuario (`../video-001_material-v1/02_recursos/audio`).
 - Tipografía: Inter Tight (SIL OFL). Animación: GSAP.
+- Fotos «malas» v004 (fachada, casa, cuarto): del usuario, 28-12-2026 (`Foto Mal 1`, `Fotos Mal 2` y `3`, Google Drive). Originales en `02_recursos/imagenes/usuario_v004/` (no van a git: se ve la matrícula de un coche); en git, los recortes `assets/img/mal1–3.jpg`.
