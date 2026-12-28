@@ -112,9 +112,12 @@
     .ondas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
     .ondas b { position: absolute; display: block; left: -960px; top: -200px; width: 3000px; height: 3000px; border-radius: 50%; transform: scale(0); }
     /* transición 5 · puerta de bóveda a pantalla completa */
-    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0;
-      background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%); box-shadow: inset 0 0 0 26px #0a1d8f, inset 0 0 0 34px rgba(202,210,248,.35); }
-    .puertaG svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0; background: #002BE8 url("assets/img/puerta3d.jpg") center / 1080px 1920px no-repeat; }
+    .puertaG img { position: absolute; left: 140px; top: 560px; width: 800px; height: 800px; }
+    .c3d { position: absolute; }
+    .c3d video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+    .apoyo { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(0,6,40,.85), rgba(0,6,40,.45) 55%, rgba(0,6,40,0)); }
+    .halo3 { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(110,146,255,.75), rgba(70,110,255,.32) 55%, rgba(0,43,232,0)); }
     .sombraP { position: absolute; inset: 0; z-index: 39; pointer-events: none; opacity: 0; background: #021242; }
     /* transición 6 · franjas diagonales */
     .franjas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
@@ -179,33 +182,14 @@
       box-shadow: 0 24px 46px rgba(2,18,66,.42); }
     .foto .img { position: absolute; left: 18px; top: 18px; width: 264px; height: 264px; border-radius: 6px; overflow: hidden;
       background: radial-gradient(circle at 50% 40%, #ffffff, #e4e9ff 60%, #CAD2F8); }
-    .foto .img svg { position: absolute; left: 32px; top: 32px; width: 200px; height: 200px; overflow: visible; }
+    .foto .img img { position: absolute; left: 0; top: 0; width: 264px; height: 264px; }
     .foto .pie { position: absolute; left: 30px; bottom: 30px; width: 150px; height: 14px; border-radius: 7px; background: #CAD2F8; }
     .destello { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: radial-gradient(60% 40% at 50% 70%, #ffffff, rgba(255,255,255,.7) 40%, rgba(255,255,255,0) 80%); }
     /* S5 · escudo hexagonal de panal */
     svg.hexa { position: absolute; left: 90px; top: 700px; width: 900px; height: 800px; z-index: 8; overflow: visible; pointer-events: none; }
-    .escu { position: absolute; left: 455px; top: 640px; width: 170px; height: 170px; border-radius: 50%; z-index: 10; opacity: 0;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 20px 40px rgba(0,6,40,.5); }
-    .escu svg { position: absolute; left: 35px; top: 35px; width: 100px; height: 100px; overflow: visible; }
-    .escu svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     svg.chispa { position: absolute; width: 90px; height: 90px; z-index: 11; opacity: 0; overflow: visible; }
-    /* S5 · bóveda */
-    .boveda { position: absolute; left: 240px; top: 880px; width: 600px; height: 600px; z-index: 6; opacity: 0; }
-    .boveda .cuerpo { position: absolute; inset: 0; border-radius: 64px; background: linear-gradient(160deg, #2a3f8f, #021242 70%);
-      box-shadow: inset 0 6px 0 rgba(255,255,255,.18), 0 40px 70px rgba(0,6,40,.55); }
-    .boveda .hueco { position: absolute; left: 60px; top: 60px; width: 480px; height: 480px; border-radius: 42px;
-      background: radial-gradient(circle at 50% 45%, #0b2a9e, #020a2e 75%); box-shadow: inset 0 0 40px rgba(0,0,0,.6); }
-    .boveda .pata { position: absolute; bottom: -34px; width: 90px; height: 40px; border-radius: 0 0 16px 16px; background: #021242; }
-    .puerta { position: absolute; left: 300px; top: 940px; width: 480px; height: 480px; z-index: 8; opacity: 0; }
-    .puerta .hoja { position: absolute; inset: 0; border-radius: 42px; background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%);
-      box-shadow: inset 0 0 0 14px #0a1d8f, inset 0 0 0 18px rgba(202,210,248,.35), 0 20px 40px rgba(0,6,40,.45); }
-    .puerta svg { position: absolute; inset: 0; width: 480px; height: 480px; overflow: visible; }
     /* S6 · medallas */
     .med { position: absolute; width: 250px; height: 250px; z-index: 9; opacity: 0; }
-    .med .dis { position: absolute; left: 25px; top: 25px; width: 200px; height: 200px; border-radius: 50%;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 22px 40px rgba(2,18,66,.5); }
-    .med .dis svg { position: absolute; left: 45px; top: 45px; width: 110px; height: 110px; overflow: visible; }
-    .med .dis svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     .med svg.orb { position: absolute; inset: 0; width: 250px; height: 250px; overflow: visible; }
     .med svg.orb circle { fill: none; stroke: #fff; stroke-width: 6; stroke-dasharray: 4 18; stroke-linecap: round; filter: drop-shadow(0 2px 4px rgba(2,18,66,.6)); }
 
@@ -221,10 +205,10 @@
       <div class="lgr" id="s6-lgr" style="top:300px" data-layout-allow-overlap></div>
       <div class="lgw" id="s6-lg" style="top:300px" data-layout-allow-overlap><div class="lgc"><img src="assets/img/logo-prestaclick_transparente.png" alt="Prestaclick"><div class="brillo"></div></div></div>
       <div class="sombrab" id="s6-sb" style="top:1060px;height:640px"></div>
-      <div class="med" id="s6-m1" style="left:70px;top:1150px" data-layout-allow-overlap><svg class="orb" viewBox="0 0 250 250"><circle cx="125" cy="125" r="120"/></svg><div class="dis"><svg viewBox="0 0 100 100"><path d="M50 8 L84 20 L84 46 C84 68 68 84 50 92 C32 84 16 68 16 46 L16 20 Z"/><path class="lima" d="M34 50 L46 62 L68 38"/></svg></div></div><div class="med" id="s6-m2" style="left:760px;top:1150px" data-layout-allow-overlap><svg class="orb" viewBox="0 0 250 250"><circle cx="125" cy="125" r="120"/></svg><div class="dis"><svg viewBox="0 0 100 100"><path d="M50 88 C22 70 8 52 8 34 C8 20 19 10 32 10 C40 10 46 14 50 20 C54 14 60 10 68 10 C81 10 92 20 92 34 C92 52 78 70 50 88 Z"/><path class="lima" d="M33 44 L45 56 L67 34"/></svg></div></div>
+      <div class="med" id="s6-m1" style="left:70px;top:1150px" data-layout-allow-overlap><svg class="orb" viewBox="0 0 250 250"><circle cx="125" cy="125" r="120"/></svg><div class="c3d" id="s6-m1-3" style="left:-5px;top:-5px;width:260px;height:260px;z-index:2" data-layout-allow-overlap data-layout-allow-overflow><video id="s6-m1-3v" class="clip" data-start="0.2333" data-duration="1.7" src="assets/video/escudo_s6.webm" data-hf-media-start-basis="local" data-layout-allow-occlusion muted playsinline></video></div></div><div class="med" id="s6-m2" style="left:760px;top:1150px" data-layout-allow-overlap><svg class="orb" viewBox="0 0 250 250"><circle cx="125" cy="125" r="120"/></svg><div class="c3d" id="s6-m2-3" style="left:-5px;top:-5px;width:260px;height:260px;z-index:2" data-layout-allow-overlap data-layout-allow-overflow><video id="s6-m2-3v" class="clip" data-start="1.1333" data-duration="0.8" src="assets/video/corazon_s6.webm" data-hf-media-start-basis="local" data-layout-allow-occlusion muted playsinline></video></div></div>
     </div>
     <div class="sombraP" id="s6-sp"></div>
-    <div class="puertaG" id="s6-pg" style="opacity:1"><svg viewBox="0 0 1080 1920"><circle cx="540" cy="960" r="276.0" fill="none" stroke="#0a1d8f" stroke-width="48.0"/><circle cx="540" cy="960" r="276.0" fill="none" stroke="#CAD2F8" stroke-opacity=".5" stroke-width="12.0"/><g id="s6-rg"><path d="M586.7 1006.7 L752.1 1172.1" stroke="#CAD2F8" stroke-width="33.0" stroke-linecap="round"/><circle cx="764.9" cy="1184.9" r="39.0" fill="#DEF989" stroke="#021242" stroke-width="12.0"/><path d="M493.3 1006.7 L327.9 1172.1" stroke="#CAD2F8" stroke-width="33.0" stroke-linecap="round"/><circle cx="315.1" cy="1184.9" r="39.0" fill="#DEF989" stroke="#021242" stroke-width="12.0"/><path d="M493.3 913.3 L327.9 747.9" stroke="#CAD2F8" stroke-width="33.0" stroke-linecap="round"/><circle cx="315.1" cy="735.1" r="39.0" fill="#DEF989" stroke="#021242" stroke-width="12.0"/><path d="M586.7 913.3 L752.1 747.9" stroke="#CAD2F8" stroke-width="33.0" stroke-linecap="round"/><circle cx="764.9" cy="735.1" r="39.0" fill="#DEF989" stroke="#021242" stroke-width="12.0"/><circle cx="540" cy="960" r="78.0" fill="#021242" stroke="#CAD2F8" stroke-width="15.0"/><circle cx="540" cy="960" r="30.0" fill="#DEF989"/></g></svg></div>
+    <div class="puertaG" id="s6-pg" style="opacity:1"><img id="s6-rg" src="assets/img/rueda3d.png" alt=""></div>
     <div class="franjas fuera" id="s6-fr" data-layout-allow-overlap data-layout-allow-occlusion><div class="in"><b style="top:-192px;background:#DEF989"></b><b style="top:192px;background:#002BE8"></b><b style="top:576px;background:#021242"></b><b style="top:960px;background:#CAD2F8"></b><b style="top:1344px;background:#002BE8"></b><b style="top:1728px;background:#DEF989"></b></div></div>
   </div>
   <script>
@@ -300,7 +284,7 @@
 
       // la puerta de la bóveda se abre (bisagra a la izquierda) y aparece ella
       tl.fromTo("#s6-pg", { rotationY: 0, transformPerspective: 1800, transformOrigin: "0% 50%" }, { transformOrigin: "0% 50%", rotationY: -100, duration: 0.55, ease: "power2.inOut", immediateRender: false }, 0.04);
-      tl.fromTo("#s6-rg", { rotation: 60, svgOrigin: "540 960" }, { svgOrigin: "540 960", rotation: 150, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
+      tl.fromTo("#s6-rg", { rotation: 60, transformOrigin: "50% 50%" }, { transformOrigin: "50% 50%", rotation: 150, duration: 0.3, ease: "power2.out", immediateRender: false }, 0);
       tl.fromTo("#s6-pg", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "none", immediateRender: false }, 0.52);
       tl.fromTo("#s6-sp", { opacity: 0.7 }, { opacity: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, 0.04);
       tl.fromTo("#s6-cam", { scale: 1.24, transformOrigin: "540px 640px" }, { transformOrigin: "540px 640px", scale: 1.12, duration: 0.6, ease: "expo.out", immediateRender: false }, 0);
@@ -310,8 +294,8 @@
       SM(tl, "#s6-b", 0.76); BG(tl, "#s6-b", 1.16, 0.03);
       SBIN(tl, "#s6-sb", 0.2);
       [["#s6-m1", 0.24], ["#s6-m2", 1.16]].forEach((m) => {
-        tl.fromTo(m[0], { opacity: 0, scale: 0, rotate: -90 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.45, ease: "back.out(1.9)", immediateRender: false }, m[1]);
-        tl.fromTo(m[0] + " .dis svg *", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.06, immediateRender: false }, m[1] + 0.1);
+        tl.fromTo(m[0], { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power1.out", immediateRender: false }, m[1]);
+        tl.fromTo(m[0] + " svg.orb", { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(1.9)", immediateRender: false }, m[1]);
         tl.fromTo(m[0] + " svg.orb", { rotate: 0 }, { rotate: 120, duration: 1.6, ease: "none", immediateRender: false }, m[1]); });
       OUT(tl, "#s6-a", 1.66); OUT(tl, "#s6-b", 1.68);
       tl.to(["#s6-m1", "#s6-m2"], { opacity: 0, scale: 0.6, filter: "blur(6px)", duration: 0.24, ease: "power2.in", stagger: 0.03 }, 1.66);

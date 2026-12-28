@@ -112,9 +112,12 @@
     .ondas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
     .ondas b { position: absolute; display: block; left: -960px; top: -200px; width: 3000px; height: 3000px; border-radius: 50%; transform: scale(0); }
     /* transición 5 · puerta de bóveda a pantalla completa */
-    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0;
-      background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%); box-shadow: inset 0 0 0 26px #0a1d8f, inset 0 0 0 34px rgba(202,210,248,.35); }
-    .puertaG svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0; background: #002BE8 url("assets/img/puerta3d.jpg") center / 1080px 1920px no-repeat; }
+    .puertaG img { position: absolute; left: 140px; top: 560px; width: 800px; height: 800px; }
+    .c3d { position: absolute; }
+    .c3d video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+    .apoyo { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(0,6,40,.85), rgba(0,6,40,.45) 55%, rgba(0,6,40,0)); }
+    .halo3 { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(110,146,255,.75), rgba(70,110,255,.32) 55%, rgba(0,43,232,0)); }
     .sombraP { position: absolute; inset: 0; z-index: 39; pointer-events: none; opacity: 0; background: #021242; }
     /* transición 6 · franjas diagonales */
     .franjas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
@@ -179,33 +182,14 @@
       box-shadow: 0 24px 46px rgba(2,18,66,.42); }
     .foto .img { position: absolute; left: 18px; top: 18px; width: 264px; height: 264px; border-radius: 6px; overflow: hidden;
       background: radial-gradient(circle at 50% 40%, #ffffff, #e4e9ff 60%, #CAD2F8); }
-    .foto .img svg { position: absolute; left: 32px; top: 32px; width: 200px; height: 200px; overflow: visible; }
+    .foto .img img { position: absolute; left: 0; top: 0; width: 264px; height: 264px; }
     .foto .pie { position: absolute; left: 30px; bottom: 30px; width: 150px; height: 14px; border-radius: 7px; background: #CAD2F8; }
     .destello { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: radial-gradient(60% 40% at 50% 70%, #ffffff, rgba(255,255,255,.7) 40%, rgba(255,255,255,0) 80%); }
     /* S5 · escudo hexagonal de panal */
     svg.hexa { position: absolute; left: 90px; top: 700px; width: 900px; height: 800px; z-index: 8; overflow: visible; pointer-events: none; }
-    .escu { position: absolute; left: 455px; top: 640px; width: 170px; height: 170px; border-radius: 50%; z-index: 10; opacity: 0;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 20px 40px rgba(0,6,40,.5); }
-    .escu svg { position: absolute; left: 35px; top: 35px; width: 100px; height: 100px; overflow: visible; }
-    .escu svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     svg.chispa { position: absolute; width: 90px; height: 90px; z-index: 11; opacity: 0; overflow: visible; }
-    /* S5 · bóveda */
-    .boveda { position: absolute; left: 240px; top: 880px; width: 600px; height: 600px; z-index: 6; opacity: 0; }
-    .boveda .cuerpo { position: absolute; inset: 0; border-radius: 64px; background: linear-gradient(160deg, #2a3f8f, #021242 70%);
-      box-shadow: inset 0 6px 0 rgba(255,255,255,.18), 0 40px 70px rgba(0,6,40,.55); }
-    .boveda .hueco { position: absolute; left: 60px; top: 60px; width: 480px; height: 480px; border-radius: 42px;
-      background: radial-gradient(circle at 50% 45%, #0b2a9e, #020a2e 75%); box-shadow: inset 0 0 40px rgba(0,0,0,.6); }
-    .boveda .pata { position: absolute; bottom: -34px; width: 90px; height: 40px; border-radius: 0 0 16px 16px; background: #021242; }
-    .puerta { position: absolute; left: 300px; top: 940px; width: 480px; height: 480px; z-index: 8; opacity: 0; }
-    .puerta .hoja { position: absolute; inset: 0; border-radius: 42px; background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%);
-      box-shadow: inset 0 0 0 14px #0a1d8f, inset 0 0 0 18px rgba(202,210,248,.35), 0 20px 40px rgba(0,6,40,.45); }
-    .puerta svg { position: absolute; inset: 0; width: 480px; height: 480px; overflow: visible; }
     /* S6 · medallas */
     .med { position: absolute; width: 250px; height: 250px; z-index: 9; opacity: 0; }
-    .med .dis { position: absolute; left: 25px; top: 25px; width: 200px; height: 200px; border-radius: 50%;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 22px 40px rgba(2,18,66,.5); }
-    .med .dis svg { position: absolute; left: 45px; top: 45px; width: 110px; height: 110px; overflow: visible; }
-    .med .dis svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     .med svg.orb { position: absolute; inset: 0; width: 250px; height: 250px; overflow: visible; }
     .med svg.orb circle { fill: none; stroke: #fff; stroke-width: 6; stroke-dasharray: 4 18; stroke-linecap: round; filter: drop-shadow(0 2px 4px rgba(2,18,66,.6)); }
 

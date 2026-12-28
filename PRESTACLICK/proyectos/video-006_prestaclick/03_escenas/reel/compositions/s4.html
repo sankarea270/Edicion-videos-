@@ -112,9 +112,12 @@
     .ondas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
     .ondas b { position: absolute; display: block; left: -960px; top: -200px; width: 3000px; height: 3000px; border-radius: 50%; transform: scale(0); }
     /* transición 5 · puerta de bóveda a pantalla completa */
-    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0;
-      background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%); box-shadow: inset 0 0 0 26px #0a1d8f, inset 0 0 0 34px rgba(202,210,248,.35); }
-    .puertaG svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    .puertaG { position: absolute; inset: 0; z-index: 40; pointer-events: none; opacity: 0; background: #002BE8 url("assets/img/puerta3d.jpg") center / 1080px 1920px no-repeat; }
+    .puertaG img { position: absolute; left: 140px; top: 560px; width: 800px; height: 800px; }
+    .c3d { position: absolute; }
+    .c3d video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+    .apoyo { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(0,6,40,.85), rgba(0,6,40,.45) 55%, rgba(0,6,40,0)); }
+    .halo3 { position: absolute; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(110,146,255,.75), rgba(70,110,255,.32) 55%, rgba(0,43,232,0)); }
     .sombraP { position: absolute; inset: 0; z-index: 39; pointer-events: none; opacity: 0; background: #021242; }
     /* transición 6 · franjas diagonales */
     .franjas { position: absolute; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
@@ -179,33 +182,14 @@
       box-shadow: 0 24px 46px rgba(2,18,66,.42); }
     .foto .img { position: absolute; left: 18px; top: 18px; width: 264px; height: 264px; border-radius: 6px; overflow: hidden;
       background: radial-gradient(circle at 50% 40%, #ffffff, #e4e9ff 60%, #CAD2F8); }
-    .foto .img svg { position: absolute; left: 32px; top: 32px; width: 200px; height: 200px; overflow: visible; }
+    .foto .img img { position: absolute; left: 0; top: 0; width: 264px; height: 264px; }
     .foto .pie { position: absolute; left: 30px; bottom: 30px; width: 150px; height: 14px; border-radius: 7px; background: #CAD2F8; }
     .destello { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: radial-gradient(60% 40% at 50% 70%, #ffffff, rgba(255,255,255,.7) 40%, rgba(255,255,255,0) 80%); }
     /* S5 · escudo hexagonal de panal */
     svg.hexa { position: absolute; left: 90px; top: 700px; width: 900px; height: 800px; z-index: 8; overflow: visible; pointer-events: none; }
-    .escu { position: absolute; left: 455px; top: 640px; width: 170px; height: 170px; border-radius: 50%; z-index: 10; opacity: 0;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 20px 40px rgba(0,6,40,.5); }
-    .escu svg { position: absolute; left: 35px; top: 35px; width: 100px; height: 100px; overflow: visible; }
-    .escu svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     svg.chispa { position: absolute; width: 90px; height: 90px; z-index: 11; opacity: 0; overflow: visible; }
-    /* S5 · bóveda */
-    .boveda { position: absolute; left: 240px; top: 880px; width: 600px; height: 600px; z-index: 6; opacity: 0; }
-    .boveda .cuerpo { position: absolute; inset: 0; border-radius: 64px; background: linear-gradient(160deg, #2a3f8f, #021242 70%);
-      box-shadow: inset 0 6px 0 rgba(255,255,255,.18), 0 40px 70px rgba(0,6,40,.55); }
-    .boveda .hueco { position: absolute; left: 60px; top: 60px; width: 480px; height: 480px; border-radius: 42px;
-      background: radial-gradient(circle at 50% 45%, #0b2a9e, #020a2e 75%); box-shadow: inset 0 0 40px rgba(0,0,0,.6); }
-    .boveda .pata { position: absolute; bottom: -34px; width: 90px; height: 40px; border-radius: 0 0 16px 16px; background: #021242; }
-    .puerta { position: absolute; left: 300px; top: 940px; width: 480px; height: 480px; z-index: 8; opacity: 0; }
-    .puerta .hoja { position: absolute; inset: 0; border-radius: 42px; background: linear-gradient(150deg, #3a63ff 0%, #002BE8 45%, #0a1d8f 100%);
-      box-shadow: inset 0 0 0 14px #0a1d8f, inset 0 0 0 18px rgba(202,210,248,.35), 0 20px 40px rgba(0,6,40,.45); }
-    .puerta svg { position: absolute; inset: 0; width: 480px; height: 480px; overflow: visible; }
     /* S6 · medallas */
     .med { position: absolute; width: 250px; height: 250px; z-index: 9; opacity: 0; }
-    .med .dis { position: absolute; left: 25px; top: 25px; width: 200px; height: 200px; border-radius: 50%;
-      background: radial-gradient(circle at 36% 30%, #f6ffd6, #DEF989 60%, #b9d968); box-shadow: 0 0 0 9px #021242, 0 22px 40px rgba(2,18,66,.5); }
-    .med .dis svg { position: absolute; left: 45px; top: 45px; width: 110px; height: 110px; overflow: visible; }
-    .med .dis svg * { fill: none; stroke: #021242; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
     .med svg.orb { position: absolute; inset: 0; width: 250px; height: 250px; overflow: visible; }
     .med svg.orb circle { fill: none; stroke: #fff; stroke-width: 6; stroke-dasharray: 4 18; stroke-linecap: round; filter: drop-shadow(0 2px 4px rgba(2,18,66,.6)); }
 
@@ -219,25 +203,7 @@
       <div class="tt ttx " id="s4-b" style="top:90px;z-index:8" data-layout-allow-overlap data-layout-allow-occlusion><div class="sm">y consulta</div><div class="bg" style="font-size:128px"><span class="bgw"><span class="c">f</span><span class="c">o</span><span class="c">t</span><span class="c">o</span><span class="c">g</span><span class="c">r</span><span class="c">a</span><span class="c">f</span><span class="c">í</span><span class="c">a</span><span class="c">s</span></span></div><div class="sm2">de tus artículos</div></div>
       <div class="sombrab" id="s4-sb" style="top:1060px;height:720px"></div>
       <div class="noti" id="s4-n1" style="top:1120px" data-layout-allow-overlap><div class="ic"><svg viewBox="0 0 100 100"><path d="M50 12 C32 12 24 26 24 42 L24 60 L14 74 L86 74 L76 60 L76 42 C76 26 68 12 50 12 Z"/><path class="lima" d="M40 82 C42 90 58 90 60 82"/></svg></div><div class="tx"><b>Recordatorio</b><i style="width:380px"></i></div><i class="pt"></i></div><div class="noti" id="s4-n2" style="top:1290px" data-layout-allow-overlap><div class="ic"><svg viewBox="0 0 100 100"><path d="M50 12 C32 12 24 26 24 42 L24 60 L14 74 L86 74 L76 60 L76 42 C76 26 68 12 50 12 Z"/><path class="lima" d="M40 82 C42 90 58 90 60 82"/></svg></div><div class="tx"><b>Recordatorio</b><i style="width:300px"></i></div><i class="pt"></i></div><div class="noti" id="s4-n3" style="top:1460px" data-layout-allow-overlap><div class="ic"><svg viewBox="0 0 100 100"><path d="M50 12 C32 12 24 26 24 42 L24 60 L14 74 L86 74 L76 60 L76 42 C76 26 68 12 50 12 Z"/><path class="lima" d="M40 82 C42 90 58 90 60 82"/></svg></div><div class="tx"><b>Recordatorio</b><i style="width:340px"></i></div><i class="pt"></i></div>
-      <div class="foto" id="s4-f1" data-layout-allow-overlap><div class="img"><svg viewBox="0 0 100 100" id="s4-f1-o"><defs>
-<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
-<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
-<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
-<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
-<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
-</defs><rect x="27" y="5" width="46" height="90" rx="11" style="fill:url(#gCuer)"/><rect x="31" y="11" width="38" height="76" rx="7" style="fill:url(#gPant)"/><rect x="43" y="14" width="14" height="4" rx="2" style="fill:#021242"/><rect x="36" y="26" width="12" height="12" rx="3" style="fill:#DEF989"/><rect x="52" y="26" width="12" height="12" rx="3" style="fill:#CAD2F8"/><rect x="36" y="42" width="12" height="12" rx="3" style="fill:#CAD2F8"/><rect x="52" y="42" width="12" height="12" rx="3" style="fill:#DEF989"/><rect x="36" y="64" width="28" height="14" rx="7" style="fill:#DEF989"/><path d="M33 13 L50 13 L33 50 Z" style="fill:#fff;opacity:.16"/></svg></div><i class="pie"></i></div><div class="foto" id="s4-f2" data-layout-allow-overlap><div class="img"><svg viewBox="0 0 100 100" id="s4-f2-o"><defs>
-<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
-<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
-<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
-<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
-<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
-</defs><path d="M17 60 L17 50 C17 28 32 13 50 13 C68 13 83 28 83 50 L83 60" style="fill:none;stroke:url(#gNavy);stroke-width:8;stroke-linecap:round"/><rect x="7" y="52" width="24" height="38" rx="11" style="fill:url(#gNavy)"/><rect x="69" y="52" width="24" height="38" rx="11" style="fill:url(#gNavy)"/><rect x="22" y="56" width="10" height="30" rx="5" style="fill:#002BE8"/><rect x="68" y="56" width="10" height="30" rx="5" style="fill:#002BE8"/><rect x="11" y="58" width="5" height="16" rx="2.5" style="fill:#fff;opacity:.35"/><rect x="73" y="58" width="5" height="16" rx="2.5" style="fill:#fff;opacity:.35"/></svg></div><i class="pie"></i></div><div class="foto" id="s4-f3" data-layout-allow-overlap><div class="img"><svg viewBox="0 0 100 100" id="s4-f3-o"><defs>
-<linearGradient id="gPant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7bff"/><stop offset="1" stop-color="#0a1f8f"/></linearGradient>
-<linearGradient id="gCuer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd7fa"/></linearGradient>
-<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22357a"/><stop offset="1" stop-color="#021242"/></linearGradient>
-<linearGradient id="gBase" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edff"/><stop offset="1" stop-color="#9aa8e6"/></linearGradient>
-<radialGradient id="gLente" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#6d8cff"/><stop offset=".55" stop-color="#0a1f8f"/><stop offset="1" stop-color="#020a30"/></radialGradient>
-</defs><path d="M36 28 L41 18 Q42 16 45 16 L57 16 Q60 16 61 18 L66 28 Z" style="fill:url(#gBase)"/><rect x="8" y="26" width="84" height="60" rx="12" style="fill:url(#gCuer)"/><rect x="8" y="44" width="84" height="26" style="fill:#CAD2F8;opacity:.6"/><circle cx="50" cy="57" r="22" style="fill:url(#gNavy)"/><circle cx="50" cy="57" r="16" style="fill:url(#gLente)"/><circle cx="44" cy="51" r="4.5" style="fill:#fff;opacity:.85"/><circle cx="56" cy="63" r="2" style="fill:#fff;opacity:.5"/><rect x="72" y="32" width="12" height="7" rx="3" style="fill:#DEF989"/><circle cx="19" cy="36" r="4" style="fill:#002BE8"/></svg></div><i class="pie"></i></div>
+      <div class="foto" id="s4-f1" data-layout-allow-overlap><div class="img"><img id="s4-f1-o" src="assets/img/foto_celular.jpg" alt="" data-layout-allow-overflow></div><i class="pie"></i></div><div class="foto" id="s4-f2" data-layout-allow-overlap><div class="img"><img id="s4-f2-o" src="assets/img/foto_mando.jpg" alt="" data-layout-allow-overflow></div><i class="pie"></i></div><div class="foto" id="s4-f3" data-layout-allow-overlap><div class="img"><img id="s4-f3-o" src="assets/img/foto_camara.jpg" alt="" data-layout-allow-overflow></div><i class="pie"></i></div>
     </div>
     <div class="destello" id="s4-des"></div>
     <svg class="diaf" id="s4-ap" viewBox="0 0 1080 1920" data-layout-allow-overlap data-layout-allow-occlusion><g class="g"><polygon id="s4-ap-h0" points="540.0,960.0 540.0,960.0 4177.3,3060.0 4177.3,-1140.0" fill="#002BE8"/><polygon id="s4-ap-h1" points="540.0,960.0 540.0,960.0 540.0,5160.0 4177.3,3060.0" fill="#021242"/><polygon id="s4-ap-h2" points="540.0,960.0 540.0,960.0 -3097.3,3060.0 540.0,5160.0" fill="#002BE8"/><polygon id="s4-ap-h3" points="540.0,960.0 540.0,960.0 -3097.3,-1140.0 -3097.3,3060.0" fill="#021242"/><polygon id="s4-ap-h4" points="540.0,960.0 540.0,960.0 540.0,-3240.0 -3097.3,-1140.0" fill="#002BE8"/><polygon id="s4-ap-h5" points="540.0,960.0 540.0,960.0 4177.3,-1140.0 540.0,-3240.0" fill="#021242"/></g></svg>
