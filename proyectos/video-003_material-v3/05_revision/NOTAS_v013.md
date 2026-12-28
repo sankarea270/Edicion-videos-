@@ -11,3 +11,8 @@ Parte de la **v012** (`VIDEO_03_FINAL.mp4`, enviado por el usuario). Pidió «so
 Todo lo demás, igual que la v012: tomas, textos, tiempos, voz, música y efectos de sonido (el audio es idéntico hasta 31,4 s, donde antes empezaba a apagarse la música).
 
 Generadores: `03_escenas/reel/construir_v013.py`, `02_recursos/audio/mezcla_v014.py`, `02_recursos/3d/` (ver `FUENTE.md`).
+
+## Render y control
+`04_versiones/v013.mp4`: 1080×1920, 30 fps, 1038 fotogramas, 34,6 s, 115 MB (crf 12), −12,6 LUFS, pico −2,2 dBFS. Enviada el 28-12-2026.
+Frente a la v012, la imagen solo cambia en 7,7–9,0 s (casa), 14,7–19,4 s (celular y tarjeta), 22,9–24,3 s (monedas) y desde 29,1 s (cierre); el resto son los mismos fotogramas y el mismo color.
+Check: 0 errores en los momentos cambiados. En el muestreo por defecto salen 2 avisos de contraste a 1,92 s («¿sabías que puedes» 2,66:1 y «simplemente» 2,44:1): son textos de la v012 que no se pidió tocar. Captura: `render_v013.jpg`.
