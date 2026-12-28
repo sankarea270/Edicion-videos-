@@ -24,10 +24,9 @@
     /* Destello de transición entre tomas */
     .flash { position: absolute; inset: 0; z-index: 30; pointer-events: none; opacity: 0;
       background: radial-gradient(70% 55% at 50% 42%, rgba(255,255,255,.95), rgba(190,255,215,.45) 45%, rgba(35,167,79,0) 80%); }
-    /* Iconos de línea que se dibujan (referencia 6) */
-    .ico { position: absolute; overflow: visible; opacity: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); }
-    .ico path, .ico circle, .ico rect, .ico line { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
-    .ico .acc { stroke: #3fd277; }
+    /* Iconos 3D (vídeo con transparencia) */
+    .i3d { position: absolute; opacity: 0; filter: drop-shadow(0 20px 26px rgba(0,0,0,.34)) drop-shadow(0 3px 6px rgba(0,0,0,.22)); }
+    .i3d video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
     /* Toma de apoyo: tarjeta flotante sobre la misma toma desenfocada */
     .bk { position: absolute; inset: 0; opacity: 0; z-index: 6; }
     .bk-bg { position: absolute; inset: 0; overflow: hidden; }
@@ -41,7 +40,7 @@
   </style>
   <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
 
-    <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-habita-usuario.png" alt="Habita.pe · Vende rápido, compra inteligente · 917 442 678 · www.habita.pe">
+    <img id="s7-img" data-layout-allow-overflow src="assets/img/cierre-habita-oficial.png" alt="Habita.pe · Vende rápido, compra inteligente · 928 240 004 / 917 442 678 · www.habita.pe">
     <div class="flash" id="s7-fl"></div>
   </div>
   <script>
@@ -55,10 +54,8 @@
         { opacity: 1, y: 0, scaleX: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, t);
       const GLOW = (tl, sel, t, d = 1.2) => { tl.fromTo(sel, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false }, t);
         tl.to(sel, { opacity: 0, duration: 0.3 }, t + d); };
-      // Dibuja un icono de línea (stroke-dashoffset)
-      const DRAW = (tl, sel, t, d = 0.55) => { tl.set(sel, { opacity: 1 }, t);
-        tl.fromTo(sel + " .dr", { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: d, ease: "power2.inOut", stagger: 0.08, immediateRender: false }, t);
-        tl.fromTo(sel, { scale: 0.85, rotate: -8 }, { scale: 1, rotate: 0, duration: 0.5, ease: "back.out(1.7)", immediateRender: false }, t); };
+      // Icono 3D: la aparición con muelle ya va en el render; aquí solo se enciende
+      const ON3D = (tl, sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none", immediateRender: false }, t);
       // Transición de entrada a cada toma: zoom con desenfoque + destello
       const ENTER = (tl, cams, flash, o = "540px 700px", s0 = 1.0) => {
         tl.fromTo(cams, { scale: s0 + 0.14, filter: "blur(16px)", transformOrigin: o }, { scale: s0, filter: "blur(0px)", duration: 0.34, ease: "expo.out", immediateRender: false }, 0);
@@ -70,7 +67,7 @@
         tl.fromTo(sel + " .bk-card video", { scale: 1.12 }, { scale: 1.0, duration: 2.6, ease: "none", immediateRender: false }, t); };
 
       tl.fromTo("#s7-img", { scale: 1.14, filter: "blur(16px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0);
-      tl.to("#s7-img", { scale: 1.035, duration: 3.5 - 0.45, ease: "none" }, 0.45);
+      tl.to("#s7-img", { scale: 1.035, duration: 5.5 - 0.45, ease: "none" }, 0.45);
       tl.fromTo("#s7-fl", { opacity: 0.9 }, { opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 0);
       window.__timelines["s7"] = tl;
     })();
