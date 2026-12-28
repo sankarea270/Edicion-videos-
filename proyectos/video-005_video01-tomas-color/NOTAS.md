@@ -13,6 +13,7 @@ el usuario el 22-12-2026 (`brutos/video-001_tomas-colorizadas/`). Del trabajo an
 | 2 s más de imagen de cierre | 54,1–60,4 s; la música sigue y se apaga al final (`mezcla_v004.py`; voz, efectos y niveles iguales) |
 
 Todo lo demás, igual que la v003. Generador: `construir_v004.py`.
+Render: `04_versiones/v004.mp4` (194 MB, 1812 fotogramas, −13,8 LUFS, pico −1,2 dBFS). Enviada el 28-12-2026. Control: check 0 errores; 10,0–55,6 s sin cambios frente a la v003; audio idéntico hasta 56,5 s. Capturas: `05_revision/render_v004.jpg` y `pelo_v004.jpg`.
 
 ## v003 (23-12-2026)
 Sobre la v002: «está perfecto, solo cambia las fotos o vídeos del carrusel por otros de terrenos o casas con vista de su área».
