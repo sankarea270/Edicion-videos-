@@ -82,3 +82,10 @@ HIGH-ACADEMY/proyectos/video-005_high-academy/02_recursos/audio/T*_48k.wav
 # canciones comerciales del cliente: el repositorio es público, no se suben
 HIGH-ACADEMY/proyectos/video-005_high-academy/02_recursos/audio/*.m4a
 HIGH-ACADEMY/proyectos/video-005_high-academy/02_recursos/broll/*.mp4
+
+# Vídeo 4 v003: clips a máxima calidad, siluetas y audio sin comprimir (se regeneran con montar_v003.py, silueta_v003.py, limpiar_v003.py, voz_v003.py y mezcla_v003.py)
+proyectos/video-004_material-v4/03_escenas/reel/assets/video/T?.mp4
+proyectos/video-004_material-v4/03_escenas/reel/assets/video/T?_sil.webm
+proyectos/video-004_material-v4/03_escenas/reel/assets/audio/*_v003.wav
+proyectos/video-004_material-v4/02_recursos/audio/limpia/
+proyectos/video-004_material-v4/02_recursos/audio/v3_seg*.wav
