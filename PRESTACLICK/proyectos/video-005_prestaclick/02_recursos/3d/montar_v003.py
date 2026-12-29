@@ -16,6 +16,10 @@ def alisa(i):
     q = cv2.GaussianBlur(cv2.dilate(m, np.ones((3, 3), np.uint8)), (0, 0), .8)[..., None]; o = p * (1 - q) + g * q; a = o[..., 3:]; return np.dstack([np.clip(o[..., :3] * 255 / np.maximum(a, 1), 0, 255), np.clip(a, 0, 255)]).round().astype(np.uint8)
 def lee(p, w, h):
     i = cv2.imread(str(p), -1); t = p.with_suffix(".txt"); x, y = map(int, t.read_text().split()) if t.exists() else (0, 0); o = np.zeros((h, w, 4), np.uint8); i = alisa(i[:h - y, :w - x]); o[y:y + i.shape[0], x:x + i.shape[1]] = i; return o
+def sombra(i):
+    """torres: la sombra del suelo (negra y semitransparente) se funde hacia los bordes y no recibe el color de las monedas."""
+    h, w = i.shape[:2]; a = i[..., 3].astype(np.float32) / 255; y, x = np.mgrid[0:h, 0:w]; m = np.clip(np.minimum(x, w - 1 - x) / 70, 0, 1) * np.clip((h - 1 - y) / 80, 0, 1); k = np.clip((i[..., :3].max(-1).astype(np.float32) * a - 10) / 26, 0, 1); a = a * k + np.clip((a - .05) / .95, 0, 1) * .8 * m * (1 - k)
+    c = i[..., :3].astype(np.float32); c[a < .015] = (40, 12, 2); return np.dstack([c, a * 255]).round().clip(0, 255).astype(np.uint8)
 def suelo(i, f, ref=690):
     k, z, cx, cy = CAM[min(f, 713)]; _, zr, xr, yr = CAM[ref]; s = z / zr; tx = 540 + (xr - cx) * z - 540 * s; ty = 960 + (yr - cy) * z - 960 * s; p = i.astype(np.float32); p[..., :3] *= p[..., 3:] / 255      # el recuadro empieza en y = 700
     p = cv2.warpAffine(p, np.float32([[s, 0, tx], [0, s, ty + 700 * s - 700]]), (i.shape[1], i.shape[0]), flags=cv2.INTER_CUBIC); a = np.clip(p[..., 3:], 0, 255); return np.dstack([np.clip(p[..., :3] * 255 / np.maximum(a, 1), 0, 255), a]).round().astype(np.uint8)
@@ -28,6 +32,6 @@ for d in A[1:] or N:
         if not ok and not (PR or (d == "torres" and f > 700)): sys.exit(f"falta {p}")
         u = p if ok else u
         if u is None: dat = bytes(w * h * 4)
-        elif u != ant or d == "torres": i = lee(u, w, h); dat = sangra(suelo(i, f) if d == "torres" else i).tobytes(); ant = u
+        elif u != ant or d == "torres": i = lee(u, w, h); dat = (suelo(sombra(i), f) if d == "torres" else sangra(i)).tobytes(); ant = u
         c.stdin.write(dat)
     c.stdin.close(); assert c.wait() == 0; print("ok", d, a, b, flush=True)
