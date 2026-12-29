@@ -47,8 +47,8 @@ html = f"""<!doctype html>
   .vd .i {{ background: linear-gradient(180deg, #8df5b6 0%, #45d985 45%, #1fae57 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none;
     padding: .06em .05em .2em 0; margin: -.06em -.05em -.2em 0; filter: drop-shadow(0 8px 20px rgba(2,14,8,.42)); }}
   .os {{ color: #0b2415; }} .os.sm, .os .i {{ text-shadow: none; }} .vo {{ color: #14803d; }} .vo .i {{ text-shadow: none; }}
-  .vt {{ position: absolute; left: 0; top: 0; width: 1080px; height: 820px; background: linear-gradient(180deg, rgba(3,16,9,.74), rgba(3,16,9,.48) 45%, rgba(3,16,9,0)); }}
-  .vb {{ position: absolute; left: 0; bottom: 0; width: 1080px; height: 1000px; background: linear-gradient(0deg, rgba(3,16,9,.66), rgba(3,16,9,.56) 55%, rgba(3,16,9,0)); opacity: 0; }}
+  .vt {{ position: absolute; left: 0; top: 0; width: 1080px; height: 820px; background: linear-gradient(180deg, rgba(3,16,9,.62), rgba(3,16,9,.46) 45%, rgba(3,16,9,0)); }}
+  .vb {{ position: absolute; left: 0; bottom: 0; width: 1080px; height: 1000px; background: linear-gradient(0deg, rgba(3,16,9,.4), rgba(3,16,9,.56) 48%, rgba(3,16,9,0)); opacity: 0; }}
   .claro {{ background: radial-gradient(90% 55% at 82% 8%, #cdeedb 0%, rgba(205,238,219,0) 70%), radial-gradient(80% 50% at 8% 96%, #cfe6f4 0%, rgba(207,230,244,0) 70%), #f3f7f3; }}
   .noche {{ background: radial-gradient(80% 46% at 78% 10%, #14522f 0%, rgba(20,82,47,0) 72%), radial-gradient(80% 44% at 10% 96%, #0e3a4d 0%, rgba(14,58,77,0) 72%), #06140c; }}
   .ic {{ position: absolute; opacity: 0; }} .ic video {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }}
@@ -93,7 +93,7 @@ html = f"""<!doctype html>
   {sm("a7", "a lo que realmente", 190, size=76)}{bg("a8", "buscas?", 278, 250, "vd")}</div>
 
 <div class="esc" id="s2"><div class="full" id="c2">{vid("v2", "video/T2.mp4", C2, E[2]["duracion"], 2)}</div><div class="vb" id="vb2"></div>
-  {ico("tag", "etiqueta", 175 / 30, 82, 3, 600, 300, 440, 542)}<div id="pes" style="transform:scaleX(-1);position:absolute;inset:0">{ico("pin", "pin", 262 / 30, 68, 4, 480, 420, 620, 560)}</div>
+  {ico("tag", "etiqueta", 175 / 30, 82, 3, 600, 300, 440, 542)}<div id="pes" style="transform:scaleX(-1);position:absolute;inset:0">{ico("pin", "pin", 262 / 30, 68, 4, 520, 400, 620, 560)}</div>
   {sm("b0", "precios fuera de tu", 1190, size=78)}{bg("b1", "presupuesto", 1290, 200, "vd")}
   {bg("b2", "ubicaciones", 1190, 190)}{sm("b3", "que no te", 1390, size=74)}{bg("b4", "convencen", 1470, 200, "vd")}</div>
 
@@ -172,7 +172,7 @@ html = f"""<!doctype html>
   ft("#vb2", {{ opacity: 0 }}, {{ opacity: 1, duration: .3 }}, {C2}); SP("b0", [5.86, 6.56, 7.05, 7.3]); BG("b1", 7.46, .02); OUT("b0 b1", 8.58);
   // la etiqueta sube como un globo hasta quedar fuera de su alcance
   ft("#tag", {{ opacity: 0, y: 560, scale: .5 }}, {{ opacity: 1, y: 40, scale: 1, duration: .85, ease: "power3.out" }}, 5.86); tl.to("#tag", {{ y: -10, duration: .75, ease: "sine.inOut" }}, 6.72); tl.to("#tag", {{ y: -980, scale: .8, duration: .85, ease: "power2.in" }}, 7.5);
-  CAM("#c2", {{ scale: 1.17 }}, {{ scale: 1.42, transformOrigin: "560px 640px" }}, .5, 8.5, "power3.inOut"); CAM("#c2", {{ scale: 1.42 }}, {{ scale: 1.47 }}, 1.9, 9.0);
+  CAM("#c2", {{ scale: 1.17, x: 0 }}, {{ scale: 1.42, x: 120, transformOrigin: "560px 640px" }}, .5, 8.5, "power3.inOut"); CAM("#c2", {{ scale: 1.42 }}, {{ scale: 1.47 }}, 1.9, 9.0);
   tl.set("#pin", {{ opacity: 1 }}, 8.74); BG("b2", 8.74, .02); SP("b3", [9.36, 9.7, 9.82]); BG("b4", 9.98, .02); tl.to("#c2", {{ filter: "blur(9px)", scale: 1.6, duration: .16, ease: "power2.in" }}, 10.72);
   // anuncio vacío bajo la lupa
   ON("s2b", 10.86, {C3} + .02); FL(10.86, .3, .22); SP("b5", [10.88, 10.96, 11.4]); BG("b6", 11.72, .04); BG("b7", 12.08, .016);

@@ -117,12 +117,20 @@ def pin(R=.62, alto=2., color=VERDE, marca=True, mate=False):
 def burbuja():
     g = nulo("bur"); bl = mat("#ffffff", .16, 0, 1.); w, h, r = 2.5, 2.05, .62; P = rr(w, h, r, 14); q = max(range(len(P)), key=lambda i: (-P[i][1] * 3 - abs(P[i][0] + .5)) if P[i][1] < -h / 2 + .02 else -99)
     placa(w, h, .5, r, .2, bl, g); perfil([(-.78, -.8), (-.18, -.8), (-.92, -1.5)], .3, .11, bl, g); iso(1.22, .2, .05, g, (0, -.3, .02)); return g
-def chispa(r, m, padre=None, loc=(0, 0, 0)):
-    P = []
+def chispa(r, m, padre=None, loc=(0, 0, 0), n=18):
+    """Destello de cuatro puntas, abombado como un cojín (malla directa: las puntas finas no admiten el bisel de perfil())."""
+    B = []
     for k in range(4):
         a = math.pi / 2 * k
-        for j in range(12): t = j / 12 * math.pi / 2; x, y = math.cos(t) ** 2.9, math.sin(t) ** 2.9; P.append((r * (x * math.cos(a) - y * math.sin(a)), r * (x * math.sin(a) + y * math.cos(a))))
-    return perfil(P, r * .3, r * .06, m, padre, loc)
+        for j in range(n): t = j / n * math.pi / 2; x, y = math.cos(t) ** 2.7 + .0, math.sin(t) ** 2.7; B.append((r * (x * math.cos(a) - y * math.sin(a)), r * (x * math.sin(a) + y * math.cos(a))))
+    N = len(B); V, F = [], []; E_ = [(1, 0), (.9, .075), (.7, .14), (.42, .185), (.18, .2)]
+    for s_ in (-1, 1):
+        o = len(V); V += [(x * e, s_ * d * r, z * e) for e, d in E_ for x, z in B] + [(0, s_ * .205 * r, 0)]
+        for q in range(len(E_) - 1): F += [(o + q * N + i, o + q * N + (i + 1) % N, o + (q + 1) * N + (i + 1) % N, o + (q + 1) * N + i) for i in range(N)]
+        F += [(o + (len(E_) - 1) * N + i, o + (len(E_) - 1) * N + (i + 1) % N, o + len(E_) * N) for i in range(N)]
+    me = bpy.data.meshes.new("ch"); me.from_pydata(V, [], F); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+    for f in me.polygons: f.use_smooth = True
+    o = bpy.data.objects.new("ch", me); bpy.context.scene.collection.objects.link(o); return _f(o, m, padre, loc)
 
 # ---------- barrio en miniatura (inventado, sin nombres de calles: no representa una zona real)
 def _malla(V, F, M, mats):
