@@ -89,3 +89,14 @@
   música 1 dB más baja mientras habla. Tramo hablado −12,0 LUFS (antes −13,8).
 - check: 0 errores. Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~26 Mbps, 27,30 s,
   −12,4 LUFS, pico −2,5 dBFS.
+
+## v003 (29-12-2026) — EN REVISIÓN
+- **Pedido:** «El video v002 de 90 mb […] mejora ese con referencia al último que sacamos. Mejorando efectos transiciones y mas». El último era el vídeo 5 de Habita: se toma su nivel (objetos 3D, transiciones que nacen de los gestos, sonido), con la marca de Prestaclick.
+- **Se mantiene de la v002:** mismas tomas, mismo guion y duración (27,30 s), sin la animación de la «P» al final, música del usuario («Pop Pop Music» de Gr0za), sin filtros de color.
+- **Cámara** (`montar_v003.py`): la cabeza se midió cada 6 fotogramas y el encuadre la sigue con movimientos suaves; acercamientos en «tú», «extra», «celular» y planos abiertos cuando abre los brazos.
+- **Objetos 3D** hechos con Blender (`02_recursos/3d/piezas_v003.py` y `escenas_v003.py`), con desenfoque de movimiento: cartera con billetes y monedas, recibo con sello «PENDIENTE», carrito con bolsas y caja, cinta de dinero que gira alrededor de ella, cronómetro, timbre, papeles, estrella, balanza con mando de consola y monedas, cadena, mensaje, torres de monedas y cursor del logo.
+- **Transiciones** (nacen del objeto de cada escena): una moneda tapa el cuadro y gira como una puerta · la cámara persigue al carrito · el dinero se junta en una moneda que se vuelve cronómetro y abre la escena gráfica · los papeles vuelan a cámara y descubren la toma siguiente · se entra por el eslabón que queda libre al romperse la cadena · el cursor hace clic en «prestarte» y la onda abre el cierre («en un click»).
+- **Profundidad:** «liquidez?», «mejor», la cinta de dinero y las torres pasan por detrás de ella (`02_recursos/siluetas/silueta_v003.py`).
+- **Voz:** limpieza con DPDFNet (`limpiar_v003.py`), timbre igualado entre la solapa y la voz en off y mismo nivel en las seis tomas (`voz_v003.py`). **Mezcla:** `mezcla_v003.py`, 49 efectos, 27 de ellos nuevos (`02_recursos/audio/sfx_v5/FUENTES.md`).
+- **Datos:** solo lo que dice la voz y el contacto de la imagen de cierre. Las monedas y billetes son ilustraciones de marca con «S/», sin valores.
+- **Para rehacerla:** `texturas_v003.cjs` → `montar_v003.py <trabajo> cam` → `escenas_v003.py` (todas las escenas) → `3d/montar_v003.py` → `montar_v003.py limpia` + `silueta_v003.py` → `montar_v003.py base` (unir las partes en `assets/video/base_v003.mp4`) → `voz_v003.py` → `mezcla_v003.py` → `construir_v003.py`.
