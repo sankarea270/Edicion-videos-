@@ -114,7 +114,7 @@ html = f"""<!doctype html>
   {sm("e0", "encuentra", 236, "os", 84)}{bg("e1", "casas", 332, 250, "vo")}{bg("e2", "departamentos", 352, 200, "vo", 1000)}{sm("e3", "y", 236, "os", 84)}{bg("e4", "terrenos", 332, 230, "vo")}
   {sm("e5", "filtrando por", 226, "os", 76)}{bg("e6", "precio", 316, 230, "vo")}{bg("e7", "ubicación", 326, 210, "vo")}{sm("e8", "y las", 226, "os", 76)}{bg("e9", "características", 340, 180, "vo", 1000)}{sm("e10", "que necesitas", 500, "os", 76)}
   {fila(0, "precio", '<div class="sl"><i id="sli"></i><b id="sk0"></b><b id="sk1"></b></div>')}{fila(1, "ubicación", f'<div class="chi">Cusco<div>{CK}</div></div>')}{fila(2, "características", "".join(f'<div class="cr" style="left:{240 + k * 120}px"><i id="cr{k}"></i><svg viewBox="0 0 100 100">{c}</svg></div>' for k, c in enumerate(CARAC)))}
-  {ico("mon", "moneda", 696 / 30, 88, 12, 56, 680, 196, 244)}{ico("pmi", "pinmini", 708 / 30, 76, 13, 56, 960, 196, 244)}{ico("cam", "cama", 736 / 30, 48, 14, 48, 1242, 212, 244)}</div>
+  {ico("mon", "moneda", 696 / 30, 88, 12, 56, 680, 196, 244)}{ico("pmi", "pinmini", 708 / 30, 76, 13, 56, 960, 196, 244)}{ico("cam", "cama", 736 / 30, 48, 14, 70, 1256, 188, 216)}</div>
 
 <div class="esc" id="s4b"><div class="full" id="cm">{vid("map", "video/mapa.mp4", 784 / 30, 6.2, 15)}</div><div class="vt" id="vt4"></div><div class="vb" id="vb4"></div>
   {sm("f0", "además, puedes", 170, size=72)}{bg("f1", "explorar", 254, 230)}{sm("f2", "las opciones directamente en el", 170, size=62)}{bg("f3", "mapa", 236, 330, "vd")}
@@ -193,12 +193,12 @@ html = f"""<!doctype html>
   ft("#cu1", {{ opacity: 0, x: 130, y: 260 }}, {{ opacity: 1, x: 0, y: 0, duration: .42, ease: "power3.out" }}, 18.98); tl.to("#cu1", {{ scale: .82, duration: .08, yoyo: true, repeat: 1 }}, 19.42); ft("#go1", {{ scale: 1 }}, {{ scale: .82, duration: .08, yoyo: true, repeat: 1 }}, 19.42);
 
   // ---------- S4 · casas, departamentos, terrenos
-  tl.set("#s4", {{ opacity: 1 }}, 19.5); tl.set("#s4", {{ opacity: 0 }}, 26.5); ft("#s4", {{ clipPath: "circle(0px at 939px 1271px)" }}, {{ clipPath: "circle(1640px at 939px 1271px)", duration: .5, ease: "power3.inOut" }}, 19.5);
+  tl.set("#s4", {{ opacity: 1 }}, 19.5); tl.set("#s4", {{ opacity: 0 }}, 26.72); ft("#s4", {{ clipPath: "circle(0px at 939px 1271px)" }}, {{ clipPath: "circle(1640px at 939px 1271px)", duration: .5, ease: "power3.inOut" }}, 19.5);
   SM("e0", 19.78, .1); ft("#so4", {{ opacity: 0, scale: .5 }}, {{ opacity: 1, scale: 1, duration: .5, ease: "expo.out" }}, 20.3); tl.set("#cas", {{ opacity: 1 }}, 20.28); BG("e1", 20.36, .04); OUT("e1", 20.8); tl.to("#cas", {{ x: -900, scale: .6, rotation: -6, duration: .4, ease: "power3.in" }}, 20.76); tl.to("#cas", {{ opacity: 0, duration: .05 }}, 21.14);
   tl.set("#edi", {{ opacity: 1 }}, 20.86); BG("e2", 20.9, .014); OUT("e0 e2", 21.74); tl.to("#edi", {{ x: -900, scale: .6, rotation: -6, duration: .4, ease: "power3.in" }}, 21.68); tl.to("#edi", {{ opacity: 0, duration: .05 }}, 22.06);
   tl.set("#ter", {{ opacity: 1 }}, 21.78); SM("e3", 21.8); BG("e4", 21.88, .03); OUT("e3 e4", 22.48); tl.to("#ter, #so4", {{ y: 260, scale: .3, opacity: 0, filter: "blur(6px)", duration: .34, ease: "power3.in" }}, 22.6);
   // filtros
-  SP("e5", [22.55, 23.02]); BG("e6", 23.22, .03); OUT("e6", 23.6); BG("e7", 23.65, .02); OUT("e5 e7", 24.18); SP("e8", [24.22, 24.36]); BG("e9", 24.56, .014); SP("e10", [25.22, 25.4]);
+  SP("e5", [22.55, 23.02]); BG("e6", 23.22, .03); OUT("e6", 23.6); BG("e7", 23.65, .02); OUT("e5 e7", 24.1); SP("e8", [24.27, 24.38]); BG("e9", 24.56, .014); SP("e10", [25.22, 25.4]);
   [22.86, 23.02, 23.18].forEach((t, k) => ft("#fi" + k, {{ opacity: 0, y: 260, scale: .9 }}, {{ opacity: 1, y: 0, scale: 1, duration: .55, ease: "expo.out" }}, t));
   [["#mon", 23.2, 0], ["#pmi", 23.6, 1], ["#cam", 24.54, 2]].forEach(([s, t, k]) => {{ POP(s, t); ft("#fi" + k, {{ scale: 1 }}, {{ scale: 1.045, duration: .16, yoyo: true, repeat: 1, ease: "power2.out" }}, t + .04); }});
   const sl = {{ a: 0, b: 640 }}, psl = () => {{ $("#sk0").style.transform = "translateX(" + sl.a.toFixed(1) + "px)"; $("#sk1").style.transform = "translateX(" + sl.b.toFixed(1) + "px)"; $("#sli").style.clipPath = "inset(0px " + (640 - sl.b).toFixed(1) + "px 0px " + sl.a.toFixed(1) + "px)"; }};
