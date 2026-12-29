@@ -57,3 +57,20 @@
 | S6 | el deslizador avanza | 1049 «Retract clock mechanism» |
 | S6 | onda al final («prestarte») | 2544 «Metal button radio ping» |
 | S6→S7 | el isotipo despega y llena la pantalla; golpe al abrirse el cierre | 2903 «Movie whoosh impact presentation» |
+
+## Añadidos en la v003 (29-12-2026)
+Mismo origen y licencia (Mixkit, gratuita). Ninguno se había usado en otro vídeo de Prestaclick. Los tiempos están en `../mezcla_v003.py` y `../efectos_v003.json`.
+
+| Momento | Mixkit id «título en Mixkit» |
+|---|---|
+| acercamiento en «tú» | 175 «Short transition sweep» |
+| la moneda vuela a cámara y tapa el cuadro | 3183 «Fluttering coin», 1473 «Long hit swoosh» |
+| recibo: llega y cae | 2996 «Quick paper crumple sound», 1482 «Ending wind swoosh» |
+| segunda bolsa · barrido tras el carrito | 2582 «Quick switch click», 168 «Fast air sweep transition» |
+| el dinero sube y gira · se recoge en una moneda | 2586 «Magical light sweep», 2343 «Cinematic whoosh magic gust» |
+| cronómetro: aparece · «vale» | 1064 «Watch clock knob spin», 1791 «Cooking bell ding» |
+| cae el timbre · «rápida» · «personalizada» | 3158 «Thin metal plate drop», 2589 «Shot light energy flowing», 3062 «Magic wand sparkle» |
+| hojas a cámara · se abren | 1097 «Turning the newspaper big page», 1471 «Cinematic wind swoosh» |
+| estrella · mando en la balanza · todo entra en el celular | 871 «Fairy magic sparkle», 3138 «Metal bar movement hits», 868 «Fairy teleport» |
+| la cadena se rompe · el eslabón viene a cámara | 833 «Metal hammer hit», 3024 «Meteor whoosh» |
+| brillo del logo · torres de monedas · clic · cierre | 2638 «Magic transition sweep presentation», 1939 «Coins handling», 1989 «Money bag drop», 1113 «Mouse click close», 2902 «Movie impact intro presentation» |

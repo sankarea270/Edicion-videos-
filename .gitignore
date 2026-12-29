@@ -98,3 +98,9 @@ proyectos/video-005_material-v5/03_escenas/reel/assets/audio/*.wav
 proyectos/video-005_material-v5/02_recursos/audio/limpia/
 proyectos/video-005_material-v5/02_recursos/audio/T*_48k.wav
 proyectos/video-005_material-v5/02_recursos/recorrido360/*.png
+
+# Prestaclick vídeo 5 v003: base, siluetas y audio sin comprimir (se regeneran con montar_v003.py, silueta_v003.py, limpiar_v003.py, voz_v003.py y mezcla_v003.py)
+PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/video/base_*.mp4
+PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/video/sil_*.webm
+PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/audio/*_v003.wav
+PRESTACLICK/proyectos/video-005_prestaclick/02_recursos/audio/limpia/
