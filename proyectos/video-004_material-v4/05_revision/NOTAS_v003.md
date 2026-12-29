@@ -16,3 +16,7 @@ Las grabaciones de la web en la laptop, que tenían reflejos, se cambian por ani
 Generadores: `montar_v003.py` (tomas), `02_recursos/siluetas/silueta_v003.py`, `02_recursos/audio/{limpiar,voz,mezcla}_v003.py`, `02_recursos/3d/{escenas,montar}_v003.py`, `03_escenas/reel/construir_v003.py`.
 
 ## Render y control
+`04_versiones/v003.mp4`: 1080×1920, 30 fps, 1612 fotogramas, 53,7 s, 149 MB (crf 12), −13,8 LUFS, pico −1,7 dBFS. Enviada el 29-12-2026.
+Check: 0 errores, contraste 7/7. Sin fotogramas negros. Transcrita con Parakeet: se entiende todo el guion con música y efectos.
+Un primer render se descartó antes de enviarlo: mancha en la lupa (la conversión a transparencia oscurecía el cristal), iconos de los filtros que se iban antes de que entrara el mapa, destello blanco en 12,7 s, velo intermitente en 16,5 s y números cortados en la puerta del cierre.
+Captura: `render_v003.jpg`.

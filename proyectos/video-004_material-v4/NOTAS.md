@@ -45,3 +45,6 @@
 - Voz rehecha desde los brutos, música «Deep Urban» por debajo de la voz y efectos suaves (sustituye los 209 efectos de la v002).
 - Estilo de letras del vídeo 1 e iconos 3D propios con el isotipo de Habita.
 - Detalle en `05_revision/NOTAS_v003.md`.
+
+## v004 (pedido del usuario del 29-12-2026)
+- Tres tomas de apoyo con licencia libre sobre la v003. Detalle en `05_revision/NOTAS_v004.md`.
