@@ -54,7 +54,7 @@ def vista_casa(w=720, h=600, m=17, alto=4.4): s = escena(w, h, m, mundo=[(.2, "#
 if que == "casa":      # 20,30 → 21,10
     s = vista_casa(); g, base, cuerpo, tejado, arbol, setos, pal, cu = casa(); T = 20.3
     for f in rango(609, 634):
-        t = f / 30; g.rotation_euler = (0, 0, lerp(-1.5, .46, sale(ac(t, T, .75))) + .12 * ac(t, T + .3, 1)); E(base, muelle(t, T, 2., 6.8)); k = muelle(t, T + .05, 2.3, 6.8); E(cuerpo, (min(1, k * 1.05), min(1, k * 1.05), k)); q = ac(t, T + .12, .2); E(tejado, sale(q)); tejado.location.z = .9 * (1 - suave(q)) ** 2; E(arbol, muelle(t, T + .16, 2.3, 5.)); E(setos, muelle(t, T + .2, 2.1, 5.6))
+        t = f / 30; g.rotation_euler = (0, 0, lerp(-1.5, .46, sale(ac(t, T, .75))) + .12 * ac(t, T + .3, 1)); E(base, muelle(t, T, 2., 6.8)); k = muelle(t, T + .05, 2.3, 6.8); E(cuerpo, (min(1, k * 1.05), min(1, k * 1.05), k)); q = ac(t, T + .12, .2); E(tejado, sale(q)); tejado.location.z = .9 * (1 - suave(q)) ** 2 + 1.55 * max(0, k - 1); E(arbol, muelle(t, T + .16, 2.3, 5.)); E(setos, muelle(t, T + .2, 2.1, 5.6))
         for i, p in enumerate(pal): p.scale = (1, 1, max(1e-3, muelle(t, T + .24 + .008 * i, 2.4, 6.4))); p.hide_render = t <= T + .24 + .008 * i
         for i, o in enumerate(cu): o.scale = (max(1e-3, suave(ac(t, T + .26 + .02 * i, .2))), 1, 1); o.hide_render = t < T + .26 + .02 * i
         guarda(s, "casa", f)
