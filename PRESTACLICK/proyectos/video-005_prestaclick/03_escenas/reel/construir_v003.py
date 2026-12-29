@@ -67,8 +67,8 @@ html = f"""<!doctype html>
 {vid("sil3", "sil_0185.webm", 185, 243, 3)}{vid("sil5", "sil_0439.webm", 439, 472, 3)}{vid("sil6", "sil_0648.webm", 648, 716, 3)}
 
 <!-- delante -->
-{d3("cartera", 32, 86, 4, 40, 620, 1000, 1140)}{d3("recibo", 102, 137, 5, 120, 700, 840, 1160)}{d3("carrito", 141, 181, 6, 0, 860, 1080, 980)}{d3("cinta_d", 185, 242, 7, 0, 780, 1080, 780)}
-{caja("est", "estrella", 441, 471, 8, 26, 566, 366, 366)}{d3("balanza", 466, 533, 9, 60, 400, 960, 1360)}
+{d3("cartera", 32, 86, 4, 40, 620, 1000, 1300)}{d3("recibo", 102, 137, 5, 120, 700, 840, 1220)}{d3("carrito", 141, 181, 6, 0, 860, 1080, 980)}{d3("cinta_d", 185, 242, 7, 0, 780, 1080, 780)}
+{caja("est", "estrella", 441, 471, 8, 26, 566, 366, 366)}{d3("balanza", 466, 533, 9, 60, 400, 960, 1520)}
 <div id="okk"><svg viewBox="0 0 100 100"><path id="ckk" pathLength="100" d="M24 52 L43 71 L77 32"/></svg></div>
 {ONDA(536, 852, (150, 210, 270), ((-30, 14), (166, 210)), "sen")}
 {d3("cadena", 553, 587, 10, 0, 960, 1080, 740)}
@@ -78,7 +78,7 @@ html = f"""<!doctype html>
 <div class="full" id="g4"><svg class="full" viewBox="0 0 1080 1920" id="aro"><g fill="none" stroke="#ffffff"><circle cx="540" cy="1190" r="560" stroke-width="3" opacity=".9"/><circle cx="540" cy="1190" r="720" stroke-width="3" opacity=".7"/><circle cx="540" cy="1190" r="900" stroke-width="3" opacity=".5"/></g></svg>
   <svg class="full" viewBox="0 0 1080 1920" id="dia">{TIC}<circle id="lap" pathLength="100" cx="540" cy="1190" r="430" fill="none" stroke="#002BE8" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 540 1190)"/></svg>{ESF}
   <div class="som" id="so1" style="top:1500px"></div>{ONDA(540, 1130, (400, 466, 532), ((-8, 42), (138, 188)), "son", 16, "#002BE8")}</div>
-{d3("crono", 234, 308, 12, 60, 600, 960, 1200)}{d3("timbre", 306, 383, 13, 80, 0, 1000, 1660)}
+{d3("crono", 234, 308, 12, 60, 600, 960, 1320)}{d3("timbre", 306, 383, 13, 80, 0, 1000, 1920)}
 {pil("p0", "rápida", 540, 116, 470, "rayo", 341, 14)}{pil("p1", "personalizada", 700, 270, 704, "persona", 353, 15)}
 
 <div class="full" id="txt">

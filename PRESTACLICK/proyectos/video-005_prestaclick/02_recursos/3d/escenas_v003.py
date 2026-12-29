@@ -60,7 +60,7 @@ bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"; R = ran
 def lluvia(M, n, r, padre=None): g = moneda(M, padre, r); return [g] + [copia(g, padre) for _ in range(n - 1)]
 
 if que == "cartera":      # «dinero» (f48): salen los billetes · «extra» (f60): saltan las monedas
-    s = arma(40, 620, 1040, 1760); M = paleta5(W); g = nulo("g"); c = cartera(M, g); B = [billete(M, 3.6, g, (lambda j: lambda u, v: .07 * math.sin(u * 2.4 + j))(j)) for j in range(3)]; C = lluvia(M, 16, .46); V = []
+    s = arma(40, 620, 1040, 1920); M = paleta5(W); g = nulo("g"); c = cartera(M, g); B = [billete(M, 3.6, g, (lambda j: lambda u, v: .07 * math.sin(u * 2.4 + j))(j)) for j in range(3)]; C = lluvia(M, 16, .46); V = []
     for k in range(16): sg = -1 if k % 2 else 1; V.append((sg * R.uniform(3.2, 9.5), R.uniform(9.5, 15.5), R.uniform(-3.4, .4), R.uniform(-9, 9), R.uniform(-13, 13), 60 + (k // 2) * .55))
     def an(f):
         k = muelle(f, 32, 6, 10); y = lerp(1500, 1290, sale(ac(f, 32, 42))); f1 = ac(f, 78, 85); q = math.sin((f - 40) * .13); go = math.exp(-.22 * max(0, f - 60)) * math.sin(max(0, f - 60) * .9); pon(g, px(540, y + 700 * entra(f1, 2)), (.04 + .1 * go, 0, -.16 + .12 * q + lerp(1.6, 0, sale(ac(f, 32, 46)))), .98 * k * (1 + .07 * go))
@@ -77,7 +77,7 @@ if que == "hero":      # la moneda que viene a cámara, tapa el cuadro (f81–f8
     graba("hero", s, [m], an, 69, 94)
 
 if que == "recibo":      # «gasto» (f105) · «pendiente» (f111): el sello cae encima
-    s = arma(120, 700, 960, 1860); M = paleta5(W); g = nulo("g"); h = hoja_curva(3.3, 4.37, M["recibo"], lambda u, v: .22 * math.cos(u * 1.3) + .16 * (v < 0) * v * v, g); cl = nulo("cl", g, (0, -.28, 2.12)); placa(1.15, .34, .3, .12, .06, M["navyB"], cl); aro(.2, .06, M["cromo"], cl, (0, 0, .28)); t = nulo("t", g); placa(3.35, .95, .3, .34, .1, M["navyB"], t); cara(3.0, .78, .2, M["tag"], t, (0, -.156, 0)); aro_ = placa(3.5, 1.1, .2, .42, .06, M["lima"], t, (0, .06, 0))
+    s = arma(120, 700, 960, 1920); M = paleta5(W); g = nulo("g"); h = hoja_curva(3.3, 4.37, M["recibo"], lambda u, v: .22 * math.cos(u * 1.3) + .16 * (v < 0) * v * v, g); cl = nulo("cl", g, (0, -.28, 2.12)); placa(1.15, .34, .3, .12, .06, M["navyB"], cl); aro(.2, .06, M["cromo"], cl, (0, 0, .28)); t = nulo("t", g); placa(3.35, .95, .3, .34, .1, M["navyB"], t); cara(3.0, .78, .2, M["tag"], t, (0, -.156, 0)); aro_ = placa(3.5, 1.1, .2, .42, .06, M["lima"], t, (0, .06, 0))
     def an(f):
         k = muelle(f, 102, 6, 10); u = ac(f, 126, 136); go = math.exp(-.28 * max(0, f - 114)) * math.sin(max(0, f - 114) * 1.1) * (f > 114); pon(g, px(540 + 60 * entra(u), lerp(1560, 1290, sale(ac(f, 102, 113))) + 1000 * entra(u, 2) + 20 * go), (.04 + .16 * go, .02 + .5 * entra(u), .16 * math.sin((f - 104) * .11) + lerp(-1.7, .1, sale(ac(f, 102, 116)))), 1.12 * k)
         q = ac(f, 110, 114); pon(t, (.1, lerp(-6., -.42, q ** 2), -.62), (0, lerp(.5, .13, q), 0), 0 if f < 110 else lerp(1.7, 1, q ** 1.5) * (1 + .06 * go))
@@ -112,7 +112,7 @@ if que in ("cinta_a", "cinta_d"):      # «liquidez» (f221): monedas y billetes
     graba(que, s, [*C, *B], an, 185, 242, (liq,))
 
 if que == "crono":      # la moneda resultante gira y es un cronómetro · «tiempo» (f276) · «vale» (f289): pulsador y esfera completa · sale f300
-    s = arma(60, 600, 1020, 1800, 18); M = paleta5(W); M["limaG"] = mat("#bfe63a", .3, emi=.35); g = nulo("g"); m = moneda(M, g, 2.36); c = nulo("c", g); _, ag, pu, G = cronometro(M, c); giro = lambda f: 2 * math.pi * (.10 * ac(f, 247, 256) + .16 * ac(f, 256, 275) + .73 * io(ac(f, 274, 290), 2.2))
+    s = arma(60, 600, 1020, 1920, 18); M = paleta5(W); M["limaG"] = mat("#bfe63a", .3, emi=.35); g = nulo("g"); m = moneda(M, g, 2.36); c = nulo("c", g); _, ag, pu, G = cronometro(M, c); giro = lambda f: 2 * math.pi * (.10 * ac(f, 247, 256) + .16 * ac(f, 256, 275) + .73 * io(ac(f, 274, 290), 2.2))
     def an(f):
         k = lerp(.18, 1., sale(ac(f, 234, 249), 3)) * (1 + .05 * math.exp(-.25 * max(0, f - 290)) * math.sin(max(0, f - 290) * .8) * (f > 290)); u = ac(f, 299, 307); th = math.radians(24) * (f - 244.2) if f < 249 else 0
         rz = th - math.pi * 2 if f < 244 else math.radians(-90) + math.radians(90 + 16) * sale(ac(f, 244, 254), 3) if f < 254 else math.radians(16) * math.cos((f - 254) * .075); pon(g, px(540, 1190 + 1050 * entra(u, 2.2), lerp(-3.4, 0, ac(f, 236, 248))), (.03, .5 * entra(u), rz), 1.27 * k)
@@ -123,7 +123,7 @@ if que == "crono":      # la moneda resultante gira y es un cronómetro · «tie
     graba("crono", s, [g, m, c, ag, pu], an, 234, 308, (gajos,))
 
 if que == "timbre":      # «atención» (f325): el cursor del logo pulsa el timbre
-    s = arma(80, 0, 1080, 1660, 18); M = paleta5(W); g = nulo("g"); _, ca, bo = timbre(M, g); cu = cursor(M)
+    s = arma(80, 0, 1080, 1920, 18); M = paleta5(W); g = nulo("g"); _, ca, bo = timbre(M, g); cu = cursor(M)
     def an(f):
         u = ac(f, 374, 382); go = math.exp(-.12 * max(0, f - 326)) * math.sin(max(0, f - 326) * 1.5) * (f > 326); ll = math.exp(-.3 * max(0, f - 316)) * abs(math.sin(max(0, f - 316) * .5)) * (f > 316); y = lerp(-420, 1230, ac(f, 306, 316) ** 1.8) - 60 * ll + 1000 * entra(u, 2.2); pon(g, px(540, y), (.32 + .03 * go, .035 * go, 0), 1.3)
         ca.rotation_euler = (.03 * go, 0, .05 * go); p = math.sin(math.pi * ac(f, 324, 329)); bo.location = (0, .2 * p, 0); q = sale(ac(f, 314, 322), 3); pr = 1 - p; w = ac(f, 338, 350); x_, y_ = lerp(1240, 548, q) + 300 * suave(w), lerp(1500, 888, q) - 46 * math.sin(math.pi * ac(f, 319, 324)) + 20 * p - 60 * suave(w) + 9 * math.sin(f * .15) * w; pon(cu, px(x_, y_ + 1000 * entra(u, 2.2), -3.2), (0, .12, -.35 + .2 * w), .98 * min(1, q * 3) * (1 - .1 * p))
@@ -147,7 +147,7 @@ if que == "estrella":      # «lo mejor» (f443–f455), sobre la palma que abre
     graba("estrella", s, [g], lambda f: pon(g, (0, 0, .06 * math.sin(f * .2)), (0, .12 * math.sin(f * .17), lerp(-6.5, 0, sale(ac(f, 441, 456), 3)) + .3 * math.sin((f - 452) * .2)), muelle(f, 441, 6, 11) * (1 - entra(ac(f, 464, 470), 2))), 441, 471)
 
 if que == "balanza":      # «cotizar» (f479): cae el artículo · «artículo» (f495): entran las monedas y se equilibra · «desde tu celular» (f517): todo entra en su teléfono
-    s = arma(60, 400, 1020, 1760, 16); M = paleta5(W); g = nulo("g"); _, b, p1, p2 = balanza(M, g); mn = mando(M); C = lluvia(M, 7, .5); SEP = 2.4; ORD = [(-.34, 0), (.36, 0), (.02, 0), (-.3, 1), (.34, 1), (.02, 1), (.0, 2)]
+    s = arma(60, 400, 1020, 1920, 16); M = paleta5(W); g = nulo("g"); _, b, p1, p2 = balanza(M, g); mn = mando(M); C = lluvia(M, 7, .5); SEP = 2.4; ORD = [(-.34, 0), (.36, 0), (.02, 0), (-.3, 1), (.34, 1), (.02, 1), (.0, 2)]
     def an(f):
         k = muelle(f, 466, 6, 9); u = ac(f, 519, 531); pon(g, px(540, lerp(1800, 1300, sale(ac(f, 466, 477), 3)) + 900 * entra(u, 2.2)), (0, 0, lerp(1.2, .1, sale(ac(f, 466, 482))) - .1 * math.sin((f - 480) * .07)), 1.02 * k)
         a = -.21 * sale(ac(f, 485, 490), 2) * (1 + .5 * math.exp(-.2 * max(0, f - 490)) * math.sin(max(0, f - 490) * .8) * (f > 490)) * (1 - io(ac(f, 497, 508), 2)); a += .05 * math.exp(-.2 * max(0, f - 508)) * math.sin(max(0, f - 508) * .6) * (f > 508); b.rotation_euler = (0, a, 0); bal = .5 * a

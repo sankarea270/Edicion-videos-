@@ -2,8 +2,8 @@
 Con --prueba, lo que falte se rellena con el último fotograma. Cada fotograma puede venir recortado a sus objetos: NNNN.txt da la esquina. Las torres se mantienen pegadas al suelo (se mueven con la cámara de cam.json)."""
 import sys, json, pathlib, subprocess, cv2, numpy as np
 cv2.setNumThreads(1); A = [a for a in sys.argv[1:] if a != "--prueba"]; PR = "--prueba" in sys.argv; W = pathlib.Path(A[0]); R = pathlib.Path(__file__).resolve().parents[2] / "03_escenas/reel/assets/video"; CAM = {int(k): v for k, v in json.load(open(W.parent / "cam.json")).items()}
-N = {"cartera": (32, 86, 1000, 1140), "hero": (69, 94, 1080, 1920), "recibo": (102, 137, 840, 1160), "carrito": (141, 181, 1080, 980), "cinta_a": (185, 242, 1080, 780), "cinta_d": (185, 242, 1080, 780), "crono": (234, 308, 960, 1200), "timbre": (306, 383, 1000, 1660), "papeles": (374, 449, 1080, 1920), "estrella": (441, 471, 380, 380),
-     "balanza": (466, 533, 960, 1360), "cadena": (553, 587, 1080, 740), "burbuja": (620, 660, 460, 460), "torres": (648, 718, 1080, 1220), "cursor": (690, 712, 420, 420), "rayo": (341, 383, 240, 240), "persona": (353, 383, 240, 240)}      # fotogramas [a, b) y tamaño del recuadro
+N = {"cartera": (32, 86, 1000, 1300), "hero": (69, 94, 1080, 1920), "recibo": (102, 137, 840, 1220), "carrito": (141, 181, 1080, 980), "cinta_a": (185, 242, 1080, 780), "cinta_d": (185, 242, 1080, 780), "crono": (234, 308, 960, 1320), "timbre": (306, 383, 1000, 1920), "papeles": (374, 449, 1080, 1920), "estrella": (441, 471, 380, 380),
+     "balanza": (466, 533, 960, 1520), "cadena": (553, 587, 1080, 740), "burbuja": (620, 660, 460, 460), "torres": (648, 718, 1080, 1220), "cursor": (690, 712, 420, 420), "rayo": (341, 383, 240, 240), "persona": (353, 383, 240, 240)}      # fotogramas [a, b) y tamaño del recuadro
 def sangra(i, u=.5):
     """Extiende el color bajo la zona transparente para que el borde no se ensucie al comprimir."""
     a = i[..., 3].astype(np.float32) / 255; c = i[..., :3].astype(np.float32); m = (a > u).astype(np.float32); o = np.where(m[..., None] > 0, c, 0); hecho = m.copy()
