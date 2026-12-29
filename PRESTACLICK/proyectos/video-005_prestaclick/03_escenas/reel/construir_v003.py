@@ -123,11 +123,11 @@ html = f"""<!doctype html>
 
   // ---------- S4 · escena gráfica: se abre desde la moneda que se convierte en cronómetro
   const ci = (id, t, d, r0, r1, x, y, e) => ft(id, {{ clipPath: "circle(" + r0 + "px at " + x + "px " + y + "px)" }}, {{ clipPath: "circle(" + r1 + "px at " + x + "px " + y + "px)", duration: d, ease: e }}, t);
-  tl.set("#g4", {{ opacity: 1 }}, F(236)); ci("#g4", F(236), .42, 60, 1420, 540, 1190, "power2.inOut"); OUT("c0 c1", 7.98); NO("#vt", F(250)); NO("#g4", F(438));
+  tl.set("#g4", {{ opacity: 1 }}, F(236)); ci("#g4", F(236), .42, 60, 1420, 540, 1190, "power2.inOut"); OUT("c0 c1", 7.93); NO("#vt", F(250)); NO("#g4", F(438));
   ft("#aro circle", {{ scale: .6, transformOrigin: "50% 50%" }}, {{ scale: 1.06, duration: 6.2, ease: "power2.out", stagger: .08 }}, F(238)); ft("#dia", {{ opacity: 0, scale: .7, rotation: -40, transformOrigin: "540px 1190px" }}, {{ opacity: 1, scale: 1, rotation: 0, duration: .7, ease: "expo.out" }}, 8.2);
   ft("#lap", {{ strokeDasharray: "0 100" }}, {{ strokeDasharray: "26 74", duration: 1, ease: "none" }}, 8.2); ft("#lap", {{ strokeDasharray: "26 74" }}, {{ strokeDasharray: "100 0", duration: .52, ease: "power2.inOut" }}, 9.13); tl.to("#dia", {{ opacity: 0, scale: 1.3, duration: .24, ease: "power2.in" }}, 10.0);
   document.querySelectorAll(".bo").forEach((e, k) => {{ ft(e, {{ scale: 0, y: 160 }}, {{ scale: 1, y: 0, duration: .7, ease: "back.out(1.3)" }}, 8.06 + k * .035); tl.to(e, {{ y: (k % 2 ? 34 : -40), x: (k % 3 - 1) * 20, duration: 5.6, ease: "sine.inOut" }}, 8.8 + k * .035); }});
-  SP("d0", [8.05, 8.38, 8.87, 9.08]); BG("d1", 9.22, .024); OUT("d0", 9.52); UP("d1", 9.5, 206, 110); CH("d2", 9.68); OUT("d1 d2", 10.0);
+  SP("d0", [8.15, 8.38, 8.87, 9.08]); BG("d1", 9.22, .024); OUT("d0", 9.52); UP("d1", 9.5, 206, 110); CH("d2", 9.68); OUT("d1 d2", 10.0);
   ft("#so1", {{ opacity: 0, scaleX: .3 }}, {{ opacity: 1, scaleX: 1, duration: .16, ease: "power3.in" }}, F(310)); tl.to("#so1", {{ opacity: 0, scaleX: .4, duration: .2, ease: "power2.in" }}, F(374)); SP("e0", [10.1, 10.18, 10.68]); BG("e1", 10.87, .02); ONDAS("son", F(326));
   const PIL = (id, t, d) => {{ ft("#" + id, {{ opacity: 0, x: 620 * d, scaleX: .5, rotation: 7 * d }}, {{ opacity: 1, x: 0, scaleX: 1, rotation: -1.6 * d, duration: .5, ease: "back.out(1.25)" }}, t - .06); ft("#" + id + " span", {{ clipPath: "inset(0% 100% 0% 0%)" }}, {{ clipPath: "inset(-10% -5% -10% 0%)", duration: .36, ease: "power3.out" }}, t + .08); }};
   PIL("p0", 11.39, -1); PIL("p1", 11.79, 1); LADO("p0", 12.44, -1); LADO("p1", 12.48, 1); OUT("e0 e1", 12.42);

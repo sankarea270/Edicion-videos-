@@ -37,8 +37,8 @@ def toma(k):
     p = subprocess.run(["ffmpeg", "-v", "error", "-i", str(V / f"{ARCH[k]}.mp4"), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], capture_output=True, check=True).stdout; return np.frombuffer(p, np.uint8).reshape(-1, H * 3 // 2, W)
 def fuente(k, f):
     q = toma(k); n = f - F0[k]; m = len(q) - 1
-    if k == 6: m = 124
-    n = -n if n < 0 else (m if k == 6 else 2 * m - n) if n > m else n; return cv2.cvtColor(q[int(np.clip(n, 0, m))], cv2.COLOR_YUV2BGR_I420) if False else yuv(q[int(np.clip(n, 0, m))])      # fuera de la toma: ida y vuelta (solo dentro de una transición)
+    m = min(m, {3: 55, 6: 107}.get(k, m))      # los últimos cuadros de la 3 y tres de la 6 salieron movidos de cámara: se vuelve hacia atrás antes de llegar a ellos
+    n = -n if n < 0 else 2 * m - n if n > m else n; return yuv(q[int(np.clip(n, 0, m))])      # fuera de la toma: ida y vuelta (solo dentro de una transición)
 def yuv(q):      # BT.709 rango de vídeo → BGR
     y = q[:H].astype(np.float32) - 16; u = cv2.resize(q[H:H + H // 4].reshape(H // 2, W // 2), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32) - 128; v = cv2.resize(q[H + H // 4:].reshape(H // 2, W // 2), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32) - 128; y *= 1.16438
     return np.clip(np.dstack([y + 2.11240 * u, y - .21325 * u - .53291 * v, y + 1.79274 * v]) + .5, 0, 255).astype(np.uint8)
