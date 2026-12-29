@@ -114,7 +114,7 @@ html = f"""<!doctype html>
   {sm("e0", "encuentra", 236, "os", 84)}{bg("e1", "casas", 332, 250, "vo")}{bg("e2", "departamentos", 352, 200, "vo", 1000)}{sm("e3", "y", 236, "os", 84)}{bg("e4", "terrenos", 332, 230, "vo")}
   {sm("e5", "filtrando por", 226, "os", 76)}{bg("e6", "precio", 316, 230, "vo")}{bg("e7", "ubicación", 326, 210, "vo")}{sm("e8", "y las", 226, "os", 76)}{bg("e9", "características", 340, 180, "vo", 1000)}{sm("e10", "que necesitas", 500, "os", 76)}
   {fila(0, "precio", '<div class="sl"><i id="sli"></i><b id="sk0"></b><b id="sk1"></b></div>')}{fila(1, "ubicación", f'<div class="chi">Cusco<div>{CK}</div></div>')}{fila(2, "características", "".join(f'<div class="cr" style="left:{240 + k * 120}px"><i id="cr{k}"></i><svg viewBox="0 0 100 100">{c}</svg></div>' for k, c in enumerate(CARAC)))}
-  {ico("mon", "moneda", 696 / 30, 88, 12, 56, 680, 196, 244)}{ico("pmi", "pinmini", 708 / 30, 76, 13, 56, 960, 196, 244)}{ico("cam", "cama", 736 / 30, 48, 14, 70, 1256, 188, 216)}</div>
+  {ico("mon", "moneda", 696 / 30, 106, 12, 56, 680, 196, 244)}{ico("pmi", "pinmini", 708 / 30, 94, 13, 56, 960, 196, 244)}{ico("cam", "cama", 736 / 30, 66, 14, 70, 1256, 188, 216)}</div>
 
 <div class="esc" id="s4b"><div class="full" id="cm">{vid("map", "video/mapa.mp4", 784 / 30, 6.2, 15)}</div><div class="vt" id="vt4"></div><div class="vb" id="vb4"></div>
   {sm("f0", "además, puedes", 170, size=72)}{bg("f1", "explorar", 254, 230)}{sm("f2", "las opciones directamente en el", 170, size=62)}{bg("f3", "mapa", 236, 330, "vd")}
@@ -128,7 +128,7 @@ html = f"""<!doctype html>
   {sm("g7", "según tus", 1010, size=56, st="left:330px;width:720px;text-align:left;")}{bg("g8", "preferencias", 1090, 150, "vd", 690, "left:330px;width:720px;text-align:left;")}
   {"".join(f'<div class="op" id="op{k}" style="left:{54 + k * 333}px">{tj(f"ot{k}", n, 0, 0, 306)}' + ('<div class="cor" id="cor"><svg viewBox="0 0 100 100"><path d="M50 88 C10 60 8 38 14 26 C22 10 42 12 50 28 C58 12 78 10 86 26 C92 38 90 60 50 88 Z"/></svg></div>' if k == 1 else "") + '</div>' for k, n in enumerate((3, 0, 5)))}</div>
 
-<div class="esc" id="s6"><div class="full" id="c6">{vid("v6", "video/T6.mp4", C6, E[6]["duracion"], 18)}<div class="full" id="riel">{riel}</div>{ico("lla", "llave", 1380 / 30, 61, 20, 690, 46, 322, 437)}{vid("v6s", "video/T6_sil.webm", C6, E[6]["duracion"], 19)}</div><div class="vb" id="vb6"></div>
+<div class="esc" id="s6"><div class="full" id="c6"><img class="full" src="assets/img/t6_fin.jpg" alt="">{vid("v6", "video/T6.mp4", C6, E[6]["duracion"], 18)}<div class="full" id="riel">{riel}</div>{ico("lla", "llave", 1380 / 30, 61, 20, 690, 46, 322, 437)}{vid("v6s", "video/T6_sil.webm", C6, E[6]["duracion"], 19)}</div><div class="vb" id="vb6"></div>
   {sm("h0", "deja de buscar entre", 1190, size=76)}{bg("h1", "cientos", 1276, 260, "vd")}{sm("h2", "de anuncios", 1536, size=84)}
   <div id="eleg">{tj("elt", 0, 0, 0, 380)}<div class="cor" id="co2">{CK}</div></div>
   {sm("h3", "y encuentra lo que realmente", 1356, size=66)}{bg("h5", "necesitas", 1432, 210, "vd")}
@@ -179,17 +179,17 @@ html = f"""<!doctype html>
   ft("#lup", {{ opacity: 0, x: 620, y: 260 }}, {{ opacity: 1, x: -110, y: -80, duration: .6, ease: "expo.out" }}, 11.33); tl.to("#lup", {{ x: 190, y: 20, duration: .55, ease: "sine.inOut" }}, 11.95); tl.to("#lup", {{ x: -60, y: 230, duration: .6, ease: "sine.inOut" }}, 12.45);
 
   // ---------- S3 · la puerta de Habita
-  ON("s3", 12.66, {C4} + .3); const d1 = {{ s: .3, o: 0 }}, tr = (s, y0) => "translate(540 " + y0 + ") scale(" + s.toFixed(4) + ") translate(-256 -396)";
+  ON("s3", 12.66, {C4} + .3); const d1 = {{ s: .3, o: 1 }}, tr = (s, y0) => "translate(540 " + y0 + ") scale(" + s.toFixed(4) + ") translate(-256 -396)";
   const p1 = () => {{ const v = tr(d1.s, 1010); $("#pa").setAttribute("transform", v); $("#pi").setAttribute("transform", v); $("#por1").style.opacity = d1.o; }};
   tl.set("#s3 #c3", {{ opacity: 0 }}, 12.6); tl.set("#s3 #c3", {{ opacity: 1 }}, {C3});
-  tl.fromTo(d1, {{ s: .3, o: 0 }}, {{ s: 1.75, o: 1, duration: .24, ease: "expo.out", onUpdate: p1, immediateRender: false }}, 12.66); tl.fromTo(d1, {{ s: 1.75, o: 1 }}, {{ s: 40, o: 1, duration: .5, ease: "power3.in", onUpdate: p1, immediateRender: false }}, 12.86); tl.set("#por1", {{ opacity: 0 }}, 13.37);
+  tl.fromTo(d1, {{ s: .3, o: 1 }}, {{ s: 1.75, o: 1, duration: .24, ease: "expo.out", onUpdate: p1, immediateRender: false }}, 12.66); tl.fromTo(d1, {{ s: 1.75, o: 1 }}, {{ s: 40, o: 1, duration: .5, ease: "power3.in", onUpdate: p1, immediateRender: false }}, 12.86); tl.set("#por1", {{ opacity: 0 }}, 13.37);
   CAM("#c3", {{ scale: 1.22, transformOrigin: "570px 600px" }}, {{ scale: 1.02 }}, .9, {C3}, "expo.out"); CAM("#c3", {{ scale: 1.02 }}, {{ scale: 1.07 }}, 2.5, {C3} + .9);
   tl.set("#vb3", {{ opacity: 0 }}, 12.6); tl.to("#vb3", {{ opacity: .8, duration: .3 }}, 13.34); SP("d0", [13.12, 13.24, 13.44]); OUT("d0", 15.1);
   tl.set("#iso", {{ opacity: 1 }}, 13.38); tl.to("#iso", {{ x: -188, y: 53, scale: .272, duration: .42, ease: "power3.inOut" }}, 14.12); ft("#plogo", {{ opacity: 0, scale: .5 }}, {{ opacity: 1, scale: 1, duration: .42, ease: "back.out(1.4)" }}, 14.2);
   ft("#plg", {{ opacity: 0, clipPath: "inset(0px 81% 0px 0px)" }}, {{ opacity: 1, clipPath: "inset(0px 0% 0px 0px)", duration: .45, ease: "power3.out" }}, 14.5); tl.to("#iso", {{ opacity: 0, duration: .12 }}, 14.62); ft("#plogo i", {{ x: 0 }}, {{ x: 1040, duration: .7, ease: "power2.inOut" }}, 14.85);
-  tl.to("#plogo", {{ scale: 1.03, duration: 1.4, ease: "none" }}, 14.8); tl.to("#plogo", {{ opacity: 0, y: 120, scale: .8, duration: .25, ease: "power2.in" }}, 16.5); tl.to("#vb3", {{ opacity: 0, duration: .25 }}, 16.5);
+  tl.to("#plogo", {{ scale: 1.03, duration: 1.4, ease: "none" }}, 14.8); tl.to("#plogo", {{ opacity: 0, y: 120, scale: .8, duration: .25, ease: "power2.in" }}, 16.5);
   CAM("#c3", {{ scale: 1.07 }}, {{ scale: 1.14 }}, .5, 16.4, "power3.inOut"); CAM("#c3", {{ scale: 1.14 }}, {{ scale: 1.17 }}, 2.8, 16.9); SP("d2", [15.28, 15.46, 16.1, 16.3, 16.56]); BG("d3", 16.68, .03);
-  tl.to("#vb3", {{ opacity: .75, duration: .3 }}, 17.35); SP("d4", [17.46, 17.62, 18.06]); ft("#bar1", {{ opacity: 0, scaleX: .16, y: 60 }}, {{ opacity: 1, scaleX: 1, y: 0, duration: .5, ease: "expo.out" }}, 17.5); TX("tx1", k => k < 11 ? 18.05 + k * .055 : k < 14 ? 18.78 + (k - 11) * .06 : 19.0 + (k - 14) * .055);
+  SP("d4", [17.46, 17.62, 18.06]); ft("#bar1", {{ opacity: 0, scaleX: .16, y: 60 }}, {{ opacity: 1, scaleX: 1, y: 0, duration: .5, ease: "expo.out" }}, 17.5); TX("tx1", k => k < 11 ? 18.05 + k * .055 : k < 14 ? 18.78 + (k - 11) * .06 : 19.0 + (k - 14) * .055);
   ft("#cu1", {{ opacity: 0, x: 130, y: 260 }}, {{ opacity: 1, x: 0, y: 0, duration: .42, ease: "power3.out" }}, 18.98); tl.to("#cu1", {{ scale: .82, duration: .08, yoyo: true, repeat: 1 }}, 19.42); ft("#go1", {{ scale: 1 }}, {{ scale: .82, duration: .08, yoyo: true, repeat: 1 }}, 19.42);
 
   // ---------- S4 · casas, departamentos, terrenos
@@ -233,10 +233,10 @@ html = f"""<!doctype html>
   SP("h7", [45.36, 45.5, 45.92, 46.03]); ft("#lla", {{ opacity: 0, y: -520 }}, {{ opacity: 1, y: 0, duration: .5, ease: "back.out(1.3)" }}, 46.0); BG("h8", 46.6, .025);
 
   // ---------- cierre: se entra por la puerta del isotipo a la imagen oficial
-  const d2 = {{ s: .2 }}, p2 = () => {{ const s = d2.s, X = x => (540 + (x - 256) * s).toFixed(1), Y = y => (1190 + (y - 396) * s).toFixed(1), r = (65 * s).toFixed(1); $("#pi2").setAttribute("transform", tr(s, 1190));
+  const d2 = {{ s: .2 }}, p2 = () => {{ const s = d2.s, y0 = 1190 + Math.max(0, s - 1.5) * 40, X = x => (540 + (x - 256) * s).toFixed(1), Y = y => (y0 + (y - 396) * s).toFixed(1), r = (65 * s).toFixed(1); $("#pi2").setAttribute("transform", tr(s, y0));
     $("#cie").style.clipPath = "path('M" + X(191) + " " + Y(447) + " L" + X(191) + " " + Y(384) + " A" + r + " " + r + " 0 0 1 " + X(321) + " " + Y(384) + " L" + X(321) + " " + Y(447) + " Z')"; }};
   tl.set("#cie, #por2", {{ opacity: 1 }}, 47.2); tl.fromTo(d2, {{ s: .2 }}, {{ s: 1.5, duration: .26, ease: "expo.out", onUpdate: p2, immediateRender: false }}, 47.2); tl.fromTo(d2, {{ s: 1.5 }}, {{ s: 44, duration: .5, ease: "power3.in", onUpdate: p2, immediateRender: false }}, 47.42);
-  tl.set("#por2", {{ opacity: 0 }}, 47.93); ft("#ci", {{ scale: 1.14 }}, {{ scale: 1, duration: 1.1, ease: "expo.out" }}, 47.5); tl.to("#ci", {{ scale: 1.03, duration: {TOTAL - 48.6:.2f}, ease: "none" }}, 48.6);
+  tl.set("#por2", {{ opacity: 0 }}, 47.93); tl.set("#ci", {{ filter: "blur(26px)" }}, 47.2); tl.fromTo("#ci", {{ filter: "blur(26px)" }}, {{ filter: "blur(0px)", duration: .42, ease: "power2.out", immediateRender: false }}, 47.6); ft("#ci", {{ scale: 1.14 }}, {{ scale: 1, duration: 1.1, ease: "expo.out" }}, 47.5); tl.to("#ci", {{ scale: 1.03, duration: {TOTAL - 48.6:.2f}, ease: "none" }}, 48.6);
   window.__timelines["main"] = tl;
 </script></body></html>
 """
