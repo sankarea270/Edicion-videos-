@@ -1,0 +1,437 @@
+[
+{
+"seg": 1,
+"palabra": "Y",
+"inicio": 0.14
+},
+{
+"seg": 1,
+"palabra": "si",
+"inicio": 0.23
+},
+{
+"seg": 1,
+"palabra": "pudieras",
+"inicio": 0.36
+},
+{
+"seg": 1,
+"palabra": "vender",
+"inicio": 0.75
+},
+{
+"seg": 1,
+"palabra": "tu",
+"inicio": 1.14
+},
+{
+"seg": 1,
+"palabra": "propiedad",
+"inicio": 1.29
+},
+{
+"seg": 1,
+"palabra": "con",
+"inicio": 1.76
+},
+{
+"seg": 1,
+"palabra": "ayuda",
+"inicio": 1.89
+},
+{
+"seg": 1,
+"palabra": "de",
+"inicio": 2.17
+},
+{
+"seg": 1,
+"palabra": "la",
+"inicio": 2.25
+},
+{
+"seg": 1,
+"palabra": "inteligencia",
+"inicio": 2.35
+},
+{
+"seg": 1,
+"palabra": "artificial",
+"inicio": 2.88
+},
+{
+"seg": 2,
+"palabra": "En",
+"inicio": 4.06
+},
+{
+"seg": 2,
+"palabra": "Habita.pe",
+"inicio": 4.19
+},
+{
+"seg": 2,
+"palabra": "estamos",
+"inicio": 5.19
+},
+{
+"seg": 2,
+"palabra": "transformando",
+"inicio": 5.49
+},
+{
+"seg": 2,
+"palabra": "la",
+"inicio": 6.13
+},
+{
+"seg": 2,
+"palabra": "forma",
+"inicio": 6.19
+},
+{
+"seg": 2,
+"palabra": "de",
+"inicio": 6.39
+},
+{
+"seg": 2,
+"palabra": "vender",
+"inicio": 6.47
+},
+{
+"seg": 2,
+"palabra": "tu",
+"inicio": 6.83
+},
+{
+"seg": 2,
+"palabra": "inmueble",
+"inicio": 6.93
+},
+{
+"seg": 2,
+"palabra": "en",
+"inicio": 7.32
+},
+{
+"seg": 2,
+"palabra": "Cusco",
+"inicio": 7.49
+},
+{
+"seg": 3,
+"palabra": "Utilizamos",
+"inicio": 8.26
+},
+{
+"seg": 3,
+"palabra": "marketing",
+"inicio": 8.85
+},
+{
+"seg": 3,
+"palabra": "digital",
+"inicio": 9.41
+},
+{
+"seg": 3,
+"palabra": "para",
+"inicio": 9.95
+},
+{
+"seg": 3,
+"palabra": "promocionar",
+"inicio": 10.18
+},
+{
+"seg": 3,
+"palabra": "tu",
+"inicio": 10.78
+},
+{
+"seg": 3,
+"palabra": "propiedad",
+"inicio": 10.89
+},
+{
+"seg": 4,
+"palabra": "Recorridos",
+"inicio": 11.68
+},
+{
+"seg": 4,
+"palabra": "virtuales",
+"inicio": 12.13
+},
+{
+"seg": 4,
+"palabra": "trescientos",
+"inicio": 12.69
+},
+{
+"seg": 4,
+"palabra": "sesenta",
+"inicio": 13.09
+},
+{
+"seg": 4,
+"palabra": "para",
+"inicio": 13.57
+},
+{
+"seg": 4,
+"palabra": "que",
+"inicio": 13.73
+},
+{
+"seg": 4,
+"palabra": "los",
+"inicio": 13.81
+},
+{
+"seg": 4,
+"palabra": "compradores",
+"inicio": 13.97
+},
+{
+"seg": 4,
+"palabra": "lo",
+"inicio": 14.49
+},
+{
+"seg": 4,
+"palabra": "vean",
+"inicio": 14.59
+},
+{
+"seg": 4,
+"palabra": "mejor",
+"inicio": 14.79
+},
+{
+"seg": 5,
+"palabra": "y",
+"inicio": 15.43
+},
+{
+"seg": 5,
+"palabra": "un",
+"inicio": 15.57
+},
+{
+"seg": 5,
+"palabra": "asistente",
+"inicio": 15.69
+},
+{
+"seg": 5,
+"palabra": "con",
+"inicio": 16.19
+},
+{
+"seg": 5,
+"palabra": "inteligencia",
+"inicio": 16.35
+},
+{
+"seg": 5,
+"palabra": "artificial",
+"inicio": 16.83
+},
+{
+"seg": 5,
+"palabra": "disponible",
+"inicio": 17.51
+},
+{
+"seg": 5,
+"palabra": "las",
+"inicio": 17.97
+},
+{
+"seg": 5,
+"palabra": "veinticuatro",
+"inicio": 18.13
+},
+{
+"seg": 5,
+"palabra": "horas",
+"inicio": 18.63
+},
+{
+"seg": 6,
+"palabra": "Además",
+"inicio": 19.19
+},
+{
+"seg": 6,
+"palabra": "nuestro",
+"inicio": 19.47
+},
+{
+"seg": 6,
+"palabra": "sistema",
+"inicio": 19.77
+},
+{
+"seg": 6,
+"palabra": "CRM",
+"inicio": 20.19
+},
+{
+"seg": 6,
+"palabra": "permite",
+"inicio": 20.97
+},
+{
+"seg": 6,
+"palabra": "organizar",
+"inicio": 21.31
+},
+{
+"seg": 6,
+"palabra": "los",
+"inicio": 21.69
+},
+{
+"seg": 6,
+"palabra": "contactos",
+"inicio": 21.81
+},
+{
+"seg": 6,
+"palabra": "y",
+"inicio": 22.17
+},
+{
+"seg": 6,
+"palabra": "dar",
+"inicio": 22.35
+},
+{
+"seg": 6,
+"palabra": "seguimiento",
+"inicio": 22.55
+},
+{
+"seg": 6,
+"palabra": "a",
+"inicio": 23.05
+},
+{
+"seg": 6,
+"palabra": "cada",
+"inicio": 23.13
+},
+{
+"seg": 6,
+"palabra": "oportunidad",
+"inicio": 23.43
+},
+{
+"seg": 6,
+"palabra": "comercial",
+"inicio": 23.97
+},
+{
+"seg": 7,
+"palabra": "Más",
+"inicio": 24.72
+},
+{
+"seg": 7,
+"palabra": "tecnología",
+"inicio": 24.85
+},
+{
+"seg": 7,
+"palabra": "más",
+"inicio": 25.51
+},
+{
+"seg": 7,
+"palabra": "organización",
+"inicio": 25.71
+},
+{
+"seg": 7,
+"palabra": "y",
+"inicio": 26.33
+},
+{
+"seg": 7,
+"palabra": "una",
+"inicio": 26.43
+},
+{
+"seg": 7,
+"palabra": "nueva",
+"inicio": 26.63
+},
+{
+"seg": 7,
+"palabra": "forma",
+"inicio": 26.93
+},
+{
+"seg": 7,
+"palabra": "de",
+"inicio": 27.19
+},
+{
+"seg": 7,
+"palabra": "vender",
+"inicio": 27.29
+},
+{
+"seg": 7,
+"palabra": "propiedades",
+"inicio": 27.63
+},
+{
+"seg": 8,
+"palabra": "Ya",
+"inicio": 28.64
+},
+{
+"seg": 8,
+"palabra": "sabes",
+"inicio": 28.8
+},
+{
+"seg": 8,
+"palabra": "escríbenos",
+"inicio": 29.16
+},
+{
+"seg": 8,
+"palabra": "ahora",
+"inicio": 29.78
+},
+{
+"seg": 8,
+"palabra": "mismo",
+"inicio": 30.02
+},
+{
+"seg": 8,
+"palabra": "y",
+"inicio": 30.24
+},
+{
+"seg": 8,
+"palabra": "agendamos",
+"inicio": 30.39
+},
+{
+"seg": 8,
+"palabra": "una",
+"inicio": 31.0
+},
+{
+"seg": 8,
+"palabra": "reunión",
+"inicio": 31.14
+}
+]

@@ -1,0 +1,16 @@
+{
+ "fps": 30,
+ "musica": {"bpm": 123.0, "nota": "todos los cortes caen en el pulso o en el contratiempo; el ritmo entra en 4,05 s"},
+ "segmentos": [
+  {"seg": 1, "toma": "T1", "corte": 0,   "desfase": -47, "voz": [1.60, 5.10]},
+  {"seg": 2, "toma": "T2", "corte": 107, "desfase": 53,  "voz": [2.19, 6.32]},
+  {"seg": 3, "toma": "T3", "corte": 246, "desfase": 220, "voz": [0.83, 4.22]},
+  {"seg": 4, "toma": "T4", "corte": 348, "desfase": 323, "voz": [0.81, 4.52]},
+  {"seg": 5, "toma": "T5", "corte": 458, "desfase": 428, "voz": [1.06, 4.80]},
+  {"seg": 6, "toma": "T6", "corte": 575, "desfase": 550, "voz": [0.76, 6.22]},
+  {"seg": 7, "toma": "T7", "corte": 736, "desfase": 715, "voz": [0.79, 4.62]},
+  {"seg": 8, "toma": "T8", "corte": 853, "desfase": 834, "voz": [0.74, 3.86]}
+ ],
+ "cierre": 963, "total": 1143,
+ "_": "fotograma del vídeo = fotograma de la toma + desfase; 'voz' en segundos de la toma"
+}

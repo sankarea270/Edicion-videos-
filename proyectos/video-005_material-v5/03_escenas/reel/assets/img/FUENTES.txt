@@ -1,0 +1,4 @@
+- Logo-Habita-Pe-Peru.png, iso-habita.svg: logotipo oficial de habita.pe.
+- cierre-habita-oficial.png: imagen de cierre oficial con dos números (MARCA-HABITA/cierre/cierre-habita.png).
+- fotos/sansebastian, terraza, dormitorio, ollanta_casa: fotos de anuncios publicados en habita.pe (bajadas para el vídeo 4 v005, ver ../../../../../video-004_material-v4/02_recursos/imagenes/tarjetas_v005). Van en tarjetas y en el teléfono, sin precio ni datos.
+- 3d/: avatares, sol y luna propios, hechos en Blender (02_recursos/3d/escenas_v001.py). Los avatares son dibujos, no clientes.
