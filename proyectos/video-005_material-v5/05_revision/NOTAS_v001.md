@@ -25,3 +25,9 @@
 ## Contenido ilustrativo (avisado al usuario)
 - La sala 360 es una panorámica libre (Poly Haven, CC0), no una propiedad de Habita. Se puede cambiar por una real.
 - Teléfono, chat, tablero y mensaje llevan líneas en lugar de texto: no se inventan datos. Los avatares son dibujos.
+
+## Control de calidad
+- `npx hyperframes check`: 0 errores. Quedan avisos de textos cortos: van al ritmo de la voz.
+- Mezcla: −13,7 LUFS, pico −1,6 dB. Transcrita con música y efectos, se entiende completa y los tiempos coinciden con los textos.
+- Revisión fotograma a fotograma de las transiciones (`cuadros_sueltos.py` sin fotogramas sospechosos, sin negros).
+- Primer render descartado antes de enviarlo: el isotipo 3D pasaba tres fotogramas por delante de su frente en 0:04 y el velo ensuciaba el blanco de la tarjeta del logo.

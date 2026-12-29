@@ -82,6 +82,7 @@ html = f"""<!doctype html>
   #bar {{ position: absolute; left: 90px; top: 1290px; width: 900px; height: 150px; border-radius: 75px; background: #fff; box-shadow: 0 30px 70px rgba(2,14,8,.45); opacity: 0; }} #bar .av {{ position: absolute; left: 22px; top: 22px; width: 106px; height: 106px; border-radius: 50%; background: #eaf5ee; }} .av svg {{ position: absolute; left: 26px; top: 22px; width: 54px; height: 62px; }}
   #bar .go {{ position: absolute; right: 22px; top: 22px; width: 106px; height: 106px; border-radius: 50%; background: linear-gradient(160deg, #35c56e, #17803f); }} .go svg {{ position: absolute; inset: 24px; width: 58px; height: 58px; }} .go path {{ fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }}
   #bar u {{ height: 26px; border-radius: 13px; background: #bccbc2; transform-origin: 0 50%; }}
+  #s2 {{ z-index: 2; }} #txt {{ z-index: 3; }}      /* el logo va por delante del velo para que el blanco sea limpio */
   #cie, #por2 {{ z-index: 30; }} #flash {{ z-index: 40; background: #fff; opacity: 0; pointer-events: none; }}
 </style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
@@ -158,7 +159,7 @@ html = f"""<!doctype html>
 
   // ---------- S2 · Habita.pe transforma la forma de vender en Cusco
   ON("s2", 3.9, 8.1); tl.set("#vt", {{ opacity: .5 }}, 3.6); SP("b0", [4.06]); FL(4.05, .35, .25);
-  tl.set("#iso", {{ opacity: 1 }}, 4.0); ft("#iso", {{ y: 70, scale: 1.25 }}, {{ y: 0, scale: 1, duration: .3, ease: "expo.out" }}, 4.02); tl.to("#iso", {{ x: -188, y: -92, scale: .34, duration: .32, ease: "power3.inOut" }}, 4.32); ft("#plogo", {{ opacity: 0, scale: .5 }}, {{ opacity: 1, scale: 1, duration: .36, ease: "back.out(1.4)" }}, 4.36);
+  tl.set("#iso", {{ opacity: 1 }}, 4.0); ft("#iso", {{ y: -190, scale: .9 }}, {{ y: 0, scale: 1, duration: .28, ease: "back.out(1.3)" }}, 4.02); tl.to("#iso", {{ x: -188, y: -92, scale: .34, duration: .32, ease: "power3.inOut" }}, 4.32); ft("#plogo", {{ opacity: 0, scale: .5 }}, {{ opacity: 1, scale: 1, duration: .36, ease: "back.out(1.4)" }}, 4.36);
   ft("#plg", {{ opacity: 0, clipPath: "inset(0px 81% 0px 0px)" }}, {{ opacity: 1, clipPath: "inset(0px 0% 0px 0px)", duration: .36, ease: "power3.out" }}, 4.58); tl.to("#iso", {{ opacity: 0, duration: .1 }}, 4.68); ft("#plogo i", {{ x: 0 }}, {{ x: 1040, duration: .5, ease: "power2.inOut" }}, 4.72); tl.to("#plogo", {{ scale: .55, y: -80, opacity: 0, filter: "blur(8px)", duration: .2, ease: "power2.in" }}, 5.1); OUT("b0", 5.08);
   VT(5.1, .9); SP("b1", [5.21]); BGR("b2", 5.49); OUT("b1 b2", 6.02); SP("b3", [6.15, 6.23, 6.39]); BG("b4", 6.47, .03); SP("b5", [6.83, 6.97]);
   ft("#k0", {{ opacity: 0, x: -360, y: 260, rotation: -26 }}, {{ opacity: 1, x: 0, y: 0, rotation: -6, duration: .6, ease: "expo.out" }}, 6.45); ft("#k1", {{ opacity: 0, x: 360, y: 260, rotation: 26 }}, {{ opacity: 1, x: 0, y: 0, rotation: 6, duration: .6, ease: "expo.out" }}, 6.6); ft("#k0 img, #k1 img", {{ scale: 1.25 }}, {{ scale: 1, duration: 1, ease: "power2.out" }}, 6.45);
