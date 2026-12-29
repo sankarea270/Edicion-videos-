@@ -72,8 +72,8 @@ if que == "cartera":      # «dinero» (f48): salen los billetes · «extra» (f
 if que == "hero":      # la moneda que viene a cámara, tapa el cuadro (f81–f87) y se abre como una puerta giratoria
     s = arma(0, 0, 1080, 1920, 14, .6, frente=2300); M = paleta5(W); m = moneda(M, None, .62)
     def an(f):
-        t = ac(f, 69, 83); k = entra(t, 1.5); d = lerp(30, 1.12, k) if f < 84 else 1.12 + .05 * (f - 84); L = px(540 + 250 * math.sin(math.pi * t ** .8), lerp(1160, 960, entra(t, 5)) + 210 * math.sin(math.pi * t), d - D); sl = entra(ac(f, 87, 94), 1.6)
-        pon(m, (L[0] + 1.9 * sl, L[1], L[2]), (0, 0, math.radians(21) * (f - 84)), .62)
+        t = ac(f, 69, 83); k = entra(t, 1.5); d = lerp(30, 1.12, k) if f < 84 else 1.12 + .05 * (f - 84); L = px(540 + 250 * math.sin(math.pi * t ** .8), lerp(1160, 960, entra(t, 5)) + 210 * math.sin(math.pi * t), d - D); sl = (max(0, f - 85) / 7.7) ** 1.45
+        pon(m, (L[0] + 1.2 * sl, L[1], L[2]), (0, 0, math.radians(64) * sale(ac(f, 84, 92), 2)), .62)      # gira como una puerta sin llegar a quedar de canto
     graba("hero", s, [m], an, 69, 94)
 
 if que == "recibo":      # «gasto» (f105) · «pendiente» (f111): el sello cae encima
