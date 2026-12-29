@@ -128,13 +128,12 @@ html = f"""<!doctype html>
   {sm("g7", "según tus", 1010, size=56, st="left:330px;width:720px;text-align:left;")}{bg("g8", "preferencias", 1090, 150, "vd", 690, "left:330px;width:720px;text-align:left;")}
   {"".join(f'<div class="op" id="op{k}" style="left:{54 + k * 333}px">{tj(f"ot{k}", n, 0, 0, 306)}' + ('<div class="cor" id="cor"><svg viewBox="0 0 100 100"><path d="M50 88 C10 60 8 38 14 26 C22 10 42 12 50 28 C58 12 78 10 86 26 C92 38 90 60 50 88 Z"/></svg></div>' if k == 1 else "") + '</div>' for k, n in enumerate((3, 0, 5)))}</div>
 
-<div class="esc" id="s6"><div class="full" id="c6">{vid("v6", "video/T6.mp4", C6, E[6]["duracion"], 18)}<div class="full" id="riel">{riel}</div>{vid("v6s", "video/T6_sil.webm", C6, E[6]["duracion"], 19)}</div><div class="vb" id="vb6"></div>
+<div class="esc" id="s6"><div class="full" id="c6">{vid("v6", "video/T6.mp4", C6, E[6]["duracion"], 18)}<div class="full" id="riel">{riel}</div>{ico("lla", "llave", 1380 / 30, 61, 20, 690, 46, 322, 437)}{vid("v6s", "video/T6_sil.webm", C6, E[6]["duracion"], 19)}</div><div class="vb" id="vb6"></div>
   {sm("h0", "deja de buscar entre", 1190, size=76)}{bg("h1", "cientos", 1276, 260, "vd")}{sm("h2", "de anuncios", 1536, size=84)}
   <div id="eleg">{tj("elt", 0, 0, 0, 380)}<div class="cor" id="co2">{CK}</div></div>
   {sm("h3", "y encuentra lo que realmente", 1356, size=66)}{bg("h5", "necesitas", 1432, 210, "vd")}
   {sm("h6", "entra a", 1180, size=84)}<div class="bar" id="bar2" style="top:1300px"><div class="av">{ISO}</div><div class="tx" id="tx2" style="font-size:54px;top:35px">{"".join(f"<span>{c}</span>" for c in "habita.pe")}</div><div class="go" id="go2">{FLE}</div></div><div class="cur" id="cu2" style="left:935px;top:1385px">{CUR}</div>
-  {sm("h7", "y encuentra tu próxima", 1210, size=74)}{bg("h8", "propiedad", 1296, 230, "vd")}
-  {ico("lla", "llave", 1380 / 30, 61, 20, 650, -40, 440, 597)}</div>
+  {sm("h7", "y encuentra tu próxima", 1210, size=74)}{bg("h8", "propiedad", 1296, 230, "vd")}</div>
 
 <div class="esc" id="cie"><img class="full" id="ci" src="assets/img/cierre-habita-oficial.png" alt="Habita.pe Grupo Inmobiliario · Vende rápido · Compra inteligente · 928 240 004 / 917 442 678 · www.habita.pe"></div>
 <svg id="por2" class="full" viewBox="0 0 1080 1920" style="opacity:0"><g id="pi2">{ISOP}</g></svg>
@@ -217,7 +216,7 @@ html = f"""<!doctype html>
   ft("#vb5", {{ opacity: 0 }}, {{ opacity: 1, duration: .3 }}, {C5}); SP("g0", [32.34, 32.46, 32.62]); BG("g1", 33.4, .04); OUT("g0 g1", 33.86); tl.to("#vb5", {{ opacity: 0, duration: .25 }}, 33.86);
   ft("#c5", {{ clipPath: "inset(0px 0px 0px 0px round 0px)", scale: 1.08, y: 0 }}, {{ clipPath: "inset(150px 40px 900px 40px round 64px)", scale: 1, y: -30, duration: .6, ease: "power3.inOut" }}, 33.84);
   tl.set("#bur", {{ opacity: 1 }}, 33.94); SP("g2", [34.12, 34.46, 34.8]); BG("g3", 34.92, .02); BG("g4", 35.46, .025); OUT("g2 g3 g4", 35.94);
-  tl.to("#bur", {{ x: -354, y: -14, scale: .62, duration: .5, ease: "power3.inOut" }}, 35.9); SP("g5", [36.0, 36.24, 36.62, 36.7]); BG("g6", 37.0, .025); OUT("g5 g6", 37.72); SP("g7", [37.76, 37.92]); BG("g8", 38.08, .018);
+  tl.to("#bur", {{ x: -398, y: -10, scale: .62, duration: .5, ease: "power3.inOut" }}, 35.9); SP("g5", [36.0, 36.24, 36.62, 36.7]); BG("g6", 37.0, .025); OUT("g5 g6", 37.72); SP("g7", [37.76, 37.92]); BG("g8", 38.08, .018);
   [0, 1, 2].forEach(k => {{ ft("#op" + k, {{ opacity: 0, y: 340, scale: .7, rotation: [-10, 0, 10][k] }}, {{ opacity: 1, y: 0, scale: 1, rotation: [-2.5, 0, 2.5][k], duration: .55, ease: "expo.out" }}, 36.95 + k * .12); ft("#op" + k + " img", {{ scale: 1.2 }}, {{ scale: 1, duration: 1, ease: "power2.out" }}, 36.95 + k * .12); }});
   tl.to("#op0, #op2", {{ opacity: .42, scale: .9, duration: .35, ease: "power2.out" }}, 38.16); tl.to("#op1", {{ scale: 1.13, y: -16, duration: .4, ease: "back.out(1.8)" }}, 38.16); POP("#cor", 38.24, .4, "back.out(2)"); tl.to("#cor", {{ scale: 1.16, duration: .16, yoyo: true, repeat: 1 }}, 38.72);
 

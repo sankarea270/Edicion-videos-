@@ -47,7 +47,11 @@ if que == "pin":      # 8,75 → 10,95: cae, rebota, duda y se tumba con «que n
 if que == "lupa":      # 11,35 → 13,0: gira en el sitio; el barrido lo hace la composición
     s = escena(560, 560, 26, mundo=ESTUDIO, fuerza=.85); camara_vista((0, -15, .5), (0, 0, 0), 4.7); luces(1.); g = nulo("l"); met, ve, oro = mat("#eef3f0", .14, 1.), mat("#23A74F", .2, 0, 1.), mat("#ffcb52", .19, 1.)
     q = nulo("q", g, (-.45, 0, .45)); torno([(1.18, -.2), (1.3, -.2), (1.38, -.12), (1.4, 0), (1.38, .12), (1.3, .2), (1.18, .2), (1.13, .12), (1.13, -.12), (1.18, -.2)], met, q, n=120)
-    vi = mat("#dff5ff", .02, 0, 1.); b = vi.node_tree.nodes["Principled BSDF"]; b.inputs["Alpha"].default_value = .12; torno([(0, -.12), (.6, -.1), (1.12, -.02), (1.12, .02), (.6, .1), (0, .12)], vi, q, n=96)
+    vi = mat("#dff5ff", .02, 0, 1.); b = vi.node_tree.nodes["Principled BSDF"]; b.inputs["Alpha"].default_value = .1; b.inputs["Specular IOR Level"].default_value = 0; b.inputs["Coat Weight"].default_value = 0; torno([(0, -.03), (1.14, -.03), (1.14, .03), (0, .03)], vi, q, n=96)
+    br = mat("#ffffff", .3, 0, 0., emi=1.2)
+    for a0, a1, R_ in ((2.02, 2.85, .94), (1.78, 1.9, .94)):   # brillo en arco del cristal
+        P = [(R_ * math.cos(a0 + (a1 - a0) * k / 24), -.06, R_ * math.sin(a0 + (a1 - a0) * k / 24)) for k in range(25)]
+        for k in range(24): barra(P[k], P[k + 1], .055 * math.sin(math.pi * (k + .5) / 24) ** .5, br, q)
     u = Vector((1, 0, -1)).normalized(); a = Vector((-.45, 0, .45)); barra(a + u * 1.36, a + u * 1.72, .14, oro, g); barra(a + u * 1.7, a + u * 2.95, .22, ve, g); bola(.22, ve, g, a + u * 2.95); barra(a + u * 1.68, a + u * 1.78, .25, met, g)
     for f in rango(340, 392): t = f / 30; g.rotation_euler = (.12 * math.sin(t * 2.4), .16 * math.sin(t * 3.1), lerp(1.7, -.28, sale(ac(t, 11.33, .6))) + .16 * math.sin((t - 11.3) * 2.8)); guarda(s, "lupa", f)
 def vista_casa(w=720, h=600, m=17, alto=4.4): s = escena(w, h, m, mundo=[(.2, "#5f7a58"), (.47, "#cfe0c6"), (.56, "#fffaf0"), (.95, "#cfe6ff")], fuerza=.72); camara_vista((0, -15.4, 7.0), (0, 0, .72), alto); luz((-7, -9, 11), (0, 0, .4), 1050, 3, (1, .95, .86)); luz((8, -7, 4), (0, 0, .4), 330, 6, (.86, .93, 1)); luz((3, 9, 8), (0, 0, .6), 700, 4, (1, .97, .88)); return s
