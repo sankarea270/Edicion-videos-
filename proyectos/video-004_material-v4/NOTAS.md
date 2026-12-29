@@ -48,3 +48,7 @@
 
 ## v004 (pedido del usuario del 29-12-2026)
 - Tres tomas de apoyo con licencia libre sobre la v003. Detalle en `05_revision/NOTAS_v004.md`.
+
+## v005 (pedido del usuario del 29-12-2026)
+- El usuario elige la v003; la v004 (tomas de apoyo) queda descartada.
+- v003 con fotos reales de casas, departamentos y terrenos en las tarjetas (0:02, 0:37, 0:40 y 0:43). Detalle en `05_revision/NOTAS_v005.md`.
