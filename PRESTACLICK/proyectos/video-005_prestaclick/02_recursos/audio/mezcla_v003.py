@@ -55,7 +55,7 @@ EV = [  # (s, alineación, id, cola[, antes del pico])
     # S1 · acercamiento en «tú» · cartera · billetes · monedas · moneda a cámara (vuelo, golpe y giro de puerta)
     (0.50, "pk", 175, .16), (1.08, "on", 1464, .3), (1.56, "on", 1104, .3), (2.00, "on", 1936, .5), (2.32, "on", 3183, .3), (2.78, "pk", 1473, .45),
     # S2 · recibo · sello «PENDIENTE» · cae · carrito · bolsa · caja · bolsa · barrido
-    (3.42, "on", 2996, .5), (3.80, "pk", 1364, .2), (4.32, "pk", 1482, .25, .3), (4.72, "on", 3094, .6), (5.32, "on", 3192, .25), (5.48, "pk", 2182, .2), (5.66, "on", 2582, .3), (5.94, "pk", 168, .4),
+    (3.36, "on", 2996, .22), (3.80, "pk", 1364, .2), (4.32, "pk", 1482, .25, .3), (4.72, "on", 3094, .6), (5.32, "on", 3192, .25), (5.48, "pk", 2182, .2), (5.66, "on", 2582, .3), (5.94, "pk", 168, .4),
     # S3 · el dinero sube y gira · «liquidez» · se recoge en una moneda
     (6.25, "on", 2586, 1.05), (7.40, "pk", 1311, .5), (7.98, "pk", 2343, .3, .5),
     # S4 · cronómetro · tictac · pulsador · «ding» · sale · timbre cae · suena · «rápida» · «personalizada» · papeles · viento · hojas · cambio de toma
