@@ -163,7 +163,7 @@ html = f"""<!doctype html>
     ft(s, {{ opacity: 0, x: -dx, y: -dy, scale: .12, rotation: r * -4 }}, {{ opacity: 1, x: 0, y: 0, scale: 1, rotation: r, duration: .7, ease: "expo.out" }}, t);
     ft(s + " img", {{ scale: 1.2 }}, {{ scale: 1, duration: 1.2, ease: "power2.out" }}, t); tl.to(s, {{ y: k % 2 ? 14 : -14, duration: .8, ease: "sine.inOut" }}, t + .7);
     tl.to(s, {{ y: 1500, rotation: r * 7, duration: .62, ease: "power2.in" }}, 3.12 + [0, .1, .04, .14, .2, .07][k]); }});
-  tl.set("#ap1", {{ opacity: 1 }}, 1.4); tl.set("#ap1", {{ opacity: 0 }}, 2.84); tl.set("#w1s", {{ opacity: 0 }}, 1.4); tl.set("#w1s", {{ opacity: 1 }}, 2.84); CAM("#ap1", {{ scale: 1.3, filter: "blur(12px)", transformOrigin: "470px 760px" }}, {{ scale: 1.02, filter: "blur(0px)" }}, .45, 1.4, "expo.out"); CAM("#ap1", {{ scale: 1.02 }}, {{ scale: 1.08 }}, .99, 1.85); FL(1.4, .3, .22); FL(2.84, .3, .22);
+  tl.set("#ap1", {{ opacity: 1 }}, 1.4); tl.set("#ap1", {{ opacity: 0 }}, 2.84); tl.set("#w1s", {{ opacity: 0 }}, 1.4); tl.set("#w1s", {{ opacity: 1 }}, 2.84); CAM("#ap1v", {{ scale: 1.16, transformOrigin: "470px 760px" }}, {{ scale: 1.02 }}, .5, 1.4, "expo.out"); CAM("#ap1v", {{ scale: 1.02 }}, {{ scale: 1.07 }}, .94, 1.9); FL(1.4, .3, .22); FL(2.84, .3, .22);
   SM("a4", 2.88); BG("a5", 3.02, .028); SP("a6", [3.52, 3.64]); OUT("a4 a5 a6", 3.98);
   tl.to("#vt1", {{ opacity: .9, duration: .2 }}, 4); CAM("#c1", {{ scale: 1.08 }}, {{ scale: 1.3, transformOrigin: "570px 700px" }}, .5, 3.92, "power3.inOut"); CAM("#c1", {{ scale: 1.3 }}, {{ scale: 1.36 }}, 1.35, 4.42);
   SP("a7", [4.04, 4.18, 4.26, 4.48]); BG("a8", 5.0, .03);
