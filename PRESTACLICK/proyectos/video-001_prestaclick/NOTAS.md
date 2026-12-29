@@ -61,3 +61,8 @@ Pedido del usuario sobre v006:
 - Titulares de arriba más pequeños donde se acercaban a la cara («artículos electrónicos», «impulso», «te prestamos»).
 - Audio `mezcla_v006`: sin el swoosh de succión de 0:07 (infographic_swooshes), efectos −1,5 dB, música −1 dB, voz +1,5 dB.
 - check: 0 errores. Render 04_versiones/v007.mp4: 32,3 s, −14,1 LUFS, pico −2,7 dBFS.
+
+## v008 (29-12-2026)
+
+- Misma composición y audio que la v007 (`construir_v007.py`, `mezcla_v006`); solo cambia el render: `--quality delivery --crf 12` (antes CRF 16).
+- Comparada con la v007 fotograma a fotograma: 969 fotogramas, sin diferencias de contenido. check: 0 errores; −14,1 LUFS, pico −2,7 dBFS.
