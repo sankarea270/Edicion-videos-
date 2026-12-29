@@ -39,3 +39,9 @@
   - un riser antes de «Entra a Habita.pe».
 - **Bus de efectos:** +9 dB con limitador. La mezcla queda en −11,7 LUFS, con pico de −1,4 dBFS.
 - **Check:** 0 errores.
+
+## v003 (pedido del usuario del 28-12-2026)
+- Cierre oficial con dos números, 6 s.
+- Voz rehecha desde los brutos, música «Deep Urban» por debajo de la voz y efectos suaves (sustituye los 209 efectos de la v002).
+- Estilo de letras del vídeo 1 e iconos 3D propios con el isotipo de Habita.
+- Detalle en `05_revision/NOTAS_v003.md`.
