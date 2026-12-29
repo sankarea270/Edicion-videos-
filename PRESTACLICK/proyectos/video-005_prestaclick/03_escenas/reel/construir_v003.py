@@ -62,7 +62,7 @@ html = f"""<!doctype html>
 <div class="vt" id="vt"></div>
 
 <!-- detrás de ella: palabra, dinero, siluetas -->
-{bg("c1", "liquidez?", 236, 236, "li")}{bg("g1", "mejor", 300, 330, "li")}
+{bg("c1", "liquidez?", 236, 236, "li")}{bg("g1", "mejor", 250, 310, "li")}
 {d3("cinta_a", 185, 242, 1, 0, 780, 1080, 780)}{d3("torres", 648, 718, 2, 0, 700, 1080, 1220)}
 {vid("sil3", "sil_0185.webm", 185, 243, 3)}{vid("sil5", "sil_0439.webm", 439, 472, 3)}{vid("sil6", "sil_0648.webm", 648, 716, 3)}
 
@@ -148,13 +148,13 @@ html = f"""<!doctype html>
   // ---------- cierre «en un click»: el cursor pulsa la palabra y la onda abre la imagen oficial
   const cx = {{CX}}, cy = {{CY}}; tl.set("#cur", {{ opacity: 1 }}, F(690)); ft("#cur", {{ x: 470, y: 760 }}, {{ x: 0, y: 0, duration: F(12), ease: "power3.out" }}, F(690)); tl.to("#m1 .ch", {{ scale: .9, duration: .07, yoyo: true, repeat: 1, ease: "power2.out" }}, F(703)); tl.set("#ri1, #ri2, #cie", {{ opacity: 1 }}, F(704));
   tl.set("#ri1, #ri2, #cie", {{ clipPath: "circle(0px at " + cx + "px " + cy + "px)" }}, F(704)); ci("#ri1", F(704), .36, 0, 1900, cx, cy, "power2.in"); ci("#ri2", F(706.5), .36, 0, 1900, cx, cy, "power2.in"); ci("#cie", F(709), .38, 0, 1900, cx, cy, "power2.in"); tl.to("#cur", {{ opacity: 0, scale: 1.5, duration: .1 }}, F(709)); NO("#ri1, #ri2", F(722));
-  ft("#ci", {{ scale: 1.12 }}, {{ scale: 1, duration: 1.2, ease: "expo.out" }}, F(709));
+  ft("#ci", {{ scale: 1.12 }}, {{ scale: 1, duration: 1.2, ease: "expo.out" }}, F(709)); NO("#m0, #m1", F(724));
   window.__timelines["main"] = tl;
 </script></body></html>
 """
 EXTRA = """  #okk { position: absolute; left: 476px; top: 1006px; width: 128px; height: 128px; border-radius: 50%; background: linear-gradient(160deg, #f1ffc2, #DEF989 50%, #b9d968); box-shadow: 0 16px 36px rgba(2,18,66,.42), inset 0 3px 0 rgba(255,255,255,.7); opacity: 0; } #okk svg { position: absolute; inset: 16px; width: 96px; height: 96px; } #okk path { fill: none; stroke: #021242; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
 </style>"""
-TIP = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (118, 42)      # punta de la flecha dentro de su recuadro (medida en el render)
+TIP = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (131, 73)      # punta de la flecha dentro de su recuadro (medida en el render)
 CX, CY = 640, 392
 html = html.replace("</style>", EXTRA, 1).replace("{CX}", str(CX)).replace("{CY}", str(CY)).replace('id="cur" style="left:0px;top:0px;', f'id="cur" style="left:{CX - TIP[0]}px;top:{CY - TIP[1]}px;')
 html = html.replace('<div class="full" id="txt">', '<div id="plo"><img id="pl1" src="assets/img/logo-prestaclick_transparente.png" alt="Prestaclick"><img id="pl2" src="assets/img/logo-prestaclick_transparente.png" alt="" style="clip-path:inset(-10% -5% -10% 55%)"><b></b></div>\n<div class="full" id="txt">', 1)
