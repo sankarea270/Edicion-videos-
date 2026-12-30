@@ -116,4 +116,5 @@
 - **Sincronía:** los tiempos de S4 se habían medido con el viento encima; varios textos salían de 0,1 a 0,36 s tarde («tiempo», «vale», «atención», «rápida», «personalizada»). Medidos de nuevo sobre la voz limpia (`construir_v005.py`); también «prestarte» en S6. La voz de las tomas de cámara se adelanta 25 ms (retraso del filtro de `voz.py`): desfase 0 ms con la grabación.
 - Diseño, música y resto de escenas: los de la v002. Mezcla: `mezcla_v005.py`. `hyperframes check`: 0 errores.
 - Fallo heredado de la v002 corregido: en 1,60 s el billete de la cartera se escondía durante un cuadro antes de salir.
+- **Render** `04_versiones/v005.mp4`: 1080×1920, 27,30 s, 90 MB, −12,1 LUFS, pico −3,0 dBFS; sin cuadros sueltos ni negros. Hoja en `05_revision/render_v005.jpg`.
 - **Aprendido:** medir los tiempos de las palabras sobre la voz ya limpia, y comparar el volumen entre tomas siempre con la misma medida.
