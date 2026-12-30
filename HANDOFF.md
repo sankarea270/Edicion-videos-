@@ -47,24 +47,26 @@ según 4 referencias de Pinterest; voz de hombre sintética, música Mixkit 623 
 3D en `02_recursos/3d/` (los fotogramas no están en git: se regeneran, ≈1 h 30). Notas en su `NOTAS.md`. Ladera y Forge son demos de portafolio, no clientes.
 
 ## Decisiones del usuario que hay que respetar
-- Tipografía: la del vídeo 2 (Poppins 700/800, palabra clave en degradado verde con halo, subtítulos blancos sin caja). Para el vídeo 3 se usó la referencia 4 de Pinterest, solo en tipografía.
-- Efectos de sonido: marcados, tipo reel. Volumen alto. Sonidos modernos (golpes graves, glitch, barridos, pitidos).
-- Música: el usuario la pidió para el vídeo 3 v002 (Mixkit, licencia libre). Pixabay y Pexels bloquean la descarga automática; se usa Mixkit.
-- No tocar el color de las tomas: el usuario las sube ya etalonadas.
-- Brutos (`brutos/`, `MATERIAL-GRABADO/`) nunca se modifican. Los 4K no se suben a GitHub.
-- Sin stock presentado como propio. Tomas de apoyo: las del usuario (web de Habita.pe y panel).
-- Cada edición genera una versión nueva (vNNN); nunca se sobrescribe.
+- **Envíos:** solo el vídeo en máxima resolución, nunca una versión ligera.
+- **Correcciones:** cambiar solo lo que pide y partir de la versión que elija. Cada edición es una versión nueva.
+- **Estilo:** profesional, elegante, moderno y dinámico; nada básico ni robótico. No tapar ojos ni boca. Sin filtro de color en las tomas.
+- **Audio:** la voz manda. Música y efectos más bajos que la voz (sustituye a la indicación antigua de «efectos marcados, volumen alto»). Las voces en off, unidas a las demás tomas y con sus textos sincronizados.
+- **Música y efectos en todos los vídeos:** la música que mande el usuario o Mixkit (licencia libre). Pexels y Pixabay bloquean la descarga automática.
+- **Imágenes:** casas e inmuebles reales de aquí o de Latinoamérica, nunca casas de lujo americanas. El stock nunca se presenta como propio. Sin teléfonos ajenos en las fotos.
+- **Habita:** Poppins 600/800, blanco y degradado verde, cada palabra con su voz; cierre oficial con los dos números, 6 s. Sin iconos básicos.
+- **Prestaclick:** Rubik y su paleta; cierre del cliente; único contacto 917 661 758; efectos de sonido distintos en cada vídeo; consola en lugar de audífonos. En el vídeo 5 descartó la versión con objetos 3D (v003).
+- **High Academy:** ver su `CLAUDE.md`. Sin filtro de color; nada de números con aspecto robótico.
+- **Brutos:** nunca se modifican. Los 4K no se suben a GitHub. El repositorio es público: no subir la música comercial del usuario.
 
 ## Cómo retomar (comandos)
 ```bash
-NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 check       # dentro de .../03_escenas/reel
-NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 snapshot --at 1,5,10 -o ../../05_revision/snapshots/vNNN
-NODE_USE_ENV_PROXY=1 npx -y hyperframes@0.10.43 render -o ../../04_versiones/vNNN.mp4
-python3 construir.py          # regenera compositions/ e index.html desde edl.json
-python3 ../../02_recursos/audio/sfx/generar_sfx.py ../../02_recursos/audio/sfx/sfx.wav
+cd <proyecto>/03_escenas/reel && export NODE_USE_ENV_PROXY=1
+python3 construir_vNNN.py                                   # regenera index.html; no editar el HTML a mano
+npx -y hyperframes@0.10.43 check
+npx -y hyperframes@0.10.43 snapshot --at 1,5,10
+npx -y hyperframes@0.10.43 render --quality delivery --crf 12 -o ../../04_versiones/vNNN.mp4
 ```
-Las compositions se generan con `construir.py` en cada proyecto; si cambias el HTML a mano se pierde al regenerar.
-Mezcla de audio (vídeo 4): voz `assets/audio/voz.wav` + `sfx.wav` con `volume=9dB` en el bus de efectos y limitador.
+El flujo completo, paso a paso, está en `COMO-TRABAJAR.md`. Los programas de revisión están en `herramientas/`.
 
 ## Limitaciones del entorno (para la nueva cuenta)
 - Node necesita `NODE_USE_ENV_PROXY=1`.
@@ -72,8 +74,7 @@ Mezcla de audio (vídeo 4): voz `assets/audio/voz.wav` + `sfx.wav` con `volume=9
 - `cdn.jsdelivr.net` está bloqueado: GSAP va en `assets/vendor/gsap.min.js`.
 - `birefnet-portrait` se queda sin memoria en este entorno; para recortes se usa `u2net_human_seg` o `isnet-general-use`.
 
-## Pendiente
-- Vídeo 4: si se quiere más volumen de efectos, subir otro paso (el bus está en +9 dB, la voz en 0 dB).
-- Zonas seguras: quedan avisos menores en el borde superior/derecho (YouTube Shorts y TikTok).
-- Música: pendiente de pista con licencia del usuario.
-- Referencias de Pinterest: 1–5 y 6–8 en `REFERENCIAS/pinterest/partes/`.
+## Pendiente (30-12-2026)
+- **Falta la aprobación del usuario** para copiar a `entregas/`: Prestaclick 1 v008, 2 v003, 3 v002, 4 v003, 5 v005 y 6 v003; Habita 1 v004, 2 v007, 3 v013, 4 v005, 5 v001 y 6 v001; High Academy 2 v016, 3 v005, 4 v002 y 5 v010; AtuqCode v002.
+- **Prestaclick 1:** falta saber si los audífonos de 0:15 se cambian por la consola, como en los vídeos 2, 3 y 6.
+- **Archivos de más de 100 MB:** no caben en GitHub. Al aprobarse, el completo se queda fuera de git y se sube una copia `_ligero`.

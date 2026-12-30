@@ -7,30 +7,57 @@ Las reglas permanentes del sistema están en [CLAUDE.md](CLAUDE.md). Léelas ant
 
 | Carpeta | Contenido | ¿En GitHub? |
 | --- | --- | --- |
-| `proyectos/video-NNN_<nombre>/03_escenas/<proyecto>/` | El proyecto HyperFrames: `index.html`, `compositions/` (una escena por archivo), `assets/` (vídeo recortado 1080x1920, audio, logos, imágenes) | Sí |
-| `proyectos/.../01_transcripcion/` | Transcripción palabra por palabra | Sí |
-| `proyectos/.../02_recursos/` | Logos, capturas de habita.pe, audio procesado (con fuentes anotadas) | Sí |
-| `entregas/` | Solo el vídeo final terminado | Sí |
+| `proyectos/`, `entregas/`, `MARCA-HABITA/` | Vídeos de **Habita** | Sí |
+| `PRESTACLICK/` | Vídeos de **Prestaclick**, con su `CLAUDE.md`, marca, proyectos y entregas | Sí |
+| `HIGH-ACADEMY/` | Vídeos de **High Academy**, igual | Sí |
+| `ATUQCODE/` | Vídeos de **AtuqCode**, igual | Sí |
+| `herramientas/` | Programas de revisión comunes a todos los vídeos ([LEEME](herramientas/LEEME.md)) | Sí |
 | `REFERENCIAS/` | Referencias de estilo | Sí |
-| `brutos/`, `MATERIAL-GRABADO/`, `TOMAS-DE-APOYO/` | Material original en 4K (pesa varios GB) | **No**: se queda en el PC de edición |
-| `04_versiones/`, `05_revision/snapshots/` | Renders intermedios y capturas de control | **No**: se regeneran |
+| `brutos/`, `MATERIAL-GRABADO/`, `TOMAS-DE-APOYO/` | Material original en 4K | **No** |
+| `04_versiones/` | Renders v001, v002… | **No**: descárgalos del chat o vuelve a renderizar |
 
-Para renderizar no hacen falta los brutos: todo lo que usa el vídeo está ya recortado dentro de `assets/`.
+Dentro de cada proyecto (`video-NNN_<nombre>/`): `01_transcripcion/`, `02_recursos/`, `03_escenas/`, `04_versiones/`, `05_revision/` y `NOTAS.md`.
+El estado detallado de cada vídeo y las decisiones tomadas están en [HANDOFF.md](HANDOFF.md).
 
-## Proyectos
+## Flujo de trabajo de cada vídeo
 
-| Proyecto | Estado | Material para la nube |
-| --- | --- | --- |
-| `video-002_reel-habita` | Terminado (v008 en `entregas/`) | Todo en `03_escenas/reel/assets/` |
-| `video-003_material-v3` | Terminado (v001 en `entregas/reel-plan-referidos_v001.mp4`) | 6 clips 1080x1920 con audio en `00_fuente_1080/` (ver su `NOTAS.md`) |
-| `video-004_material-v4` | Terminado (v002 en `entregas/reel-encuentra-tu-propiedad_v002.mp4`) | 5 tomas 1080x1920 en `00_fuente_1080/` (ver su `NOTAS.md`) |
+1. **Recibir las tomas.** Van a `brutos/video-NNN…/` y no se tocan más. Las marcadas «off» son solo voz. Se trabaja sobre copias.
+2. **Transcribir** palabra por palabra, con dos motores (Parakeet y Whisper) cuando haya dudas. El texto en pantalla dice lo mismo que la voz.
+3. **Montar** los cortes en `edl.json`, al pulso de la música, con una transición distinta entre tomas y encuadres que siguen la cara.
+4. **Voz primero.** Limpiarla e igualar el volumen de todas las tomas; las voces en off deben sonar unidas a las demás.
+5. **Diseñar** con la marca del cliente: textos con la voz, gráficos relacionados con lo que se dice, nada básico ni robótico. Nunca tapar ojos ni boca.
+6. **Música y efectos** por debajo de la voz. Fuentes: la música que mande el usuario o Mixkit (licencia libre). Se anota de dónde sale cada recurso.
+7. **Comprobar:** `npx hyperframes check` sin errores y capturas de cada escena y de cada transición, fotograma a fotograma.
+8. **Renderizar** en máxima calidad: `render --quality delivery --crf 12 -o ../../04_versiones/vNNN.mp4`.
+9. **Revisar el vídeo final** (no solo las capturas): `cuadros_sueltos.py`, `saltos.py`, negros, volumen, número de fotogramas, hoja de contactos y transcripción de la mezcla. Si algo falla, se corrige antes de enviarlo.
+10. **Enviar solo la versión en máxima resolución**, nunca una ligera.
+11. **Guardar:** `NOTAS.md`, `05_revision/NOTAS_vNNN.md`, `HANDOFF.md`, commit y push.
+12. **Correcciones:** se cambia solo lo que pide el usuario y se genera una versión nueva. Al aprobarse, se copia a `entregas/`.
 
-## Proyecto: Reel Habita.pe
+## Vídeos y última versión (30-12-2026)
 
-- Carpeta: `proyectos/video-002_reel-habita/03_escenas/reel/`
-- Escenas: `s1-gancho`, `s2-habita`, `s3-herramientas`, `s4-crm-chatbots`, `s5-marketing`, `s6-respaldo`, `s7-unete`, `s8-cierre`, más `subtitulos.html`
-- Plan de dirección: `SPEC.md`; notas de revisión y decisiones: `REVIEW.md`
-- Último vídeo terminado: `entregas/` (se puede ver directamente en GitHub desde el móvil)
+| Cliente | N.º | Vídeo | Última | Duración | Estado |
+| --- | --- | --- | --- | --- | --- |
+| Prestaclick | 1 | ¿Tienes un negocio y te falta capital? | v008 | 32 s | En revisión |
+| Prestaclick | 2 | ¿Necesitas dinero rápido? | v003 | 26 s | En revisión (v002 aprobada) |
+| Prestaclick | 3 | Se acerca la fecha de tu pago | v002 | 32 s | En revisión |
+| Prestaclick | 4 | ¿Tienes una cuota por pagar? | v003 | 27 s | En revisión |
+| Prestaclick | 5 | ¿Necesitas un poco de dinero extra? | v005 | 27 s | En revisión (v001 aprobada) |
+| Prestaclick | 6 | Préstamo rápido y con tranquilidad | v003 | 28 s | En revisión |
+| Habita | 1 | Tomas a color (`video-005_video01-tomas-color`) | v004 | 60 s | En revisión (v003 aprobada) |
+| Habita | 2 | Material V2 (`video-002_material-v2`) | v007 | 46 s | En revisión (v005 aprobada) |
+| Habita | 3 | Plan de referidos (`video-003_material-v3`) | v013 | 35 s | En revisión (v011 aprobada) |
+| Habita | 4 | Encuentra tu propiedad (`video-004_material-v4`) | v005 | 54 s | En revisión (v002 aprobada) |
+| Habita | 5 | Una nueva forma de vender (`video-005_material-v5`) | v001 | 38 s | En revisión |
+| Habita | 6 | La nueva forma de comprar y vender (`video-006_material-v6`) | v001 | 45 s | En revisión |
+| High Academy | 1 | Primer vídeo | v005 | 31 s | Aprobado |
+| High Academy | 2 | Profe Miguel Monroy, historia | v016 | 28 s | En revisión |
+| High Academy | 3 | Profe Miguel Ugarte, el zorro de física | v005 | 35 s | En revisión |
+| High Academy | 4 | Cómo llegar a High Academy | v002 | 39 s | En revisión |
+| High Academy | 5 | Trayectoria comprobada | v010 | 39 s | En revisión |
+| AtuqCode | 1 | Promo de servicios, versión navideña | v002 | 37 s | En revisión |
+
+De Habita hay además tres proyectos anteriores: `video-002_reel-habita` (v008 aprobada), `video-001_montaje-final` (v010) y `video-001_material-v1` (v005).
 
 ## Opción 1 · Desde el móvil (Claude Code en la app de Claude)
 
@@ -41,7 +68,7 @@ Para renderizar no hacen falta los brutos: todo lo que usa el vídeo está ya re
    - «Haz más lenta la entrada del logo en la escena 2»
    - «Revisa con `npx hyperframes check` y haz snapshot del segundo 22»
 4. Claude edita las composiciones, ejecuta `npx hyperframes check` y hace commit y push a una rama. Revisa el cambio y únelo (*merge*) desde GitHub.
-5. Para obtener el MP4 nuevo, renderiza en el PC (opción 2). Renderizar en la nube también es posible si el entorno tiene Node 22+, FFmpeg y Chrome, pero es más lento.
+5. El render también se hace en la nube (entre 5 y 10 minutos por vídeo) y Claude manda el MP4 por el chat.
 
 > Desde el móvil se pueden ver los MP4 de `entregas/` abriéndolos en GitHub.
 
@@ -51,11 +78,11 @@ Requisitos: Git, Node.js 22 o superior y FFmpeg.
 
 ```bash
 git clone https://github.com/sankarea270/Edicion-videos-.git
-cd Edicion-videos-/proyectos/video-002_reel-habita/03_escenas/reel
+cd Edicion-videos-/proyectos/<proyecto>/03_escenas/reel
 npx hyperframes preview          # vista previa editable en el navegador
 npx hyperframes check            # validación (obligatoria antes de renderizar)
 npx hyperframes snapshot --at 8,22,38   # fotogramas para revisar
-npx hyperframes render -o ../../04_versiones/v006.mp4 -q delivery
+npx hyperframes render --quality delivery --crf 12 -o ../../04_versiones/vNNN.mp4
 ```
 
 Cuando el vídeo esté aprobado, cópialo a `entregas/` y sube el cambio:
@@ -63,7 +90,7 @@ Cuando el vídeo esté aprobado, cópialo a `entregas/` y sube el cambio:
 ```bash
 git pull
 git add -A
-git commit -m "Reel Habita v006: <qué cambió>"
+git commit -m "<Cliente> vídeo N vNNN: <qué cambió>"
 git push
 ```
 
