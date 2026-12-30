@@ -1,582 +1,582 @@
 [
-{
-"seg": 1,
-"palabra": "¿todavía",
-"inicio": 0.2
-},
-{
-"seg": 1,
-"palabra": "buscas",
-"inicio": 0.73
-},
-{
-"seg": 1,
-"palabra": "propiedades",
-"inicio": 1.08
-},
-{
-"seg": 1,
-"palabra": "o",
-"inicio": 1.6
-},
-{
-"seg": 1,
-"palabra": "intentas",
-"inicio": 1.72
-},
-{
-"seg": 1,
-"palabra": "vender",
-"inicio": 2.06
-},
-{
-"seg": 1,
-"palabra": "la",
-"inicio": 2.4
-},
-{
-"seg": 1,
-"palabra": "tuya",
-"inicio": 2.48
-},
-{
-"seg": 1,
-"palabra": "de",
-"inicio": 2.76
-},
-{
-"seg": 1,
-"palabra": "manera",
-"inicio": 2.86
-},
-{
-"seg": 1,
-"palabra": "tradicional?",
-"inicio": 3.18
-},
-{
-"seg": 2,
-"palabra": "el",
-"inicio": 4.11
-},
-{
-"seg": 2,
-"palabra": "mercado",
-"inicio": 4.19
-},
-{
-"seg": 2,
-"palabra": "inmobiliario",
-"inicio": 4.58
-},
-{
-"seg": 2,
-"palabra": "está",
-"inicio": 4.97
-},
-{
-"seg": 2,
-"palabra": "cambiando",
-"inicio": 5.22
-},
-{
-"seg": 2,
-"palabra": "y",
-"inicio": 5.73
-},
-{
-"seg": 2,
-"palabra": "en",
-"inicio": 5.83
-},
-{
-"seg": 2,
-"palabra": "Habita.pe",
-"inicio": 5.95
-},
-{
-"seg": 2,
-"palabra": "queremos",
-"inicio": 6.66
-},
-{
-"seg": 2,
-"palabra": "que",
-"inicio": 7.03
-},
-{
-"seg": 2,
-"palabra": "seas",
-"inicio": 7.1
-},
-{
-"seg": 2,
-"palabra": "parte",
-"inicio": 7.39
-},
-{
-"seg": 2,
-"palabra": "de",
-"inicio": 7.57
-},
-{
-"seg": 2,
-"palabra": "esa",
-"inicio": 7.65
-},
-{
-"seg": 2,
-"palabra": "transformación",
-"inicio": 7.83
-},
-{
-"seg": 3,
-"palabra": "si",
-"inicio": 8.72
-},
-{
-"seg": 3,
-"palabra": "quieres",
-"inicio": 8.86
-},
-{
-"seg": 3,
-"palabra": "vender",
-"inicio": 9.12
-},
-{
-"seg": 3,
-"palabra": "te",
-"inicio": 9.46
-},
-{
-"seg": 3,
-"palabra": "ayudamos",
-"inicio": 9.55
-},
-{
-"seg": 3,
-"palabra": "a",
-"inicio": 9.95
-},
-{
-"seg": 3,
-"palabra": "mostrar",
-"inicio": 10.0
-},
-{
-"seg": 3,
-"palabra": "tu",
-"inicio": 10.34
-},
-{
-"seg": 3,
-"palabra": "propiedad",
-"inicio": 10.44
-},
-{
-"seg": 3,
-"palabra": "a",
-"inicio": 11.03
-},
-{
-"seg": 3,
-"palabra": "compradores",
-"inicio": 11.07
-},
-{
-"seg": 3,
-"palabra": "potenciales",
-"inicio": 11.6
-},
-{
-"seg": 4,
-"palabra": "con",
-"inicio": 12.43
-},
-{
-"seg": 4,
-"palabra": "una",
-"inicio": 12.59
-},
-{
-"seg": 4,
-"palabra": "plataforma",
-"inicio": 12.79
-},
-{
-"seg": 4,
-"palabra": "diseñada",
-"inicio": 13.45
-},
-{
-"seg": 4,
-"palabra": "para",
-"inicio": 13.98
-},
-{
-"seg": 4,
-"palabra": "darle",
-"inicio": 14.18
-},
-{
-"seg": 4,
-"palabra": "mayor",
-"inicio": 14.45
-},
-{
-"seg": 4,
-"palabra": "visibilidad",
-"inicio": 14.75
-},
-{
-"seg": 4,
-"palabra": "a",
-"inicio": 15.38
-},
-{
-"seg": 4,
-"palabra": "tu",
-"inicio": 15.53
-},
-{
-"seg": 4,
-"palabra": "propiedad",
-"inicio": 15.66
-},
-{
-"seg": 4,
-"palabra": "y",
-"inicio": 16.27
-},
-{
-"seg": 4,
-"palabra": "una",
-"inicio": 16.35
-},
-{
-"seg": 4,
-"palabra": "estrategia",
-"inicio": 16.48
-},
-{
-"seg": 4,
-"palabra": "de",
-"inicio": 16.93
-},
-{
-"seg": 4,
-"palabra": "promoción",
-"inicio": 17.01
-},
-{
-"seg": 4,
-"palabra": "para",
-"inicio": 17.63
-},
-{
-"seg": 4,
-"palabra": "facilitar",
-"inicio": 17.83
-},
-{
-"seg": 4,
-"palabra": "su",
-"inicio": 18.35
-},
-{
-"seg": 4,
-"palabra": "venta",
-"inicio": 18.53
-},
-{
-"seg": 5,
-"palabra": "y",
-"inicio": 19.08
-},
-{
-"seg": 5,
-"palabra": "si",
-"inicio": 19.21
-},
-{
-"seg": 5,
-"palabra": "quieres",
-"inicio": 19.35
-},
-{
-"seg": 5,
-"palabra": "comprar",
-"inicio": 19.61
-},
-{
-"seg": 5,
-"palabra": "encuentra",
-"inicio": 19.95
-},
-{
-"seg": 5,
-"palabra": "casas",
-"inicio": 20.46
-},
-{
-"seg": 5,
-"palabra": "terrenos",
-"inicio": 20.85
-},
-{
-"seg": 5,
-"palabra": "y",
-"inicio": 21.26
-},
-{
-"seg": 5,
-"palabra": "departamentos",
-"inicio": 21.35
-},
-{
-"seg": 5,
-"palabra": "según",
-"inicio": 22.05
-},
-{
-"seg": 5,
-"palabra": "tu",
-"inicio": 22.33
-},
-{
-"seg": 5,
-"palabra": "presupuesto",
-"inicio": 22.43
-},
-{
-"seg": 5,
-"palabra": "y",
-"inicio": 22.88
-},
-{
-"seg": 5,
-"palabra": "ubicación",
-"inicio": 23.05
-},
-{
-"seg": 6,
-"palabra": "con",
-"inicio": 23.84
-},
-{
-"seg": 6,
-"palabra": "inteligencia",
-"inicio": 24.0
-},
-{
-"seg": 6,
-"palabra": "artificial",
-"inicio": 24.5
-},
-{
-"seg": 6,
-"palabra": "que",
-"inicio": 25.06
-},
-{
-"seg": 6,
-"palabra": "te",
-"inicio": 25.18
-},
-{
-"seg": 6,
-"palabra": "ayuda",
-"inicio": 25.25
-},
-{
-"seg": 6,
-"palabra": "a",
-"inicio": 25.42
-},
-{
-"seg": 6,
-"palabra": "buscar",
-"inicio": 25.5
-},
-{
-"seg": 6,
-"palabra": "opciones",
-"inicio": 25.8
-},
-{
-"seg": 6,
-"palabra": "según",
-"inicio": 26.22
-},
-{
-"seg": 6,
-"palabra": "lo",
-"inicio": 26.44
-},
-{
-"seg": 6,
-"palabra": "que",
-"inicio": 26.52
-},
-{
-"seg": 6,
-"palabra": "estás",
-"inicio": 26.66
-},
-{
-"seg": 6,
-"palabra": "buscando",
-"inicio": 26.88
-},
-{
-"seg": 7,
-"palabra": "todo",
-"inicio": 27.54
-},
-{
-"seg": 7,
-"palabra": "esto",
-"inicio": 27.83
-},
-{
-"seg": 7,
-"palabra": "con",
-"inicio": 28.13
-},
-{
-"seg": 7,
-"palabra": "herramientas",
-"inicio": 28.25
-},
-{
-"seg": 7,
-"palabra": "digitales",
-"inicio": 28.83
-},
-{
-"seg": 7,
-"palabra": "asesoría",
-"inicio": 29.44
-},
-{
-"seg": 7,
-"palabra": "legal",
-"inicio": 30.05
-},
-{
-"seg": 7,
-"palabra": "y",
-"inicio": 30.43
-},
-{
-"seg": 7,
-"palabra": "acompañamiento",
-"inicio": 30.49
-},
-{
-"seg": 7,
-"palabra": "total",
-"inicio": 31.2
-},
-{
-"seg": 7,
-"palabra": "desde",
-"inicio": 31.58
-},
-{
-"seg": 7,
-"palabra": "la",
-"inicio": 31.83
-},
-{
-"seg": 7,
-"palabra": "promoción",
-"inicio": 31.93
-},
-{
-"seg": 7,
-"palabra": "hasta",
-"inicio": 32.49
-},
-{
-"seg": 7,
-"palabra": "la",
-"inicio": 32.73
-},
-{
-"seg": 7,
-"palabra": "firma",
-"inicio": 32.87
-},
-{
-"seg": 8,
-"palabra": "descubre",
-"inicio": 33.4
-},
-{
-"seg": 8,
-"palabra": "la",
-"inicio": 33.85
-},
-{
-"seg": 8,
-"palabra": "nueva",
-"inicio": 33.98
-},
-{
-"seg": 8,
-"palabra": "forma",
-"inicio": 34.25
-},
-{
-"seg": 8,
-"palabra": "de",
-"inicio": 34.55
-},
-{
-"seg": 8,
-"palabra": "comprar",
-"inicio": 34.65
-},
-{
-"seg": 8,
-"palabra": "y",
-"inicio": 34.93
-},
-{
-"seg": 8,
-"palabra": "vender",
-"inicio": 35.05
-},
-{
-"seg": 8,
-"palabra": "propiedades",
-"inicio": 35.36
-},
-{
-"seg": 8,
-"palabra": "en",
-"inicio": 35.87
-},
-{
-"seg": 8,
-"palabra": "Cusco",
-"inicio": 36.07
-},
-{
-"seg": 8,
-"palabra": "con",
-"inicio": 36.73
-},
-{
-"seg": 8,
-"palabra": "Habita.pe",
-"inicio": 36.88
-},
-{
-"seg": 8,
-"palabra": "escríbenos",
-"inicio": 37.88
-}
+ {
+  "seg": 1,
+  "palabra": "¿todavía",
+  "inicio": 0.2
+ },
+ {
+  "seg": 1,
+  "palabra": "buscas",
+  "inicio": 0.73
+ },
+ {
+  "seg": 1,
+  "palabra": "propiedades",
+  "inicio": 1.08
+ },
+ {
+  "seg": 1,
+  "palabra": "o",
+  "inicio": 1.6
+ },
+ {
+  "seg": 1,
+  "palabra": "intentas",
+  "inicio": 1.72
+ },
+ {
+  "seg": 1,
+  "palabra": "vender",
+  "inicio": 2.06
+ },
+ {
+  "seg": 1,
+  "palabra": "la",
+  "inicio": 2.4
+ },
+ {
+  "seg": 1,
+  "palabra": "tuya",
+  "inicio": 2.48
+ },
+ {
+  "seg": 1,
+  "palabra": "de",
+  "inicio": 2.76
+ },
+ {
+  "seg": 1,
+  "palabra": "manera",
+  "inicio": 2.86
+ },
+ {
+  "seg": 1,
+  "palabra": "tradicional?",
+  "inicio": 3.18
+ },
+ {
+  "seg": 2,
+  "palabra": "el",
+  "inicio": 4.11
+ },
+ {
+  "seg": 2,
+  "palabra": "mercado",
+  "inicio": 4.19
+ },
+ {
+  "seg": 2,
+  "palabra": "inmobiliario",
+  "inicio": 4.58
+ },
+ {
+  "seg": 2,
+  "palabra": "está",
+  "inicio": 4.97
+ },
+ {
+  "seg": 2,
+  "palabra": "cambiando",
+  "inicio": 5.22
+ },
+ {
+  "seg": 2,
+  "palabra": "y",
+  "inicio": 5.73
+ },
+ {
+  "seg": 2,
+  "palabra": "en",
+  "inicio": 5.83
+ },
+ {
+  "seg": 2,
+  "palabra": "Habita.pe",
+  "inicio": 5.95
+ },
+ {
+  "seg": 2,
+  "palabra": "queremos",
+  "inicio": 6.66
+ },
+ {
+  "seg": 2,
+  "palabra": "que",
+  "inicio": 7.03
+ },
+ {
+  "seg": 2,
+  "palabra": "seas",
+  "inicio": 7.1
+ },
+ {
+  "seg": 2,
+  "palabra": "parte",
+  "inicio": 7.39
+ },
+ {
+  "seg": 2,
+  "palabra": "de",
+  "inicio": 7.57
+ },
+ {
+  "seg": 2,
+  "palabra": "esa",
+  "inicio": 7.65
+ },
+ {
+  "seg": 2,
+  "palabra": "transformación",
+  "inicio": 7.83
+ },
+ {
+  "seg": 3,
+  "palabra": "si",
+  "inicio": 8.72
+ },
+ {
+  "seg": 3,
+  "palabra": "quieres",
+  "inicio": 8.86
+ },
+ {
+  "seg": 3,
+  "palabra": "vender",
+  "inicio": 9.12
+ },
+ {
+  "seg": 3,
+  "palabra": "te",
+  "inicio": 9.46
+ },
+ {
+  "seg": 3,
+  "palabra": "ayudamos",
+  "inicio": 9.55
+ },
+ {
+  "seg": 3,
+  "palabra": "a",
+  "inicio": 9.95
+ },
+ {
+  "seg": 3,
+  "palabra": "mostrar",
+  "inicio": 10.0
+ },
+ {
+  "seg": 3,
+  "palabra": "tu",
+  "inicio": 10.34
+ },
+ {
+  "seg": 3,
+  "palabra": "propiedad",
+  "inicio": 10.44
+ },
+ {
+  "seg": 3,
+  "palabra": "a",
+  "inicio": 11.03
+ },
+ {
+  "seg": 3,
+  "palabra": "compradores",
+  "inicio": 11.07
+ },
+ {
+  "seg": 3,
+  "palabra": "potenciales",
+  "inicio": 11.6
+ },
+ {
+  "seg": 4,
+  "palabra": "con",
+  "inicio": 12.43
+ },
+ {
+  "seg": 4,
+  "palabra": "una",
+  "inicio": 12.59
+ },
+ {
+  "seg": 4,
+  "palabra": "plataforma",
+  "inicio": 12.79
+ },
+ {
+  "seg": 4,
+  "palabra": "diseñada",
+  "inicio": 13.45
+ },
+ {
+  "seg": 4,
+  "palabra": "para",
+  "inicio": 13.98
+ },
+ {
+  "seg": 4,
+  "palabra": "darle",
+  "inicio": 14.18
+ },
+ {
+  "seg": 4,
+  "palabra": "mayor",
+  "inicio": 14.45
+ },
+ {
+  "seg": 4,
+  "palabra": "visibilidad",
+  "inicio": 14.75
+ },
+ {
+  "seg": 4,
+  "palabra": "a",
+  "inicio": 15.38
+ },
+ {
+  "seg": 4,
+  "palabra": "tu",
+  "inicio": 15.53
+ },
+ {
+  "seg": 4,
+  "palabra": "propiedad",
+  "inicio": 15.66
+ },
+ {
+  "seg": 4,
+  "palabra": "y",
+  "inicio": 16.27
+ },
+ {
+  "seg": 4,
+  "palabra": "una",
+  "inicio": 16.35
+ },
+ {
+  "seg": 4,
+  "palabra": "estrategia",
+  "inicio": 16.48
+ },
+ {
+  "seg": 4,
+  "palabra": "de",
+  "inicio": 16.93
+ },
+ {
+  "seg": 4,
+  "palabra": "promoción",
+  "inicio": 17.01
+ },
+ {
+  "seg": 4,
+  "palabra": "para",
+  "inicio": 17.63
+ },
+ {
+  "seg": 4,
+  "palabra": "facilitar",
+  "inicio": 17.83
+ },
+ {
+  "seg": 4,
+  "palabra": "su",
+  "inicio": 18.35
+ },
+ {
+  "seg": 4,
+  "palabra": "venta",
+  "inicio": 18.53
+ },
+ {
+  "seg": 5,
+  "palabra": "y",
+  "inicio": 19.08
+ },
+ {
+  "seg": 5,
+  "palabra": "si",
+  "inicio": 19.21
+ },
+ {
+  "seg": 5,
+  "palabra": "quieres",
+  "inicio": 19.35
+ },
+ {
+  "seg": 5,
+  "palabra": "comprar",
+  "inicio": 19.61
+ },
+ {
+  "seg": 5,
+  "palabra": "encuentra",
+  "inicio": 19.95
+ },
+ {
+  "seg": 5,
+  "palabra": "casas",
+  "inicio": 20.46
+ },
+ {
+  "seg": 5,
+  "palabra": "terrenos",
+  "inicio": 20.85
+ },
+ {
+  "seg": 5,
+  "palabra": "y",
+  "inicio": 21.26
+ },
+ {
+  "seg": 5,
+  "palabra": "departamentos",
+  "inicio": 21.35
+ },
+ {
+  "seg": 5,
+  "palabra": "según",
+  "inicio": 22.05
+ },
+ {
+  "seg": 5,
+  "palabra": "tu",
+  "inicio": 22.33
+ },
+ {
+  "seg": 5,
+  "palabra": "presupuesto",
+  "inicio": 22.43
+ },
+ {
+  "seg": 5,
+  "palabra": "y",
+  "inicio": 22.88
+ },
+ {
+  "seg": 5,
+  "palabra": "ubicación",
+  "inicio": 23.05
+ },
+ {
+  "seg": 6,
+  "palabra": "con",
+  "inicio": 23.84
+ },
+ {
+  "seg": 6,
+  "palabra": "inteligencia",
+  "inicio": 24.0
+ },
+ {
+  "seg": 6,
+  "palabra": "artificial",
+  "inicio": 24.5
+ },
+ {
+  "seg": 6,
+  "palabra": "que",
+  "inicio": 25.06
+ },
+ {
+  "seg": 6,
+  "palabra": "te",
+  "inicio": 25.18
+ },
+ {
+  "seg": 6,
+  "palabra": "ayuda",
+  "inicio": 25.25
+ },
+ {
+  "seg": 6,
+  "palabra": "a",
+  "inicio": 25.42
+ },
+ {
+  "seg": 6,
+  "palabra": "buscar",
+  "inicio": 25.5
+ },
+ {
+  "seg": 6,
+  "palabra": "opciones",
+  "inicio": 25.8
+ },
+ {
+  "seg": 6,
+  "palabra": "según",
+  "inicio": 26.22
+ },
+ {
+  "seg": 6,
+  "palabra": "lo",
+  "inicio": 26.44
+ },
+ {
+  "seg": 6,
+  "palabra": "que",
+  "inicio": 26.52
+ },
+ {
+  "seg": 6,
+  "palabra": "estás",
+  "inicio": 26.66
+ },
+ {
+  "seg": 6,
+  "palabra": "buscando",
+  "inicio": 26.88
+ },
+ {
+  "seg": 7,
+  "palabra": "todo",
+  "inicio": 27.54
+ },
+ {
+  "seg": 7,
+  "palabra": "esto",
+  "inicio": 27.83
+ },
+ {
+  "seg": 7,
+  "palabra": "con",
+  "inicio": 28.13
+ },
+ {
+  "seg": 7,
+  "palabra": "herramientas",
+  "inicio": 28.25
+ },
+ {
+  "seg": 7,
+  "palabra": "digitales",
+  "inicio": 28.83
+ },
+ {
+  "seg": 7,
+  "palabra": "asesoría",
+  "inicio": 29.44
+ },
+ {
+  "seg": 7,
+  "palabra": "legal",
+  "inicio": 30.05
+ },
+ {
+  "seg": 7,
+  "palabra": "y",
+  "inicio": 30.43
+ },
+ {
+  "seg": 7,
+  "palabra": "acompañamiento",
+  "inicio": 30.49
+ },
+ {
+  "seg": 7,
+  "palabra": "total",
+  "inicio": 31.2
+ },
+ {
+  "seg": 7,
+  "palabra": "desde",
+  "inicio": 31.58
+ },
+ {
+  "seg": 7,
+  "palabra": "la",
+  "inicio": 31.83
+ },
+ {
+  "seg": 7,
+  "palabra": "promoción",
+  "inicio": 31.93
+ },
+ {
+  "seg": 7,
+  "palabra": "hasta",
+  "inicio": 32.49
+ },
+ {
+  "seg": 7,
+  "palabra": "la",
+  "inicio": 32.73
+ },
+ {
+  "seg": 7,
+  "palabra": "firma",
+  "inicio": 32.87
+ },
+ {
+  "seg": 8,
+  "palabra": "descubre",
+  "inicio": 33.4
+ },
+ {
+  "seg": 8,
+  "palabra": "una",
+  "inicio": 33.85
+ },
+ {
+  "seg": 8,
+  "palabra": "nueva",
+  "inicio": 33.98
+ },
+ {
+  "seg": 8,
+  "palabra": "forma",
+  "inicio": 34.25
+ },
+ {
+  "seg": 8,
+  "palabra": "de",
+  "inicio": 34.55
+ },
+ {
+  "seg": 8,
+  "palabra": "comprar",
+  "inicio": 34.65
+ },
+ {
+  "seg": 8,
+  "palabra": "y",
+  "inicio": 34.93
+ },
+ {
+  "seg": 8,
+  "palabra": "vender",
+  "inicio": 35.05
+ },
+ {
+  "seg": 8,
+  "palabra": "propiedades",
+  "inicio": 35.36
+ },
+ {
+  "seg": 8,
+  "palabra": "en",
+  "inicio": 35.87
+ },
+ {
+  "seg": 8,
+  "palabra": "Cusco",
+  "inicio": 36.07
+ },
+ {
+  "seg": 8,
+  "palabra": "con",
+  "inicio": 36.73
+ },
+ {
+  "seg": 8,
+  "palabra": "Habita.pe",
+  "inicio": 36.88
+ },
+ {
+  "seg": 8,
+  "palabra": "escríbenos",
+  "inicio": 37.88
+ }
 ]

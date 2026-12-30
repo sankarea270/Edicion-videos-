@@ -14,7 +14,7 @@ Pedido (30-12-2026): «Comencemos con este nuevo vídeo con nuestro estilo, ya s
 5. Y si quieres comprar, encuentra casas, terrenos y departamentos según tu presupuesto y ubicación.
 6. Con inteligencia artificial que te ayuda a buscar opciones según lo que estás buscando.
 7. (off) Todo esto con herramientas digitales, asesoría legal y acompañamiento total desde la promoción hasta la firma.
-8. Descubre la nueva forma de comprar y vender propiedades en Cusco con Habita.pe. Escríbenos.
+8. Descubre una nueva forma de comprar y vender propiedades en Cusco con Habita.pe. Escríbenos.
 
 ## Cómo se genera
 | Paso | Archivo |

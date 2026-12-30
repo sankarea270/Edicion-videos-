@@ -30,3 +30,8 @@ Una misma casa real de habita.pe recorre el vídeo: anuncio de periódico («man
 - Los tres clips de manos (documentos, apretón de manos, firma) son stock libre de Mixkit: no son personal ni clientes de Habita.
 - Las chinchetas sobre el valle no marcan direcciones reales.
 - El cartel del balcón llevaba un teléfono que no es de Habita y se veía el número de la calle: borrados de las fotos (el cartel «Casa en venta» sigue).
+
+## Control de calidad
+- `npx hyperframes check`: 0 errores (avisos de textos cortos: van al ritmo de la voz).
+- Mezcla: −13,5 LUFS, pico −1,7 dB. Transcrita con música y efectos, se entiende completa.
+- Primer render descartado antes de enviarlo: la foto de la firma reaparecía un cuadro sobre ella en 0:33,6, el logo le cruzaba la cara en 0:06,7 y el texto decía «la nueva forma» (ella dice «una»). El primero no lo veía `cuadros_sueltos.py`; `saltos.py` sí.
