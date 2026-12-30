@@ -21,5 +21,6 @@ S4 = cambia(S4, [
     ('"#s4-vie path", 1600, 5.54, 0.34, 0.05)', '"#s4-vie path", 1600, 5.62, 0.34, 0.05)'), ('immediateRender: false }}, 5.96);', 'immediateRender: false }}, 6.02);'), ('5.62 + k * 0.035', '5.70 + k * 0.035'),
     ('immediateRender: false }}, 5.92);', 'immediateRender: false }}, 5.96);'), ('"#s4-ok path", 110, 6.04, 0.26)', '"#s4-ok path", 110, 6.06, 0.26)'), ('immediateRender: false }}, 6.0);', 'immediateRender: false }}, 6.04);')])
 M = cambia(M, [('BG(tl, "#s6-c", 3.04, 0.03);', 'BG(tl, "#s6-c", 2.87, 0.03);'), ('x: 700, duration: 0.86,', 'x: 700, duration: 0.72,'), ('scaleX: 1, duration: 0.86,', 'scaleX: 1, duration: 0.72,'), ('immediateRender: false }}, 3.02);', 'immediateRender: false }}, 2.86);'), ('immediateRender: false }}, 3.04);', 'immediateRender: false }}, 2.88);')])
+A = cambia(A, [('tl.fromTo("#s1-bill", {{ y: 70, rotate: 0 }}', 'tl.fromTo("#s1-bill", {{ y: 0, rotate: 0 }}')])      # v002: el billete saltaba hacia abajo durante un cuadro (1,60 s); ahora sale desde donde está
 Z = cambia(Z, [('mezcla_v002.wav', 'mezcla_v005.wav')]); sys.argv = ["construir_v002.py"]
 exec(compile(A + S4 + M + Z, "construir_v002.py", "exec"), {"__name__": "__main__", "__file__": str(pathlib.Path("construir_v002.py").resolve())}); print("ok · v005")

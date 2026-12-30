@@ -115,4 +115,5 @@
 - **Unión:** ambiente de plaza continuo bajo la voz en off (ruido con el espectro de las pausas de las propias tomas, −40 dB), fundidos en las uniones y sin el golpe de viento del arranque de T5. «Y sin complicaciones innecesarias» entra 0,10 s después: la pausa con «Y lo mejor» pasa de 0,47 a 0,33 s.
 - **Sincronía:** los tiempos de S4 se habían medido con el viento encima; varios textos salían de 0,1 a 0,36 s tarde («tiempo», «vale», «atención», «rápida», «personalizada»). Medidos de nuevo sobre la voz limpia (`construir_v005.py`); también «prestarte» en S6. La voz de las tomas de cámara se adelanta 25 ms (retraso del filtro de `voz.py`): desfase 0 ms con la grabación.
 - Diseño, música y resto de escenas: los de la v002. Mezcla: `mezcla_v005.py`. `hyperframes check`: 0 errores.
+- Fallo heredado de la v002 corregido: en 1,60 s el billete de la cartera se escondía durante un cuadro antes de salir.
 - **Aprendido:** medir los tiempos de las palabras sobre la voz ya limpia, y comparar el volumen entre tomas siempre con la misma medida.
