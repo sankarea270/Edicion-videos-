@@ -106,3 +106,10 @@ PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/audio/*_v003.
 PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/audio/*_v004.wav
 PRESTACLICK/proyectos/video-005_prestaclick/03_escenas/reel/assets/audio/*_v005.wav
 PRESTACLICK/proyectos/video-005_prestaclick/02_recursos/audio/limpia/
+
+# Vídeo 6: base, siluetas, clips y audio sin comprimir (se regeneran con montar_v001.py, silueta_v001.py, limpiar_v001.py, voz_v001.py y mezcla_v001.py)
+proyectos/video-006_material-v6/03_escenas/reel/assets/video/
+proyectos/video-006_material-v6/03_escenas/reel/assets/audio/*.wav
+proyectos/video-006_material-v6/02_recursos/audio/limpia/
+proyectos/video-006_material-v6/02_recursos/audio/T*_48k.wav
+proyectos/video-006_material-v6/02_recursos/broll/*.mp4

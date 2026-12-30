@@ -1,0 +1,325 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4320
+			},
+			"text": " Cada inteligencia artificial que te ayuda a buscar opciones según lo que estás buscando.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50364,
+					"p": 0.383891,
+					"t_dtw": -1
+				},
+				{
+					"text": " Cada",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,300"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 300
+					},
+					"id": 38603,
+					"p": 0.398891,
+					"t_dtw": 104
+				},
+				{
+					"text": " intel",
+					"timestamps": {
+						"from": "00:00:00,300",
+						"to": "00:00:00,680"
+					},
+					"offsets": {
+						"from": 300,
+						"to": 680
+					},
+					"id": 24777,
+					"p": 0.789607,
+					"t_dtw": 132
+				},
+				{
+					"text": "igen",
+					"timestamps": {
+						"from": "00:00:00,860",
+						"to": "00:00:00,980"
+					},
+					"offsets": {
+						"from": 860,
+						"to": 980
+					},
+					"id": 3213,
+					"p": 0.999641,
+					"t_dtw": 144
+				},
+				{
+					"text": "cia",
+					"timestamps": {
+						"from": "00:00:00,980",
+						"to": "00:00:01,210"
+					},
+					"offsets": {
+						"from": 980,
+						"to": 1210
+					},
+					"id": 2755,
+					"p": 0.998826,
+					"t_dtw": 154
+				},
+				{
+					"text": " artificial",
+					"timestamps": {
+						"from": "00:00:01,210",
+						"to": "00:00:01,980"
+					},
+					"offsets": {
+						"from": 1210,
+						"to": 1980
+					},
+					"id": 11677,
+					"p": 0.983315,
+					"t_dtw": 196
+				},
+				{
+					"text": " que",
+					"timestamps": {
+						"from": "00:00:02,070",
+						"to": "00:00:02,120"
+					},
+					"offsets": {
+						"from": 2070,
+						"to": 2120
+					},
+					"id": 631,
+					"p": 0.923363,
+					"t_dtw": 218
+				},
+				{
+					"text": " te",
+					"timestamps": {
+						"from": "00:00:02,190",
+						"to": "00:00:02,210"
+					},
+					"offsets": {
+						"from": 2190,
+						"to": 2210
+					},
+					"id": 535,
+					"p": 0.961592,
+					"t_dtw": 234
+				},
+				{
+					"text": " ayuda",
+					"timestamps": {
+						"from": "00:00:02,210",
+						"to": "00:00:02,440"
+					},
+					"offsets": {
+						"from": 2210,
+						"to": 2440
+					},
+					"id": 30737,
+					"p": 0.895215,
+					"t_dtw": 248
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:02,440",
+						"to": "00:00:02,490"
+					},
+					"offsets": {
+						"from": 2440,
+						"to": 2490
+					},
+					"id": 257,
+					"p": 0.967061,
+					"t_dtw": 260
+				},
+				{
+					"text": " buscar",
+					"timestamps": {
+						"from": "00:00:02,490",
+						"to": "00:00:02,800"
+					},
+					"offsets": {
+						"from": 2490,
+						"to": 2800
+					},
+					"id": 26170,
+					"p": 0.993355,
+					"t_dtw": 280
+				},
+				{
+					"text": " op",
+					"timestamps": {
+						"from": "00:00:02,800",
+						"to": "00:00:02,840"
+					},
+					"offsets": {
+						"from": 2800,
+						"to": 2840
+					},
+					"id": 999,
+					"p": 0.959025,
+					"t_dtw": 302
+				},
+				{
+					"text": "ciones",
+					"timestamps": {
+						"from": "00:00:02,930",
+						"to": "00:00:03,140"
+					},
+					"offsets": {
+						"from": 2930,
+						"to": 3140
+					},
+					"id": 23469,
+					"p": 0.999729,
+					"t_dtw": 324
+				},
+				{
+					"text": " según",
+					"timestamps": {
+						"from": "00:00:03,250",
+						"to": "00:00:03,430"
+					},
+					"offsets": {
+						"from": 3250,
+						"to": 3430
+					},
+					"id": 36570,
+					"p": 0.735284,
+					"t_dtw": 346
+				},
+				{
+					"text": " lo",
+					"timestamps": {
+						"from": "00:00:03,430",
+						"to": "00:00:03,510"
+					},
+					"offsets": {
+						"from": 3430,
+						"to": 3510
+					},
+					"id": 450,
+					"p": 0.964621,
+					"t_dtw": 366
+				},
+				{
+					"text": " que",
+					"timestamps": {
+						"from": "00:00:03,510",
+						"to": "00:00:03,630"
+					},
+					"offsets": {
+						"from": 3510,
+						"to": 3630
+					},
+					"id": 631,
+					"p": 0.993424,
+					"t_dtw": 372
+				},
+				{
+					"text": " estás",
+					"timestamps": {
+						"from": "00:00:03,630",
+						"to": "00:00:03,840"
+					},
+					"offsets": {
+						"from": 3630,
+						"to": 3840
+					},
+					"id": 24389,
+					"p": 0.942065,
+					"t_dtw": 388
+				},
+				{
+					"text": " buscando",
+					"timestamps": {
+						"from": "00:00:03,840",
+						"to": "00:00:04,280"
+					},
+					"offsets": {
+						"from": 3840,
+						"to": 4280
+					},
+					"id": 46804,
+					"p": 0.972462,
+					"t_dtw": 430
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:04,320",
+						"to": "00:00:04,320"
+					},
+					"offsets": {
+						"from": 4320,
+						"to": 4320
+					},
+					"id": 13,
+					"p": 0.848831,
+					"t_dtw": 430
+				},
+				{
+					"text": "[_TT_216]",
+					"timestamps": {
+						"from": "00:00:04,320",
+						"to": "00:00:04,320"
+					},
+					"offsets": {
+						"from": 4320,
+						"to": 4320
+					},
+					"id": 50580,
+					"p": 0.0637818,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,353 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,920"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4920
+			},
+			"text": " Si quieres vender, te ayudamos a mostrar tu propiedad a compradores potenciales.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50364,
+					"p": 0.852204,
+					"t_dtw": -1
+				},
+				{
+					"text": " Si",
+					"timestamps": {
+						"from": "00:00:00,230",
+						"to": "00:00:00,230"
+					},
+					"offsets": {
+						"from": 230,
+						"to": 230
+					},
+					"id": 4909,
+					"p": 0.217103,
+					"t_dtw": 140
+				},
+				{
+					"text": " quieres",
+					"timestamps": {
+						"from": "00:00:00,230",
+						"to": "00:00:00,340"
+					},
+					"offsets": {
+						"from": 230,
+						"to": 340
+					},
+					"id": 29839,
+					"p": 0.982294,
+					"t_dtw": 168
+				},
+				{
+					"text": " vender",
+					"timestamps": {
+						"from": "00:00:01,350",
+						"to": "00:00:01,750"
+					},
+					"offsets": {
+						"from": 1350,
+						"to": 1750
+					},
+					"id": 44281,
+					"p": 0.995266,
+					"t_dtw": 200
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:01,750",
+						"to": "00:00:01,970"
+					},
+					"offsets": {
+						"from": 1750,
+						"to": 1970
+					},
+					"id": 11,
+					"p": 0.664811,
+					"t_dtw": 214
+				},
+				{
+					"text": " te",
+					"timestamps": {
+						"from": "00:00:02,080",
+						"to": "00:00:02,090"
+					},
+					"offsets": {
+						"from": 2080,
+						"to": 2090
+					},
+					"id": 535,
+					"p": 0.96509,
+					"t_dtw": 226
+				},
+				{
+					"text": " ayud",
+					"timestamps": {
+						"from": "00:00:02,090",
+						"to": "00:00:02,280"
+					},
+					"offsets": {
+						"from": 2090,
+						"to": 2280
+					},
+					"id": 20333,
+					"p": 0.980225,
+					"t_dtw": 238
+				},
+				{
+					"text": "amos",
+					"timestamps": {
+						"from": "00:00:02,280",
+						"to": "00:00:02,470"
+					},
+					"offsets": {
+						"from": 2280,
+						"to": 2470
+					},
+					"id": 2151,
+					"p": 0.995399,
+					"t_dtw": 256
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:02,470",
+						"to": "00:00:02,470"
+					},
+					"offsets": {
+						"from": 2470,
+						"to": 2470
+					},
+					"id": 257,
+					"p": 0.983836,
+					"t_dtw": 272
+				},
+				{
+					"text": " mostrar",
+					"timestamps": {
+						"from": "00:00:02,540",
+						"to": "00:00:02,870"
+					},
+					"offsets": {
+						"from": 2540,
+						"to": 2870
+					},
+					"id": 21487,
+					"p": 0.966223,
+					"t_dtw": 290
+				},
+				{
+					"text": " tu",
+					"timestamps": {
+						"from": "00:00:02,960",
+						"to": "00:00:02,990"
+					},
+					"offsets": {
+						"from": 2960,
+						"to": 2990
+					},
+					"id": 2604,
+					"p": 0.948129,
+					"t_dtw": 310
+				},
+				{
+					"text": " prop",
+					"timestamps": {
+						"from": "00:00:02,990",
+						"to": "00:00:03,000"
+					},
+					"offsets": {
+						"from": 2990,
+						"to": 3000
+					},
+					"id": 2365,
+					"p": 0.914309,
+					"t_dtw": 336
+				},
+				{
+					"text": "ied",
+					"timestamps": {
+						"from": "00:00:03,020",
+						"to": "00:00:03,020"
+					},
+					"offsets": {
+						"from": 3020,
+						"to": 3020
+					},
+					"id": 1091,
+					"p": 0.997301,
+					"t_dtw": 340
+				},
+				{
+					"text": "ad",
+					"timestamps": {
+						"from": "00:00:03,020",
+						"to": "00:00:03,020"
+					},
+					"offsets": {
+						"from": 3020,
+						"to": 3020
+					},
+					"id": 345,
+					"p": 0.999451,
+					"t_dtw": 356
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:03,040",
+						"to": "00:00:03,040"
+					},
+					"offsets": {
+						"from": 3040,
+						"to": 3040
+					},
+					"id": 257,
+					"p": 0.830669,
+					"t_dtw": 380
+				},
+				{
+					"text": " comp",
+					"timestamps": {
+						"from": "00:00:03,050",
+						"to": "00:00:03,360"
+					},
+					"offsets": {
+						"from": 3050,
+						"to": 3360
+					},
+					"id": 715,
+					"p": 0.425257,
+					"t_dtw": 392
+				},
+				{
+					"text": "rad",
+					"timestamps": {
+						"from": "00:00:03,360",
+						"to": "00:00:03,600"
+					},
+					"offsets": {
+						"from": 3360,
+						"to": 3600
+					},
+					"id": 6206,
+					"p": 0.999396,
+					"t_dtw": 400
+				},
+				{
+					"text": "ores",
+					"timestamps": {
+						"from": "00:00:03,600",
+						"to": "00:00:03,920"
+					},
+					"offsets": {
+						"from": 3600,
+						"to": 3920
+					},
+					"id": 2706,
+					"p": 0.99979,
+					"t_dtw": 422
+				},
+				{
+					"text": " potencial",
+					"timestamps": {
+						"from": "00:00:03,920",
+						"to": "00:00:04,600"
+					},
+					"offsets": {
+						"from": 3920,
+						"to": 4600
+					},
+					"id": 48265,
+					"p": 0.983211,
+					"t_dtw": 468
+				},
+				{
+					"text": "es",
+					"timestamps": {
+						"from": "00:00:04,650",
+						"to": "00:00:04,790"
+					},
+					"offsets": {
+						"from": 4650,
+						"to": 4790
+					},
+					"id": 279,
+					"p": 0.999744,
+					"t_dtw": 490
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:04,790",
+						"to": "00:00:04,870"
+					},
+					"offsets": {
+						"from": 4790,
+						"to": 4870
+					},
+					"id": 13,
+					"p": 0.870772,
+					"t_dtw": 490
+				},
+				{
+					"text": "[_TT_246]",
+					"timestamps": {
+						"from": "00:00:04,920",
+						"to": "00:00:04,920"
+					},
+					"offsets": {
+						"from": 4920,
+						"to": 4920
+					},
+					"id": 50610,
+					"p": 0.0302227,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}
