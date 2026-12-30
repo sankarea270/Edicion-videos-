@@ -108,3 +108,11 @@
 - **Arreglo:** `limpiar_v004.py` (crestas reconstruidas, grave del viento fuera, DPDFNet-8) → `mezcla_v004.py` (timbre y nivel igualados al resto de la voz; efectos −3 dB solo en ese tramo). Música, efectos y tiempos de la v002.
 - **Comprobado:** fuera de 7,84–14,66 s la mezcla es idéntica a la v002 muestra a muestra. Voz del tramo (DNSMOS, 0–5): fondo 2,57 → 3,8; calidad general (P.808) 3,09 → 3,85. La transcripción recoge todas las palabras. Espectros en `05_revision/audio_v004.png`.
 - **Imagen:** la de la v002 copiada sin recomprimir (mismo MD5). Audio AAC a 320 kb/s. `hyperframes check`: 0 errores (`construir_v004.py`).
+
+## v005 (30-12-2026) — en revisión
+- **Pedido:** sobre la v004: «en las tomas de off, que solo se rescata el audio, al unir que se oiga de forma natural, fluida con las otras tomas; aumentarle el volumen; que la voz sea sincronizada».
+- **Volumen:** en la v004 la voz en off quedó unos 3 dB por debajo de las tomas de cámara (se comparó una medida estéreo con otra mono). Ahora se iguala con la sonoridad momentánea y se sube 0,7 dB más.
+- **Unión:** ambiente de plaza continuo bajo la voz en off (ruido con el espectro de las pausas de las propias tomas, −40 dB), fundidos en las uniones y sin el golpe de viento del arranque de T5. «Y sin complicaciones innecesarias» entra 0,10 s después: la pausa con «Y lo mejor» pasa de 0,47 a 0,33 s.
+- **Sincronía:** los tiempos de S4 se habían medido con el viento encima; varios textos salían de 0,1 a 0,36 s tarde («tiempo», «vale», «atención», «rápida», «personalizada»). Medidos de nuevo sobre la voz limpia (`construir_v005.py`); también «prestarte» en S6. La voz de las tomas de cámara se adelanta 25 ms (retraso del filtro de `voz.py`): desfase 0 ms con la grabación.
+- Diseño, música y resto de escenas: los de la v002. Mezcla: `mezcla_v005.py`. `hyperframes check`: 0 errores.
+- **Aprendido:** medir los tiempos de las palabras sobre la voz ya limpia, y comparar el volumen entre tomas siempre con la misma medida.

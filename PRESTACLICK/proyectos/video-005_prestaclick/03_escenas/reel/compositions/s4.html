@@ -372,40 +372,40 @@
       tl.fromTo("#s4-o2", { x: 0, y: 0 }, { x: -100, y: -120, duration: 6.7, ease: "sine.inOut", immediateRender: false }, 0);
       tl.fromTo("#s4-isoG", { rotate: -12, scale: 1 }, { rotate: -6, scale: 1.08, duration: 6.7, ease: "none", immediateRender: false }, 0);
       // porque sabemos que tu tiempo vale: el cronómetro corre en «tiempo» y se pulsa en «vale»
-      SM(tl, "#s4-a", 0.14); BG(tl, "#s4-a", 1.24, 0.035); CHIP(tl, "#s4-a", 1.70);
+      SM(tl, "#s4-a", 0.14); BG(tl, "#s4-a", 1.08, 0.028); CHIP(tl, "#s4-a", 1.34);
       tl.fromTo("#s4-cro", { opacity: 0, y: 140, scale: 0.7, rotate: -16 }, { opacity: 1, y: 0, scale: 1, rotate: 0, duration: 0.55, ease: "back.out(1.5)", immediateRender: false }, 0.44);
-      tl.fromTo("#s4-arc", { strokeDashoffset: 742 }, { strokeDashoffset: 124, duration: 0.44, ease: "power2.inOut", immediateRender: false }, 1.24);
-      tl.fromTo("#s4-agu", { rotation: 0 }, { rotation: 300, svgOrigin: "240 240", duration: 0.44, ease: "power2.inOut", immediateRender: false }, 1.24);
-      tl.fromTo("#s4-bot", { y: 0 }, { y: 16, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.in", immediateRender: false }, 1.66);
-      tl.fromTo("#s4-cro .caja", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.70);
-      HIDE(tl, "#s4-raf line", 60); DRAW(tl, "#s4-raf line", 60, 1.70, 0.18);
-      tl.fromTo("#s4-raf", { opacity: 1, scale: 0.92 }, { opacity: 0, scale: 1.14, duration: 0.32, ease: "power2.out", immediateRender: false }, 1.86);
-      OUT(tl, "#s4-a", 2.12);
-      tl.to("#s4-cro", { opacity: 0, scale: 0.6, y: -60, filter: "blur(6px)", duration: 0.24, ease: "power2.in" }, 2.10);
+      tl.fromTo("#s4-arc", { strokeDashoffset: 742 }, { strokeDashoffset: 124, duration: 0.27, ease: "power2.inOut", immediateRender: false }, 1.08);
+      tl.fromTo("#s4-agu", { rotation: 0 }, { rotation: 300, svgOrigin: "240 240", duration: 0.27, ease: "power2.inOut", immediateRender: false }, 1.08);
+      tl.fromTo("#s4-bot", { y: 0 }, { y: 16, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.in", immediateRender: false }, 1.31);
+      tl.fromTo("#s4-cro .caja", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.35);
+      HIDE(tl, "#s4-raf line", 60); DRAW(tl, "#s4-raf line", 60, 1.35, 0.18);
+      tl.fromTo("#s4-raf", { opacity: 1, scale: 0.92 }, { opacity: 0, scale: 1.14, duration: 0.32, ease: "power2.out", immediateRender: false }, 1.51);
+      OUT(tl, "#s4-a", 1.98);
+      tl.to("#s4-cro", { opacity: 0, scale: 0.6, y: -60, filter: "blur(6px)", duration: 0.24, ease: "power2.in" }, 1.96);
       // te ofrecemos una atención: el timbre de recepción cae y suena en «atención»
-      SM(tl, "#s4-b", 2.26); BG(tl, "#s4-b", 2.91, 0.03);
-      tl.fromTo("#s4-tim", { opacity: 0, y: -420 }, { opacity: 1, y: 0, duration: 0.42, ease: "bounce.out", immediateRender: false }, 2.34);
-      tl.fromTo("#s4-perno", { y: 0 }, { y: 16, duration: 0.05, yoyo: true, repeat: 1, ease: "power2.in", immediateRender: false }, 2.86);
-      HIDE(tl, "#s4-ding path", 50); DRAW(tl, "#s4-ding path", 50, 2.92, 0.18, 0.02);
-      tl.fromTo("#s4-ding", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 3.2);
-      tl.fromTo("#s4-tim svg", { rotate: 0, transformOrigin: "50% 100%" }, { keyframes: [ { rotate: -4, duration: 0.05 }, { rotate: 3, duration: 0.05 }, { rotate: -2, duration: 0.05 }, { rotate: 0, duration: 0.06 } ], immediateRender: false }, 2.94);
+      SM(tl, "#s4-b", 2.12); BG(tl, "#s4-b", 2.69, 0.028);
+      tl.fromTo("#s4-tim", { opacity: 0, y: -420 }, { opacity: 1, y: 0, duration: 0.42, ease: "bounce.out", immediateRender: false }, 2.14);
+      tl.fromTo("#s4-perno", { y: 0 }, { y: 16, duration: 0.05, yoyo: true, repeat: 1, ease: "power2.in", immediateRender: false }, 2.64);
+      HIDE(tl, "#s4-ding path", 50); DRAW(tl, "#s4-ding path", 50, 2.70, 0.18, 0.02);
+      tl.fromTo("#s4-ding", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 2.98);
+      tl.fromTo("#s4-tim svg", { rotate: 0, transformOrigin: "50% 100%" }, { keyframes: [ { rotate: -4, duration: 0.05 }, { rotate: 3, duration: 0.05 }, { rotate: -2, duration: 0.05 }, { rotate: 0, duration: 0.06 } ], immediateRender: false }, 2.72);
       // rápida · personalizada: pegatinas que se estampan
-      PEGA(tl, "#s4-r", 3.46, -4); PEGA(tl, "#s4-pe", 3.92, 3);
-      OUT(tl, "#s4-b", 4.42);
-      tl.to(["#s4-tim", "#s4-r", "#s4-pe"], { opacity: 0, y: 60, scale: 0.85, filter: "blur(6px)", duration: 0.24, ease: "power2.in", stagger: 0.03 }, 4.42);
+      PEGA(tl, "#s4-r", 3.17, -4); PEGA(tl, "#s4-pe", 3.75, 3);
+      OUT(tl, "#s4-b", 4.50);
+      tl.to(["#s4-tim", "#s4-r", "#s4-pe"], { opacity: 0, y: 60, scale: 0.85, filter: "blur(6px)", duration: 0.24, ease: "power2.in", stagger: 0.03 }, 4.50);
       // y sin complicaciones innecesarias: cae la pila de trámites… y el viento se la lleva; queda el check
-      SM(tl, "#s4-c", 4.62); BG(tl, "#s4-c", 4.90, 0.022); SM2(tl, "#s4-c", 5.66);
+      SM(tl, "#s4-c", 4.72); BG(tl, "#s4-c", 5.01, 0.022); SM2(tl, "#s4-c", 5.74);
       const H = [[-26, 26, -9], [22, 14, 6], [-14, 2, -4], [26, -10, 8], [0, -22, -2]];
       H.forEach((h, k) => {
-        tl.fromTo("#s4-h" + k, { opacity: 0, x: h[0], y: h[1] - 640, rotate: h[2] - 24 }, { opacity: 1, x: h[0], y: h[1], rotate: h[2], duration: 0.26, ease: "power2.in", immediateRender: false }, 4.72 + k * 0.09); });
-      HIDE(tl, "#s4-vie path", 1600); DRAW(tl, "#s4-vie path", 1600, 5.54, 0.34, 0.05);
-      tl.fromTo("#s4-vie", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 5.96);
+        tl.fromTo("#s4-h" + k, { opacity: 0, x: h[0], y: h[1] - 640, rotate: h[2] - 24 }, { opacity: 1, x: h[0], y: h[1], rotate: h[2], duration: 0.26, ease: "power2.in", immediateRender: false }, 4.82 + k * 0.09); });
+      HIDE(tl, "#s4-vie path", 1600); DRAW(tl, "#s4-vie path", 1600, 5.62, 0.34, 0.05);
+      tl.fromTo("#s4-vie", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 6.02);
       const F = [[-1100, -300, -80], [1100, -420, 70], [-1000, 380, -110], [1150, 260, 95], [-200, -1300, 40]];
       F.forEach((f, k) => {
-        tl.to("#s4-h" + k, { x: f[0], y: f[1], rotate: f[2], opacity: 0, filter: "blur(4px)", duration: 0.42, ease: "power2.in" }, 5.62 + k * 0.035); });
-      tl.fromTo("#s4-ok", { opacity: 0, scale: 0.3, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.42, ease: "back.out(1.9)", immediateRender: false }, 5.92);
-      HIDE(tl, "#s4-ok path", 110); DRAW(tl, "#s4-ok path", 110, 6.04, 0.26);
-      tl.fromTo("#s4-oka", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.5, duration: 0.5, ease: "power2.out", immediateRender: false }, 6.0);
+        tl.to("#s4-h" + k, { x: f[0], y: f[1], rotate: f[2], opacity: 0, filter: "blur(4px)", duration: 0.42, ease: "power2.in" }, 5.70 + k * 0.035); });
+      tl.fromTo("#s4-ok", { opacity: 0, scale: 0.3, rotate: -40 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.42, ease: "back.out(1.9)", immediateRender: false }, 5.96);
+      HIDE(tl, "#s4-ok path", 110); DRAW(tl, "#s4-ok path", 110, 6.06, 0.26);
+      tl.fromTo("#s4-oka", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.5, duration: 0.5, ease: "power2.out", immediateRender: false }, 6.04);
       FL_OUT(tl, "#s4-mov", 6.4);
       window.__timelines["s4"] = tl;
     })();
