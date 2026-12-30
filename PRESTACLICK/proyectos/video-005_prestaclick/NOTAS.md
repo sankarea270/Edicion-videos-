@@ -90,7 +90,7 @@
 - check: 0 errores. Render `04_versiones/v002.mp4` (`--quality delivery --crf 12`): 1080×1920, ~26 Mbps, 27,30 s,
   −12,4 LUFS, pico −2,5 dBFS.
 
-## v003 (29-12-2026) — EN REVISIÓN
+## v003 (29-12-2026) — DESCARTADA (el usuario prefirió quedarse con la v002)
 - **Pedido:** «El video v002 de 90 mb […] mejora ese con referencia al último que sacamos. Mejorando efectos transiciones y mas». El último era el vídeo 5 de Habita: se toma su nivel (objetos 3D, transiciones que nacen de los gestos, sonido), con la marca de Prestaclick.
 - **Se mantiene de la v002:** mismas tomas, mismo guion y duración (27,30 s), sin la animación de la «P» al final, música del usuario («Pop Pop Music» de Gr0za), sin filtros de color.
 - **Cámara** (`montar_v003.py`): la cabeza se midió cada 6 fotogramas y el encuadre la sigue con movimientos suaves; acercamientos en «tú», «extra», «celular» y planos abiertos cuando abre los brazos.
@@ -101,3 +101,10 @@
 - **Datos:** solo lo que dice la voz y el contacto de la imagen de cierre. Las monedas y billetes son ilustraciones de marca con «S/», sin valores.
 - **Para rehacerla:** `texturas_v003.cjs` → `montar_v003.py <trabajo> cam` → `escenas_v003.py` (todas las escenas) → `3d/montar_v003.py` → `montar_v003.py limpia` + `silueta_v003.py` → `montar_v003.py base` (unir las partes en `assets/video/base_v003.mp4`) → `voz_v003.py` → `mezcla_v003.py` → `construir_v003.py`.
 - **Control final (29-12-2026):** `hyperframes check` 0 errores; 819 cuadros sin cuadros sueltos ni negros; −12.4 LUFS, pico −2.7 dBFS; hoja de revisión en `05_revision/render_v003.jpg`. Se evitan los últimos cuadros de T3 y tres de T6, que venían movidos de cámara.
+
+## v004 (30-12-2026) — en revisión
+- **Pedido:** «Del Seg 0:08 al Seg 0:14 el sonido del audio está medio distorsionado, mejorar la calidad» + «Trabajemos con la versión antes de ese cambio, v002 de 90 MB, quedemos en esa, solo corregir». Parte de la **v002**; la v003 queda descartada.
+- **Causa:** ese tramo es la voz en off grabada con el móvil: viento en el micrófono (grave por debajo de 700 Hz, sobre todo 0:08–0:11,5) y 4 golpes que llegaron al tope. Al subir la voz +4 dB en la v002, también subió ese ruido.
+- **Arreglo:** `limpiar_v004.py` (crestas reconstruidas, grave del viento fuera, DPDFNet-8) → `mezcla_v004.py` (timbre y nivel igualados al resto de la voz; efectos −3 dB solo en ese tramo). Música, efectos y tiempos de la v002.
+- **Comprobado:** fuera de 7,84–14,66 s la mezcla es idéntica a la v002 muestra a muestra. Voz del tramo (DNSMOS, 0–5): fondo 2,57 → 3,8; calidad general (P.808) 3,09 → 3,85. La transcripción recoge todas las palabras. Espectros en `05_revision/audio_v004.png`.
+- **Imagen:** la de la v002 copiada sin recomprimir (mismo MD5). Audio AAC a 320 kb/s. `hyperframes check`: 0 errores (`construir_v004.py`).
