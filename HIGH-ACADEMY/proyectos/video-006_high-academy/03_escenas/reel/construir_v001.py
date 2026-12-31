@@ -45,7 +45,7 @@ fila("a1", 1, [[("¿Quieres", 0, 0), ("ser", 1, 0)], [("el", 2, 0), ("próximo",
 fila("a2", 1, [[("de", 5, 0), ("la", 6, 0)]], 64)
 fila("a3", 1, [[("Entonces,", 8, 0), ("únete", 9, 1)]], 94)
 fila("a4", 1, [[("a", 10, 0), ("la", 11, 0), ("academia", 12, 1)]], 122)
-fila("a5", 1, [[("del", 15, 0), ("Cusco", 16, 1)]], 172)
+fila("a5", 1, [[("del", 15, 0), ("Cusco", 16, 1)]], 172, 1560)      # abajo: la cámara sube y su cara baja hasta la altura habitual
 # ============ 2 · plaza
 fila("b1", 2, [[("Para", 0, 0), ("este", 1, 0)]], 206)
 titulo("t-ver", "VERANO", 250, 250, t(2, 2), 266, "bl")
@@ -65,13 +65,13 @@ fila("c1", 3, [[("Recuerda", 0, 1)], [("que", 1, 0), ("somos", 2, 0), ("la", 3, 
 HTML.append((2, '<div id="cielo-dron"></div>')); JS.append(f'tl.fromTo("#cielo-dron", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3, ease: "sine.out", immediateRender: false }}, {632 / 30:.3f});  tl.to("#cielo-dron", {{ opacity: 0, duration: 0.22, ease: "sine.in" }}, {668 / 30 - .22:.3f});')      # sombra de arriba: solo en la toma del dron, para que la palabra se lea sobre las tejas
 titulo("t-un", "ÚNICA", 300, 330, t(3, 4) + .02, 668, "bl")
 fila("c2", 3, [[("academia", 5, 1), ("que", 6, 0)], [("trabajamos", 7, 0), ("con", 8, 0)]], 677, 1420)
-fila("c3", 3, [[("alumnos", 10, 1), ("por", 11, 0), ("salón", 12, 1)]], 735, 767)
+fila("c3", 3, [[("alumnos", 10, 1), ("por", 11, 0), ("salón", 12, 1)]], 732, 767)
 fila("c4", 3, [[("para", 13, 0)]], 754)
 titulo("t-or", "ORDINARIO", 150, 200, t(3, 14), 788, "bl")
 fila("c5", 3, [[("y", 15, 0)]], 778)
 titulo("t-pr", "PRIMERA OPCIÓN", 330, 150, t(3, 16), 788, "or")
 fila("c6", 3, [[("y", 18, 0), ("solo", 19, 1), ("con", 20, 0)]], 830, 767)
-fila("c7", 3, [[("alumnos", 22, 1)]], 850, 767)
+fila("c7", 3, [[("alumnos", 22, 1)]], 848, 767)
 fila("c8", 3, [[("para", 23, 0)]], 872)
 titulo("t-re", "REFORZAMIENTO", 170, 160, t(3, 24), 904, "bl")
 titulo("t-es", "ESCOLAR", 300, 230, t(3, 25), 904, "or", st=.014)

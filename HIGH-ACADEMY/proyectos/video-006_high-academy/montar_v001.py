@@ -177,7 +177,7 @@ def aula(f):
     for _, S, x, y, e, op in sorted(G, key=lambda g: g[0]):
         if op > .003: F = pega(F, S, x, y, e, op)
     # cifra
-    i = int(round(np.clip((f - 813) , 0, 23))) if f > 760 else 0; u = ac(f, 677, 690) if f < 760 else 1; k = sale(u, 3.4); C = cifra(i); op = sale(ac(f, 677, 684), 2) if f < 760 else 1; e = .98 * (1 + .22 * (1 - k)) * (1 + .03 * np.sin(np.pi * ac(f, 813, 837))); M = np.float64([[e, 0, 540 - 540 * e], [0, e, 455 - 960 * e], [0, 0, 1]])
+    i = int(round(np.clip((f - 813) , 0, 23))) if f > 760 else 0; u = ac(f, 677, 690) if f < 760 else 1; k = sale(u, 3.4); C = cifra(i); op = sale(ac(f, 677, 684), 2) if f < 760 else 1; e = .98 * (1 + .22 * (1 - k)) * (1 + .03 * np.sin(np.pi * ac(f, 813, 837))); su = 1000 * entra(ac(f, 726, 735) if f < 760 else ac(f, 846, 855), 2); M = np.float64([[e, 0, 540 - 540 * e], [0, e, 455 - su - 960 * e], [0, 0, 1]])      # al irse, la cifra sale por arriba: no cruza la cara
     s = cv2.GaussianBlur(C[..., 3], (0, 0), 26); F = lamina(F, np.zeros_like(C[..., :3]), s * .55, np.float64([[1, 0, 0], [0, 1, 34], [0, 0, 1]]) @ M, op); F = lamina(F, C[..., :3], C[..., 3], M, op); return np.clip(cv2.warpAffine(F, np.float32([[cam_, 0, 540 * (1 - cam_)], [0, cam_, 700 * (1 - cam_)]]), (W, H), flags=cv2.INTER_LINEAR), 0, 255).astype(np.uint8)
 # ------------------------------------------------------------ dron y cierre
 def dron(f): k = ac(f, 626, 690); return reencuadra(toma("d", 6 + (f - 626) * .9), (1.04 + .16 * k, 540 - 20 * k, 960 + 10 * k), 1)
