@@ -1,0 +1,8 @@
+{"proyecto": "High Academy · vídeo 6 · tres modalidades", "fps": 30, "ppm": 120, "pulso": 15, "cierre": 1080, "total": 1335,
+ "musica": {"id": 158, "titulo": "Happy Times", "autor": "Alejandro Magaña (A. M.)"},
+ "segmentos": [
+  {"seg": 1, "toma": "T1V6", "corte": 0, "desfase": -12, "voz": [0.50, 5.40]},
+  {"seg": 2, "toma": "T2V6", "corte": 180, "desfase": 125, "voz": [1.94, 15.24]},
+  {"seg": 3, "toma": "T3V6", "corte": 585, "desfase": 573, "voz": [0.55, 10.92]},
+  {"seg": 4, "toma": "T4V6", "corte": 915, "desfase": 889, "voz": [1.12, 6.32]}],
+ "apoyo": [{"clip": "dron-4_edificio-letrero_cerca.mp4", "de": 632, "a": 676}, {"clip": "3d aula 35", "de": 676, "a": 735}, {"clip": "3d aula 35→15", "de": 797, "a": 855}]}

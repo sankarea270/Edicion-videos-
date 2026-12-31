@@ -55,6 +55,7 @@ El estado detallado de cada vídeo y las decisiones tomadas están en [HANDOFF.m
 | High Academy | 3 | Profe Miguel Ugarte, el zorro de física | v005 | 35 s | En revisión |
 | High Academy | 4 | Cómo llegar a High Academy | v002 | 39 s | En revisión |
 | High Academy | 5 | Trayectoria comprobada | v010 | 39 s | En revisión |
+| High Academy | 6 | Tres modalidades: Ordinario, Primera Opción y Reforzamiento Escolar | v001 | 44 s | En revisión |
 | AtuqCode | 1 | Promo de servicios, versión navideña | v002 | 37 s | En revisión |
 
 De Habita hay además tres proyectos anteriores: `video-002_reel-habita` (v008 aprobada), `video-001_montaje-final` (v010) y `video-001_material-v1` (v005).

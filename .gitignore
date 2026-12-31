@@ -113,3 +113,11 @@ proyectos/video-006_material-v6/03_escenas/reel/assets/audio/*.wav
 proyectos/video-006_material-v6/02_recursos/audio/limpia/
 proyectos/video-006_material-v6/02_recursos/audio/T*_48k.wav
 proyectos/video-006_material-v6/02_recursos/broll/*.mp4
+
+# High Academy vídeo 6: base, siluetas y audio sin comprimir (se regeneran con montar_v001.py, silueta_v001.py, limpiar_v001.py, voz_v001.py y mezcla_v001.py)
+HIGH-ACADEMY/proyectos/video-006_high-academy/03_escenas/reel/assets/video/
+HIGH-ACADEMY/proyectos/video-006_high-academy/03_escenas/reel/assets/audio/*.wav
+HIGH-ACADEMY/proyectos/video-006_high-academy/01_transcripcion/*.wav
+HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/audio/limpia/
+HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/audio/T*_48k.wav
+HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/broll/*.mp4
