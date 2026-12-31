@@ -16,5 +16,6 @@ Primera Opción (4.º y 5.º de secundaria) y Reforzamiento Escolar (1.º, 2.º 
 | Voz | `02_recursos/audio/limpiar_v001.py` y `voz_v001.py` |
 | Mezcla | `02_recursos/audio/spray_v001.py` (aerosol) y `mezcla_v001.py` |
 | Composición | `03_escenas/reel/construir_v001.py` → `index.html` |
+| Cambios v002 | `02_recursos/cierre_modalidades_v002.py` (imagen de cierre nueva), `CIERRE=cierre-high-academy_modalidades.png python3 montar_v001.py <trabajo> base 900 1335` → `base_v002.mp4`, `construir_v002.py`; la mezcla es la de la v001 |
 
 Los clips de `assets/video/` y los WAV de voz y mezcla no están en git: se regeneran con los pasos de arriba.

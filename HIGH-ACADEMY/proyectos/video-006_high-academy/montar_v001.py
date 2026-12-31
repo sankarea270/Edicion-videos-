@@ -3,7 +3,7 @@
 - T3: dron del local, carpetas 35 → 15. T4: se entra en el logo del polo y se sale por el logo de la imagen de cierre.
 Los subtítulos y los títulos de detrás de la cabeza van en 03_escenas/reel/construir_v001.py.
 Uso: python3 montar_v001.py <trabajo> base a b → <trabajo>/base_aaaa.mp4 · ver f1 f2 … → <trabajo>/ver/*.jpg · cam a b → <trabajo>/cam/*.jpg (sin letras, para las siluetas)"""
-import json, subprocess, sys, functools, pathlib, numpy as np, cv2
+import json, os, subprocess, sys, functools, pathlib, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 cv2.setNumThreads(1); P = pathlib.Path(__file__).resolve().parent; HA = P.parents[1]; J = json.load(open(P / "edl.json")); E = {s["seg"]: s for s in J["segmentos"]}; B = HA / "brutos/video-006"; W, H = 1080, 1920; T = pathlib.Path(sys.argv[1]); SW, SH = 1620, 2880; ES = SW / W
 D3, ALF = T / "tresd", T / "alfa"; F9 = str(P / "02_recursos/tipografias/Poppins-900.ttf"); NOCHE, BLANCO, ORO = (18, 40, 76), (253, 252, 247), (242, 189, 60)
@@ -182,7 +182,7 @@ def aula(f):
 # ------------------------------------------------------------ dron y cierre
 def dron(f): k = ac(f, 626, 690); return reencuadra(toma("d", 6 + (f - 626) * .9), (1.04 + .16 * k, 540 - 20 * k, 960 + 10 * k), 1)
 @functools.lru_cache(1)
-def cie(): return cv2.imread(str(HA / "MARCA/cierre/cierre-high-academy.png"))
+def cie(): return cv2.imread(str(HA / "MARCA/cierre" / os.environ.get("CIERRE", "cierre-high-academy.png")))      # v002: CIERRE=cierre-high-academy_modalidades.png
 def cierre(e, x, y):      # imagen oficial a escala e; el centro de su logo (541, 540) queda en (x, y)
     I = cie(); r = I.shape[1] / W; I = cv2.GaussianBlur(I, (0, 0), .45 * r / e) if r / e > 1.15 else I; M = np.float64([[e / r, 0, x - 541 * e], [0, e / r, y - 540 * e]]); return cv2.warpAffine(I, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
 LOGO = (517, 981, 216)      # logo del polo en T4, fotograma 187 (centro y ancho, en la toma a 1080)
