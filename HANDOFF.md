@@ -46,6 +46,7 @@ Carpeta `ATUQCODE/` separada: `CLAUDE.md` propio con la marca sacada de la web (
 Vídeo 1 (`ATUQCODE/proyectos/video-001_promo-servicios/`, promo de servicios, 35,8 s): v001 le gustó al usuario; **v002 navideña enviada el 23-12-2026, en revisión** (gorro, nieve, luces, «feliz navidad», cierre sin teléfono: solo web, Instagram, Facebook y Cusco). Al aprobarla, copiar `04_versiones/v002.mp4` a `entregas/`. Objetos 3D propios (Blender) en blanco y negro con acento azul,
 según 4 referencias de Pinterest; voz de hombre sintética, música Mixkit 623 «Deep Urban». Generador `03_escenas/reel_v001/construir_v001.py`, audio `02_recursos/audio/mezcla_v001.py`,
 3D en `02_recursos/3d/` (los fotogramas no están en git: se regeneran, ≈1 h 30). Notas en su `NOTAS.md`. Ladera y Forge son demos de portafolio, no clientes.
+Vídeo 2 (`ATUQCODE/proyectos/video-002_promo-lanzamiento/`, promo de servicios según un anuncio de lanzamiento que mandó el usuario, 44,5 s): **v001 en revisión** (01-01-2027; web real, demos rotuladas, objetos 3D propios, bolsa con código que lleva a atuqcode.com, cierre en muro inca azul sin teléfono; misma voz sintética, música Mixkit 470 «Golden Storm»). Cómo se rehace: `LEEME.md`; revisión: `05_revision/NOTAS_v001.md`.
 
 ## Decisiones del usuario que hay que respetar
 - **Envíos:** solo el vídeo en máxima resolución, nunca una versión ligera.
@@ -76,6 +77,6 @@ El flujo completo, paso a paso, está en `COMO-TRABAJAR.md`. Los programas de re
 - `birefnet-portrait` se queda sin memoria en este entorno; para recortes se usa `u2net_human_seg` o `isnet-general-use`.
 
 ## Pendiente (30-12-2026)
-- **Falta la aprobación del usuario** para copiar a `entregas/`: Prestaclick 1 v008, 2 v003, 3 v002, 4 v003, 5 v005 y 6 v003; Habita 1 v004, 2 v007, 3 v013, 4 v005, 5 v001 y 6 v001; High Academy 2 v016, 3 v005, 4 v002, 5 v010 y 6 v002; AtuqCode v002.
+- **Falta la aprobación del usuario** para copiar a `entregas/`: Prestaclick 1 v008, 2 v003, 3 v002, 4 v003, 5 v005 y 6 v003; Habita 1 v004, 2 v007, 3 v013, 4 v005, 5 v001 y 6 v001; High Academy 2 v016, 3 v005, 4 v002, 5 v010 y 6 v002; AtuqCode v002 y vídeo 2 v001.
 - **Prestaclick 1:** falta saber si los audífonos de 0:15 se cambian por la consola, como en los vídeos 2, 3 y 6.
 - **Archivos de más de 100 MB:** no caben en GitHub. Al aprobarse, el completo se queda fuera de git y se sube una copia `_ligero`.

@@ -26,3 +26,6 @@ sobrescribir, `hyperframes check` antes de renderizar, nada inventado. No mezcla
 - Texto pequeño + palabra grande, palabra por palabra con la voz; palabras gigantes desenfocadas detrás; mucho aire.
 - Objetos 3D propios hechos en Blender y el gato 3D del usuario como protagonista.
 - Formato vertical 1080×1920.
+- Segundo lenguaje (vídeo 2, 01-01-2027, referencia de un anuncio de lanzamiento): blanco con color solo abajo, azul sólido, texto que entra con un destello azul,
+  objetos 3D en blanco, negro y azul, burbujas, capturas de la web real y cierre en muro inca azul. Piezas en `proyectos/video-002_promo-lanzamiento/02_recursos/3d/`.
+- **Cierre:** solo web, Instagram, Facebook y Cusco; sin número de teléfono (pedido del usuario, 23-12-2026).
