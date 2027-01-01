@@ -152,12 +152,12 @@ if N=="muro":   # muro inca en azul para el cierre: la misma piedra del vídeo 1
         q=nt.nodes.new("ShaderNodeValToRGB"); e=q.color_ramp.elements; e[0].position=.34; e[1].position=.70; e[0].color=tuple(c*.42*k for c in AZUL[:3])+(1,); e[1].color=(.06*k,.19*k,1*k,1); nt.links.new(n.outputs[0],q.inputs[0]); nt.links.new(q.outputs[0],b.inputs["Base Color"]); return m
     ms=[piedra(k) for k in (.55,.75,.95,.65)]
     for p in P:
-        q=p.buffer(-.08,join_style=1).buffer(.06,join_style=1)
+        q=p.buffer(-.058,join_style=1).buffer(.05,join_style=1)
         if q.is_empty: continue
         q=max(q.geoms,key=lambda g:g.area) if q.geom_type.startswith("Multi") else q; q=q.segmentize(.14); c=list(q.exterior.coords)[:-1]; cx,cy=q.centroid.x,q.centroid.y; cu=bpy.data.curves.new("c","CURVE"); cu.dimensions="2D"; cu.fill_mode="BOTH"; cu.extrude=.42; sp=cu.splines.new("POLY"); sp.points.add(len(c)-1); sp.use_cyclic_u=True
         for i,(x,y) in enumerate(c): sp.points[i].co=(x-cx,y-cy,0,1)
         o=bpy.data.objects.new("s",cu); s.collection.objects.link(o); bpy.ops.object.select_all(action="DESELECT"); o.select_set(True); bpy.context.view_layer.objects.active=o; bpy.ops.object.convert(target="MESH"); o=bpy.context.object; o.data.materials.clear(); o.data.materials.append(random.choice(ms)); o.location=(cx,cy-H/2,random.uniform(-.07,.07))
-        v=o.modifiers.new("v","REMESH"); v.mode="VOXEL"; v.voxel_size=.05; v.use_smooth_shade=True; z=o.modifiers.new("z","SMOOTH"); z.factor=.5; z.iterations=26; tx=bpy.data.textures.new("tx","CLOUDS"); tx.noise_scale=.6; tx.noise_depth=3; dp=o.modifiers.new("dp","DISPLACE"); dp.texture=tx; dp.strength=.15; dp.texture_coords="GLOBAL"
+        v=o.modifiers.new("v","REMESH"); v.mode="VOXEL"; v.voxel_size=.05; v.use_smooth_shade=True; z=o.modifiers.new("z","SMOOTH"); z.factor=.5; z.iterations=18; tx=bpy.data.textures.new("tx","CLOUDS"); tx.noise_scale=.6; tx.noise_depth=3; dp=o.modifiers.new("dp","DISPLACE"); dp.texture=tx; dp.strength=.15; dp.texture_coords="GLOBAL"
     caja("fondo",(W+2,H+2,.3),(0,0,-.4),mat("fo",(.002,.005,.02,1),.9),0); cam((0,0,24),(0,0,0),48)
     L=luz("AREA",(-7,6,3.4),(0,0,0),1500,2.4); luz("AREA",(3,-4,12),(0,0,0),190,7,c=(.6,.74,1))
     def a(f): L.location=((-7,6,3.4),(0,9.5,3.2),(7,5,3.4))[f]; L.rotation_euler=(Vector((0,.5,0))-Vector(L.location)).to_track_quat("-Z","Y").to_euler()
