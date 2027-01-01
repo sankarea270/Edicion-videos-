@@ -121,3 +121,8 @@ HIGH-ACADEMY/proyectos/video-006_high-academy/01_transcripcion/*.wav
 HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/audio/limpia/
 HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/audio/T*_48k.wav
 HIGH-ACADEMY/proyectos/video-006_high-academy/02_recursos/broll/*.mp4
+
+# AtuqCode vídeo 2: piezas 3D codificadas, audio sin comprimir y tomas de voz (se regeneran con 02_recursos/3d/, monta_voz.py y mezcla_v001.py)
+ATUQCODE/proyectos/video-002_promo-lanzamiento/03_escenas/reel/assets/video/
+ATUQCODE/proyectos/video-002_promo-lanzamiento/03_escenas/reel/assets/audio/*.wav
+ATUQCODE/proyectos/video-002_promo-lanzamiento/01_transcripcion/voz.wav
