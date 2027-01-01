@@ -55,12 +55,12 @@ def luces_tel():
 def sm(x,a,b): return eio((x-a)/(b-a))
 if N=="tel_demos":   # el móvil entra con Ladera y gira una vuelta completa: al volver lleva Forge
     s=nueva(1080,1920,44,mundo=.42); s.render.resolution_percentage=88; R,pi,W,H=telefono(); luces_tel(); G=30*60/127.; cam((0,0,24),(0,0,0),58)
-    LAD=sorted(os.listdir(B+"/web/lad_s")); FOR=sorted(os.listdir(B+"/web/for_s")); GI=57
+    LAD=sorted(os.listdir(B+"/web/lad_m")); FOR=sorted(os.listdir(B+"/web/for_s")); GI=57
     def a(f):
         e=eo(f/26); g=sm(f,GI,GI+24)
         R.rotation_euler=(math.radians(-16*(1-e)+4*math.sin(f/34)),math.radians(-74*(1-e)+13*math.cos(f/40)+360*g),math.radians(-9*(1-e)+2.2*math.sin(f/46)))
         R.location=(0,-6*(1-e)+.1*math.sin(f/20),-3.2*math.sin(math.pi*g)*.5)
-        m=GI+11.5; L,D=(LAD,"lad_s") if f<m else (FOR,"for_s"); k=int(f*83/m) if f<m else f-int(m); pi(f"{B}/web/{D}/{L[min(k,len(L)-1)]}")
+        m=GI+11.5; L,D=(LAD,"lad_m") if f<m else (FOR,"for_s"); k=f if f<m else f-int(m); pi(f"{B}/web/{D}/{L[min(k,len(L)-1)]}")
     saca2("tel_demos",F0,F1 or 124,a)
 if N=="tel_servicios":   # de la cámara que lee el código al móvil completo
     s=nueva(1080,1920,44,mundo=.42); R,pi,W,H=telefono(); luces_tel(); lente=58; cam((0,0,24),(0,0,0),lente); CAM=sorted(os.listdir(B+"/web/cam")); ATQ=sorted(os.listdir(B+"/web/atq_s"))
