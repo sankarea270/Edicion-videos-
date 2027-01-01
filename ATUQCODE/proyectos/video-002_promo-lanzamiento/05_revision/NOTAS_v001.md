@@ -26,3 +26,10 @@ Vertical 1080×1920, 44,5 s, 127 ppm. La referencia (anuncio de lanzamiento de u
 ## Por confirmar con el usuario
 - En la demo de Ladera se ven textos «Foto pendiente: …»: no salen en el vídeo, pero conviene completarlos.
 - El código de la web todavía contiene la promo del 10 % vencida; no se ha comprobado si se sigue mostrando.
+
+## Revisión final (01-01-2027)
+- `hyperframes check`: 0 errores. `cuadros_sueltos.py`: ninguno (se corrigieron dos destellos de un fotograma, en 0:14 y 0:23, antes de enviar).
+- Audio: −14,4 LUFS, pico −1,5 dBFS. La transcripción de la mezcla final recupera todo el guion.
+- El código de la bolsa se lee desde el propio vídeo y da https://atuqcode.com.
+- Demo de Ladera: cuatro momentos del recorrido real (`02_recursos/web/ladera_montaje.py`); la grabación seguida pasaba demasiado rápido.
+- Enviada al usuario `04_versiones/v001.mp4` (74 MB, CRF 12). Pendiente de su aprobación.
